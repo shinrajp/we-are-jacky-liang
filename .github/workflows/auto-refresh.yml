@@ -1,0 +1,54 @@
+# Zero-cost, zero-LLM mechanical refresh of the Jacky Liang Case Tracker.
+# Updates GoFundMe totals / donation count and adds new Google News RSS headlines
+# (marked pending_editorial_review); NY bill check is notice-only.
+# Also writes unverified misinformation / fact-check / court-argument leads to
+# scripts/watch_queue.json for editorial review (never published automatically).
+# Editorial content (courts, officials, incidents, X amplifiers) is updated separately.
+name: Auto-refresh tracker data
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'   # every 6 hours (UTC)
+  workflow_dispatch: {}      # manual "Run workflow" button in the GitHub Actions UI
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-refresh-tracker
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run mechanical refresh (stdlib only, no pip install)
+        env:
+          # Optional secrets:
+          NYSENATE_API_KEY: ${{ secrets.NYSENATE_API_KEY }}
+          MINOR_NAME_BLOCKLIST: ${{ secrets.MINOR_NAME_BLOCKLIST }}
+        run: python3 scripts/auto_refresh.py --write
+
+      - name: Commit and push if dataset changed
+        run: |
+          if git diff --quiet -- dataset.json index.html scripts/watch_queue.json && \
+             [ -z "$(git ls-files --others --exclude-standard -- scripts/watch_queue.json)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dataset.json index.html
+          if [ -f scripts/watch_queue.json ]; then
+            git add scripts/watch_queue.json
+          fi
+          git commit -m "Auto-refresh: mechanical feed update ($(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M PT'))"
+          git push

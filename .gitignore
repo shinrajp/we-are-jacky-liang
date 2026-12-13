@@ -1,0 +1,23 @@
+# Ignore everything by default; only the publishable files below are tracked.
+/*
+
+!/index.html
+!/template.html
+!/dataset.json
+!/translations.json
+!/README.md
+!/.gitignore
+
+!/scripts/
+/scripts/*
+!/scripts/auto_refresh.py
+!/scripts/watch_queue.json
+
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/auto-refresh.yml
+
+# Never track the private minor-name blocklist, even if rules change.
+**/minor_name_blocklist.txt
