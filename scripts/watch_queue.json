@@ -1,0 +1,42 @@
+{
+  "note": "Unverified misinformation / fact-check / court-argument leads and public_figure_candidate / public_voice_candidate entries (regex hints only). Not published on the site until editorial review.",
+  "updated_at": "2026-12-13T13:07:28-08:00",
+  "items": [
+    {
+      "category": "misinformation_or_factcheck",
+      "title": "NEW YORK: The crime against Jacky Liang on the subway and Azealia Banks’s hate-filled messages.",
+      "outlet": "Bullying Sin Fronteras",
+      "published": "2026-12-13T11:00:24-08:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2NPOWVfbHpfejNUSTFQd2c5ekFwaDlzV1RpYVFRREVhZDI3Q0NzNHVLN0U5ZU5PSjJ5Rkl0NWxiTUtXcklPUWpmSWMtREVjeTlfSzlBMVVKbnBRMUFYenBmNVdfYVlFSk0tSDJkYmVBRl8yYjVWanlIcXVDaHAtVy0yQllFaTZfby1ma3lWY2lJMERMVlhR?oc=5",
+      "detected_at": "2026-12-13T13:07:27-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "misinformation_or_factcheck",
+      "title": "Azealia Banks’ NYC concert axed after cruel rant about murdered chef Jacky Liang",
+      "outlet": "The Mirror US",
+      "published": "2026-12-13T12:36:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdDlZcTlHM19rY0hNYmJiUlRqS2JzVE9LR1pJSVpRWTIyR2R6cFRzOTdNRGFTQ2JzM2J0dWV4dldqeElmdFlGS0hFcTE2TTM3bjlSblotN0ZXMmFsMW1ZV2JnUW1vNXotYVZMdUZTNThjV1Z5bGVUemlNOU81dTVPSVdNSE1paHZWZVHSAY8BQVVfeXFMTnRxWEpMNC04UlpKOWt5TU4xOGNCZkhhZUZBaFVZWnp4XzJMeFI3clpBRTh3RkZoaXY4SGltZWlLdnlhajAtNllieUwwcXR3UUNrNkxhaHF5c1NNeEp2WTZTbzZ3Vmh1cGVWMUE3OVowczZ0bE95emZ5R1F5QTBqaTR1MkRidDdXODRRS0dDU2c?oc=5",
+      "detected_at": "2026-12-13T13:07:27-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "court_argument",
+      "title": "Brooklyn judge delays hearing for girl charged in connection with Jie Cai Liang's death",
+      "outlet": "Gothamist",
+      "published": "2026-12-13T10:17:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0dGbkNQVHlDSXk1Zndkc2RXZVdTcHhQc0pvMDR5V205aTZYTnVGQ3p6OU52YXRqdUk0SXZMd3JSYUFoM1hNQ1dJcjcydTBTU3d5OHp6T1BucnZaMXM1LU12ZVhRR0wza2ZKeVN1MExoN1RTY2x4Z3pjU2dDS2t5endhUi01S2xkTExNV0tJdjF6Ym4tRXVIaVljcVZwbmJpSkFpbXFaYUxldUZEc01hMzFRYw?oc=5",
+      "detected_at": "2026-12-13T13:07:27-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "court_argument",
+      "title": "17-year-old accused in Jacky Liang killing due in court",
+      "outlet": "NewsNation",
+      "published": "2026-12-13T11:39:33-08:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWXNvczdDUjFtY051ZlY3U3c5R1otVmZlOU42STFZUUtvVXVQREN3ZktNQXRrMEZmT3VEWnpVYS1fUDRybmVabUFsOTQ4NW5CM1VjVko1VmhtOHYwQU5RS2UtTDhBS2psR3Jra2txODBiSldMaWpiZl9DX2ZCTW9XdHdIaVZzZmtJNmFOWk13UDZuM3Zv0gGaAUFVX3lxTFBpald2OFRnZ2lRY0NmeDkwdTJHal9aa2UyU0lZVEtqVGM5SDJxeTJWNldvd0l6dWNXWXJTYXpzSFJfWEh1ME00NmxWMTB0cDhrT2JoWjhDTHptMkFvaVppS3pKOU9lQ3ZKWm5fanRXdUZnUHpJaEVOaDZOTExhQ2NCazFGenFhZG9uRjlzR3g3dmNEa0xjMkFZNFE?oc=5",
+      "detected_at": "2026-12-13T13:07:27-08:00",
+      "review_status": "pending_editorial_review"
+    }
+  ]
+}
