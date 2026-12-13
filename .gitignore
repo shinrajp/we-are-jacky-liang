@@ -11,6 +11,9 @@
 !/scripts/
 /scripts/*
 !/scripts/auto_refresh.py
+!/scripts/build_index.py
+!/scripts/missing_translations.py
+!/scripts/BUILD.md
 !/scripts/watch_queue.json
 
 !/.github/

@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""
+missing_translations.py - list dataset.json strings that have no entry in the
+"dt" dictionary of translations.json, so new text (e.g. auto-added headlines)
+can be translated cheaply by the daily routine.
+
+Stdlib only. Read-only: never writes any file.
+
+Usage:
+  python3 scripts/missing_translations.py                 # JSON to stdout
+  python3 scripts/missing_translations.py --root DIR      # other site directory
+  python3 scripts/missing_translations.py --all           # also list untranslated
+                                                          # strings from fields that
+                                                          # are normally not translated
+  python3 scripts/missing_translations.py --summary       # counts only (to stderr too)
+
+Output JSON:
+  {"languages": [...],
+   "missing": [{"text": "...", "fields": ["headline"], "missing_in": ["zh-Hans", ...],
+                "kind": "headline" | "text"}],
+   "counts": {...}}
+
+A string counts as translated for a language when dt[lang] has it as a key, or
+when the English UI dictionary (translations.json "en") maps some key to it and
+that language has its own value for the key. Headlines and quotes are shown in
+English on purpose with a translation underneath; they are still listed when no
+translation exists, because the translation underneath needs a dt entry.
+"""
+import argparse
+import json
+import os
+import re
+import sys
+
+LANGS = ["zh-Hans", "zh-Hant", "ko", "ja", "vi", "tl", "hi"]
+
+# Fields whose strings are identifiers, URLs, file paths, names of outlets or
+# machine values; they are not translated and are skipped unless --all is given.
+SKIP_FIELDS = {
+    "id", "url", "source_url", "href", "handle", "file", "original_file", "path",
+    "relative_path", "sha256", "review_status", "timezone", "date", "dates",
+    "window", "auto_added_at", "last_updated", "outlet", "source_name",
+    "sourceName", "platform", "state", "year", "party", "name",
+}
+URLISH = re.compile(r"^(https?:|data:|\./|/|#|assets/)")
+DATEISH = re.compile(r"^\d{4}-\d{2}-\d{2}")
+
+
+def collect(obj, key, out):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            collect(v, k, out)
+    elif isinstance(obj, list):
+        for v in obj:
+            collect(v, key, out)
+    elif isinstance(obj, str):
+        s = obj.strip()
+        if len(s) < 3 or URLISH.match(s) or DATEISH.match(s):
+            return
+        if not re.search(r"[A-Za-z]{3}", s):
+            return
+        out.setdefault(s, set()).add(key or "")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--root", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--summary", action="store_true")
+    a = ap.parse_args()
+
+    with open(os.path.join(a.root, "dataset.json"), encoding="utf-8") as f:
+        data = json.load(f)
+    with open(os.path.join(a.root, "translations.json"), encoding="utf-8") as f:
+        tr = json.load(f)
+    dt = tr.get("dt") or {}
+    langs = [l for l in LANGS if l in dt] or sorted(dt)
+
+    # strings covered by the keyed UI dictionary
+    keyed = {l: set() for l in langs}
+    for k, v in (tr.get("en") or {}).items():
+        if isinstance(v, str):
+            for l in langs:
+                lv = (tr.get(l) or {}).get(k)
+                if isinstance(lv, str) and lv != v:
+                    keyed[l].add(v.strip())
+
+    found = {}
+    collect(data, "", found)
+
+    missing = []
+    skipped = 0
+    for s, fields in found.items():
+        if not a.all and fields and fields <= SKIP_FIELDS:
+            skipped += 1
+            continue
+        miss = [l for l in langs if s not in (dt.get(l) or {}) and s not in keyed[l]]
+        if miss:
+            missing.append({
+                "text": s,
+                "fields": sorted(fields),
+                "missing_in": miss,
+                "kind": "headline" if "headline" in fields else "text",
+            })
+    missing.sort(key=lambda m: (m["kind"] != "headline", m["fields"], m["text"]))
+    result = {
+        "languages": langs,
+        "counts": {
+            "dataset_strings_checked": len(found),
+            "skipped_non_translatable_fields": skipped,
+            "missing": len(missing),
+            "missing_headlines": sum(1 for m in missing if m["kind"] == "headline"),
+        },
+        "missing": missing,
+    }
+    if a.summary:
+        print(json.dumps(result["counts"]), file=sys.stderr)
+    json.dump(result, sys.stdout, ensure_ascii=False, indent=1)
+    sys.stdout.write("\n")
+
+
+if __name__ == "__main__":
+    main()
