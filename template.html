@@ -741,14 +741,32 @@ function renderScorecard(){
  rows.forEach(function(r){var k=isStm(r.action_tier)?'stm':'act';agg[k].d+=+r.dem||0;agg[k].g+=+r.gop||0;agg[k].o+=+r.other||0;arr(r.officials).forEach(function(s){names[k].push(s)})});
  function stack(a,max){var t=a.d+a.g+a.o;max=max||t||1;return '<div class="stack" role="img" aria-label="Dem '+a.d+', GOP '+a.g+', Other '+a.o+'"><span class="seg-dem" style="width:'+(a.d/max*100)+'%"></span><span class="seg-gop" style="width:'+(a.g/max*100)+'%"></span><span class="seg-oth" style="width:'+(a.o/max*100)+'%"></span></div>'}
  function cnt(a){return '<div class="cnt"><span class="d">'+th('sc.cntDem',{n:a.d})+'</span><span class="r">'+th('sc.cntGop',{n:a.g})+'</span><span class="o">'+th('sc.cntOther',{n:a.o})+'</span></div>'}
+ /* v3.7b: sort scorecard chips by level of office, derived from the official's title in dataset.json.
+    Level: 1 federal, 2 state, 3 city/county/borough, 4 other/unknown. Within a level: executives (0) before legislators (1), unknown role (2) last; then existing dataset order (stable). */
+ function officeRank(s){var o=offByName(s),t=String(o&&o.title||'').toLowerCase(),lv=4,ex=2;
+  if(!t)return [4,2];
+  var fed=/\bu\.?\s?s\.?\b|united states|president of the united|congress|\bhouse\b|\bsenate majority leader\b(?=.*u\.s)/.test(t);
+  if(/president of the united states/.test(t)){lv=1;ex=0}
+  else if(fed&&/attorney general|secretary|cabinet|director of national|ambassador/.test(t)){lv=1;ex=0}
+  else if(fed&&/senator|representative|congress|house|speaker/.test(t)){lv=1;ex=1}
+  else if(/governor|lieutenant governor/.test(t)){lv=2;ex=0}
+  else if(/attorney general/.test(t)){lv=2;ex=0}
+  else if(/state senat|state assembly|assembly ?member|assemblyman|assemblywoman|state representative|state legislat|delegate|(ny|new york|california|ca) state/.test(t)){lv=2;ex=1}
+  else if(/mayor|district attorney|borough president|public advocate|comptroller|commissioner|police|nypd|\bmta\b|chair|sheriff|county executive/.test(t)){lv=3;ex=0}
+  else if(/council|supervisor|alderman|legislator/.test(t)){lv=3;ex=1}
+  else if(fed){lv=1}
+  else if(/\bstate\b/.test(t)){lv=2}
+  else if(/city|county|borough|nyc|san francisco|boston/.test(t)){lv=3}
+  return [lv,ex]}
+ function byOffice(list){return arr(list).map(function(s,i){return {s:s,i:i,r:officeRank(s)}}).sort(function(a,b){return a.r[0]-b.r[0]||a.r[1]-b.r[1]||a.i-b.i}).map(function(x){return x.s})}
  function chipAv(s){var nm=String(s).replace(/\s*\(.*$/,'').trim(),h=HS[nm];
   if(h&&/^data:image\//.test(h.src))return '<img class="hs-chip" src="'+h.src+'" alt="" width="24" height="24" decoding="async">';
   return '<span class="hs-chip hs-chip-i" aria-hidden="true">'+esc(nm.split(/\s+/).filter(Boolean).map(function(w){return w[0]}).slice(0,2).join('').toUpperCase())+'</span>'}
  function chipOf(s){var o=offByName(s),u=o&&safeUrl(o.source_url),p=party(o?o.party:(String(s).match(/\(([^)]*)\)/)||[])[1]),av=chipAv(s);
   return u?'<a class="chip p-'+p+'" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer" title="'+th('sc.sourceTitle',{name:esc(o.source_name)})+'">'+av+'<span class="chip-n">'+esc(s)+'</span></a>':'<span class="chip p-'+p+'">'+av+'<span class="chip-n">'+esc(s)+'</span> <span class="src src-missing">'+th('src.noUrl')+'</span></span>'}
  var ta=agg.act.d+agg.act.g+agg.act.o,ts=agg.stm.d+agg.stm.g+agg.stm.o,mx=Math.max(ta,ts,1);
- h+='<div class="sum-tiles"><div class="tile act"><div class="big">'+ta+' <span class="biglbl">'+th('sc.actions')+'</span></div><div class="cap">'+th('sc.actionsCap')+'</div>'+stack(agg.act,mx)+cnt(agg.act)+'<div class="chips" style="margin-top:8px">'+names.act.map(chipOf).join('')+'</div></div>'+
-  '<div class="tile stm"><div class="big">'+ts+' <span class="biglbl">'+th('sc.statements')+'</span></div><div class="cap">'+th('sc.statementsCap')+'</div>'+stack(agg.stm,mx)+cnt(agg.stm)+'<div class="chips" style="margin-top:8px">'+names.stm.map(chipOf).join('')+'</div></div></div>';
+ h+='<div class="sum-tiles"><div class="tile act"><div class="big">'+ta+' <span class="biglbl">'+th('sc.actions')+'</span></div><div class="cap">'+th('sc.actionsCap')+'</div>'+stack(agg.act,mx)+cnt(agg.act)+'<div class="chips" style="margin-top:8px">'+byOffice(names.act).map(chipOf).join('')+'</div></div>'+
+  '<div class="tile stm"><div class="big">'+ts+' <span class="biglbl">'+th('sc.statements')+'</span></div><div class="cap">'+th('sc.statementsCap')+'</div>'+stack(agg.stm,mx)+cnt(agg.stm)+'<div class="chips" style="margin-top:8px">'+byOffice(names.stm).map(chipOf).join('')+'</div></div></div>';
  h+='<div class="legend" style="margin:10px 0"><span><i class="seg-dem"></i>'+th('legend.dem')+'</span><span><i class="seg-gop"></i>'+th('legend.gop')+'</span><span><i class="seg-oth"></i>'+th('legend.other')+'</span><span class="muted">'+th('legend.eachLinks')+'</span></div>';
  var LA=arr(D.legal_accountability),g=LA.filter(function(a){return /gonzalez/i.test(a.actor)})[0],w=LA.filter(function(a){return /\bwu\b/i.test(a.actor)})[0],restLA=LA.filter(function(a){return a!==g&&a!==w}),B=D.bills_introduced||{},bc=B.count||{};
  function keyCard(a){return a?'<div class="card act-card feat"><div class="ty">'+txh('latype.'+a.type,a.type)+' <span class="badge b-crit">'+th('sc.key')+'</span></div><h4>'+esc(a.actor)+'</h4><div class="small2">'+esc(a.detail)+'</div><div class="srcrow">'+pills(a.sources)+'</div></div>':''}
@@ -756,7 +774,7 @@ function renderScorecard(){
  var maxT=Math.max.apply(null,rows.map(function(r){return (+r.dem||0)+(+r.gop||0)+(+r.other||0)}).concat([1]));
  var d='<h4>'+th('sc.fullBreakdown')+'</h4><div class="card" id="sc-tiers">'+rows.map(function(r){var a={d:+r.dem||0,g:+r.gop||0,o:+r.other||0};
   var warn=(/bill introduced/i.test(r.action_tier)&&bc.value===0)?'<div class="note">'+th('sc.tierWarn')+'</div>':'';
-  return '<div class="tier"><div class="tn">'+txh('tier.'+r.action_tier,r.action_tier)+(isStm(r.action_tier)?'<small>'+th('sc.wordsOnly')+'</small>':'<small>'+th('sc.action')+'</small>')+'</div><div>'+stack(a,maxT)+cnt(a)+'</div><div class="chips">'+arr(r.officials).map(chipOf).join('')+warn+'</div></div>'}).join('')+'<p class="small muted">'+esc(pab.method||'')+'</p></div>';
+  return '<div class="tier"><div class="tn">'+txh('tier.'+r.action_tier,r.action_tier)+(isStm(r.action_tier)?'<small>'+th('sc.wordsOnly')+'</small>':'<small>'+th('sc.action')+'</small>')+'</div><div>'+stack(a,maxT)+cnt(a)+'</div><div class="chips">'+byOffice(r.officials).map(chipOf).join('')+warn+'</div></div>'}).join('')+'<p class="small muted">'+esc(pab.method||'')+'</p></div>';
  if(restLA.length)d+='<h4>'+th('sc.moreLegal')+'</h4><div class="grid g2">'+restLA.map(function(a){return '<div class="card act-card"><div class="ty">'+txh('latype.'+a.type,a.type)+'</div><h4>'+esc(a.actor)+'</h4><div class="small2">'+esc(a.detail)+'</div><div class="srcrow">'+pills(a.sources)+'</div></div>'}).join('')+'</div>';
  d+='<h4>'+th('sc.nypd')+'</h4><div class="grid g2">'+arr(D.nypd_policy_changes).map(function(p){
   return '<div class="card"><div class="small muted">'+fmtDate(p.date)+' · '+esc(p.actor)+'</div><h4 style="margin:4px 0">'+esc(p.measure)+'</h4><div class="kv">'+fmtN(num(p.value))+' <small>'+esc(p.unit)+'</small></div><div class="small" style="margin-top:4px">'+esc(p.label)+'</div><div class="srcrow">'+pills(p.sources)+'</div></div>'}).join('')+'</div>';
