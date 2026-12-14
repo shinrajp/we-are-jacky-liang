@@ -4785,6 +4785,169 @@
           "source_url": "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/"
         }
       ]
+    },
+    {
+      "id": "fc-09-celebrity-donation-pressure",
+      "claim": "\"Celebrities were forced to donate to Jacky Liang's family, or their sponsorships would be cancelled.\"",
+      "amplified_by": [
+        "X posts, e.g. @WildYousong (Dec 11, 2026): \"Eileen Gu loses an endorsement deal for not donating soon enough… Bosideng… just announced it's dropping her\"",
+        "X post by @lcztxs (Dec 12, 2026), which claimed Bosideng ended Eileen Gu's endorsement"
+      ],
+      "verdict": "MISLEADING — PUBLIC PRESSURE, NOT A BRAND THREAT; NO DEAL REPORTED ENDED",
+      "rebuttal": "After Liang's death, many online users, largely on Chinese-language social media, pressed Asian celebrities to speak up or donate, and lists of who had and had not done so circulated — pressure from the public, not a threat from brands. Backlash against Eileen Gu's sponsors came after she donated $111,111 on Dec 8: around Dec 10 users urged her sponsors to drop her, and on Dec 11 Bosideng's Tmall and Douyin flagship stores removed her promotional material. As of Dec 10, Sina reported that no brand had announced ending a deal, and the sources reviewed do not show any celebrity, agency or brand saying donations were tied to sponsorships.",
+      "sources": [
+        {
+          "source_name": "X post by @WildYousong (Dec 11, 2026)",
+          "source_url": "https://x.com/WildYousong/status/2131375072212595077"
+        },
+        {
+          "source_name": "X post by @lcztxs (Dec 12, 2026)",
+          "source_url": "https://x.com/lcztxs/status/2131706735387709601"
+        },
+        {
+          "source_name": "BBC — China celebrities urged to condemn the killing; lists of who spoke out",
+          "source_url": "https://www.bbc.com/news/articles/c8vg2e9znv1go"
+        },
+        {
+          "source_name": "South China Morning Post via Daily8 — pressure on Asian-American stars; lists circulated",
+          "source_url": "https://www.daily8.com/en/article/d8_10233cba1659122fecc15aa1f42f3eb44d5e11645361b289a6d9a1ecd84e5c2f"
+        },
+        {
+          "source_name": "Sina / Gongfu Finance (Dec 10, 2026) — brands respond; no brand announced ending a deal",
+          "source_url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrnaq6426572.shtml"
+        },
+        {
+          "source_name": "Zaobao (Dec 12, 2026) — Bosideng removes Eileen Gu promotional material; users urged sponsors on Dec 10",
+          "source_url": "https://www.zaobao.com.sg/en/en/news/china/bosideng-removes-eileen-gu-promotional-images-amid-backlash-over-liang-jiecai-case"
+        },
+        {
+          "source_name": "Jiemian (Dec 11, 2026) — Bosideng flagship stores removed Eileen Gu promotional material",
+          "source_url": "https://www.jiemian.com/article/15438849.html"
+        },
+        {
+          "source_name": "SinoPrism (Dec 10, 2026) — Eileen Gu's $111,111 donation; pressure on her sponsors",
+          "source_url": "https://sinoprism.com/hot-search/eileen-gu-111111-donation-slain-chef-debate/"
+        }
+      ]
+    },
+    {
+      "id": "fc-10-prior-warning-signs",
+      "claim": "\"Newly revealed Department of Education records show the 13-year-old defendant had 'years of warning signs' before the killing.\"",
+      "amplified_by": [
+        "X post by @SarahisCensored (Dec 13, 2026; about 320K views), headlined \"YEARS OF WARNING SIGNS BEFORE THE K*LLING OF JACKY LIANG\""
+      ],
+      "verdict": "MOSTLY ACCURATE — SOME DETAILS SINGLE-SOURCE; ONE OPINION",
+      "rebuttal": "The NY Post reported Department of Education records describing a January 2024 knife incident when the 13-year-old was 10, threats and disruptions in early 2026, and four suspensions in 2026; prosecutors cited the May 26, 2026 assault that broke a girl's nose, which was also captured on video. Some details in the post — the threat to kill a teacher, the 61-day suspension, no attendance at alternative programs, and no indication that child-welfare services were contacted — come from the NY Post alone, and reports differ on two suspension lengths (15 vs 18 days; 34 vs 39 days). \"All of this could have been prevented\" is the poster's opinion, and juvenile records are generally sealed; we do not republish the post's photo because it shows the minor's face.",
+      "sources": [
+        {
+          "source_name": "X post by @SarahisCensored (Dec 13, 2026)",
+          "source_url": "https://x.com/SarahisCensored/status/2132278328241652074"
+        },
+        {
+          "source_name": "New York Post (Dec 12, 2026) — school records",
+          "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
+        },
+        {
+          "source_name": "New York Post (Dec 12, 2026) — video of the May 26 assault",
+          "source_url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
+        },
+        {
+          "source_name": "Susan Edelman on Substack (Dec 12, 2026) — school records",
+          "source_url": "https://susanedelman2.substack.com/p/fell-through-the-cracks-at-every"
+        },
+        {
+          "source_name": "NBC News (Dec 7, 2026) — prosecutor on prior open cases",
+          "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+        },
+        {
+          "source_name": "ABC7 New York (Dec 9, 2026) — suspects' history of arrests; juvenile records sealed",
+          "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+        }
+      ],
+      "timeline_title": "Timeline of documented incidents and lapses",
+      "timeline": [
+        {
+          "text": "Jan 19, 2024 — At age 10, the 13-year-old brought a knife hidden inside what appeared to be a comb to school and pointed it at a female classmate; school officials did not call police, NYPD sources told the NY Post. (NY Post)",
+          "sources": [
+            {
+              "source_name": "New York Post (Dec 12, 2026) — school records",
+              "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
+            }
+          ]
+        },
+        {
+          "text": "NY Post reports: February 2026 — he allegedly threatened to kill a teacher and received a 12-day suspension.",
+          "sources": [
+            {
+              "source_name": "New York Post (Dec 12, 2026) — school records",
+              "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
+            }
+          ]
+        },
+        {
+          "text": "Mar 25, 2026 — He allegedly held a plastic bag over a classmate's head, leaving the boy in distress, and later kicked open a classroom door and verbally abused a teacher; police were not called. (NY Post; the suspension was 15 days per the NY Post, 18 days per Susan Edelman)",
+          "sources": [
+            {
+              "source_name": "New York Post (Dec 12, 2026) — school records",
+              "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
+            },
+            {
+              "source_name": "Susan Edelman on Substack (Dec 12, 2026) — school records",
+              "source_url": "https://susanedelman2.substack.com/p/fell-through-the-cracks-at-every"
+            }
+          ]
+        },
+        {
+          "text": "NY Post reports: 2026 — he was suspended four times in 2026, from two weeks to 61 days at a time, for violence and threats.",
+          "sources": [
+            {
+              "source_name": "New York Post (Dec 12, 2026) — school records",
+              "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
+            }
+          ]
+        },
+        {
+          "text": "NY Post reports: 2026 — he was assigned four times in 2026 to alternative learning centers while suspended but had 0% attendance, and a source said there was no indication the DOE alerted the city's Administration for Children's Services (ACS).",
+          "sources": [
+            {
+              "source_name": "New York Post (Dec 12, 2026) — school records",
+              "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
+            }
+          ]
+        },
+        {
+          "text": "May 26, 2026 — In Brighton Beach, he assaulted a girl, who suffered a broken nose; the attack was captured on video, and he was arrested. Prosecutors cited the assault in court. (NY Post; NBC News; the suspension was 34 days per the NY Post, 39 days per Susan Edelman)",
+          "sources": [
+            {
+              "source_name": "New York Post (Dec 12, 2026) — video of the May 26 assault",
+              "source_url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
+            },
+            {
+              "source_name": "NBC News (Dec 7, 2026) — prosecutor on prior open cases",
+              "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+            },
+            {
+              "source_name": "Susan Edelman on Substack (Dec 12, 2026) — school records",
+              "source_url": "https://susanedelman2.substack.com/p/fell-through-the-cracks-at-every"
+            }
+          ]
+        }
+      ],
+      "timeline_note": "The photo and video are viewable at the linked NY Post articles but are not republished here because he is a minor.",
+      "timeline_note_sources": [
+        {
+          "source_name": "New York Post (Dec 12, 2026) — school records",
+          "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
+        },
+        {
+          "source_name": "New York Post (Dec 12, 2026) — video of the May 26 assault",
+          "source_url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
+        }
+      ],
+      "media_link": {
+        "label": "View photo and video on NY Post",
+        "url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
+      }
     }
   ],
   "transit_safety_callout": {
