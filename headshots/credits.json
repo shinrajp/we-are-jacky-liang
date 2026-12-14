@@ -326,5 +326,17 @@
     "credit_page": "https://x.com/iiwasinthee212",
     "credit": "Photo: @iiwasinthee212 on X",
     "note": "The X profile image is a doll's face; used as-is because it is the account's own profile image."
+  },
+  "Lil Tjay": {
+    "type": "Wikimedia Commons (CC BY-SA 4.0)",
+    "file": "headshots/lil-tjay.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lil_Tjay_on_set_(cropped_2).jpg",
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Lil_Tjay_on_set_(cropped_2).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Layneartz19",
+    "commons_file": "File:Lil Tjay on set (cropped 2).jpg",
+    "photo_date": "2024-08-28",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "note": "Face-centered square crop, resized. The Commons public-domain image from April 2026 is a mugshot and was not used."
   }
 }

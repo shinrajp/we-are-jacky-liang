@@ -773,6 +773,32 @@
       "thumb_ref": "people:Zohran Mamdani"
     },
     {
+      "date": "2026-12-13",
+      "category": "Community",
+      "title": "Rapper Lil Tjay posts video calling a life-sentence demand 'evil'",
+      "detail": "Rapper Lil Tjay posted a video on his Instagram on Sunday, Dec 13, saying: \"The kid is 12 years old. Y'all ask for a life sentence, that's some evil shit.\" He added: \"allegedly, they hopped back on the same train car, so it wasn't that long of a beating.\" He also said: \"RIP Jacky Liang. Love my Asians. I love my community too and I wanna see us do better.\" Daily Mail, Globe/Yahoo and SSZ Radio covered the video on Dec 14 and reported backlash online. The youngest accused was 12 at the time of the attack and has since turned 13 (CNN, Daily Mail).",
+      "sources": [
+        {
+          "source_name": "Lil Tjay's Instagram reel (posted Sunday, Dec 13, 2026)",
+          "source_url": "https://www.instagram.com/liltjay/reel/Dg3wfexxAgs/"
+        },
+        {
+          "source_name": "Globe / Yahoo (Dec 14, 2026)",
+          "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/lil-tjay-slams-life-sentence-173843754.html"
+        },
+        {
+          "source_name": "Daily Mail (Dec 14, 2026)",
+          "source_url": "https://www.dailymail.com/news/article-16368043/lil-tjay-nyc-subway-murder-suspect.html"
+        },
+        {
+          "source_name": "SSZ Radio (Dec 14, 2026)",
+          "source_url": "https://www.sszradio.com/p/video-lil-tjay-faces-backlash-after-defending-young-suspects-in-fatal-nyc-subway-attack-on-jacky-lia"
+        }
+      ],
+      "short": "Lil Tjay posted an Instagram video calling a life-sentence demand for the youngest accused 'evil' and saying the beating 'wasn't that long'; he also said 'RIP Jacky Liang.'",
+      "thumb_ref": "people:Lil Tjay"
+    },
+    {
       "date": "2026-12-14",
       "category": "Case & Legal",
       "title": "Naizaya Gaddist, 17, arraigned on murder indictment; pleads not guilty",
@@ -4241,6 +4267,65 @@
         }
       ],
       "notes": "Engagement counts are X API public metrics retrieved Dec 12, 2026 ~11:12 PM PT. Posts listed are those directly referencing Liang/the case or Chinese people in this period; tracker does not endorse any characterization beyond cited coverage."
+    },
+    {
+      "name": "Lil Tjay",
+      "handle": "liltjay",
+      "role": "Rapper (public figure)",
+      "dates": "2026-12-13 (PT)",
+      "statements": [
+        {
+          "postedAt": "2026-12-13",
+          "quote": "\"The kid is 12 years old. Y'all ask for a life sentence, that's some evil shit.\" … \"RIP Jacky Liang. Love my Asians. I love my community too and I wanna see us do better.\" … \"I was a felon at 12 years old. I understand the environment enough to know how confusing it can be.\" … \"allegedly, they hopped back on the same train car, so it wasn't that long of a beating. He possibly could have not known the blows he was delivering was fatal.\" On-screen captions: \"Trump trynna change the laws\"; \"this incident went down at the same 183rd train station where I grew up\". (Excerpts, verbatim from the video.)",
+          "url": "https://www.instagram.com/liltjay/reel/Dg3wfexxAgs/",
+          "platform": "Instagram",
+          "engagement": {
+            "likes": 2412,
+            "reposts": 478,
+            "views": 142206,
+            "retrieved_at": "2026-12-14T11:13:00-08:00"
+          },
+          "metricsUrl": "https://x.com/ClownWorld/status/2132225800170533207",
+          "majorNewsPickup": true,
+          "response": "Original upload: Lil Tjay's own Instagram reel, posted Sunday, Dec 13, 2026 (Globe/Yahoo; Daily Mail: he 'took to Instagram'). Covered by Daily Mail, Globe/Yahoo and SSZ Radio on Dec 14. The clip was reposted on X by RT (Dec 13, 10:55 AM PT) and ClownWorld (Dec 13, 1:27 PM PT); the engagement counts shown are for the ClownWorld repost. ClownWorld's caption calls the accused a '12-year-old'; outlets report he was 12 at the time of the attack and has since turned 13. Calling a life-sentence demand 'evil' is his opinion. The video is not reproduced here.",
+          "flaggedAs": [
+            "victim-dismissive",
+            "misinformation"
+          ],
+          "factCheck": "See the Lil Tjay fact-checks: the youngest accused was 12 at the time and has since turned 13; the two youngest accused are in Family Court, where a life sentence is not possible; the DA says the two teenagers were on the platform for about 15 seconds and kept punching and stomping Liang's head after he lay motionless; the attack was at the Fort Hamilton station in Brooklyn.",
+          "factCheckSourceUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        }
+      ],
+      "platformResponses": [],
+      "lawmakerActions": [],
+      "venueActions": [],
+      "sources": [
+        {
+          "source_name": "Lil Tjay's Instagram reel (posted Sunday, Dec 13, 2026)",
+          "source_url": "https://www.instagram.com/liltjay/reel/Dg3wfexxAgs/"
+        },
+        {
+          "source_name": "Daily Mail (Dec 14, 2026)",
+          "source_url": "https://www.dailymail.com/news/article-16368043/lil-tjay-nyc-subway-murder-suspect.html"
+        },
+        {
+          "source_name": "Globe / Yahoo (Dec 14, 2026)",
+          "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/lil-tjay-slams-life-sentence-173843754.html"
+        },
+        {
+          "source_name": "SSZ Radio (Dec 14, 2026)",
+          "source_url": "https://www.sszradio.com/p/video-lil-tjay-faces-backlash-after-defending-young-suspects-in-fatal-nyc-subway-attack-on-jacky-lia"
+        },
+        {
+          "source_name": "@RT_com on X, repost of the clip (Dec 13, 2026 PT; ~336K views)",
+          "source_url": "https://x.com/RT_com/status/2132187700459360588"
+        },
+        {
+          "source_name": "@ClownWorld on X, repost of the clip (Dec 13, 2026 PT; ~142K views)",
+          "source_url": "https://x.com/ClownWorld/status/2132225800170533207"
+        }
+      ],
+      "notes": "Quotes are verbatim excerpts from the video, as reviewed by the editor; outlet transcriptions differ slightly (Daily Mail: 'Kid was 12 years old. Ask for a life sentence?'). His line 'RIP Jacky Liang. Love my Asians. I love my community too and I wanna see us do better.' is included for fairness. Engagement counts are X API public metrics for the @ClownWorld repost, retrieved Dec 14, 2026 ~11:13 AM PT; Instagram view counts were not available. No post by @liltjay about the case was found on X. The video, its frames and its thumbnail are not reproduced."
     }
   ],
   "related_incidents": [
@@ -5624,6 +5709,200 @@
       "added_at": "2026-12-14T09:54:47-08:00",
       "figures": [
         "Azealia Banks"
+      ]
+    },
+    {
+      "id": "fc-15-tjay-age-12",
+      "claim": "Lil Tjay: \"The kid is 12 years old.\"",
+      "amplified_by": [
+        "Lil Tjay — Instagram reel, Dec 13, 2026 (Globe/Yahoo, Daily Mail); reposted by @ClownWorld on X, ~142K views"
+      ],
+      "verdict": "MISLEADING — HE WAS 12 AT THE TIME; OUTLETS REPORT HE HAS SINCE TURNED 13",
+      "rebuttal": "The youngest accused was 12 at the time of the Nov 25 attack, but outlets report he has since turned 13. CNN describes the '13-year-old murder suspect, who was 12 at the time of the attack', and Daily Mail writes that he 'was only 12 during the attack but has since turned 13'. The three accused are now 13, 15 and 17. Charges are allegations until proven in court.",
+      "sources": [
+        {
+          "source_name": "Lil Tjay's Instagram reel (posted Sunday, Dec 13, 2026)",
+          "source_url": "https://www.instagram.com/liltjay/reel/Dg3wfexxAgs/"
+        },
+        {
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        },
+        {
+          "source_name": "Daily Mail (Dec 14, 2026)",
+          "source_url": "https://www.dailymail.com/news/article-16368043/lil-tjay-nyc-subway-murder-suspect.html"
+        },
+        {
+          "source_name": "NBC New York (Dec 7, 2026)",
+          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 142206,
+        "post_url": "https://x.com/ClownWorld/status/2132225800170533207",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-13",
+      "added_at": "2026-12-14T11:14:58-08:00",
+      "figures": [
+        "Lil Tjay"
+      ]
+    },
+    {
+      "id": "fc-16-tjay-life-sentence",
+      "claim": "Lil Tjay: \"Y'all ask for a life sentence, that's some evil shit.\"",
+      "amplified_by": [
+        "Lil Tjay — Instagram reel, Dec 13, 2026 (Globe/Yahoo, Daily Mail); reposted by @ClownWorld on X, ~142K views"
+      ],
+      "verdict": "NEEDS CONTEXT — NO LIFE SENTENCE IS POSSIBLE FOR THE TWO YOUNGEST ACCUSED",
+      "rebuttal": "Calling the demand 'evil' is opinion. On the facts: Daily Mail, Globe/Yahoo and SSZ Radio report that Lil Tjay was pushing back on calls for a life sentence for the youngest accused, after President Trump called for allowing life sentences for juveniles convicted of serious violent crimes. The youngest accused, who was 12 at the time, is in Family Court, where CNN reports he 'could face a maximum sentence of 18 months in a juvenile facility', with one-year extensions possible until he turns 18. The 15-year-old's case is also in Family Court, on misdemeanor charges. Only the 17-year-old is in adult court, where the Brooklyn DA says he faces a maximum of 25 years to life in prison if convicted of the top count.",
+      "sources": [
+        {
+          "source_name": "Lil Tjay's Instagram reel (posted Sunday, Dec 13, 2026)",
+          "source_url": "https://www.instagram.com/liltjay/reel/Dg3wfexxAgs/"
+        },
+        {
+          "source_name": "Daily Mail (Dec 14, 2026)",
+          "source_url": "https://www.dailymail.com/news/article-16368043/lil-tjay-nyc-subway-murder-suspect.html"
+        },
+        {
+          "source_name": "Globe / Yahoo (Dec 14, 2026)",
+          "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/lil-tjay-slams-life-sentence-173843754.html"
+        },
+        {
+          "source_name": "SSZ Radio (Dec 14, 2026)",
+          "source_url": "https://www.sszradio.com/p/video-lil-tjay-faces-backlash-after-defending-young-suspects-in-fatal-nyc-subway-attack-on-jacky-lia"
+        },
+        {
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "Newsweek (Dec 10, 2026)",
+          "source_url": "https://www.newsweek.com/trump-juvenile-thugs-life-sentences-nyc-subway-killing-12813090"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 142206,
+        "post_url": "https://x.com/ClownWorld/status/2132225800170533207",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-13",
+      "added_at": "2026-12-14T11:14:58-08:00",
+      "figures": [
+        "Lil Tjay"
+      ]
+    },
+    {
+      "id": "fc-17-tjay-not-long-beating",
+      "claim": "Lil Tjay: \"allegedly, they hopped back on the same train car, so it wasn't that long of a beating.\"",
+      "amplified_by": [
+        "Lil Tjay — Instagram reel, Dec 13, 2026 (Globe/Yahoo, Daily Mail); reposted by @ClownWorld on X, ~142K views"
+      ],
+      "verdict": "MISLEADING — ABOUT 15 SECONDS, AND THE DA SAYS THE BEATING CONTINUED AFTER LIANG LAY MOTIONLESS",
+      "rebuttal": "The Brooklyn DA's Dec 14 release says the two teenagers 'ran back into the same car' and 'were off the train and on the platform for approximately 15 seconds', so the return to the same car is consistent with the DA's account. But the DA says both caused Liang to fall, 'where they allegedly continued to punch and stomp his head, even after he lay motionless'. Liang was hospitalized with severe head injuries and died on Dec 4; the medical examiner ruled the death a homicide due to complications of multiple blunt force trauma injuries to the head. These are allegations until proven in court.",
+      "sources": [
+        {
+          "source_name": "Lil Tjay's Instagram reel (posted Sunday, Dec 13, 2026)",
+          "source_url": "https://www.instagram.com/liltjay/reel/Dg3wfexxAgs/"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "Daily Mail (Dec 14, 2026)",
+          "source_url": "https://www.dailymail.com/news/article-16368043/lil-tjay-nyc-subway-murder-suspect.html"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 142206,
+        "post_url": "https://x.com/ClownWorld/status/2132225800170533207",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-13",
+      "added_at": "2026-12-14T11:14:58-08:00",
+      "figures": [
+        "Lil Tjay"
+      ]
+    },
+    {
+      "id": "fc-18-tjay-183rd-station",
+      "claim": "Lil Tjay (on-screen caption): \"this incident went down at the same 183rd train station where I grew up\".",
+      "amplified_by": [
+        "Lil Tjay — Instagram reel, Dec 13, 2026 (Globe/Yahoo, Daily Mail); reposted by @ClownWorld on X, ~142K views"
+      ],
+      "verdict": "FALSE — THE ATTACK WAS AT THE FORT HAMILTON STATION IN BROOKLYN",
+      "rebuttal": "The Brooklyn DA's Dec 14 release says Liang ran off the train 'as the train doors opened at the Fort Hamilton Station' and was beaten on the platform. CNN describes the Fort Hamilton Parkway subway station in Brooklyn as where Liang was fatally attacked. The 182nd–183rd Streets station is on the Concourse line in the Bronx.",
+      "sources": [
+        {
+          "source_name": "Lil Tjay's Instagram reel (posted Sunday, Dec 13, 2026)",
+          "source_url": "https://www.instagram.com/liltjay/reel/Dg3wfexxAgs/"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        },
+        {
+          "source_name": "Wikipedia: 182nd–183rd Streets station (Bronx)",
+          "source_url": "https://en.wikipedia.org/wiki/182nd%E2%80%93183rd_Streets_station"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 142206,
+        "post_url": "https://x.com/ClownWorld/status/2132225800170533207",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-13",
+      "added_at": "2026-12-14T11:14:58-08:00",
+      "figures": [
+        "Lil Tjay"
+      ]
+    },
+    {
+      "id": "fc-19-tjay-trump-caption",
+      "claim": "Lil Tjay (on-screen caption): \"Trump trynna change the laws\".",
+      "amplified_by": [
+        "Lil Tjay — Instagram reel, Dec 13, 2026 (Globe/Yahoo, Daily Mail); reposted by @ClownWorld on X, ~142K views"
+      ],
+      "verdict": "CONTEXT — HIS CAPTION, NOT ASSESSED AS A FACTUAL CLAIM",
+      "rebuttal": "For context: on Dec 10, at the FBI Academy, President Trump called for allowing life sentences for 'juvenile thugs' convicted of serious violent crimes, citing Liang's killing, and announced an initiative to toughen penalties (Newsweek). The White House executive order 'Establishing the National Compact to Defeat Violent Crime' asks participating states to 'require that minors who commit serious violent offenses be considered as adults for the purpose of criminal proceedings, subject to Federal and State constitutional limitations'. Newsweek notes the order does not itself impose new sentences or alter existing state laws.",
+      "sources": [
+        {
+          "source_name": "Lil Tjay's Instagram reel (posted Sunday, Dec 13, 2026)",
+          "source_url": "https://www.instagram.com/liltjay/reel/Dg3wfexxAgs/"
+        },
+        {
+          "source_name": "Newsweek (Dec 10, 2026)",
+          "source_url": "https://www.newsweek.com/trump-juvenile-thugs-life-sentences-nyc-subway-killing-12813090"
+        },
+        {
+          "source_name": "The White House: executive order (Dec 2026)",
+          "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 142206,
+        "post_url": "https://x.com/ClownWorld/status/2132225800170533207",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-13",
+      "added_at": "2026-12-14T11:14:58-08:00",
+      "figures": [
+        "Lil Tjay"
       ]
     }
   ],
