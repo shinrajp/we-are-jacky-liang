@@ -172,5 +172,145 @@
   "file": "headshots/chuck-schumer.jpg",
   "source_url": "https://unitedstates.github.io/images/congress/225x275/S000148.jpg",
   "credit_page": "https://bioguide.congress.gov/search/bio/S000148"
+ },
+ "Kathy Hochul": {
+  "type": "Wikimedia Commons (CC BY-SA 4.0)",
+  "file": "headshots/kathy-hochul.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul_2026.jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul_2026.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Colleen Sturtevant",
+  "commons_file": "File:Kathy Hochul 2026.jpg",
+  "photo_date": "2026-11-16",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Jackson Wang": {
+  "type": "Wikimedia Commons (CC BY 3.0)",
+  "file": "headshots/jackson-wang.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jackson_Wang_interviewed_for_POVJOV_02.png",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:Jackson_Wang_interviewed_for_POVJOV_02.png",
+  "license": "CC BY 3.0",
+  "author": "Narasi",
+  "commons_file": "File:Jackson Wang interviewed for POVJOV 02.png",
+  "photo_date": "2025-03-16",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "Jeremy Lin": {
+  "type": "Wikimedia Commons (CC BY 2.0)",
+  "file": "headshots/jeremy-lin.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jeremy_Lin_Adidas_(cropped).jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:Jeremy_Lin_Adidas_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "author": "Gene Wang",
+  "commons_file": "File:Jeremy Lin Adidas (cropped).jpg",
+  "photo_date": "2017-07-16",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "Janno Lieber": {
+  "type": "Wikimedia Commons (CC BY-SA 2.0)",
+  "file": "headshots/janno-lieber.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:MTA_Leadership_Open_First_Section_of_LIRR_Third_Track_(crop).jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:MTA_Leadership_Open_First_Section_of_LIRR_Third_Track_(crop).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Metropolitan Transportation Authority of the State of New York from United States of America",
+  "commons_file": "File:MTA Leadership Open First Section of LIRR Third Track (crop).jpg",
+  "photo_date": "2022-08-15",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "Alan Wong": {
+  "type": "official portrait, San Francisco Board of Supervisors (public domain, via Wikimedia Commons)",
+  "file": "headshots/alan-wong.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Wong,_2026_(cropped).jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:Alan_Wong,_2026_(cropped).jpg",
+  "license": "Public domain",
+  "author": "San Francisco Board of Supervisors",
+  "commons_file": "File:Alan Wong, 2026 (cropped).jpg",
+  "photo_date": "2026"
+ },
+ "Bilal Mahmood": {
+  "type": "official portrait, San Francisco Board of Supervisors (public domain, via Wikimedia Commons)",
+  "file": "headshots/bilal-mahmood.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bilal_Mahmood,_2025.jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:Bilal_Mahmood,_2025.jpg",
+  "license": "Public domain",
+  "author": "San Francisco Board of Supervisors",
+  "commons_file": "File:Bilal Mahmood, 2025.jpg",
+  "photo_date": "2025-02-26"
+ },
+ "Michelle Yeoh": {
+  "type": "Wikimedia Commons (CC BY-SA 4.0)",
+  "file": "headshots/michelle-yeoh.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Michelle_Yeoh-2268.jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:Michelle_Yeoh-2268.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Harald Krichel",
+  "commons_file": "File:Michelle Yeoh-2268.jpg",
+  "photo_date": "2026-02-12",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Liu Yifei": {
+  "type": "Wikimedia Commons (CC BY-SA 2.5)",
+  "file": "headshots/liu-yifei.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Liu_Yifei_Portrait1.jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:Liu_Yifei_Portrait1.jpg",
+  "license": "CC BY-SA 2.5",
+  "author": "刘亦菲吧官方",
+  "commons_file": "File:Liu Yifei Portrait1.jpg",
+  "photo_date": "2017-03-18",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "Eileen Gu": {
+  "type": "Wikimedia Commons (CC BY-SA 4.0)",
+  "file": "headshots/eileen-gu.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eileen_Gu_at_2026_APEX_Gala_in_NYC_01.jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:Eileen_Gu_at_2026_APEX_Gala_in_NYC_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jennifer 8. Lee/WikiPortraits",
+  "commons_file": "File:Eileen Gu at 2026 APEX Gala in NYC 01.jpg",
+  "photo_date": "2026-04-16",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "EJAE": {
+  "type": "Wikimedia Commons (CC BY-SA 4.0)",
+  "file": "headshots/ejae.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:EJAE_Apr_2026_w_Oscar.jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:EJAE_Apr_2026_w_Oscar.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Republic of Korea",
+  "commons_file": "File:EJAE Apr 2026 w Oscar.jpg",
+  "photo_date": "2026-04-01",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Wang Leehom": {
+  "type": "Wikimedia Commons (CC BY-SA 4.0)",
+  "file": "headshots/wang-leehom.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wang_Leehom_-_2018_Golden_Lotus_Awards_for_Best_Actor_(close_up_cropped).jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:Wang_Leehom_-_2018_Golden_Lotus_Awards_for_Best_Actor_(close_up_cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Hongsheng Culture, Inc. 宏聲音樂有限公司",
+  "commons_file": "File:Wang Leehom - 2018 Golden Lotus Awards for Best Actor (close up cropped).jpg",
+  "photo_date": "2018-12-21",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Michelle Wu": {
+  "type": "official photo, Massachusetts Governor's Press Office (public domain, via Wikimedia Commons)",
+  "file": "headshots/michelle-wu.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Michelle_Wu_at_Roxbury_Community_College_in_January_2024_(5435592).jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:Michelle_Wu_at_Roxbury_Community_College_in_January_2024_(5435592).jpg",
+  "license": "Public domain",
+  "author": "Joshua Qualls (Governor's Press Office)",
+  "commons_file": "File:Michelle Wu at Roxbury Community College in January 2024 (5435592).jpg",
+  "photo_date": "2024-01-10"
+ },
+ "Stephen T. Chan": {
+  "type": "Wikimedia Commons (CC BY 2.0)",
+  "file": "headshots/stephen-t-chan.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:(01-08-25)_NYS_Senator_Steve_Chan_-_54256916600_(cropped).jpg",
+  "credit_page": "https://commons.wikimedia.org/wiki/File:(01-08-25)_NYS_Senator_Steve_Chan_-_54256916600_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "author": "NY Senate Photo",
+  "commons_file": "File:(01-08-25) NYS Senator Steve Chan - 54256916600 (cropped).jpg",
+  "photo_date": "2025-01-08",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
  }
 }

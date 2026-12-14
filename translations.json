@@ -660,7 +660,8 @@
     "ig.claims.by": "Spread by",
     "ig.claims.true": "What's actually true",
     "ig.png.sources": "Sources",
-    "ig.png.more": "Full sources on the site"
+    "ig.png.more": "Full sources on the site",
+    "hs.attr": "Photo credits for images from Wikimedia Commons:"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1310,7 +1311,8 @@
     "ig.claims.by": "散播者",
     "ig.claims.true": "实际情况",
     "ig.png.sources": "来源",
-    "ig.png.more": "完整来源见网站"
+    "ig.png.more": "完整来源见网站",
+    "hs.attr": "来自维基共享资源的照片署名："
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -1960,7 +1962,8 @@
     "ig.claims.by": "散播者",
     "ig.claims.true": "實際情況",
     "ig.png.sources": "來源",
-    "ig.png.more": "完整來源見網站"
+    "ig.png.more": "完整來源見網站",
+    "hs.attr": "來自維基共享資源的照片署名："
   },
   "ko": {
     "lang.label": "언어",
@@ -2610,7 +2613,8 @@
     "ig.claims.by": "유포",
     "ig.claims.true": "실제 사실",
     "ig.png.sources": "출처",
-    "ig.png.more": "전체 출처는 사이트에"
+    "ig.png.more": "전체 출처는 사이트에",
+    "hs.attr": "위키미디어 공용 사진 출처:"
   },
   "ja": {
     "lang.label": "言語",
@@ -3260,7 +3264,8 @@
     "ig.claims.by": "拡散元",
     "ig.claims.true": "実際の事実",
     "ig.png.sources": "出典",
-    "ig.png.more": "出典の全文はサイトで"
+    "ig.png.more": "出典の全文はサイトで",
+    "hs.attr": "ウィキメディア・コモンズの写真クレジット："
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -3909,7 +3914,8 @@
     "ig.claims.by": "Lan truyền bởi",
     "ig.claims.true": "Sự thật là",
     "ig.png.sources": "Nguồn",
-    "ig.png.more": "Xem đầy đủ nguồn trên trang"
+    "ig.png.more": "Xem đầy đủ nguồn trên trang",
+    "hs.attr": "Ghi công ảnh từ Wikimedia Commons:"
   },
   "tl": {
     "lang.label": "Wika",
@@ -4558,7 +4564,8 @@
     "ig.claims.by": "Ipinakalat ni",
     "ig.claims.true": "Ang totoo",
     "ig.png.sources": "Mga source",
-    "ig.png.more": "Kumpletong source sa site"
+    "ig.png.more": "Kumpletong source sa site",
+    "hs.attr": "Mga kredito sa larawan mula sa Wikimedia Commons:"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5207,7 +5214,8 @@
     "ig.claims.by": "फैलाने वाले",
     "ig.claims.true": "असल सच",
     "ig.png.sources": "स्रोत",
-    "ig.png.more": "पूरे स्रोत साइट पर"
+    "ig.png.more": "पूरे स्रोत साइट पर",
+    "hs.attr": "विकिमीडिया कॉमन्स से ली गई तस्वीरों का श्रेय:"
   },
   "dt": {
     "zh-Hans": {

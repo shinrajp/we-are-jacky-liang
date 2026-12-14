@@ -55,3 +55,9 @@ Four graphics (legal-path flowchart, accountability scorecard, case timeline, cl
 - Daily routine: keep `infographics.legal_path.markers` (defendant matched by AGE string only; lane 12-13|14-15|16-17; at F = Family Court, Y = Youth Part), `infographics.timeline_keys` ([date, title] pairs that must exist in case_timeline) and `infographics.claims` (fact-check ids; the claim must be attributed to a specific public account, never a private person) up to date.
 - New strings need dt entries in translations.json; missing_translations.py must stay at 0.
 - "Save as image" draws a 1200x675 PNG on a canvas (no libraries, no network) in the current language and theme, with the site URL and a source line. Never draw the attack photo or the son's photo.
+
+## v3.6c: more headshots
+
+13 more people now have photos, all from Wikimedia Commons; license and author were read from the Commons API and are recorded in headshots/credits.json (license, license_url, author, commons_file, photo_date). Official portraits (SF Board of Supervisors, Massachusetts Governor's Press Office) are public domain. Azealia Banks keeps initials: her Commons images are stage shots (singing, eyes closed, or distant) and her verified X profile image is a doll, so no neutral likeness was available.
+
+CC BY / CC BY-SA photos need attribution. The footer adds a second credit line (UI key hs.attr, translated in all 8 languages) listing person (link to the Commons file page), author and license (link to the license deed). It is built from the HS_ATTR array in template.html, so update that array when adding a CC-licensed headshot.
