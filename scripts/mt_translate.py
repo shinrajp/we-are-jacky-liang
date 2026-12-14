@@ -9,10 +9,12 @@ scripts/mt_cache.json, so nothing is translated twice; a failed attempt is count
 up after 3 tries (the string then shows up in missing_translations.py / needs_review.json
 for hand translation).
 
-Engines (free, no API key; order from env MT_ENGINES, default "google,argos"):
+Engines (free, no API key; order from env MT_ENGINES, default "google" only):
   google  - deep-translator GoogleTranslator (unofficial public endpoint; may rate-limit
             datacenter IPs - the chain simply falls through)
-  argos   - offline Argos Translate, Chinese only (en->zh; zh->en is used to back-check)
+  argos   - OPT-IN only (not in the default chain): offline Argos Translate, Chinese only. Reviewed Dec 14 and
+            rejected for auto-publishing: it garbles legal headlines. Anything Google cannot do stays English and
+            is listed in needs_review.json for a hand translation.
   nllb    - OPT-IN, off by default: offline Meta NLLB-200 600M via CTranslate2 (pinned HF
             revision, CC-BY-NC-4.0). Tested: too many hallucinations; use only with the checks.
   mymemory- optional, off by default (mixes translation-memory matches; unreliable)
@@ -23,7 +25,7 @@ kept, name kept, placeholders restored, no repetition/garbage); failures are NOT
 
 Names/labels: "[minor's name withheld]" and "[slur masked]" and masked slur words are replaced by
 placeholders before translation and restored with fixed per-language labels afterwards.
-Names listed in ADULT_COURT_DEFENDANT_NAMES (env/secret) are protected the same way and
+Names listed in scripts/adult_defendants.json (and the ADULT_COURT_DEFENDANT_NAMES env) are protected the same way and
 restored exactly as published. No name is ever printed.
 
 Results are stored under dt[lang][english] and flagged dt_mt[lang][english] = true so the page
@@ -103,7 +105,7 @@ def mt_langs():
 
 
 def engines():
-    return [e.strip() for e in os.environ.get("MT_ENGINES", "google,argos").split(",") if e.strip()]
+    return [e.strip() for e in os.environ.get("MT_ENGINES", "google").split(",") if e.strip()]
 
 
 def src_hash(text):
@@ -512,7 +514,8 @@ def translate_text(text, langs, adult_names, eng, order):
 
 # ---------------------------------------------------------------- repo integration
 def _adult_names():
-    return [x.strip() for x in re.split(r"[\n,;]", os.environ.get("ADULT_COURT_DEFENDANT_NAMES", "")) if x.strip()]
+    import news_guard
+    return news_guard.load_name_lists()[1]
 
 
 def _masker(root):

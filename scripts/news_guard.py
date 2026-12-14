@@ -6,9 +6,13 @@ news_guard.py - safety helpers for the zero-token news feed (stdlib only).
   * Minor-name masking: names in the private blocklist
     (scripts/minor_name_blocklist.txt and/or the MINOR_NAME_BLOCKLIST secret) are
     replaced by the label  [minor's name withheld]  in any title we display.
-    Names on ADULT_COURT_DEFENDANT_NAMES (secret/env) are the one exception: they are
-    left as the outlet printed them. Neither list is ever hardcoded, logged or committed.
+    Names on the adult-court list are the one exception: they are left as the outlet
+    printed them. That list is the committed public file scripts/adult_defendants.json
+    (defendants the DA has named and whose cases are in adult court) plus the optional
+    ADULT_COURT_DEFENDANT_NAMES env/secret. The minor blocklist is never hardcoded, logged
+    or committed.
   * Slur masking (ch*nk style) plus a  [slur masked]  note.
+  * Strong-profanity masking (f**k, sh*t style; no note), applied to outlet headlines/snippets.
 
 Nothing in this module prints a name; log counts only.
 """
@@ -47,6 +51,56 @@ def mask_slurs(text):
     return _SLUR_RE.sub(rep, text or ""), n[0]
 
 
+# Strong profanity (fuck/shit families, incl. already half-masked forms such as f-k, f**k, sh*t).
+_FUCK_RE = re.compile(r"(?<![A-Za-z])(mother)?f(?:uc?|u\*|\*c|\*{1,2}|[-\u2013\u2014]{1,2})k(ing|ed|er|ers|in|s)?(?![A-Za-z])", re.I)
+_SHIT_RE = re.compile(r"(?<![A-Za-z])(bull|dip|horse)?sh(?:i|\*{1,2}|[-\u2013\u2014]{1,2})t(ty|s|head|hole)?(?![A-Za-z])", re.I)
+
+
+def _recase(orig, rep):
+    letters = [c for c in orig if c.isalpha()]
+    if len(letters) > 2 and all(c.isupper() for c in letters):
+        return rep.upper()
+    if letters and letters[0].isupper():
+        return rep[:1].upper() + rep[1:]
+    return rep
+
+
+def mask_profanity(text):
+    """Return (masked_text, count): fuck -> f**k, shit -> sh*t (prefix/suffix kept)."""
+    n = [0]
+
+    def f1(m):
+        n[0] += 1
+        out = (m.group(1) or "").lower() + "f**k" + (m.group(2) or "").lower()
+        return _recase(m.group(0), out)
+
+    def f2(m):
+        n[0] += 1
+        out = (m.group(1) or "").lower() + "sh*t" + (m.group(2) or "").lower()
+        return _recase(m.group(0), out)
+    t = _FUCK_RE.sub(f1, text or "")
+    t = _SHIT_RE.sub(f2, t)
+    return t, n[0]
+
+
+def load_adult_file(root=None):
+    """Names from the committed public config scripts/adult_defendants.json."""
+    root = root or os.path.dirname(HERE)
+    p = os.path.join(root, "scripts", "adult_defendants.json")
+    out = []
+    if os.path.exists(p):
+        try:
+            with open(p, encoding="utf-8") as f:
+                data = json.load(f)
+        except (OSError, ValueError):
+            return out
+        for e in data.get("defendants", []) if isinstance(data, dict) else data:
+            nm = e.get("name") if isinstance(e, dict) else e
+            if isinstance(nm, str) and nm.strip():
+                out.append(nm.strip())
+    return out
+
+
 def _split_names(raw):
     return [x.strip() for x in re.split(r"[\n,;]", raw or "") if x.strip() and not x.strip().startswith("#")]
 
@@ -60,8 +114,13 @@ def load_name_lists(root=None):
         with open(p, encoding="utf-8") as f:
             block += [l.strip() for l in f if l.strip() and not l.startswith("#")]
     block += _split_names(os.environ.get("MINOR_NAME_BLOCKLIST", ""))
-    adult = _split_names(os.environ.get("ADULT_COURT_DEFENDANT_NAMES", ""))
-    return block, adult
+    adult = load_adult_file(root) + _split_names(os.environ.get("ADULT_COURT_DEFENDANT_NAMES", ""))
+    seen, uniq = set(), []
+    for a in adult:
+        if a.lower() not in seen:
+            seen.add(a.lower())
+            uniq.append(a)
+    return block, uniq
 
 
 def _norm(s):
@@ -137,6 +196,7 @@ class Masker:
     def scrub(self, text):
         """Mask names and slurs. Returns (text, n_names, n_slurs); appends the slur note once."""
         out, nn = self.mask_names(text)
+        out, _np = mask_profanity(out)
         out, ns = mask_slurs(out)
         if ns and LABEL_SLUR not in out:
             out = out.rstrip() + " " + LABEL_SLUR

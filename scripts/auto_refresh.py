@@ -349,15 +349,21 @@ def guess_topic(headline):
     low = headline.lower()
     if re.search(r"gofundme|fundrais|donat", low):
         return "Fundraiser"
-    if re.search(r"judge|court|hearing|charged|indict|arraign|prosecut|lawyer|attorney|tried as|\blaw\b|\bbill", low):
+    if re.search(r"\bcourt|\bplea|\bpleads?\b|\bpleaded|\bjudge|\btrial|\bsentenc|\bcharg|arraign|indict|prosecut|"
+                 r"\bhearing|lawyer|litigat|attorney|tried as|\bverdict|\bbail|\bguilty|\bremand|\bdefen[sc]e|"
+                 r"\blaw\b|\bbills?\b|adult court|family court|\blife in prison|\blife sentence", low):
         return "Legal"
+    if re.search(r"\brall(y|ies|ied)|\bvigil|\bprotest|\bmarch|\bgather|\bmourn|candlelight|demonstrat", low):
+        return "Rallies"
+    if re.search(r"funeral|\bfamily|\bson\b|\bwidow|tribute|memorial|\bhonou?r|\bwake\b|arrives?\b|visas?\b|condolence|remember", low):
+        return "Community"
     if re.search(r"nypd|police|officers|safety|security", low):
         return "Policy"
     if re.search(r"mamdani|mayor|governor|hochul|trump|lawmaker|senator|congress|council", low):
         return "Officials"
     if re.search(r"china|beijing|embassy|canada|taiwan|london|europe|toronto|vancouver", low):
         return "International"
-    return "Rallies"
+    return "Policy"
 
 
 def similar(a, b):

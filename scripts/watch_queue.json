@@ -1,6 +1,6 @@
 {
-  "note": "Unverified misinformation / fact-check / court-argument leads and public_figure_candidate / public_voice_candidate entries (regex hints only). Not published on the site until editorial review.",
-  "updated_at": "2026-12-14T07:59:17-08:00",
+  "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
+  "updated_at": "2026-12-14T09:47:05-08:00",
   "items": [
     {
       "category": "misinformation_or_factcheck",
@@ -55,6 +55,99 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMy1fUEQybWRMMEVER0F0UzF2dXg1VXluamZjVnZfazU4ZzdjbmJFN3YtemRiaDVpNC1BS0xHaTJpRE43WU5raUpmU3J5c3o1dzhHbVpJV2ViaW1mTy1sb29WNU5kdUZUTmxSWDZ4aVZUemtNUHpFOXZnekZJLVVBSl8yTU1YMlYwRlVqTTZYZldTaHplQnNUeWNQU08yZVBKN3hPd2o3RVlJbHNuY2JSeDRmdUNkNUJFNlB2LXBxU2xKRzZyRWw0?oc=5",
       "detected_at": "2026-12-14T07:58:26-08:00",
       "review_status": "reviewed_used: Ticketmaster refund note added to venue action; new X posts by Banks added as flagged amplifier posts"
+    },
+    {
+      "type": "public_figure_candidate",
+      "name": "Blamed",
+      "role_guess": "Congress member",
+      "kind_hint": "unclear",
+      "headline": "A Democrat Congressman Blamed the Murder of Jacky Liang on 'Xenophobia'",
+      "source_name": "Townhall",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVo4OW9vLXBHbEhScVJwNl8yS3JNLWduM09nRHFiTTdGNVRwWjQ2QzdGYnF5cmE0UWx3QUptRUJsVzBTVkk2TVdXcHB4elNXSnhfXzN2bnBRbjZtQ1lJWENQUkRET2FvQmRtdmF3d1hyc3hOMWRMcEg4dHlxOC0zZzNKcWt0N0dZVEtuR0FQWEtpSmVFdmxwYUp3NmFHdUI2dEtzejBpTDg4di1uRlJxaERpWDFlZw?oc=5",
+      "published": "2026-12-14T08:15:45-08:00",
+      "found_in": "Google News [public_figures]",
+      "detected_at": "2026-12-14T09:47:01-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Group gathers in Portland to honor Jacky Liang's life, call for justice",
+      "outlet": "KATU",
+      "published": "2026-12-14T08:38:43-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU003dXg3SHlPem85TG1td1RYQy1xcnpiSFBfZWJGdWtScmtibk8zQW96QmkzcHR1eThvZUFDUEJfTVpKVzdiV1YyWVY5TllmTnB0ZlhWVEp6S0lNaVRvQV9ZN19TUVYweWNmTjZFSmQ5Umo0LXY0WE1uNmh4VXVadG1jTEtFaTZFbnRnYnpDNXlsUUdqQllUZkJPS1A0aEdRR3FkRk9DU1c4N3Y1YjV0N1oxTm94a09BYmxMSkpWZ1ZWRDJMcWxYMDFncXVxRU1IUDE2bXh0QQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-14T09:45:33-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "‘We are one’: Mourners gather beneath Fort Hamilton Parkway subway station to honor slain chef ‘Jacky’ Liang",
+      "outlet": "Brooklyn Paper",
+      "published": "2026-12-14T06:28:12-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyOWJvMkY4VFVTNFZ6Y29zNDVPVTFWeXA0T0hxSk5ZWlBhVm5KODA4X3J2MWdrMlRqUC0zMXdRc0N3VkhWSG9fS3ZtV2pkaE1VelB0YU1kdlRKa1BfSEhOTEFRckJkdXMzVDhPc3VnTzhhY3oteGo1dzVn?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-14T09:45:33-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "The Killing of Jacky Liang—and the Indifference of New York’s Leaders",
+      "outlet": "The Free Press",
+      "published": "2026-12-13T21:53:26-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OeE9neURQVHVCMU1XWklrdGx1Vm8zY3VQX1VhdUd2YmJjMlhScVlRSlhrektCU1BMZEpPWERlNnk5eXFOVkxudk5GYzJ2OVhuclYzX3lXR3hrWFlCWklXWXdpT01Kdw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-14T09:45:33-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Jacky Liang's Family Visits Brooklyn Subway Platform as GoFundMe Tops $12.3 Million",
+      "outlet": "Latin Times",
+      "published": "2026-12-13T14:10:23-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjdmb0owcjQzQjBxVzRwUHpKQ1V1NU5EdmZsRDlBRXh6Y2hxQ0dTdDM1dmZsbUVNTWRPQ3RHR3RLNzUtMnpxUHlzM0JMc2JTRGlRV3lyQmw5SnBGdVBiZDB4R3R1UE1KVXJCMW9wVm1SVV8xeGVCRFMzSUNQRDlaS3h4TjZIc256S2c?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-14T09:45:33-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mamdani finds no hate crime evidence in Jacky Liang killing as rallies stretch from Brooklyn to Houston",
+      "outlet": "TheGrio",
+      "published": "2026-12-13T10:01:52-08:00",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUGpQU3NkYlY0a0wyT3dWYXhUU0dnSjZxcFExb25xVTF5ZUY4WGJiQWZfNlJ3T2EwdUZ2X0ppY0RqNUs1eXNmMzdKOWxlYjJFcDJham5yNktUYkZCeUZ6YXpKS2lyTTN5bzZPR3RCalFjYjhxX1NQbGhpcTZrQW5Xa3lQM29mUQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-14T09:45:33-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_key_event",
+      "title": "Tears flow in court as judge rules teen will be tried as adult in Jacky Liang killing",
+      "outlet": "NBC News",
+      "published": "2026-12-14T08:46:37-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1BmbVhHUUNLemlzLXNrRWp3RF9vaDZXSmYxX1JGeGkzUGYybHpFQ3J4eXJnSnp2R040NElVSWVPTHRXcTd4Z0YxZG9TbHFBSUJnZkQtZk9kdkRZTndoMWVLOG05QVh6TkxVUlRnT0ptU19OcjQxX0NUeFJ4NngwSmd3YXMzSmxqRmNKQXVDZXVTZ2VnejVQWXc3aEZGSThvV0Fj?oc=5",
+      "reason": "possible top story / timeline event (top-tier outlet)",
+      "detected_at": "2026-12-14T09:45:33-08:00",
+      "review_status": "reviewed_used: Dec 14 adult-court ruling recorded in the top story, court entry and timeline (Brooklyn DA, Gothamist); item is also in the Latest News feed"
+    },
+    {
+      "category": "news_key_event",
+      "title": "Jacky Liang murder case: Litigator breaks down suspects' 18-month vs. life sentence gap",
+      "outlet": "FOX 5 New York",
+      "published": "2026-12-14T08:31:08-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xa21kYldNV081NGU4a1RLYjl5d3NrdG9xRl96WWY0ZTVGRTRmaTJETkl1OVhnUFdNSm1iQXNfVWU0VHRDclFIc2kya09uRDFBeFo4SUxHNHZMQ2xidXfSAWNBVV95cUxNYzhDUWNGbzNRYkNVYm91VFZxbzB6aFhmYmhUVDhTQjI5X2swR0luRW8wUEd0MDYyeVNhdVNrNFVTczRiM3V3N0pHUExrNWlmSUpYbk9XNGhXLXBLemRFS1B1MW8?oc=5",
+      "reason": "possible timeline event",
+      "detected_at": "2026-12-14T09:45:33-08:00",
+      "review_status": "reviewed_used: Dec 14 adult-court ruling recorded in the top story, court entry and timeline (Brooklyn DA, Gothamist); item is also in the Latest News feed"
+    },
+    {
+      "category": "news_key_event",
+      "title": "WATCH LIVE: Brooklyn district attorney addresses media as suspect arraigned in murder of Jacky Liang",
+      "outlet": "Fox News",
+      "published": "2026-12-14T07:08:18-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxaFMyVDVQOTQ0WXdKTW5UY0h1a1BaOGtGTTFYOGJobGVKMnZscUVndmkwY3RGa1QxSXpLcFdGRW1ibzJicjJCbjVEZTNSNDJxbEcwY0VR?oc=5",
+      "reason": "possible timeline event",
+      "detected_at": "2026-12-14T09:45:33-08:00",
+      "review_status": "reviewed_used: Dec 14 adult-court ruling recorded in the top story, court entry and timeline (Brooklyn DA, Gothamist); item is also in the Latest News feed"
     }
   ]
 }

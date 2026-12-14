@@ -1,0 +1,14 @@
+{
+  "_comment": "Public config. Defendants whose case is in adult court and whom the Brooklyn DA has named publicly. Names here are NOT masked in outlet headlines/snippets, and our own site text may use them. If a defendant's case is moved to Family Court, remove the entry here AND from the site text (see scripts/BUILD.md).",
+  "defendants": [
+    {
+      "name": "Naizaya Gaddist",
+      "age": 17,
+      "court": "Kings County (Brooklyn) Supreme Court, adult criminal court (Youth Part)",
+      "status": "Judge ruled Dec 14, 2026 that the case stays in adult court; held without bail; next court date Feb 8, 2027",
+      "source_name": "Brooklyn District Attorney press release (Dec 14, 2026)",
+      "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
+      "added": "2026-12-14"
+    }
+  ]
+}

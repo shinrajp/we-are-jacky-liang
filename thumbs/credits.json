@@ -155,5 +155,15 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
    "type": "place photo (no identifiable people)"
   }
+ ],
+ "social_photos": [
+  {
+   "id": "yiatin-chu-led-truck",
+   "file": "thumbs/yiatin-chu-led-truck.webp",
+   "subject": "LED truck outside Brooklyn Supreme Court, Dec 14, 2026 (side screen and truck body only)",
+   "credit": "Photo: Yiatin Chu on X",
+   "source_url": "https://x.com/ycinnewyork/status/2132483368864424405",
+   "note": "Cropped from the first photo in her post (crop x366-504, y168-432 of 680x446; 3x Lanczos upscale). Left rear screen (crowd faces), pedestrians and her other photos/video are not used. Not used for og:image."
+  }
  ]
 }

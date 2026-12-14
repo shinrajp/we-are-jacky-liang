@@ -1,9 +1,67 @@
 {
-  "needs_review": false,
-  "count": 0,
-  "by_kind": {},
-  "items": [],
+  "needs_review": true,
+  "count": 6,
+  "by_kind": {
+    "who_acted_candidate": 1,
+    "non_allowlisted_outlet": 5
+  },
+  "items": [
+    {
+      "kind": "who_acted_candidate",
+      "queue_index": 6,
+      "title": "A Democrat Congressman Blamed the Murder of Jacky Liang on 'Xenophobia'",
+      "outlet": "Townhall",
+      "published": "2026-12-14T08:15:45-08:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMVo4OW9vLXBHbEhScVJwNl8yS3JNLWduM09nRHFiTTdGNVRwWjQ2QzdGYnF5cmE0UWx3QUptRUJsVzBTVkk2TVdXcHB4elNXSnhfXzN2bnBRbjZtQ1lJWENQUkRET2FvQmRtdmF3d1hyc3hOMWRMcEg4dHlxOC0zZzNKcWt0N0dZVEtuR0FQWEtpSmVFdmxwYUp3NmFHdUI2dEtzejBpTDg4di1uRlJxaERpWDFlZw?oc=5",
+      "candidate": "Blamed"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 7,
+      "title": "Group gathers in Portland to honor Jacky Liang's life, call for justice",
+      "outlet": "KATU",
+      "published": "2026-12-14T08:38:43-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU003dXg3SHlPem85TG1td1RYQy1xcnpiSFBfZWJGdWtScmtibk8zQW96QmkzcHR1eThvZUFDUEJfTVpKVzdiV1YyWVY5TllmTnB0ZlhWVEp6S0lNaVRvQV9ZN19TUVYweWNmTjZFSmQ5Umo0LXY0WE1uNmh4VXVadG1jTEtFaTZFbnRnYnpDNXlsUUdqQllUZkJPS1A0aEdRR3FkRk9DU1c4N3Y1YjV0N1oxTm94a09BYmxMSkpWZ1ZWRDJMcWxYMDFncXVxRU1IUDE2bXh0QQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 8,
+      "title": "‘We are one’: Mourners gather beneath Fort Hamilton Parkway subway station to honor slain chef ‘Jacky’ Liang",
+      "outlet": "Brooklyn Paper",
+      "published": "2026-12-14T06:28:12-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyOWJvMkY4VFVTNFZ6Y29zNDVPVTFWeXA0T0hxSk5ZWlBhVm5KODA4X3J2MWdrMlRqUC0zMXdRc0N3VkhWSG9fS3ZtV2pkaE1VelB0YU1kdlRKa1BfSEhOTEFRckJkdXMzVDhPc3VnTzhhY3oteGo1dzVn?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 9,
+      "title": "The Killing of Jacky Liang—and the Indifference of New York’s Leaders",
+      "outlet": "The Free Press",
+      "published": "2026-12-13T21:53:26-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OeE9neURQVHVCMU1XWklrdGx1Vm8zY3VQX1VhdUd2YmJjMlhScVlRSlhrektCU1BMZEpPWERlNnk5eXFOVkxudk5GYzJ2OVhuclYzX3lXR3hrWFlCWklXWXdpT01Kdw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 10,
+      "title": "Jacky Liang's Family Visits Brooklyn Subway Platform as GoFundMe Tops $12.3 Million",
+      "outlet": "Latin Times",
+      "published": "2026-12-13T14:10:23-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjdmb0owcjQzQjBxVzRwUHpKQ1V1NU5EdmZsRDlBRXh6Y2hxQ0dTdDM1dmZsbUVNTWRPQ3RHR3RLNzUtMnpxUHlzM0JMc2JTRGlRV3lyQmw5SnBGdVBiZDB4R3R1UE1KVXJCMW9wVm1SVV8xeGVCRFMzSUNQRDlaS3h4TjZIc256S2c?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 11,
+      "title": "Mamdani finds no hate crime evidence in Jacky Liang killing as rallies stretch from Brooklyn to Houston",
+      "outlet": "TheGrio",
+      "published": "2026-12-13T10:01:52-08:00",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUGpQU3NkYlY0a0wyT3dWYXhUU0dnSjZxcFExb25xVTF5ZUY4WGJiQWZfNlJ3T2EwdUZ2X0ppY0RqNUs1eXNmMzdKOWxlYjJFcDJham5yNktUYkZCeUZ6YXpKS2lyTTN5bzZPR3RCalFjYjhxX1NQbGhpcTZrQW5Xa3lQM29mUQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    }
+  ],
   "untranslated": [],
   "untranslated_count": 0,
-  "generated_at": "2026-12-14T09:38:51-08:00"
+  "generated_at": "2026-12-14T10:00:21-08:00"
 }

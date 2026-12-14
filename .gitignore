@@ -22,6 +22,7 @@
 !/scripts/outlet_allowlist.json
 !/scripts/news_guard.py
 !/scripts/name_leak_check.py
+!/scripts/adult_defendants.json
 
 !/.github/
 /.github/*

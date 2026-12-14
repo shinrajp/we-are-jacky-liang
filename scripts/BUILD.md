@@ -128,12 +128,11 @@ The free GitHub Action (.github/workflows/auto-refresh.yml, every 6 hours) now u
   zh-Hant, zh-Hans, ko, ja, vi, tl, hi. Existing dt entries (hand or machine) are never overwritten.
 - Cache: scripts/mt_cache.json, keyed by sha1 of the source text; nothing is translated twice. A string that fails the
   quality gates 3 times is left alone (it appears in needs_review.json "untranslated" and missing_translations.py).
-- Engines in order (env MT_ENGINES, default google,argos): deep-translator GoogleTranslator (unofficial endpoint; it can be
-  rate-limited from datacenter IPs, in which case the chain falls through), then Argos Translate for Chinese only. Output
-  must pass gates: right script, numbers kept, Jacky Liang kept (梁傑財 / 梁杰财 in Chinese, Latin elsewhere), no stray
-  Latin words or repetition, and, for the offline engine, a back-translation check (negation such as "not guilty" must
-  survive). zh-Hant = zh-Hans + OpenCC s2hk. A failed language stays English and is flagged for hand translation.
-  An opt-in offline NLLB-200 engine exists (MT_ENGINES=google,argos,nllb) but is off: too many hallucinations.
+- Engine (env MT_ENGINES, default **google** only): deep-translator GoogleTranslator (unofficial endpoint; it can be
+  rate-limited from datacenter IPs). Output must pass gates: right script, numbers kept, Jacky Liang kept (梁傑財 / 梁杰财 in
+  Chinese, Latin elsewhere), no stray Latin words or repetition. zh-Hant = zh-Hans + OpenCC s2hk. **If Google fails, the string
+  stays English and is listed in needs_review.json "untranslated" for a hand translation.** Argos and NLLB were reviewed on
+  Dec 14 and removed from the auto-publish chain (garbled legal headlines); they are opt-in only (MT_ENGINES=google,argos).
 - Machine translations are flagged in dt_mt and shown with the translated "Machine translation" label (UI key trn.mt).
 - Re-translate only on request: Actions > Run workflow > retranslate = none | all | ko,ja | hash prefixes | text
   fragments (machine-translated entries only; hand translations are never touched). CLI: --retranslate.
@@ -145,3 +144,27 @@ The free GitHub Action (.github/workflows/auto-refresh.yml, every 6 hours) now u
 - If "needs_review" is false (count 0, no untranslated strings) the routine exits immediately without reading anything else.
 - After reviewing, mark queue entries reviewed (review_status "reviewed_...") and run
   python3 scripts/auto_refresh.py --needs-review-only  (no network) to refresh the file.
+
+
+### v3.14 additions (Dec 14, 2026)
+- **Adult-court defendants (scripts/adult_defendants.json, committed, public).** Lists the 17-year-old whose case the judge
+  kept in adult court and whom the Brooklyn DA named publicly (release linked in the file). news_guard, auto_refresh,
+  mt_translate and name_leak_check read this file in addition to the optional ADULT_COURT_DEFENDANT_NAMES env/secret, so his
+  name is never masked in outlet headlines and does not fail the leak check. Our own text names him in full at first mention
+  (top story, court entry, Dec 14 timeline entry, defendants list, citing the DA release) and says "the 17-year-old" after
+  that; translations keep the name in Latin script. **If his case is ever moved to Family Court: remove his entry from
+  scripts/adult_defendants.json (and from the env/secret) AND remove his name from dataset.json and translations.json, then
+  rebuild.** The 13- and 15-year-olds stay masked and unnamed everywhere.
+- **Profanity** in outlet headlines is masked like slurs (f**k, sh*t; no extra note). Topic tags: guess_topic maps court, plea,
+  judge, trial, sentence, charge, arraign and similar to Legal; rally, vigil, protest, march, gather, mourn to Rallies;
+  funeral, family, honor, tribute and similar to Community; the fallback is Policy.
+- Every news card shows an icon tile: photo tiles (place/still) now sit on top of the topic icon, so a lazy or failed image never
+  leaves a blank tile.
+- **Photos on cards:** optional `photo` object {id, file, alt, credit_name, credit_url, w, h} on public_voices and case_timeline
+  entries (rendered by phFig in template.html; UI key photo.credit "Photo: {name} on X"; alt text needs a dt entry). Files live in
+  thumbs/ (self-hosted WebP) and are listed in thumbs/credits.json "social_photos". Only use a photo when the owner approved the
+  exact crop; never crowd faces, minors or the attack footage.
+- **Fact-check pinning:** a card with `added_at` (ISO timestamp with zone) newer than 72 hours gets the NEW badge and is pinned above
+  the rest in the default "Most viewed" order (sorted by views among themselves; null reach last); after 72 h it falls back into
+  the normal views order. "Newest" is unchanged. The daily routine must set added_at on every card it adds.
+- Headline (top story) may carry `sources` [{source_name, source_url}] to show several source pills; source_url/source_label stay the primary link.

@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-14T08:14:50-08:00",
+  "last_updated": "2026-12-14T09:47:04-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-14T08:14:50-08:00",
-    "last_updated_display": "Dec 14, 2026, 8:14 AM PT",
+    "last_updated": "2026-12-14T09:47:04-08:00",
+    "last_updated_display": "Dec 14, 2026, 9:47 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -22,14 +22,14 @@
       "Boston Dec 12 confrontation (@choeshow): social video only; not reported by Boston Globe/CBS/NBC Boston or police as of Dec 13 12:30 AM PT.",
       "Caltrain Dec 10 incident (@Olivershao): victim-reported; no police agency or local-news confirmation found as of Dec 13 12:30 AM PT."
     ],
-    "news_rss_cutoff": "2026-12-13T10:01:52-08:00"
+    "news_rss_cutoff": "2026-12-13T14:01:50-08:00"
   },
   "key_metrics": [
     {
       "id": "fundraiser",
       "title": "Family fundraiser",
-      "display": "$12.35M",
-      "value": 12349519,
+      "display": "$12.39M",
+      "value": 12390724,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -115,19 +115,19 @@
     },
     {
       "id": "next_court",
-      "title": "Arraignment, 17-year-old",
-      "display": "Not guilty",
-      "value": "not guilty plea",
-      "unit": "plea",
-      "label": "Pleaded not guilty to murder charges, Dec 14; next date not yet reported",
+      "title": "Next court date, 17-year-old",
+      "display": "Feb 8, 2027",
+      "value": "2027-02-08",
+      "unit": "date",
+      "label": "Held without bail; judge ruled Dec 14 the case stays in adult court",
       "sources": [
         {
-          "source_name": "CNN (Dec 14, 2026)",
-          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
         },
         {
-          "source_name": "NBC New York / AP (Dec 14, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/"
+          "source_name": "Gothamist (Dec 14, 2026)",
+          "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
         }
       ]
     },
@@ -775,9 +775,17 @@
     {
       "date": "2026-12-14",
       "category": "Case & Legal",
-      "title": "17-year-old pleads not guilty to murder at arraignment",
-      "detail": "In Kings County Supreme Court in Brooklyn, the 17-year-old, whose case is in adult court, pleaded not guilty to murder charges through his attorney and waived a public reading of the charges (CNN, NBC New York/AP, NY Post). At a hearing on whether his case stays in adult court, the prosecutor argued he was \"at the center of everything.\" No ruling on adult court reported (CNN). No next court date had been reported as of 8:15 AM PT. The 15-year-old's and 13-year-old's Family Court proceedings were scheduled for Monday afternoon (Fox News); no outcome reported yet.",
+      "title": "Naizaya Gaddist, 17, arraigned on murder indictment; pleads not guilty",
+      "detail": "In Kings County Supreme Court in Brooklyn, Naizaya Gaddist, 17, whom the Brooklyn DA identified as the defendant, was arraigned before Justice Craig Walker on an indictment charging two counts of second-degree murder, first-degree manslaughter, second-degree attempted murder, assault and attempted assault counts and theft of services. He pleaded not guilty through his attorney (Brooklyn DA, CNN, NBC New York/AP, NY Post). The 15-year-old's and 13-year-old's Family Court proceedings were scheduled for Monday afternoon (Fox News, ABC7); no outcome reported yet. Outside court, an LED truck sponsored by Brooklyn parent group HOPE displayed 'Adult crime = adult time' (Yiatin Chu on X; Fox News).",
       "sources": [
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "ABC7 New York (Dec 14, 2026)",
+          "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-3-teen-suspects-due-brooklyn-court-monday/20160538/"
+        },
         {
           "source_name": "CNN (Dec 14, 2026)",
           "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
@@ -793,9 +801,52 @@
         {
           "source_name": "Fox News (Dec 14, 2026)",
           "source_url": "https://www.foxnews.com/us/nyc-teen-enters-plea-murder-charge-deadly-subway-beating-chinese-chef-jacky-liang"
+        },
+        {
+          "source_name": "Yiatin Chu on X (Dec 14, 2026)",
+          "source_url": "https://x.com/ycinnewyork/status/2132483368864424405"
+        },
+        {
+          "source_name": "Fox News (Dec 14, 2026): Trucks outside Brooklyn courthouse demand justice for Jacky Liang",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ucThrcWJBZ05VNzhURjUzUWJvNklodXhyd2VnX0xIQTRIYWNWSU5fV0w4T3NwTHVkdGJnaVhkVldQS1c5bG5ER1V3MGVTTHZhTG1jNnFB?oc=5"
         }
       ],
-      "short": "The 17-year-old pleaded not guilty to murder charges through his attorney. At a hearing on whether his case stays in adult court, the prosecutor argued he was \"at the center of everything\"; no ruling reported.",
+      "short": "Naizaya Gaddist, 17, named by the Brooklyn DA, pleaded not guilty to murder charges through his attorney at his arraignment.",
+      "thumb_ref": "icon:court",
+      "photo": {
+        "id": "chu-led-truck",
+        "file": "thumbs/yiatin-chu-led-truck.webp",
+        "alt": "LED truck outside Brooklyn Supreme Court with the message 'If old enough to kill, then old enough to jail'",
+        "credit_name": "Yiatin Chu",
+        "credit_url": "https://x.com/ycinnewyork/status/2132483368864424405",
+        "w": 207,
+        "h": 396
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "category": "Case & Legal",
+      "title": "Judge rules the 17-year-old's case stays in adult court",
+      "detail": "Justice Craig Walker ruled the case stays in adult court, rejecting the defense request to move it to Family Court: \"This matter cannot be removed to the family court\" (Gothamist). He held the 17-year-old without bail and ordered him back to court Feb 8, 2027 (Brooklyn DA). At the hearing a prosecutor argued he was \"at the center of everything\" (CNN). The top count carries a maximum of 25 years to life.",
+      "sources": [
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "Gothamist (Dec 14, 2026)",
+          "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
+        },
+        {
+          "source_name": "NBC News (Dec 14, 2026)",
+          "source_url": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099"
+        },
+        {
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        }
+      ],
+      "short": "A judge ruled the 17-year-old's case stays in adult court, rejecting the defense request to move it to Family Court; he is held without bail and due back Feb 8, 2027.",
       "thumb_ref": "icon:court"
     },
     {
@@ -924,7 +975,7 @@
   "judicial_proceedings": {
     "defendants": [
       {
-        "defendant": "17-year-old boy",
+        "defendant": "Naizaya Gaddist (17-year-old boy)",
         "court": "Kings County (Brooklyn) Supreme Court — Youth Part (adult criminal court)",
         "charges": [
           "Murder in the second degree",
@@ -934,28 +985,36 @@
           "Other offenses"
         ],
         "arrested": "2026-12-01",
-        "judge": "Justice Craig Walker presided at the initial Youth Part arraignment (reported Dec 3). Judge for the Dec 14 arraignment on the murder indictment not confirmed in retrieved sources.",
-        "status": "Indicted for second-degree murder Dec 7; remanded to juvenile detention. Dec 14: pleaded not guilty to murder charges at arraignment in Kings County Supreme Court, through his attorney (CNN, NBC New York/AP, NY Post, Fox News). At a hearing on whether his case stays in adult court, the prosecutor argued he was \"at the center of everything\"; no ruling on keeping the case in adult court reported (CNN). Possible sentence 25 years to life if convicted (per Wikipedia citing NYT; WaPo).",
+        "judge": "Justice Craig Walker, Brooklyn Supreme Court: presided at the initial Youth Part arraignment (reported Dec 3) and at the Dec 14 arraignment and adult-court ruling (Brooklyn DA, Gothamist, NBC News).",
+        "status": "Indicted for second-degree murder Dec 7. Dec 14: arraigned on the indictment and pleaded not guilty through his attorney (Brooklyn DA, CNN, NBC New York/AP). Justice Craig Walker ruled the case stays in adult court, rejecting the defense request to move it to Family Court, and held him without bail (Brooklyn DA, Gothamist). A prosecutor argued at the hearing that he was \"at the center of everything\" (CNN). Maximum sentence 25 years to life if convicted of the top count (Brooklyn DA).",
         "next_hearing": {
-          "date": null,
-          "event": "Dec 14 arraignment held: pleaded not guilty. Next court date not reported as of Dec 14, 8:15 AM PT.",
+          "date": "2027-02-08",
+          "event": "Ordered back to Kings County Supreme Court; held without bail (Brooklyn DA)",
           "sources": [
             {
-              "source_name": "CNN (Dec 14, 2026)",
-              "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+              "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+              "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
             },
             {
-              "source_name": "NBC New York / AP (Dec 14, 2026)",
-              "source_url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/"
+              "source_name": "ABC7 New York (Dec 14, 2026)",
+              "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-3-teen-suspects-due-brooklyn-court-monday/20160538/"
             }
           ]
         },
         "rulings": [
           "Remanded at initial arraignment (NY Post, Dec 3).",
           "Dec 14: arraigned on the murder indictment; pleaded not guilty through his attorney (CNN, NBC New York/AP).",
-          "Dec 14: hearing held on whether the case stays in adult court; no ruling reported (CNN)."
+          "Dec 14: Justice Craig Walker ruled the case stays in adult court, rejecting the defense request to move it to Family Court; held without bail; due back Feb 8, 2027 (Brooklyn DA, Gothamist)."
         ],
         "sources": [
+          {
+            "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+            "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+          },
+          {
+            "source_name": "Gothamist (Dec 14, 2026)",
+            "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
+          },
           {
             "source_name": "NBC New York (Dec 7, 2026)",
             "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
@@ -1055,7 +1114,7 @@
         "status": "Cannot be tried as an adult because he was 12 at the time; faces up to 18 months' placement, extendable a year at a time until age 18. On Dec 11 the judge excused his appearance and kept him in a non-secure group home, rejecting prosecutors' request for secure detention; prosecutors were granted a one-week delay.",
         "next_hearing": {
           "date": "2026-12-14",
-          "event": "Family Court proceedings continued Monday, Dec 14, afternoon (Fox News); outcome not yet reported",
+          "event": "Family Court hearing scheduled for Monday, Dec 14, afternoon (Fox News); outcome not yet reported",
           "sources": [
             {
               "source_name": "Fox News (Dec 14, 2026)",
@@ -1244,7 +1303,7 @@
         "status": "Dec 11: judge declined immediate release but said she could reconsider with adequate Connecticut supervision; rejected the city's claim the girl instigated the confrontation; fact-finding hearing delayed at least a week. Gothamist (Dec 11): the judge agreed to delay the fact-finding hearing for at least a week, and the girl was to remain in juvenile detention until at least Monday, when the judge said she would decide on release after the court looked at at-home supervision. Dec 14 afternoon proceedings were scheduled (Fox News); no outcome reported as of 8:15 AM PT.",
         "next_hearing": {
           "date": "2026-12-14",
-          "event": "Return to Family Court on release/supervision (Monday, Dec 14, afternoon); outcome not yet reported",
+          "event": "Family Court hearing on release/supervision scheduled (Monday, Dec 14, afternoon); outcome not yet reported",
           "sources": [
             {
               "source_name": "ABC7 New York (Dec 11, 2026)",
@@ -1338,8 +1397,16 @@
     "transfer_and_statutory_limits": [
       {
         "item": "17-year-old",
-        "detail": "Charged in adult court (Youth Part under NY's Raise the Age framework). A hearing on keeping the case in adult court was held Dec 14; no ruling reported (CNN).",
+        "detail": "Charged in adult court (Youth Part under NY's Raise the Age framework). Dec 14: Justice Craig Walker ruled the case stays in adult court, rejecting the defense request to move it to Family Court (Brooklyn DA, Gothamist).",
         "sources": [
+          {
+            "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+            "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+          },
+          {
+            "source_name": "Gothamist (Dec 14, 2026)",
+            "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
+          },
           {
             "source_name": "NBC New York (Dec 7, 2026)",
             "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
@@ -1452,9 +1519,9 @@
     },
     "defense_arguments_vs_court_record": [
       {
-        "defendant": "17-year-old boy",
+        "defendant": "Naizaya Gaddist (17-year-old boy)",
         "court": "Kings County (Brooklyn) Supreme Court — Youth Part (adult criminal court under Raise the Age)",
-        "judge": "Justice Craig Walker presided at the initial Youth Part appearance (Dec 2, 2026); judge for the Dec 14 arraignment on the murder indictment not confirmed",
+        "judge": "Justice Craig Walker presided at the initial Youth Part appearance (Dec 2, 2026) and at the Dec 14 arraignment on the murder indictment and adult-court ruling (Brooklyn DA)",
         "charges": [
           "Murder in the second degree",
           "Manslaughter in the first degree",
@@ -1481,7 +1548,11 @@
           },
           {
             "date": "2026-12-14",
-            "event": "Arraignment on murder indictment: pleaded not guilty; hearing on keeping the case in adult court held, no ruling reported (CNN)"
+            "event": "Arraignment on murder indictment: pleaded not guilty; judge ruled the case stays in adult court, rejecting the defense request to move it to Family Court (Brooklyn DA, Gothamist)"
+          },
+          {
+            "date": "2027-02-08",
+            "event": "UPCOMING: back in court (ordered Dec 14); held without bail (Brooklyn DA)"
           }
         ],
         "defense_arguments": [
@@ -1493,16 +1564,24 @@
           "Criminal complaint: the 17-year-old and the then-12-year-old followed Liang off the D train, hit him, causing him to fall, and the 17-year-old punched Liang in the head as he lay unmoving on the station floor before the younger boy stomped on him (NY Post, Dec 3).",
           "Prosecutors: the 17-year-old knocked Liang to the ground and punched him in the head (BBC).",
           "ADA Tziyonah Langsam (Dec 1): Liang had skull fractures and cranial bleeding, was paralyzed, and was likely to be pronounced brain-dead (NY Post, Dec 3).",
-          "DA Gonzalez: 'no doubt in my mind' the suspects were the physical aggressors and Liang acted in self-defense; DA intends to try the 17-year-old as an adult.",
+          "DA Gonzalez: 'no doubt in my mind' the suspects were the physical aggressors and Liang acted in self-defense; the DA is prosecuting the 17-year-old as an adult, and on Dec 14 a judge kept the case in adult court.",
           "CBS News reports prior assault, gun and burglary arrests."
         ],
-        "court_ruling_status": "Bail denied / remanded to juvenile detention. Indicted for murder Dec 7. Faces 25 years to life if convicted as an adult. A hearing on keeping the case in adult court was held Dec 14; no ruling reported (CNN). Dec 14: pleaded not guilty at arraignment on the murder indictment (CNN, NBC New York/AP).",
+        "court_ruling_status": "Bail denied / remanded to juvenile detention. Indicted for murder Dec 7. Dec 14: the judge ruled the case stays in adult court, rejecting the defense request to move it to Family Court; held without bail; due back Feb 8, 2027. Faces 25 years to life on the top count if convicted (Brooklyn DA, Gothamist). Dec 14: pleaded not guilty at arraignment on the murder indictment (CNN, NBC New York/AP).",
         "key_takeaways": [
           "The defense's public record so far is about release conditions, not a justification for the beating.",
           "The charging documents describe punches to Liang's head while he lay on the platform — incompatible with self-defense.",
-          "A hearing on whether the case stays in adult court was held Dec 14; no ruling reported (CNN)."
+          "On Dec 14 the judge ruled the case stays in adult court, rejecting the defense request to move it to Family Court (Brooklyn DA, Gothamist)."
         ],
         "sources": [
+          {
+            "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+            "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+          },
+          {
+            "source_name": "Gothamist (Dec 14, 2026)",
+            "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
+          },
           {
             "source_name": "Chinese Wikipedia: 梁傑財遇害案 — 17-year-old's defense attorney's bail argument (citing NY Post reporting)",
             "source_url": "https://zh.wikipedia.org/wiki/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88"
@@ -2283,9 +2362,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12349519,
+          "value": 12390724,
           "unit": "USD",
-          "label": "$12,349,519 GoFundMe (page, Dec 14)",
+          "label": "$12,390,724 GoFundMe (page, Dec 14)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -2415,7 +2494,7 @@
       "party": "Dem",
       "response_date": "2026-12-04",
       "action_tier": "Charges / Prosecution",
-      "action_summary": "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Seeking to keep the case in adult court; murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive.",
+      "action_summary": "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Prosecuting the 17-year-old as an adult; a judge ruled Dec 14 that the case stays in adult court. Murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive.",
       "source_name": "Brooklyn DA's Office (Dec 4, 2026)",
       "source_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
       "additional_sources": [
@@ -3017,9 +3096,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12349519,
+      "value": 12390724,
       "unit": "USD",
-      "label": "$12,349,519 raised of $11.1M goal (page retrieved Dec 14, 2026)",
+      "label": "$12,390,724 raised of $11.1M goal (page retrieved Dec 14, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3293,6 +3372,94 @@
   "latest_news_feed": [
     {
       "date": "2026-12-14",
+      "outlet": "NBC News",
+      "headline": "Tears flow in court as judge rules teen will be tried as adult in Jacky Liang killing",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1BmbVhHUUNLemlzLXNrRWp3RF9vaDZXSmYxX1JGeGkzUGYybHpFQ3J4eXJnSnp2R040NElVSWVPTHRXcTd4Z0YxZG9TbHFBSUJnZkQtZk9kdkRZTndoMWVLOG05QVh6TkxVUlRnT0ptU19OcjQxX0NUeFJ4NngwSmd3YXMzSmxqRmNKQXVDZXVTZ2VnejVQWXc3aEZGSThvV0Fj?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-14T09:45:33-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "FOX 5 New York",
+      "headline": "Jacky Liang murder case: Litigator breaks down suspects' 18-month vs. life sentence gap",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xa21kYldNV081NGU4a1RLYjl5d3NrdG9xRl96WWY0ZTVGRTRmaTJETkl1OVhnUFdNSm1iQXNfVWU0VHRDclFIc2kya09uRDFBeFo4SUxHNHZMQ2xidXfSAWNBVV95cUxNYzhDUWNGbzNRYkNVYm91VFZxbzB6aFhmYmhUVDhTQjI5X2swR0luRW8wUEd0MDYyeVNhdVNrNFVTczRiM3V3N0pHUExrNWlmSUpYbk9XNGhXLXBLemRFS1B1MW8?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-14T09:45:33-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "Fox News",
+      "headline": "NYC teen enters plea on murder charge for deadly subway beating of Chinese chef Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdklDdlVicmZTWHlJXzhTU2dOcFhkNkg5ald1QmtSVTc0ZEVZbTJZcmFvckRxeTBvUFlmcjNFSXlWVVRoTkVCT2xxejZhdUQ2bEdlQ2puQ2R0bkxHYkk2dXpDRzBvR1p0X0hkZDZhZ2pLTWVuNVloaXlZajlOQUxic2tnZk9kNHFiZWJhVEV5Tjh3dEh5M0ZFcTg4bkJSRzZVbmhlTkc0dU0xR0ll0gGyAUFVX3lxTFB1Qzk4Q0xfTFRHbmJPYVc2ZGxSOVc0RmRIS2VvV0JwOUJvTmhleWE5blI4MVM1Z1FOemZKdVlqWkQ5N2F4NlVEd181OEtDem9HcmhHckNSRnp6SmU1c3lpc1lOeDNXck5iWm51X3phZHpVYldXNmV5bnlyMUhkZlJ0SVVSZ2lHS1lXdGRrOFdkdUxHNG5EUEFid05QZFMyYzg2UjdHUVc1YnR0SUtBUFY0aHc?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-14T09:45:33-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "FOX 5 New York",
+      "headline": "Intense scenes outside Brooklyn court in Jacky Liang murder case",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UeG1sbWxLai13bFdMdXlQbkhWMGR4dU9oWUJuQ2gwWXhaYWdHbnNfMWtsQ1ZVbEUxNDJoS2tEelRmS01pVUU2TzhmS01LWWs2eUFPblpZZ29vejIxalHSAWNBVV95cUxQdXl6THMzNE9uajZWSUM1NjJYd21oaExRQUd2YXd3eElyTHROb0t4aHhVa1B3cmFCN2w0Y01jZ2d1ZlRxeUI1RGdQWjV4RWh0TU1uNjlhS2dGeTFOUFpMWktnOXM?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-14T09:45:33-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "Fox News",
+      "headline": "WATCH LIVE: Brooklyn district attorney addresses media as suspect arraigned in murder of Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxaFMyVDVQOTQ0WXdKTW5UY0h1a1BaOGtGTTFYOGJobGVKMnZscUVndmkwY3RGa1QxSXpLcFdGRW1ibzJicjJCbjVEZTNSNDJxbEcwY0VR?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-14T09:45:33-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "New York Post",
+      "headline": "Asian protester with Jacky Liang sign threatened inside Boston subway station: ‘I’ll stomp you the f**k out’",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Rallies",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORmJGdVhyZDlDa1o0aWRTem1XYmNlRFE3dG9vM0g3aU9pR21vVUxOVkNnOURqZEpHUUFER3VBSlJOTl9QR3R6MTMxRFZhbF9jWlJidHBqb1dMTEtpdnpjR3JES2pGZ1lFeTNjcXFxVzdBdUM2d08xY0RKTVhna2dYZi1Pcmw4cUxldlJPZkxkOHp4a2Y3TlAydjVMbUl2UUxSbDBXV2dmUEVVZ1IzQldRcDRGMjAyWHM?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-14T09:45:33-08:00"
+    },
+    {
+      "date": "2026-12-13",
+      "outlet": "Fox Business",
+      "headline": "Luxury tea brand to leave NYC over deadly Jacky Liang subway attack",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcENtcWh1azYyV1FFWnBBNkhXZnJtYWpjTHFmMmxiWUhmaml5bWlLZWIweVBsc0tVR0pnc0VfbmIzM0VvdklaWEJlR01sMV80WmdrOWZPQWlDbkhZWVJLODk1SzBNbWNVSEo2Q0tuRjlQYkp4ZHJyVl94Smx4RjljRTlWNHpnMlBuLUpLclczMVlCYlRKNXZpY1F3STZ3bTlE0gGmAUFVX3lxTE5YeUg3TUJqYXozU3hseVFBMF9fcUY4aExSV1Z2N2ZhbkdvMnl6VWtwdFpuM3doZ2dkYU9pMnl6TUVIR05FTW9GQ293dk1ucy1DREdubVNrMjhaQUczY3Y0TnA3bTkwZDk4QzNpbXd0ZV9NUGZFLUl1dENONTBlT0RsWktubzl5WWd0RzVEeVhCaTB2dDJIWGozcDB3MXNnYzBUaV9FdHc?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-14T09:45:33-08:00"
+    },
+    {
+      "date": "2026-12-13",
+      "outlet": "New York Post",
+      "headline": "Innocents like Jacky Liang pay the price for New York’s ‘equity’ mania",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUZQNHRtZVVxSGRZRlNKbS1INzR3Zlo3MEpVT3R5dGFSUXI4V2xaWW4tQTNWMHY3eklaSzJRcW9tMUtNUzdnY2ZINnI3SUZ0Nm9qUi0wRnAtVXpvR2RkSDdLVW1Lc1NwbHVmSkFkQ050Q2UwbEtkaUg3dUFiS1h6VXNReFo1Zlo4QzZuamQybmVsNEg2aFlrRzVPSTNxQ1V5elNZ?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-14T09:45:33-08:00"
+    },
+    {
+      "date": "2026-12-14",
       "outlet": "Fox News",
       "headline": "Trucks outside Brooklyn courthouse demand justice for Jacky Liang",
       "summary": "Auto-added from Google News RSS; pending editorial review.",
@@ -3439,7 +3606,7 @@
       "outlet": "Block Club Chicago",
       "headline": "Chinatown Rally Sees Huge Crowd Pay Tribune To Jacky Liang, Chef Killed In Brooklyn Attack",
       "summary": "Auto-added from Google News RSS; pending editorial review.",
-      "topic": "International",
+      "topic": "Rallies",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSk9Hb0U1RGRyWDJUSkNsc1hRdW1Zd0hDMlZhT1VTTTg0aGxIVkE5Q3NFeFIyVkJPNWJPZ3VvWUlmNGt5Umc0aDBsc2tBT0l2Z005SVBVSmQtTEpvNVFZR2pOYzQtamdGSXRFU2lUTWpHamxoNmwzOXcxTlNqN0UtaEcwMnFEVjg5a0NyWjZ1YmQ1bHBqSEpxTGYwRUpIYVREbnJCT1NCdmJOY0JXTTl3Q0dZNGNqNTNOdzlUaHM2NzFoMVVSWnp0UDRn?oc=5",
       "auto_added": true,
       "review_status": "pending_editorial_review",
@@ -3450,7 +3617,7 @@
       "outlet": "News12 | Brooklyn",
       "headline": "Funeral arrangements underway for slain Brooklyn chef 'Jacky' Jie Cai Liang as community calls for safety",
       "summary": "Auto-added from Google News RSS; pending editorial review.",
-      "topic": "Policy",
+      "topic": "Community",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWHRaNG5BV2t1LXVaRzFYX2xDQ0pNY2RmNmZENFhrSFpTTm9vX0FYRDFaZTJpY052VlJaMXdzbkp1Qmg4R0dZUFpoZWVMS0hoejlib1dZbmRHNlhOcXFORFNqdnowaVVmTjFOZzF6VzFEalVXci1kQmRKODhOLTEtMlRXMWxub0tVeTI2ZTN6VDFhdV9WeUxzYlJKb2NrVEt4dWhmNUJKRGdqc2NsRFA3c1BxMEx6Q3JXak1fenhBSEdESzFZTlNBZlhLc3oxakNoTmllWUlGNGoyS3cxX19OR3JmNHBaOVQ1YkdFVGljV1BBY25mRko4YQ?oc=5",
       "auto_added": true,
       "review_status": "pending_editorial_review",
@@ -3461,7 +3628,7 @@
       "outlet": "Gothamist",
       "headline": "Family of slain Brooklyn chef Jie Cai Liang arrives in NYC ahead of Friday funeral",
       "summary": "Auto-added from Google News RSS; pending editorial review.",
-      "topic": "Rallies",
+      "topic": "Community",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0oxcVdoT1ZwbTRGZFNXYmxFLVBiNERvcDVRcmpoOVNDdE5obnR1RC1LVGNQUmRrMUlXT0JwQTNDMTVGTGVVNHNKNUI0NHo4QXZXaFF3ZFJoRDJuMFNaOEtSMEhkYXF5SzM2aWFuWnRudW84YVhxOF9vdzNCSk5hMEJJOW16emVsSXVkcUk3ZWQ4STlZSjRkek1EandpczhpUWtjRTBhN19SdGVVMFE?oc=5",
       "auto_added": true,
       "review_status": "pending_editorial_review",
@@ -3472,7 +3639,7 @@
       "outlet": "Nacionale",
       "headline": "When is Jacky Liang's funeral? Friday, December 18, at Wan Shou Funeral Home in Brooklyn",
       "summary": "Auto-added from Google News RSS; pending editorial review.",
-      "topic": "Rallies",
+      "topic": "Community",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0ZHUUhqQlR0YjRnb3NHZHZ1U2N4c25iblFTUlU1NmNxM01TeHpsbWV1aklhX3UxM2VVOGxlWFpVYWtubFRGSV80XzhpczNCSFF4b3h1ZVoxZjdWQnNiNEpYQTR0WEp6M1dDUUFHY2RqZ2J4RExXT2pNNFJfbHBVdlpmNGlQaTlXektMR040eUFrU2c4UXVMTl9OZWhTSGFnRmpiSG5qd09CQzBoWTlnSVllZ1V1UQ?oc=5",
       "auto_added": true,
       "review_status": "pending_editorial_review",
@@ -3494,7 +3661,7 @@
       "outlet": "ABC7 Chicago",
       "headline": "NYC subway attack: Jacky Liang's 11-year-old son, now in the US, awaits father's funeral after Brooklyn, New York beating death",
       "summary": "Auto-added from Google News RSS; pending editorial review.",
-      "topic": "Rallies",
+      "topic": "Community",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZmw2aEpXQ1hPUks4bE5qaFpGVFdqWlVEOVhrN25UUDUtUWZuUW9Nd243VE9UNkVPZHdpZ2FtM2dwRlFDQ2pGWGV2UEFrMUVaZnFBVXk2TUhNejR2YmItOTYxcWZXcE9TSnh2QnNWbllIRmpYblZ2LTRBb1NGbWJ0WWcwNUliSkpNUUE3eEctbV9vc1QzREUtTVVpdUR0TDQzaFVIU3BGY1NCc0x0NndkSG8yTmNpcHVveEZhTzZ1cHV6NmFQdi03VXVxclEtRmJzeEZEZC1qcmlyRGRlc3FmUdIB5gFBVV95cUxQb0p1V2VRWnVZWW9PQkdTaktRZmE2TEhEVzZkYkZhR0ZJYWtFU25ZT1I3LXN3SGJXWUp1SmdpMUM2N0FqWkVWRzdTbXFzZUkxX2JscmpBMW51WXNlNV80NlVQYWVDWWVzTTk2SVdWdTZqb2hKYVYtdWZRQVJIWjR1OV9XdXg5d1Z6T2Q4WXYyYmhDNEhQMFVvdG96cGNtYXdXV0pRdnZtdFdEZkdvTXBHWUtOWi15TmhFWmFJbzlkM3NOOHdJc3cwWjduQ2EzckNhTnAyNVRqdWxPT3Y0cUx5aS1ISGNCdw?oc=5",
       "auto_added": true,
       "review_status": "pending_editorial_review",
@@ -3505,7 +3672,7 @@
       "outlet": "ABC7 New York",
       "headline": "Thousands pack subway station in Brooklyn to honor Jacky Liang",
       "summary": "Auto-added from Google News RSS; pending editorial review.",
-      "topic": "Rallies",
+      "topic": "Community",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQMzlCdGNyZG1tMkdRRnZidHRiUDFjVzN3NFpYaFRRSFV3cWhLMTNrdzJaUFlQTl9WaGZSQWREUmJEem10ZVhCcnBqTWdVVkE?oc=5",
       "auto_added": true,
       "review_status": "pending_editorial_review",
@@ -3896,6 +4063,24 @@
           ],
           "factCheck": "No police statement, court filing or credible outlet has reported Liang was trafficked, used a counterfeit visa or was on drugs; reporting describes him as a U.S. permanent resident chef attacked while commuting home. Police and news accounts describe three juveniles chasing and assaulting him, not him 'fighting five kids'.",
           "factCheckSourceUrl": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+        },
+        {
+          "postedAt": "2026-12-13T18:38:11.000Z",
+          "quote": "'...not use it to expose the silent addiction, wage slavery, human trafficking, counterfeit visa mills and multi billion dollar immigration racket' (excerpt).",
+          "url": "https://x.com/iiwasinthee212/status/2132183315473977625",
+          "engagement": {
+            "likes": 491,
+            "reposts": 49,
+            "views": 55778,
+            "retrieved_at": "2026-12-14T09:54:47-08:00"
+          },
+          "majorNewsPickup": false,
+          "response": "Quote-post of a user who said the attackers should still be punished. It attaches two images (an attack-video still beside a memorial photo), which are not reproduced here. No specific news pickup of this post found.",
+          "flaggedAs": [
+            "false claim (unsupported allegation)"
+          ],
+          "factCheck": "No source reports any trafficking, visa-mill or 'immigration racket' link to Liang or the case; the Brooklyn DA's release and CNN's Dec 14 explainer describe an unprovoked attack on a man riding home from work.",
+          "factCheckSourceUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
         },
         {
           "postedAt": "2026-12-13T22:26:51.000Z",
@@ -4395,7 +4580,7 @@
         "title": "Raise the Age (2017) governs 16- and 17-year-olds, not 12-year-olds",
         "statute": "Raise the Age law (2017); CPL § 722.23",
         "rule": "Raise the Age moved the age of criminal responsibility from 16 to 18. 16- and 17-year-olds charged with felonies start in the Youth Part of adult court; many cases are removed to Family Court unless the case meets statutory tests (for violent felonies, e.g., significant physical injury to a non-participant).",
-        "impact_on_case": "The 17-year-old is in the Youth Part, and prosecutors are seeking to keep his case in adult court. Senate Majority Leader Shelley Mayer said the youngest defendant's situation is 'not really related to bail reform or to Raise the Age.' Critics (including prosecutors' groups) argue Raise the Age lets serious offenders avoid accountability; defenders cite developmental science and falling youth crime, and say promised program funding has not fully reached young people.",
+        "impact_on_case": "The 17-year-old is in the Youth Part, and on Dec 14 a judge ruled his case stays in adult court. Senate Majority Leader Shelley Mayer said the youngest defendant's situation is 'not really related to bail reform or to Raise the Age.' Critics (including prosecutors' groups) argue Raise the Age lets serious offenders avoid accountability; defenders cite developmental science and falling youth crime, and say promised program funding has not fully reached young people.",
         "sources": [
           {
             "source_name": "N.Y. Criminal Procedure Law § 722.23 (Removal of adolescent offenders to Family Court) — statute text",
@@ -5291,6 +5476,130 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13"
+    },
+    {
+      "id": "fc-11-banks-memorial-photo",
+      "claim": "The man in the memorial photo is not the same person as the man in the attack video (implied by two images attached to her post).",
+      "amplified_by": [
+        "Azealia Banks (@iiwasinthee212) — X post Dec 13, 2026 PT; ~55.8K views (the two images are not reproduced here)"
+      ],
+      "verdict": "FALSE",
+      "rebuttal": "The Brooklyn DA's Dec 14 release identifies the victim as Jie Cai “Jacky” Liang, beaten on a subway platform on Nov 25, and says the medical examiner ruled his death a homicide due to complications of multiple blunt force trauma injuries to the head. No source supports the idea that the man in the footage was someone else.",
+      "sources": [
+        {
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT",
+          "source_url": "https://x.com/iiwasinthee212/status/2132183315473977625"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 55778,
+        "post_url": "https://x.com/iiwasinthee212/status/2132183315473977625",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-13",
+      "added_at": "2026-12-14T09:54:47-08:00"
+    },
+    {
+      "id": "fc-12-banks-hat-in-hand",
+      "claim": "Liang had his hat in his hand and was about to swing at the kids, so he was the aggressor.",
+      "amplified_by": [
+        "Azealia Banks (@iiwasinthee212) — reply in the same thread, X, Dec 13, 2026 PT (~16.7K views)"
+      ],
+      "verdict": "FALSE — CONTRADICTED BY THE DA’S ACCOUNT",
+      "rebuttal": "Per the Brooklyn DA's release, video surveillance allegedly shows the defendant and another individual accost Liang unprovoked while he sat alone. An accomplice allegedly knocked a hat off his head; he got up and kicked toward them to move the assailant away, then ran off the train. He was allegedly chased, punched and stomped on the platform. These are allegations until proven in court.",
+      "sources": [
+        {
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT: reply",
+          "source_url": "https://x.com/iiwasinthee212/status/2132183675739508847"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 55778,
+        "post_url": "https://x.com/iiwasinthee212/status/2132183675739508847",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-13",
+      "added_at": "2026-12-14T09:54:47-08:00"
+    },
+    {
+      "id": "fc-13-banks-drunk-high-captive",
+      "claim": "Liang was 'certainly on drugs' and a victim of an 'elaborate human trafficking scheme'.",
+      "amplified_by": [
+        "Azealia Banks (@iiwasinthee212) — X post Dec 13, 2026 PT; ~58K views"
+      ],
+      "verdict": "UNSUPPORTED — NO SOURCE REPORTS THIS",
+      "rebuttal": "No source reports that Liang was drunk, high, held captive or trafficked. The Brooklyn DA's Dec 14 release and CNN's Dec 14 explainer do not mention it; they describe an unprovoked attack on a man riding home from work. Earlier reporting calls the same kind of claims made without evidence (amNY, Deadline).",
+      "sources": [
+        {
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT",
+          "source_url": "https://x.com/iiwasinthee212/status/2132113770289779093"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 58182,
+        "post_url": "https://x.com/iiwasinthee212/status/2132113770289779093",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-13",
+      "added_at": "2026-12-14T09:54:47-08:00"
+    },
+    {
+      "id": "fc-14-banks-immigration-racket",
+      "claim": "The case should be used to expose a 'multi billion dollar immigration racket' of trafficking, wage slavery and counterfeit visa mills.",
+      "amplified_by": [
+        "Azealia Banks (@iiwasinthee212) — X post Dec 13, 2026 PT; ~55.8K views"
+      ],
+      "verdict": "UNSUPPORTED — NO EVIDENCE OFFERED",
+      "rebuttal": "The post offers no evidence linking Liang or the case to trafficking, visa fraud or an immigration racket, and no source reports such a link. Her related posts also make sweeping claims about Chinese people; those are a generalization about an ethnic group, and no evidence was offered for them either (see the Amplifiers tracker).",
+      "sources": [
+        {
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT",
+          "source_url": "https://x.com/iiwasinthee212/status/2132183315473977625"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 55778,
+        "post_url": "https://x.com/iiwasinthee212/status/2132183315473977625",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-13",
+      "added_at": "2026-12-14T09:54:47-08:00"
     }
   ],
   "transit_safety_callout": {
@@ -5627,6 +5936,33 @@
           "source_url": "https://www.foxnews.com/media/stephen-smith-says-he-cant-wait-leave-new-york-city-after-jacky-liang-subway-murder"
         }
       ]
+    },
+    {
+      "id": "ychu",
+      "name": "Yiatin Chu",
+      "role": "President, Asian Wave Alliance; former State Senate candidate",
+      "platform": "X",
+      "date": "2026-12-14",
+      "kind": "statement",
+      "summary": "Posted photos of an LED truck outside the Brooklyn courthouse on court day, sponsored by HOPE, a Brooklyn parent group, with the messages \"ADULT CRIME = ADULT TIME\" and \"If old enough to KILL, then old enough to JAIL\" (about 55K views).",
+      "photo": {
+        "id": "chu-led-truck",
+        "file": "thumbs/yiatin-chu-led-truck.webp",
+        "alt": "LED truck outside Brooklyn Supreme Court with the message 'If old enough to kill, then old enough to jail'",
+        "credit_name": "Yiatin Chu",
+        "credit_url": "https://x.com/ycinnewyork/status/2132483368864424405",
+        "w": 207,
+        "h": 396
+      },
+      "source_name": "Yiatin Chu on X (Dec 14, 2026)",
+      "source_url": "https://x.com/ycinnewyork/status/2132483368864424405",
+      "verified_at": "2026-12-14",
+      "additional_sources": [
+        {
+          "source_name": "Fox News (Dec 14, 2026): Trucks outside Brooklyn courthouse demand justice for Jacky Liang",
+          "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ucThrcWJBZ05VNzhURjUzUWJvNklodXhyd2VnX0xIQTRIYWNWSU5fV0w4T3NwTHVkdGJnaVhkVldQS1c5bG5ER1V3MGVTTHZhTG1jNnFB?oc=5"
+        }
+      ]
     }
   ],
   "obama_silence_debate": {
@@ -5777,7 +6113,7 @@
         "title": "Raise the Age",
         "enacted_by": "Passed by the NY Legislature on April 10, 2017, as part of the FY 2018 state budget",
         "what": "Raised the age of criminal responsibility from 16 to 18, phased in by October 2019. 16- and 17-year-olds charged with felonies start in the Youth Part of adult court; many cases can be removed to Family Court.",
-        "meaning": "Applies to the 17-year-old, whose case is in the Youth Part; prosecutors are seeking to keep it in adult court. Senate Majority Leader Shelley Mayer said the youngest defendant's situation is \"not really related to bail reform or to Raise the Age.\"",
+        "meaning": "Applies to the 17-year-old, whose case is in the Youth Part; a judge ruled Dec 14 that it stays in adult court. Senate Majority Leader Shelley Mayer said the youngest defendant's situation is \"not really related to bail reform or to Raise the Age.\"",
         "sources": [
           {
             "source_name": "NY Courts, Ask a Law Librarian — When was Raise the Age passed?",
@@ -6145,7 +6481,7 @@
       ],
       [
         "2026-12-14",
-        "UPCOMING: 17-year-old's arraignment on murder indictment"
+        "Judge rules 17-year-old's case stays in adult court"
       ],
       [
         "2026-12-18",
@@ -6229,12 +6565,22 @@
     }
   },
   "headline": {
-    "title": "17-year-old pleads not guilty to murder at arraignment in Jacky Liang killing",
-    "short": "His attorney entered the plea in Brooklyn Supreme Court on Monday, Dec 14. At a hearing on whether his case stays in adult court, the prosecutor argued he was \"at the center of everything.\" No ruling on adult court reported. The 15-year-old's Family Court hearing was set for Monday afternoon; no outcome reported yet.",
+    "title": "Judge rules Naizaya Gaddist, 17, will be tried as an adult for murder in Jacky Liang killing",
+    "short": "Brooklyn Supreme Court Justice Craig Walker ruled Monday, Dec 14, that the case against Naizaya Gaddist, 17 (named by the Brooklyn DA), stays in adult court, rejecting the defense request to move it to Family Court. He pleaded not guilty to murder through his attorney, is held without bail and is due back in court Feb 8, 2027. The 13-year-old's and 15-year-old's Family Court hearings on custody were scheduled for Monday afternoon; no outcome reported yet.",
     "date": "2026-12-14",
-    "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next",
-    "source_label": "CNN (Dec 14, 2026)",
-    "thumb_ref": "icon:court"
+    "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
+    "source_label": "Brooklyn DA press release (Dec 14, 2026)",
+    "thumb_ref": "icon:court",
+    "sources": [
+      {
+        "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+        "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+      },
+      {
+        "source_name": "Gothamist (Dec 14, 2026)",
+        "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
+      }
+    ]
   },
   "case_in_60": {
     "title": "The case in 60 seconds",

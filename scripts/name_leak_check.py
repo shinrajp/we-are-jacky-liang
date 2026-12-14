@@ -2,7 +2,7 @@
 """
 name_leak_check.py - fail (exit 1) if a published file contains a minor's name from the private
 blocklist (MINOR_NAME_BLOCKLIST secret and/or scripts/minor_name_blocklist.txt). Names on
-ADULT_COURT_DEFENDANT_NAMES are allowed (outlet headlines as published). Prints COUNTS ONLY.
+scripts/adult_defendants.json (+ the ADULT_COURT_DEFENDANT_NAMES env) are allowed. Prints COUNTS ONLY.
 """
 import os
 import sys

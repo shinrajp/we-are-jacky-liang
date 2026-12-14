@@ -40,35 +40,23 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Cache translation models and pip downloads
+      - name: Cache pip downloads
         uses: actions/cache@v4
         with:
-          path: |
-            ~/.cache/pip
-            ~/.local/share/argos-translate
-            ~/.local/cache/argos-translate
-          key: mt-v3-${{ runner.os }}
+          path: ~/.cache/pip
+          key: mt-v4-${{ runner.os }}
 
-      - name: Install free translation engines (no API key)
+      - name: Install free translation engine (no API key)
         continue-on-error: true
         run: |
-          python3 -m pip install --quiet deep-translator opencc-python-reimplemented argostranslate
-          python3 - <<'PY'
-          # Argos is the offline fallback for Chinese only (en->zh, plus zh->en to back-check). Other languages
-          # use Google only; if Google is rate-limited they stay English and are flagged for hand translation.
-          import argostranslate.package as p
-          p.update_package_index()
-          have = {(x.from_code, x.to_code) for x in p.get_installed_packages()}
-          for x in p.get_available_packages():
-              if (x.from_code, x.to_code) in (("en", "zh"), ("zh", "en")) and (x.from_code, x.to_code) not in have:
-                  p.install_from_path(x.download())
-                  print("installed", x.from_code, "->", x.to_code)
-          PY
+          # Google (deep-translator) is the only auto-publish engine. Argos/NLLB were rejected for quality.
+          # If Google is rate-limited the strings stay English and are flagged in needs_review.json.
+          python3 -m pip install --quiet deep-translator opencc-python-reimplemented
 
       - name: Run mechanical refresh (dataset refresh is stdlib only; translation step is optional)
         env:
           MT_LANGS: all
-          MT_ENGINES: google,argos
+          MT_ENGINES: google
           MT_RETRANSLATE: ${{ inputs.retranslate || 'none' }}
           NYSENATE_API_KEY: ${{ secrets.NYSENATE_API_KEY }}
           MINOR_NAME_BLOCKLIST: ${{ secrets.MINOR_NAME_BLOCKLIST }}
