@@ -168,3 +168,9 @@ The free GitHub Action (.github/workflows/auto-refresh.yml, every 6 hours) now u
   the rest in the default "Most viewed" order (sorted by views among themselves; null reach last); after 72 h it falls back into
   the normal views order. "Newest" is unchanged. The daily routine must set added_at on every card it adds.
 - Headline (top story) may carry `sources` [{source_name, source_url}] to show several source pills; source_url/source_label stay the primary link.
+
+### Per-person fact-check links (Dec 14, 2026)
+- A fact-check card may carry `figures`: a list of the public figures whose claim it checks or who spread it, e.g. `"figures": ["Azealia Banks"]`.
+  The Fact-Check section builds one chip per name found there (plus an "All" chip), so a new public figure gets a chip automatically once a card names them. Only public figures; never minors.
+- Each name gets the anchor `#fc-<slug>` (lowercase Latin letters, digits and hyphens), e.g. `#fc-azealia-banks`. Opening it filters to that person's cards and scrolls to the section. Names stay in Latin script.
+- An Amplifiers entry whose `name` matches a figure gets a "See fact-checks" link to that anchor.

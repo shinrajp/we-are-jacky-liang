@@ -5052,7 +5052,10 @@
         "post_url": null,
         "as_of": null
       },
-      "date": "2026-12-04"
+      "date": "2026-12-04",
+      "figures": [
+        "Azealia Banks"
+      ]
     },
     {
       "id": "fc-02-self-defense-deserved",
@@ -5171,7 +5174,10 @@
         "post_url": "https://x.com/iiwasinthee212/status/2130142028356874509",
         "as_of": "2026-12-14"
       },
-      "date": "2026-12-07"
+      "date": "2026-12-07",
+      "figures": [
+        "Azealia Banks"
+      ]
     },
     {
       "id": "fc-05-judge-said-punched-first",
@@ -5202,7 +5208,10 @@
         "post_url": "https://x.com/FoxNews/status/2131564011946709319",
         "as_of": "2026-12-14"
       },
-      "date": "2026-12-11"
+      "date": "2026-12-11",
+      "figures": [
+        "Azealia Banks"
+      ]
     },
     {
       "id": "fc-06-jackie-chan",
@@ -5508,7 +5517,10 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13",
-      "added_at": "2026-12-14T09:54:47-08:00"
+      "added_at": "2026-12-14T09:54:47-08:00",
+      "figures": [
+        "Azealia Banks"
+      ]
     },
     {
       "id": "fc-12-banks-hat-in-hand",
@@ -5543,7 +5555,10 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13",
-      "added_at": "2026-12-14T09:54:47-08:00"
+      "added_at": "2026-12-14T09:54:47-08:00",
+      "figures": [
+        "Azealia Banks"
+      ]
     },
     {
       "id": "fc-13-banks-drunk-high-captive",
@@ -5578,7 +5593,10 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13",
-      "added_at": "2026-12-14T09:54:47-08:00"
+      "added_at": "2026-12-14T09:54:47-08:00",
+      "figures": [
+        "Azealia Banks"
+      ]
     },
     {
       "id": "fc-14-banks-immigration-racket",
@@ -5609,7 +5627,10 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13",
-      "added_at": "2026-12-14T09:54:47-08:00"
+      "added_at": "2026-12-14T09:54:47-08:00",
+      "figures": [
+        "Azealia Banks"
+      ]
     }
   ],
   "transit_safety_callout": {

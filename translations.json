@@ -688,7 +688,10 @@
     "ig.score.kicker": "Scorecard",
     "ig.tl.kicker": "Timeline",
     "photo.credit": "Photo: {name} on X",
-    "hero.fcLink": "Fact-checking public figures"
+    "hero.fcLink": "Fact-checking public figures",
+    "fc.allPeople": "All",
+    "fc.peopleLbl": "By public figure:",
+    "amp.seeFc": "See fact-checks"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1366,7 +1369,10 @@
     "ig.score.kicker": "评分卡",
     "ig.tl.kicker": "时间线",
     "photo.credit": "照片：{name}（X）",
-    "hero.fcLink": "公众人物事实核查"
+    "hero.fcLink": "公众人物事实核查",
+    "fc.allPeople": "全部",
+    "fc.peopleLbl": "按公众人物：",
+    "amp.seeFc": "查看事实核查"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2044,7 +2050,10 @@
     "ig.score.kicker": "評分卡",
     "ig.tl.kicker": "時間線",
     "photo.credit": "照片：{name}（X）",
-    "hero.fcLink": "公眾人物事實查核"
+    "hero.fcLink": "公眾人物事實查核",
+    "fc.allPeople": "全部",
+    "fc.peopleLbl": "按公眾人物：",
+    "amp.seeFc": "查看事實查核"
   },
   "ko": {
     "lang.label": "언어",
@@ -2722,7 +2731,10 @@
     "ig.score.kicker": "점수표",
     "ig.tl.kicker": "타임라인",
     "photo.credit": "사진: {name} (X)",
-    "hero.fcLink": "공인 팩트체크"
+    "hero.fcLink": "공인 팩트체크",
+    "fc.allPeople": "전체",
+    "fc.peopleLbl": "공인별:",
+    "amp.seeFc": "팩트체크 보기"
   },
   "ja": {
     "lang.label": "言語",
@@ -3400,7 +3412,10 @@
     "ig.score.kicker": "スコアカード",
     "ig.tl.kicker": "年表",
     "photo.credit": "写真：{name}（X）",
-    "hero.fcLink": "著名人のファクトチェック"
+    "hero.fcLink": "著名人のファクトチェック",
+    "fc.allPeople": "すべて",
+    "fc.peopleLbl": "著名人別：",
+    "amp.seeFc": "ファクトチェックを見る"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4077,7 +4092,10 @@
     "ig.score.kicker": "Bảng trách nhiệm",
     "ig.tl.kicker": "Dòng thời gian",
     "photo.credit": "Ảnh: {name} trên X",
-    "hero.fcLink": "Kiểm chứng phát ngôn của người nổi tiếng"
+    "hero.fcLink": "Kiểm chứng phát ngôn của người nổi tiếng",
+    "fc.allPeople": "Tất cả",
+    "fc.peopleLbl": "Theo người nổi tiếng:",
+    "amp.seeFc": "Xem kiểm chứng"
   },
   "tl": {
     "lang.label": "Wika",
@@ -4754,7 +4772,10 @@
     "ig.score.kicker": "Scorecard",
     "ig.tl.kicker": "Timeline",
     "photo.credit": "Larawan: {name} sa X",
-    "hero.fcLink": "Pagsusuri sa mga pahayag ng mga kilalang tao"
+    "hero.fcLink": "Pagsusuri sa mga pahayag ng mga kilalang tao",
+    "fc.allPeople": "Lahat",
+    "fc.peopleLbl": "Ayon sa kilalang tao:",
+    "amp.seeFc": "Tingnan ang mga fact-check"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5431,7 +5452,10 @@
     "ig.score.kicker": "स्कोरकार्ड",
     "ig.tl.kicker": "समयरेखा",
     "photo.credit": "फ़ोटो: {name} (X)",
-    "hero.fcLink": "सार्वजनिक हस्तियों की फैक्ट-चेकिंग"
+    "hero.fcLink": "सार्वजनिक हस्तियों की फैक्ट-चेकिंग",
+    "fc.allPeople": "सभी",
+    "fc.peopleLbl": "सार्वजनिक हस्ती के अनुसार:",
+    "amp.seeFc": "फ़ैक्ट-चेक देखें"
   },
   "dt": {
     "zh-Hans": {
