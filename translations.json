@@ -687,7 +687,8 @@
     "trn.mt": "Machine translation",
     "ig.score.kicker": "Scorecard",
     "ig.tl.kicker": "Timeline",
-    "photo.credit": "Photo: {name} on X"
+    "photo.credit": "Photo: {name} on X",
+    "hero.fcLink": "Fact-checking public figures"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1364,7 +1365,8 @@
     "trn.mt": "机器翻译",
     "ig.score.kicker": "评分卡",
     "ig.tl.kicker": "时间线",
-    "photo.credit": "照片：{name}（X）"
+    "photo.credit": "照片：{name}（X）",
+    "hero.fcLink": "公众人物事实核查"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2041,7 +2043,8 @@
     "trn.mt": "機器翻譯",
     "ig.score.kicker": "評分卡",
     "ig.tl.kicker": "時間線",
-    "photo.credit": "照片：{name}（X）"
+    "photo.credit": "照片：{name}（X）",
+    "hero.fcLink": "公眾人物事實查核"
   },
   "ko": {
     "lang.label": "언어",
@@ -2718,7 +2721,8 @@
     "trn.mt": "기계 번역",
     "ig.score.kicker": "점수표",
     "ig.tl.kicker": "타임라인",
-    "photo.credit": "사진: {name} (X)"
+    "photo.credit": "사진: {name} (X)",
+    "hero.fcLink": "공인 팩트체크"
   },
   "ja": {
     "lang.label": "言語",
@@ -3395,7 +3399,8 @@
     "trn.mt": "機械翻訳",
     "ig.score.kicker": "スコアカード",
     "ig.tl.kicker": "年表",
-    "photo.credit": "写真：{name}（X）"
+    "photo.credit": "写真：{name}（X）",
+    "hero.fcLink": "著名人のファクトチェック"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4071,7 +4076,8 @@
     "trn.mt": "Bản dịch máy",
     "ig.score.kicker": "Bảng trách nhiệm",
     "ig.tl.kicker": "Dòng thời gian",
-    "photo.credit": "Ảnh: {name} trên X"
+    "photo.credit": "Ảnh: {name} trên X",
+    "hero.fcLink": "Kiểm chứng phát ngôn của người nổi tiếng"
   },
   "tl": {
     "lang.label": "Wika",
@@ -4747,7 +4753,8 @@
     "trn.mt": "Salin ng makina",
     "ig.score.kicker": "Scorecard",
     "ig.tl.kicker": "Timeline",
-    "photo.credit": "Larawan: {name} sa X"
+    "photo.credit": "Larawan: {name} sa X",
+    "hero.fcLink": "Pagsusuri sa mga pahayag ng mga kilalang tao"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5423,7 +5430,8 @@
     "trn.mt": "मशीन अनुवाद",
     "ig.score.kicker": "स्कोरकार्ड",
     "ig.tl.kicker": "समयरेखा",
-    "photo.credit": "फ़ोटो: {name} (X)"
+    "photo.credit": "फ़ोटो: {name} (X)",
+    "hero.fcLink": "सार्वजनिक हस्तियों की फैक्ट-चेकिंग"
   },
   "dt": {
     "zh-Hans": {
