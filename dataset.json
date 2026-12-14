@@ -5343,7 +5343,8 @@
         "post_url": "https://x.com/WildYousong/status/2131375072212595077",
         "as_of": "2026-12-14"
       },
-      "date": "2026-12-11"
+      "date": "2026-12-11",
+      "added_at": "2026-12-13T22:49:12-08:00"
     },
     {
       "id": "fc-10-prior-warning-signs",
@@ -5475,11 +5476,12 @@
         "post_url": "https://x.com/SarahisCensored/status/2132278328241652074",
         "as_of": "2026-12-14"
       },
-      "date": "2026-12-13"
+      "date": "2026-12-13",
+      "added_at": "2026-12-13T22:49:12-08:00"
     },
     {
       "id": "fc-11-banks-memorial-photo",
-      "claim": "The man in the memorial photo is not the same person as the man in the attack video (implied by two images attached to her post).",
+      "claim": "Banks: \"Its literally not even the same person\" — the man in the attack footage is not the man in the memorial photo.",
       "amplified_by": [
         "Azealia Banks (@iiwasinthee212) — X post Dec 13, 2026 PT; ~55.8K views (the two images are not reproduced here)"
       ],
@@ -5510,16 +5512,16 @@
     },
     {
       "id": "fc-12-banks-hat-in-hand",
-      "claim": "Liang had his hat in his hand and was about to swing at the kids, so he was the aggressor.",
+      "claim": "Banks: Liang \"snapped when a kid was on the train playing with him.\"",
       "amplified_by": [
-        "Azealia Banks (@iiwasinthee212) — reply in the same thread, X, Dec 13, 2026 PT (~16.7K views)"
+        "Azealia Banks (@iiwasinthee212) — X post Dec 13, 2026 PT; ~55.8K views"
       ],
       "verdict": "FALSE — CONTRADICTED BY THE DA’S ACCOUNT",
       "rebuttal": "Per the Brooklyn DA's release, video surveillance allegedly shows the defendant and another individual accost Liang unprovoked while he sat alone. An accomplice allegedly knocked a hat off his head; he got up and kicked toward them to move the assailant away, then ran off the train. He was allegedly chased, punched and stomped on the platform. These are allegations until proven in court.",
       "sources": [
         {
-          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT: reply",
-          "source_url": "https://x.com/iiwasinthee212/status/2132183675739508847"
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT",
+          "source_url": "https://x.com/iiwasinthee212/status/2132183315473977625"
         },
         {
           "source_name": "Brooklyn DA press release (Dec 14, 2026)",
@@ -5528,12 +5530,16 @@
         {
           "source_name": "CNN (Dec 14, 2026)",
           "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        },
+        {
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT: reply",
+          "source_url": "https://x.com/iiwasinthee212/status/2132183675739508847"
         }
       ],
       "thumb_ref": "icon:statement",
       "reach": {
         "views": 55778,
-        "post_url": "https://x.com/iiwasinthee212/status/2132183675739508847",
+        "post_url": "https://x.com/iiwasinthee212/status/2132183315473977625",
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13",
@@ -5541,16 +5547,16 @@
     },
     {
       "id": "fc-13-banks-drunk-high-captive",
-      "claim": "Liang was 'certainly on drugs' and a victim of an 'elaborate human trafficking scheme'.",
+      "claim": "Banks: Liang was \"clearly being held captive and pimped out for work, was probably drunk or high\".",
       "amplified_by": [
-        "Azealia Banks (@iiwasinthee212) — X post Dec 13, 2026 PT; ~58K views"
+        "Azealia Banks (@iiwasinthee212) — X post Dec 13, 2026 PT; ~55.8K views"
       ],
       "verdict": "UNSUPPORTED — NO SOURCE REPORTS THIS",
-      "rebuttal": "No source reports that Liang was drunk, high, held captive or trafficked. The Brooklyn DA's Dec 14 release and CNN's Dec 14 explainer do not mention it; they describe an unprovoked attack on a man riding home from work. Earlier reporting calls the same kind of claims made without evidence (amNY, Deadline).",
+      "rebuttal": "No source reports that Liang was drunk, high, held captive or pimped out for work. The Brooklyn DA's Dec 14 release and CNN's Dec 14 explainer do not mention it; they describe an unprovoked attack on a man riding home from work. Earlier reporting calls the same kind of claims made without evidence (amNY, Deadline).",
       "sources": [
         {
           "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT",
-          "source_url": "https://x.com/iiwasinthee212/status/2132113770289779093"
+          "source_url": "https://x.com/iiwasinthee212/status/2132183315473977625"
         },
         {
           "source_name": "Brooklyn DA press release (Dec 14, 2026)",
@@ -5559,12 +5565,16 @@
         {
           "source_name": "CNN (Dec 14, 2026)",
           "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        },
+        {
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT",
+          "source_url": "https://x.com/iiwasinthee212/status/2132113770289779093"
         }
       ],
       "thumb_ref": "icon:statement",
       "reach": {
-        "views": 58182,
-        "post_url": "https://x.com/iiwasinthee212/status/2132113770289779093",
+        "views": 55778,
+        "post_url": "https://x.com/iiwasinthee212/status/2132183315473977625",
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13",
@@ -5572,12 +5582,12 @@
     },
     {
       "id": "fc-14-banks-immigration-racket",
-      "claim": "The case should be used to expose a 'multi billion dollar immigration racket' of trafficking, wage slavery and counterfeit visa mills.",
+      "claim": "Banks: the issue is being used to avoid exposing a \"multi billion dollar immigration racket being run by the chinese\".",
       "amplified_by": [
         "Azealia Banks (@iiwasinthee212) — X post Dec 13, 2026 PT; ~55.8K views"
       ],
       "verdict": "UNSUPPORTED — NO EVIDENCE OFFERED",
-      "rebuttal": "The post offers no evidence linking Liang or the case to trafficking, visa fraud or an immigration racket, and no source reports such a link. Her related posts also make sweeping claims about Chinese people; those are a generalization about an ethnic group, and no evidence was offered for them either (see the Amplifiers tracker).",
+      "rebuttal": "The post offers no evidence linking Liang or the case to trafficking, visa fraud or an immigration racket, and no source reports such a link. Attributing such a racket to \"the chinese\" is a sweeping generalization about an ethnic group, and no evidence was offered for it.",
       "sources": [
         {
           "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT",
