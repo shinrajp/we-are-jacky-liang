@@ -132,12 +132,16 @@ def main():
     # its own in dt. A translation of the whole verdict string does not cover it, so check
     # the remainder separately. Keep this regex identical to fcVerdict() in template.html.
     verdict_rest = []
-    VRX = re.compile(r"^(MOSTLY ACCURATE|FALSE|MISLEADING|UNSUPPORTED|TRUE|UNVERIFIED)\b\s*(?:[\u2014\u2013:-]+\s*(.*))?$", re.I)
+    # Label-agnostic: whatever the verdict label is (FALSE, NEEDS CONTEXT, CONTEXT, or a new
+    # one), the subheading is the text after the first dash separator. This mirrors what
+    # fcVerdict() in template.html renders for every recognised label, and also catches
+    # labels the renderer does not know yet.
+    VRX = re.compile(r"^(.+?)\s*[\u2014\u2013]\s*(.+)$|^(.+?)\s+-\s+(.+)$", re.S)
     for i, x in enumerate(data.get("fact_check_rebuttals") or []):
         if not isinstance(x, dict) or not isinstance(x.get("verdict"), str):
             continue
         m = VRX.match(x["verdict"].strip())
-        rest = (m.group(2) or "").strip() if m else ""
+        rest = ((m.group(2) if m.group(1) is not None else m.group(4)) or "").strip() if m else ""
         if not rest:
             continue
         miss = [l for l in langs if rest not in (dt.get(l) or {}) and rest not in keyed[l]]
