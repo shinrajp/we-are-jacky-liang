@@ -9,10 +9,12 @@ What it does (mechanical feeds only):
                  raised total / donation count moved plausibly upward, updates the
                  *current* fundraiser figures (never dated historical snapshots such
                  as timeline entries or milestones).
-  2. Google News RSS : finds new on-topic headlines, dedups against the feed,
-                 filters off-topic / minor-identifying headlines, and adds at most
-                 --max-news items marked "auto_added": true and
-                 "review_status": "pending_editorial_review" for editorial vetting.
+  2. Google News RSS : finds new on-topic headlines, dedups against the feed and the
+                 watch queue, masks minors' names ("[minor's name withheld]") and slurs,
+                 and AUTO-PUBLISHES items from outlets on scripts/outlet_allowlist.json
+                 (headline, outlet, date, link only; review_status "auto_published").
+                 Other outlets, key events and name-check holds go to watch_queue.json /
+                 needs_review.json for the daily editorial routine. See scripts/BUILD.md (v3.14).
   3. NY bills  : checks the public NY Assembly bill pages for the tracked bills
                  (S9938 / A11222) and scans newly numbered bills for "Jacky" /
                  "Jie Cai Liang". Notice-only: never changes the bill count.
@@ -402,40 +404,95 @@ def same_story(nt, other):
     return jacc >= 0.45
 
 
-def check_news(d, timeout, max_news, baseline=None):
-    res = {"changed": False, "added": []}
+NEWS_RSS_PLAIN = ("https://news.google.com/rss/search?q="
+                  + urllib.parse.quote('"Jacky Liang" when:7d')
+                  + "&hl=en-US&gl=US&ceid=US:en")
+_GUARD = {}
+
+
+def guard():
+    """Lazy-load news_guard (allowlist config, name masker). Cached per process."""
+    if not _GUARD:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import news_guard
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        root = ROOT_OVERRIDE[0] or root
+        cfg = news_guard.load_allowlist(root)
+        block, adult = news_guard.load_name_lists(root)
+        _GUARD.update(mod=news_guard, cfg=cfg,
+                      masker=news_guard.Masker(block, adult, cfg.get("mask_surname_exempt", [])))
+    return _GUARD
+
+
+ROOT_OVERRIDE = [None]
+
+
+def parse_news_items(body):
+    """Return [(pdt, headline, outlet, source_url, link)] from a Google News RSS body."""
+    root = ET.fromstring(body.encode("utf-8"))
+    out = []
+    for it in root.findall(".//item"):
+        src_el = it.find("source")
+        source = (src_el.text or "").strip() if src_el is not None else ""
+        src_url = (src_el.get("url") or "").strip() if src_el is not None else ""
+        head, outlet = split_outlet(it.findtext("title"), source)
+        link = (it.findtext("link") or "").strip()
+        try:
+            pdt = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(PT)
+        except Exception:
+            pdt = None
+        out.append((pdt, head, outlet, src_url, link))
+    return out
+
+
+def check_news(d, timeout, max_news, baseline=None, queue_urls=None, queue_titles=None):
+    """Zero-token news step.
+    Allowlisted outlets are auto-published to latest_news_feed (headline, outlet, date, link only).
+    Other outlets, name-check holds and key-event headlines go to the review queue (res['queue_items'])."""
+    res = {"changed": False, "added": [], "queue_items": []}
     feed = d.get("latest_news_feed")
     if not isinstance(feed, list):
         warn("News: latest_news_feed missing; skipping news.")
         res["status"] = "skipped (no feed)"
         return res
-    status, body = fetch(NEWS_RSS, timeout=timeout)
-    if status != 200 or not body:
-        warn(f"News: Google News RSS HTTP {status}; skipping news.")
-        res["status"] = f"skipped (HTTP {status})"
+    G = guard()
+    gmod, cfg, masker = G["mod"], G["cfg"], G["masker"]
+    max_news = max_news if max_news else int(cfg.get("max_new_per_run", 8))
+    parsed, fetched = [], 0
+    for url in (NEWS_RSS, NEWS_RSS_PLAIN):
+        status, body = fetch(url, timeout=timeout)
+        if status != 200 or not body:
+            warn(f"News: Google News RSS HTTP {status} for one query; continuing.")
+            continue
+        try:
+            parsed += parse_news_items(body)
+        except ET.ParseError as e:
+            warn(f"News: RSS parse error {e}; continuing.")
+    seen_links = set()
+    uniq = []
+    for p in parsed:
+        if p[4] in seen_links:
+            continue
+        seen_links.add(p[4])
+        uniq.append(p)
+    parsed = uniq
+    fetched = len(parsed)
+    if not parsed:
+        res["status"] = "skipped (no RSS items)"
         return res
-    try:
-        root = ET.fromstring(body.encode("utf-8"))
-    except ET.ParseError as e:
-        warn(f"News: RSS parse error {e}; skipping news.")
-        res["status"] = "skipped (parse error)"
-        return res
-    items = root.findall(".//item")
-    res["fetched"] = len(items)
+    res["fetched"] = fetched
+    parsed.sort(key=lambda x: x[0] or dt.datetime.min.replace(tzinfo=PT), reverse=True)
 
     existing_titles = [norm_title(split_outlet(n.get("headline", ""), n.get("outlet"))[0])
                        for n in feed if isinstance(n, dict)]
-    # Story signatures: headline + summary, so differently worded coverage of an event
-    # already in the feed is recognised as a duplicate.
     existing_sigs = [norm_title(f"{n.get('headline', '')} {n.get('summary', '')}") for n in feed if isinstance(n, dict)]
-    existing_urls = {str(n.get("url", "")).split("?")[0].rstrip("/") for n in feed if isinstance(n, dict)}
-    blocklist = load_blocklist()
-    stats = {"dup_existing": 0, "dup_in_batch": 0, "off_topic": 0, "minor_flag": 0, "old": 0}
-    flagged, candidates, seen_batch = [], [], []
+    existing_urls = {norm_url(n.get("url")) for n in feed if isinstance(n, dict)}
+    existing_urls |= set(queue_urls or [])
+    existing_titles += list(queue_titles or [])
+    stats = {"dup_existing": 0, "dup_in_batch": 0, "off_topic": 0, "old": 0, "names_masked": 0,
+             "slurs_masked": 0, "dropped_name_only": 0, "name_check_hold": 0, "non_allowlisted": 0,
+             "key_event_flagged": 0}
 
-    # Don't backfill old stories the editorial pass already reviewed: only consider RSS
-    # items published AFTER the dataset's last_updated. Items already auto-added earlier
-    # are caught by dedup.
     cutoff = None
     stored_cut = (d.get("meta") or {}).get("news_rss_cutoff") if isinstance(d.get("meta"), dict) else None
     try:
@@ -449,102 +506,110 @@ def check_news(d, timeout, max_news, baseline=None):
         dates = sorted(n.get("date", "") for n in feed if isinstance(n, dict) and n.get("date"))
         if dates:
             cutoff = dt.datetime.fromisoformat(dates[-1]).replace(tzinfo=PT)
-    log(f"News: only considering items published after {cutoff.astimezone(PT).isoformat() if cutoff else 'n/a'} "
-        f"(dataset last_updated {baseline}).")
+    log(f"News: only considering items published after {cutoff.astimezone(PT).isoformat() if cutoff else 'n/a'}.")
 
-    parsed = []
-    for it in items:
-        src_el = it.find("source")
-        source = (src_el.text or "").strip() if src_el is not None else ""
-        head, outlet = split_outlet(it.findtext("title"), source)
-        link = (it.findtext("link") or "").strip()
-        try:
-            pdt = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(PT)
-        except Exception:
-            pdt = None
-        parsed.append((pdt, head, outlet, link))
-    parsed.sort(key=lambda x: x[0] or dt.datetime.min.replace(tzinfo=PT), reverse=True)
-
-    for pdt, head, outlet, link in parsed:
-        nt = norm_title(head)
+    publish, queued, seen_batch = [], [], []
+    for pdt, head, outlet, src_url, link in parsed:
         date = pdt.date().isoformat() if pdt else None
         if not on_topic(head):
             stats["off_topic"] += 1
             continue
-        dup = link.split("?")[0].rstrip("/") in existing_urls
+        if cutoff and (pdt is None or pdt < cutoff):
+            stats["old"] += 1
+            continue
+        masked, nn, ns = masker.scrub(head)
+        if nn and not gmod.title_shows_without_name(masked):
+            stats["dropped_name_only"] += 1      # the title is nothing but the name: cannot be shown
+            continue
+        nt = norm_title(masked)
+        dup = norm_url(link) in existing_urls
         if not dup:
-            for e, sig in zip(existing_titles, existing_sigs):
-                if similar(nt, e) or same_story(nt, sig):
-                    dup = True
-                    break
+            if any(similar(nt, e) or same_story(nt, e) for e in existing_titles) or \
+                    any(same_story(nt, sig) for sig in existing_sigs):
+                dup = True
         if dup:
             stats["dup_existing"] += 1
             continue
         if any(same_story(nt, s) for s in seen_batch):
             stats["dup_in_batch"] += 1
             continue
-        if cutoff and (pdt is None or pdt < cutoff):
-            stats["old"] += 1
-            continue
-        flag = minor_name_suspect(head, blocklist)
-        if flag:
-            stats["minor_flag"] += 1
-            flagged.append((head, flag))
-            continue
         seen_batch.append(nt)
-        candidates.append((date, head, outlet, link))
+        stats["names_masked"] += nn
+        stats["slurs_masked"] += ns
+        topic = guess_topic(masked)
+        allowed = gmod.outlet_allowed(cfg, outlet, src_url)
+        # heuristic: a personal name next to minor/suspect wording that is NOT on the blocklist
+        flag = minor_name_suspect(masker.without_adult(masked), [])
+        if flag:
+            stats["name_check_hold"] += 1
+            queued.append({"category": "news_name_check_hold", "title": "[withheld: possible personal name, check source]",
+                           "outlet": outlet, "published": pdt.isoformat() if pdt else "", "url": link,
+                           "reason": "headline may name a minor; not published, title not stored"})
+            continue
+        if not allowed:
+            stats["non_allowlisted"] += 1
+            queued.append({"category": "news_non_allowlisted", "title": masked, "outlet": outlet,
+                           "published": pdt.isoformat() if pdt else "", "url": link,
+                           "reason": "outlet is not on scripts/outlet_allowlist.json"})
+            continue
+        publish.append((date, masked, outlet, link, pdt, topic, nn, ns))
 
-    res["stats"], res["candidates"] = stats, len(candidates)
-    chosen = candidates[:max_news]
-    held = candidates[max_news:]
-    # Advance the cursor only past items we actually added. Held items stay eligible next run.
+    res["stats"], res["candidates"] = stats, len(publish)
+    chosen, held = publish[:max_news], publish[max_news:]
     if held:
-        held_times = []
-        for date, head, outlet, link in held:
-            # date is YYYY-MM-DD; recover full timestamp from parsed list
-            pass
-        pdt_by_link = {link: pdt for pdt, head, outlet, link in parsed}
-        times = [pdt_by_link.get(link) for date, head, outlet, link in held]
-        times = [x for x in times if x is not None]
-        if times:
-            res["next_cutoff"] = min(times).isoformat()
-        elif cutoff is not None:
-            res["next_cutoff"] = cutoff.isoformat()
+        times = [x[4] for x in held if x[4] is not None]
+        res["next_cutoff"] = (min(times) - dt.timedelta(seconds=1)).isoformat() if times else (cutoff.isoformat() if cutoff else None)
     elif chosen:
-        res["next_cutoff"] = now_pt().isoformat()
-    log(f"News: fetched {len(items)} RSS items; duplicates of existing feed {stats['dup_existing']}, "
-        f"duplicates within RSS batch {stats['dup_in_batch']}, off-topic {stats['off_topic']}, "
-        f"older than window {stats['old']}, minor-name flagged {stats['minor_flag']}; "
-        f"{len(candidates)} new candidate(s) not in feed, would add {len(chosen)} (cap {max_news}).")
-    if flagged:
-        warn(f"[name-filter] Skipped {len(flagged)} headline(s) matching minor-name filter "
-             "(text redacted for public log safety)")
-    for c in candidates:
-        date, head, outlet, link = c
-        log(f"   [{'ADD ' if c in chosen else 'held'}] {date} | {outlet} | {head}")
-    if not chosen:
-        res["status"] = "no new items"
-        return res
+        # keep a 12-hour overlap so late-indexed items are still seen; duplicates are caught above
+        res["next_cutoff"] = (now_pt() - dt.timedelta(hours=12)).isoformat()
     t = now_pt()
-    new_entries = [{
-        "date": date or t.date().isoformat(),
-        "outlet": outlet or "Google News",
-        "headline": head,
-        "summary": "Auto-added from Google News RSS; pending editorial review.",
-        "topic": guess_topic(head),
-        "url": link,
-        "auto_added": True,
-        "review_status": "pending_editorial_review",
-        "auto_added_at": t.isoformat(),
-    } for date, head, outlet, link in chosen]
+    new_entries = []
+    for date, masked, outlet, link, pdt, topic, nn, ns in chosen:
+        e = {
+            "date": date or t.date().isoformat(),
+            "outlet": outlet or "Google News",
+            "headline": masked,
+            "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+            "topic": topic,
+            "url": link,
+            "auto_added": True,
+            "review_status": "auto_published",
+            "auto_added_at": t.isoformat(),
+        }
+        if nn:
+            e["name_masked"] = True
+        new_entries.append(e)
+        if gmod.is_key_event(cfg, masked):
+            stats["key_event_flagged"] += 1
+            top = gmod.is_top_outlet(cfg, outlet)
+            queued.append({"category": "news_key_event", "title": masked, "outlet": outlet,
+                           "published": pdt.isoformat() if pdt else "", "url": link,
+                           "reason": ("possible top story / timeline event (top-tier outlet)" if top
+                                      else "possible timeline event")})
+    detected = t.isoformat()
+    for q in queued[: int(cfg.get("max_review_queue_per_run", 10)) + len(new_entries)]:
+        q["detected_at"] = detected
+        q["review_status"] = "pending_editorial_review"
+        res["queue_items"].append(q)
+    log(f"News: fetched {fetched} RSS items; duplicates of feed/queue {stats['dup_existing']}, within batch "
+        f"{stats['dup_in_batch']}, off-topic {stats['off_topic']}, older than window {stats['old']}; "
+        f"names masked {stats['names_masked']}, slurs masked {stats['slurs_masked']}, name-only titles dropped "
+        f"{stats['dropped_name_only']}, name-check holds {stats['name_check_hold']}, non-allowlisted {stats['non_allowlisted']}; "
+        f"{len(publish)} allowlisted candidate(s), would add {len(chosen)} (cap {max_news}).")
+    for e in new_entries:
+        log(f"   [ADD ] {e['date']} | {e['outlet']} | {e['headline']}")
+    for q in res["queue_items"]:
+        log(f"   [queue:{q['category']}] {q['outlet']} | {q['title']}")
+    if not new_entries:
+        res["status"] = f"no new allowlisted items; {len(res['queue_items'])} queued for review"
+        return res
     d["latest_news_feed"] = new_entries + feed   # newest first, like the existing feed
     res["added"] = new_entries
     res["changed"] = True
-    res["status"] = f"added {len(new_entries)} item(s) pending editorial review"
+    res["status"] = f"auto-published {len(new_entries)} item(s); {len(res['queue_items'])} queued for review"
     return res
 
 
-# --------------------------------------------------------------------------- 3. NY bills
 def page_text(page):
     t = re.sub(r"<script.*?</script>|<style.*?</style>", "", page, flags=re.S)
     t = html.unescape(re.sub(r"<[^>]+>", " ", t))
@@ -1006,16 +1071,124 @@ def check_watch(d, timeout, baseline=None, skip_figures=False, write_mode=False,
     return res
 
 
-def write_watch_queue(watch_res):
-    items = (list(watch_res.get("queue_before") or []) + list(watch_res.get("new_items") or [])
-             + list(watch_res.get("figure_candidates") or [])
-             + list(watch_res.get("voice_candidates") or []))
+NEEDS_REVIEW = os.path.join(os.path.dirname(os.path.abspath(__file__)), "needs_review.json")
+
+
+def load_queue():
+    if os.path.exists(WATCH_QUEUE):
+        try:
+            with open(WATCH_QUEUE, encoding="utf-8") as f:
+                q = json.load(f)
+            if isinstance(q, dict) and isinstance(q.get("items"), list):
+                return q["items"]
+            if isinstance(q, list):
+                return q
+        except Exception as e:
+            warn(f"Queue: could not read watch_queue.json ({type(e).__name__}); treating as empty.")
+    return []
+
+
+def scrub_queue_item(it):
+    """Mask minors' names / slurs in the text fields of a new queue item (never stored raw)."""
+    try:
+        m = guard()["masker"]
+    except Exception:
+        return it
+    for k in ("title", "headline"):
+        if isinstance(it.get(k), str):
+            it[k] = m.scrub(it[k])[0]
+    if isinstance(it.get("headlines"), list):
+        it["headlines"] = [m.scrub(x)[0] if isinstance(x, str) else x for x in it["headlines"]]
+    return it
+
+
+def write_watch_queue(watch_res, extra_items=()):
+    before = watch_res.get("queue_before")
+    if before is None:
+        before = load_queue()
+    new = (list(watch_res.get("new_items") or []) + list(watch_res.get("figure_candidates") or [])
+           + list(watch_res.get("voice_candidates") or []) + list(extra_items or []))
+    items = list(before) + [scrub_queue_item(dict(x)) for x in new]
     payload = {
-        "note": "Unverified misinformation / fact-check / court-argument leads and public_figure_candidate / public_voice_candidate entries (regex hints only). Not published on the site until editorial review.",
+        "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
         "updated_at": now_pt().isoformat(),
         "items": items,
     }
     atomic_write(WATCH_QUEUE, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
+
+
+_KIND = {
+    "misinformation_or_factcheck": "fact_check_candidate",
+    "court_argument": "timeline_candidate",
+    "expected_to_act_mention": "expected_to_act",
+    "news_non_allowlisted": "non_allowlisted_outlet",
+    "news_key_event": "top_story_or_timeline_candidate",
+    "news_name_check_hold": "name_check_hold",
+    "public_figure_candidate": "who_acted_candidate",
+    "public_voice_candidate": "public_voice_candidate",
+}
+
+
+def build_needs_review(queue_items):
+    """Only items that need judgment: pending entries of watch_queue.json, grouped by kind."""
+    out = []
+    for i, it in enumerate(queue_items):
+        if not isinstance(it, dict):
+            continue
+        if not str(it.get("review_status", "")).startswith("pending"):
+            continue
+        key = it.get("category") or it.get("type") or ""
+        entry = {
+            "kind": _KIND.get(key, key or "other"),
+            "queue_index": i,
+            "title": it.get("title") or it.get("headline") or it.get("name") or "",
+            "outlet": it.get("outlet") or it.get("source_name") or "",
+            "published": it.get("published") or "",
+            "url": it.get("url") or it.get("source_url") or "",
+        }
+        if it.get("reason"):
+            entry["reason"] = it["reason"]
+        if it.get("official"):
+            entry["official"] = it["official"]
+        if it.get("name") and it.get("type") in ("public_figure_candidate", "public_voice_candidate"):
+            entry["candidate"] = it["name"]
+        out.append(entry)
+    kinds = {}
+    for e in out:
+        kinds[e["kind"]] = kinds.get(e["kind"], 0) + 1
+    return {"needs_review": bool(out), "count": len(out), "by_kind": kinds, "items": out}
+
+
+def untranslated_strings(root):
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import mt_translate
+        return mt_translate.feed_missing(root)
+    except Exception as e:
+        warn(f"needs_review: could not list untranslated strings ({type(e).__name__}).")
+        return []
+
+
+def write_needs_review(queue_items, write=True, untranslated=None):
+    payload = build_needs_review(queue_items)
+    unt = list(untranslated or [])
+    payload["untranslated"] = unt
+    payload["untranslated_count"] = len(unt)
+    if unt:
+        payload["needs_review"] = True
+    old = None
+    if os.path.exists(NEEDS_REVIEW):
+        try:
+            with open(NEEDS_REVIEW, encoding="utf-8") as f:
+                old = json.load(f)
+        except Exception:
+            old = None
+    same = isinstance(old, dict) and {k: v for k, v in old.items() if k != "generated_at"} == payload
+    payload = dict(payload, generated_at=now_pt().isoformat())
+    log(f"needs_review: {payload['count']} item(s) {payload['by_kind']}, {len(unt)} untranslated string(s)" + (" (unchanged)" if same else ""))
+    if write and not same:
+        atomic_write(NEEDS_REVIEW, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
+    return payload
 
 
 # --------------------------------------------------------------------------- 5. Public-figure candidate detection (hybrid watch)
@@ -1518,7 +1691,7 @@ def atomic_write(path, text):
 
 
 
-def mt_step(root, news_res, write):
+def mt_step(root, news_res, write, retranslate="none"):
     """v3.13: machine-translate new/untranslated news text into translations.json
     (zero tokens, no API key). Never raises; failures leave English headlines."""
     mt_texts = []
@@ -1532,9 +1705,9 @@ def mt_step(root, news_res, write):
             # dry-run: the dataset on disk does not include newly added items yet
             pass
         mt_texts += mt_translate.untranslated_feed_texts(root)
-        if not mt_texts:
+        if not mt_texts and str(retranslate or "none").lower() == "none":
             return False
-        st = mt_translate.fill_translations(root, mt_texts, write=write)
+        st = mt_translate.fill_translations(root, mt_texts, write=write, retranslate=retranslate)
         log("MT: " + json.dumps(st, ensure_ascii=False) + ("" if write else " (dry-run: translations.json not written)"))
         return bool(st.get("changed"))
     except Exception as e:
@@ -1549,7 +1722,13 @@ def main():
     g.add_argument("--write", action="store_true", help="write dataset.json and rebuild index.html if changed")
     ap.add_argument("--root", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                     help="site directory containing dataset.json, template.html, index.html")
-    ap.add_argument("--max-news", type=int, default=5)
+    ap.add_argument("--max-news", type=int, default=0,
+                    help="cap on auto-published news items per run (0 = max_new_per_run from outlet_allowlist.json)")
+    ap.add_argument("--retranslate", default=os.environ.get("MT_RETRANSLATE", "none"),
+                    help="none | all | comma list of languages (ko,ja), 8+ hex hash prefixes or text fragments: "
+                         "forces re-translation of machine-translated entries only (never hand translations)")
+    ap.add_argument("--needs-review-only", action="store_true",
+                    help="rebuild scripts/needs_review.json from scripts/watch_queue.json (no network) and exit")
     ap.add_argument("--skip-gofundme", action="store_true")
     ap.add_argument("--skip-news", action="store_true")
     ap.add_argument("--skip-bills", action="store_true")
@@ -1562,6 +1741,13 @@ def main():
     a = ap.parse_args()
     write = bool(a.write)
     root = a.root
+    global WATCH_QUEUE, NEEDS_REVIEW
+    WATCH_QUEUE = os.path.join(root, "scripts", "watch_queue.json")
+    NEEDS_REVIEW = os.path.join(root, "scripts", "needs_review.json")
+    ROOT_OVERRIDE[0] = root
+    if a.needs_review_only:
+        write_needs_review(load_queue(), write=True, untranslated=untranslated_strings(root))
+        return 0
     p_data, p_tmpl, p_index = (os.path.join(root, n) for n in ("dataset.json", "template.html", "index.html"))
 
     log(f"auto_refresh: mode={'WRITE' if write else 'DRY-RUN'} root={root}")
@@ -1581,9 +1767,14 @@ def main():
     baseline = original.get("last_updated") or (original.get("meta") or {}).get("last_updated")
     results = {}
     checks = (("gofundme", a.skip_gofundme, lambda: check_gofundme(d, a.timeout)),
-              ("news", a.skip_news, lambda: check_news(d, a.timeout, max(0, a.max_news), baseline)),
+              ("news", a.skip_news, lambda: check_news(d, a.timeout, max(0, a.max_news), baseline, *_queue_sets())),
               ("bills", a.skip_bills, lambda: check_bills(d, a.timeout)),
               ("watch", a.skip_watch, lambda: check_watch(d, a.timeout, baseline, a.skip_figures, write, a.skip_voices)))
+    def _queue_sets():
+        q = load_queue()
+        return ({norm_url(i.get("url") or i.get("source_url")) for i in q if isinstance(i, dict)},
+                [norm_title(i.get("title") or i.get("headline") or "") for i in q if isinstance(i, dict)])
+
     for name, skip, fn in checks:
         if skip:
             continue
@@ -1606,22 +1797,35 @@ def main():
 
     fig_new = len(watch_res.get("figure_candidates") or [])
     voice_new = len(watch_res.get("voice_candidates") or [])
-    queue_new = bool(watch_res.get("new_items")) or bool(fig_new) or bool(voice_new)
-    qdesc = f"{len(watch_res.get('new_items') or [])} watch item(s) + {fig_new} public-figure candidate(s) + {voice_new} public-voice candidate(s)"
+    news_queue = list(news_res.get("queue_items") or [])
+    queue_new = bool(watch_res.get("new_items")) or bool(fig_new) or bool(voice_new) or bool(news_queue)
+    qdesc = (f"{len(watch_res.get('new_items') or [])} watch item(s) + {fig_new} public-figure candidate(s) + "
+             f"{voice_new} public-voice candidate(s) + {len(news_queue)} news item(s) held for review")
+
+    def finish_queue():
+        """Persist queue additions, then regenerate needs_review.json (pending entries only)."""
+        if queue_new and write:
+            write_watch_queue(watch_res, news_queue)
+            log(f"WRITE: appended {qdesc} to scripts/watch_queue.json (not published).")
+        elif queue_new:
+            log(f"DRY-RUN: would append {qdesc} to scripts/watch_queue.json; no files were modified.")
+        base = watch_res.get("queue_before")
+        base = load_queue() if base is None else base
+        pending_new = [scrub_queue_item(dict(x)) for x in (list(watch_res.get("new_items") or [])
+                       + list(watch_res.get("figure_candidates") or []) + list(watch_res.get("voice_candidates") or [])
+                       + news_queue)]
+        write_needs_review(load_queue() if (write and queue_new) else list(base) + pending_new, write=write,
+                           untranslated=untranslated_strings(root) if write else [])
     if not changed and not cutoff_changed:
         log("No real data changes. dataset.json / index.html left untouched.")
-        if mt_step(root, news_res, write) and write:
+        if mt_step(root, news_res, write, a.retranslate) and write:
             try:
                 import subprocess
                 subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_index.py")], check=True, cwd=root)
                 log("WRITE: rebuilt index.html with new machine translations.")
             except Exception as e:
                 warn(f"build_index.py failed ({type(e).__name__}: {e}).")
-        if queue_new and write:
-            write_watch_queue(watch_res)
-            log(f"WRITE: appended {qdesc} to scripts/watch_queue.json (not published).")
-        elif queue_new:
-            log(f"DRY-RUN: would append {qdesc} to scripts/watch_queue.json; no files were modified.")
+        finish_queue()
         return 0
     if cutoff_changed and "news" not in changed:
         changed.append("news_cursor")
@@ -1649,7 +1853,7 @@ def main():
     except Exception as e:
         print(f"ERROR: JSON round-trip validation failed: {e}")
         return 1
-    mt_step(root, news_res, write)
+    mt_step(root, news_res, write, a.retranslate)
     new_index = template.replace("@@DATA@@", embed_json(rt))
     m = re.search(r'<script id="case-data" type="application/json">(.*?)</script>', new_index, re.S)
     if not m or json.loads(m.group(1)) != d:
@@ -1659,8 +1863,7 @@ def main():
     log(f"Changed sections: {', '.join(changed)}. New last_updated {t.isoformat()} ({display_pt(t)}).")
     if not write:
         log("DRY-RUN: would write dataset.json and rebuild index.html, but no files were modified.")
-        if queue_new:
-            log(f"DRY-RUN: would append {qdesc} to scripts/watch_queue.json; no files were modified.")
+        finish_queue()
         return 0
     atomic_write(p_data, out)
     atomic_write(p_index, new_index)
@@ -1670,9 +1873,7 @@ def main():
         subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_index.py")], check=True, cwd=root)
     except Exception as e:
         warn(f"build_index.py after refresh failed ({type(e).__name__}: {e}); run it manually.")
-    if queue_new:
-        write_watch_queue(watch_res)
-        log(f"WRITE: appended {qdesc} to scripts/watch_queue.json (not published).")
+    finish_queue()
     return 0
 
 

@@ -91,3 +91,57 @@ Each card shows: tile (4:3) + date + title + at most one short line + one source
 - Rendering: default order is reach.views descending; cards with null reach come last, newest first. The visible "#N" is gone; in its place each card shows "~" + compact views (Intl compact notation in the page locale) linked to post_url. Null reach shows nothing.
 - Sort toggle "Most viewed | Newest" above the cards. Newest sorts by date descending. It combines with the verdict filter, and the choice is saved in localStorage key jl-fcsort.
 - The refresh routine should update reach (views and as_of) whenever it touches a card, and every new fact-check card needs a reach object (null values if no count is available) and a date.
+
+## v3.14 zero-token auto news, translation and review flag
+
+The free GitHub Action (.github/workflows/auto-refresh.yml, every 6 hours) now updates the site with no LLM tokens.
+
+### Latest News feed (auto-published)
+- scripts/auto_refresh.py reads two Google News RSS queries. An item from an outlet on scripts/outlet_allowlist.json
+  is added to latest_news_feed immediately: headline, outlet name, date and link only (summary is the hidden
+  placeholder "Auto-added from Google News RSS ..."; no outlet images; thumbnails follow the existing topic-icon rules).
+  review_status is "auto_published".
+- Dedupe: URL, near-duplicate titles and same-story keyword overlap against the feed and watch_queue.json.
+- Items from other outlets are NOT published: they go to watch_queue.json (category news_non_allowlisted).
+  Allowlisted items that look like a key event (indictment, plea, ruling, transfer, bill ...) stay published
+  and are also queued as news_key_event so the daily routine can decide on a top story / timeline entry.
+- Edit the allowlist in scripts/outlet_allowlist.json (names, aliases, domains, name_patterns).
+
+### Minors' names and slurs (never in code, logs or commits)
+- MINOR_NAME_BLOCKLIST (repo secret and/or the git-ignored scripts/minor_name_blocklist.txt): any match in a title is
+  replaced by the label "[minor's name withheld]" (translated in all 8 languages). The item still publishes with its
+  original link (the link is never rewritten). It is dropped only if the title is just the name, and held for review
+  (title not stored) if an unlisted personal name sits next to minor/suspect wording.
+- ADULT_COURT_DEFENDANT_NAMES (repo secret, newline or comma separated): names on this list are NOT masked in outlet
+  headlines shown as the outlet published them. This is where the 17-year-old charged as an adult goes. Everything
+  else on the blocklist is still masked. Our own text (timeline, cards, translations we write) never names any minor.
+- **If the 17-year-old's case is moved to Family Court, remove his entry from ADULT_COURT_DEFENDANT_NAMES at once**
+  (edit the secret). From the next run his name is masked again. Headlines already published with his name stay in
+  dataset.json / translations.json / watch_queue.json / needs_review.json / mt_cache.json until removed by hand:
+  search those files for the name and replace it with "[minor's name withheld]", then rebuild and push.
+- Slur words are masked (ch*nk style) and " [slur masked]" is appended; translations use fixed bracket labels.
+- scripts/name_leak_check.py runs in the Action before the commit and fails the run (counts only, no names printed)
+  if a blocklisted name (other than the ADULT list) is in any published file.
+
+### Translation (free, no key, only NEW text)
+- scripts/mt_translate.py translates ONLY strings with no translation yet (news headlines, top story title/short), into
+  zh-Hant, zh-Hans, ko, ja, vi, tl, hi. Existing dt entries (hand or machine) are never overwritten.
+- Cache: scripts/mt_cache.json, keyed by sha1 of the source text; nothing is translated twice. A string that fails the
+  quality gates 3 times is left alone (it appears in needs_review.json "untranslated" and missing_translations.py).
+- Engines in order (env MT_ENGINES, default google,argos): deep-translator GoogleTranslator (unofficial endpoint; it can be
+  rate-limited from datacenter IPs, in which case the chain falls through), then Argos Translate for Chinese only. Output
+  must pass gates: right script, numbers kept, Jacky Liang kept (梁傑財 / 梁杰财 in Chinese, Latin elsewhere), no stray
+  Latin words or repetition, and, for the offline engine, a back-translation check (negation such as "not guilty" must
+  survive). zh-Hant = zh-Hans + OpenCC s2hk. A failed language stays English and is flagged for hand translation.
+  An opt-in offline NLLB-200 engine exists (MT_ENGINES=google,argos,nllb) but is off: too many hallucinations.
+- Machine translations are flagged in dt_mt and shown with the translated "Machine translation" label (UI key trn.mt).
+- Re-translate only on request: Actions > Run workflow > retranslate = none | all | ko,ja | hash prefixes | text
+  fragments (machine-translated entries only; hand translations are never touched). CLI: --retranslate.
+
+### needs_review.json (the daily routine's gate)
+- scripts/needs_review.json lists only items needing judgment: pending watch_queue.json entries (fact-check candidates,
+  timeline candidates, Who Acted candidates, public voices, expected-to-act mentions, non-allowlisted outlets, key-event
+  headlines, name-check holds) plus feed strings still untranslated after machine translation.
+- If "needs_review" is false (count 0, no untranslated strings) the routine exits immediately without reading anything else.
+- After reviewing, mark queue entries reviewed (review_status "reviewed_...") and run
+  python3 scripts/auto_refresh.py --needs-review-only  (no network) to refresh the file.

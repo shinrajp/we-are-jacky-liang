@@ -1,0 +1,515 @@
+{
+  "_note": "Config for scripts/auto_refresh.py. Outlets on this list are auto-published to the Latest News feed (headline, outlet name, date and link only). Everything else goes to scripts/watch_queue.json / needs_review.json for the daily editorial routine. Matching: Google News RSS <source url> domain (suffix match) or outlet name (case-insensitive, exact alias or name_patterns regex).",
+  "outlets": [
+    {
+      "name": "CNN",
+      "domains": [
+        "cnn.com"
+      ],
+      "aliases": [
+        "CNN"
+      ]
+    },
+    {
+      "name": "The New York Times",
+      "domains": [
+        "nytimes.com"
+      ],
+      "aliases": [
+        "The New York Times",
+        "New York Times"
+      ]
+    },
+    {
+      "name": "New York Post",
+      "domains": [
+        "nypost.com"
+      ],
+      "aliases": [
+        "New York Post"
+      ]
+    },
+    {
+      "name": "Gothamist",
+      "domains": [
+        "gothamist.com"
+      ],
+      "aliases": [
+        "Gothamist"
+      ]
+    },
+    {
+      "name": "Associated Press",
+      "domains": [
+        "apnews.com"
+      ],
+      "aliases": [
+        "AP News",
+        "Associated Press",
+        "The Associated Press",
+        "AP"
+      ]
+    },
+    {
+      "name": "Reuters",
+      "domains": [
+        "reuters.com"
+      ],
+      "aliases": [
+        "Reuters"
+      ]
+    },
+    {
+      "name": "NBC News",
+      "domains": [
+        "nbcnews.com"
+      ],
+      "aliases": [
+        "NBC News"
+      ]
+    },
+    {
+      "name": "NBC New York",
+      "domains": [
+        "nbcnewyork.com"
+      ],
+      "aliases": [
+        "NBC New York"
+      ]
+    },
+    {
+      "name": "NBC local stations",
+      "domains": [
+        "nbclosangeles.com",
+        "nbcchicago.com",
+        "nbcbayarea.com",
+        "nbcboston.com",
+        "nbcphiladelphia.com",
+        "nbcwashington.com",
+        "nbcmiami.com",
+        "nbcdfw.com",
+        "nbcsandiego.com",
+        "king5.com"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "ABC News",
+      "domains": [
+        "abcnews.go.com",
+        "abcnews.com"
+      ],
+      "aliases": [
+        "ABC News"
+      ]
+    },
+    {
+      "name": "ABC7 / WABC",
+      "domains": [
+        "abc7ny.com",
+        "abc7.com",
+        "abc7chicago.com",
+        "abc7news.com",
+        "6abc.com",
+        "abc11.com",
+        "13abc.com",
+        "abc13.com"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "CBS News",
+      "domains": [
+        "cbsnews.com"
+      ],
+      "aliases": [
+        "CBS News"
+      ]
+    },
+    {
+      "name": "Fox News",
+      "domains": [
+        "foxnews.com",
+        "foxbusiness.com"
+      ],
+      "aliases": [
+        "Fox News",
+        "Fox Business"
+      ]
+    },
+    {
+      "name": "FOX local stations",
+      "domains": [
+        "fox5ny.com",
+        "fox5dc.com",
+        "fox32chicago.com",
+        "foxla.com",
+        "fox2detroit.com",
+        "fox29.com",
+        "fox13seattle.com",
+        "fox11la.com",
+        "fox4news.com",
+        "fox61.com"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "PIX11",
+      "domains": [
+        "pix11.com"
+      ],
+      "aliases": [
+        "PIX11"
+      ]
+    },
+    {
+      "name": "NY1 / Spectrum News",
+      "domains": [
+        "ny1.com",
+        "spectrumlocalnews.com"
+      ],
+      "aliases": [
+        "NY1",
+        "Spectrum News NY1",
+        "Spectrum News"
+      ]
+    },
+    {
+      "name": "News 12",
+      "domains": [
+        "news12.com"
+      ],
+      "aliases": []
+    },
+    {
+      "name": "New York Daily News",
+      "domains": [
+        "nydailynews.com"
+      ],
+      "aliases": [
+        "New York Daily News",
+        "NY Daily News"
+      ]
+    },
+    {
+      "name": "amNewYork",
+      "domains": [
+        "amny.com"
+      ],
+      "aliases": [
+        "amNY",
+        "amNewYork",
+        "amNY Metro"
+      ]
+    },
+    {
+      "name": "Newsday",
+      "domains": [
+        "newsday.com"
+      ],
+      "aliases": [
+        "Newsday"
+      ]
+    },
+    {
+      "name": "The City",
+      "domains": [
+        "thecity.nyc"
+      ],
+      "aliases": [
+        "THE CITY",
+        "The City"
+      ]
+    },
+    {
+      "name": "Brooklyn Eagle",
+      "domains": [
+        "brooklyneagle.com"
+      ],
+      "aliases": [
+        "Brooklyn Daily Eagle",
+        "Brooklyn Eagle"
+      ]
+    },
+    {
+      "name": "The Guardian",
+      "domains": [
+        "theguardian.com"
+      ],
+      "aliases": [
+        "The Guardian",
+        "Guardian"
+      ]
+    },
+    {
+      "name": "BBC",
+      "domains": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "aliases": [
+        "BBC",
+        "BBC News"
+      ]
+    },
+    {
+      "name": "South China Morning Post",
+      "domains": [
+        "scmp.com"
+      ],
+      "aliases": [
+        "South China Morning Post",
+        "SCMP"
+      ]
+    },
+    {
+      "name": "Sing Tao",
+      "domains": [
+        "singtaousa.com",
+        "singtao.com",
+        "stheadline.com"
+      ],
+      "aliases": [
+        "Sing Tao Daily",
+        "Sing Tao USA",
+        "Sing Tao",
+        "星島日報",
+        "星島"
+      ]
+    },
+    {
+      "name": "World Journal",
+      "domains": [
+        "worldjournal.com"
+      ],
+      "aliases": [
+        "World Journal",
+        "世界日報",
+        "世界日报"
+      ]
+    },
+    {
+      "name": "The Washington Post",
+      "domains": [
+        "washingtonpost.com"
+      ],
+      "aliases": [
+        "The Washington Post",
+        "Washington Post"
+      ]
+    },
+    {
+      "name": "The Wall Street Journal",
+      "domains": [
+        "wsj.com"
+      ],
+      "aliases": [
+        "The Wall Street Journal",
+        "Wall Street Journal"
+      ]
+    },
+    {
+      "name": "NPR",
+      "domains": [
+        "npr.org"
+      ],
+      "aliases": [
+        "NPR"
+      ]
+    },
+    {
+      "name": "PBS",
+      "domains": [
+        "pbs.org"
+      ],
+      "aliases": [
+        "PBS",
+        "PBS NewsHour"
+      ]
+    },
+    {
+      "name": "Al Jazeera",
+      "domains": [
+        "aljazeera.com"
+      ],
+      "aliases": [
+        "Al Jazeera",
+        "Al Jazeera English"
+      ]
+    },
+    {
+      "name": "TIME",
+      "domains": [
+        "time.com"
+      ],
+      "aliases": [
+        "TIME",
+        "Time"
+      ]
+    },
+    {
+      "name": "Newsweek",
+      "domains": [
+        "newsweek.com"
+      ],
+      "aliases": [
+        "Newsweek"
+      ]
+    },
+    {
+      "name": "USA Today",
+      "domains": [
+        "usatoday.com"
+      ],
+      "aliases": [
+        "USA Today",
+        "USA TODAY"
+      ]
+    },
+    {
+      "name": "Politico",
+      "domains": [
+        "politico.com"
+      ],
+      "aliases": [
+        "POLITICO",
+        "Politico"
+      ]
+    },
+    {
+      "name": "The Hill",
+      "domains": [
+        "thehill.com"
+      ],
+      "aliases": [
+        "The Hill"
+      ]
+    },
+    {
+      "name": "Axios",
+      "domains": [
+        "axios.com"
+      ],
+      "aliases": [
+        "Axios"
+      ]
+    },
+    {
+      "name": "Bloomberg",
+      "domains": [
+        "bloomberg.com"
+      ],
+      "aliases": [
+        "Bloomberg",
+        "Bloomberg.com"
+      ]
+    },
+    {
+      "name": "Los Angeles Times",
+      "domains": [
+        "latimes.com"
+      ],
+      "aliases": [
+        "Los Angeles Times",
+        "LA Times"
+      ]
+    },
+    {
+      "name": "The Boston Globe",
+      "domains": [
+        "bostonglobe.com"
+      ],
+      "aliases": [
+        "The Boston Globe",
+        "Boston Globe"
+      ]
+    },
+    {
+      "name": "The Seattle Times",
+      "domains": [
+        "seattletimes.com"
+      ],
+      "aliases": [
+        "The Seattle Times",
+        "Seattle Times"
+      ]
+    },
+    {
+      "name": "San Francisco Chronicle",
+      "domains": [
+        "sfchronicle.com"
+      ],
+      "aliases": [
+        "San Francisco Chronicle",
+        "SFGATE"
+      ]
+    },
+    {
+      "name": "Chicago Tribune",
+      "domains": [
+        "chicagotribune.com"
+      ],
+      "aliases": [
+        "Chicago Tribune"
+      ]
+    },
+    {
+      "name": "Global News",
+      "domains": [
+        "globalnews.ca"
+      ],
+      "aliases": [
+        "Global News"
+      ]
+    },
+    {
+      "name": "CBC",
+      "domains": [
+        "cbc.ca"
+      ],
+      "aliases": [
+        "CBC",
+        "CBC News"
+      ]
+    },
+    {
+      "name": "CTV News",
+      "domains": [
+        "ctvnews.ca"
+      ],
+      "aliases": [
+        "CTV News"
+      ]
+    }
+  ],
+  "name_patterns": [
+    "^CBS (New York|Los Angeles|Chicago|Boston|Philadelphia|Miami|Texas|Bay Area|Sacramento|Pittsburgh|Colorado|Minnesota|Baltimore|Detroit)$",
+    "^NBC (New York|Los Angeles|Chicago|Boston|Philadelphia|Washington|Miami|Dallas|San Diego|Bay Area)( / AP)?$",
+    "^ABC7( |$)",
+    "^FOX \\d+( |$)",
+    "^FOX (New York|Chicago|Los Angeles|Philadelphia|Washington)",
+    "^News ?12( |$|\\|)"
+  ],
+  "top_story_outlets": [
+    "CNN",
+    "The New York Times",
+    "Associated Press",
+    "Reuters",
+    "NBC News",
+    "ABC News",
+    "CBS News",
+    "The Washington Post",
+    "New York Post",
+    "Gothamist",
+    "New York Daily News",
+    "BBC",
+    "The Guardian"
+  ],
+  "key_event_regex": "\\b(indict\\w*|plead\\w*|arraign\\w*|verdict|sentenc\\w*|ruling|rules|ruled|convict\\w*|transfer\\w*|adult court|family court|grand jury|bail|detention|dies|died|arrest\\w*|bill|bills|law|legislation|executive order|resign\\w*|subpoena\\w*|hate crime|federal|doj|justice department|special session|new evidence|video released|released video)\\b",
+  "mask_surname_exempt": [
+    "jackson",
+    "wang"
+  ],
+  "max_new_per_run": 8,
+  "max_review_queue_per_run": 10
+}
