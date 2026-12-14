@@ -127,6 +127,26 @@ def main():
     for i, e in enumerate(data.get("case_timeline") or []):
         if isinstance(e, dict):
             need(e.get("title"), "case_timeline[%d].title" % i)
+    # Verdict subheadings: the fact-check card shows only the part of "verdict" after the
+    # dash (e.g. "FALSE — NO EVIDENCE OFFERED" renders "NO EVIDENCE OFFERED"), looked up on
+    # its own in dt. A translation of the whole verdict string does not cover it, so check
+    # the remainder separately. Keep this regex identical to fcVerdict() in template.html.
+    verdict_rest = []
+    VRX = re.compile(r"^(MOSTLY ACCURATE|FALSE|MISLEADING|UNSUPPORTED|TRUE|UNVERIFIED)\b\s*(?:[\u2014\u2013:-]+\s*(.*))?$", re.I)
+    for i, x in enumerate(data.get("fact_check_rebuttals") or []):
+        if not isinstance(x, dict) or not isinstance(x.get("verdict"), str):
+            continue
+        m = VRX.match(x["verdict"].strip())
+        rest = (m.group(2) or "").strip() if m else ""
+        if not rest:
+            continue
+        miss = [l for l in langs if rest not in (dt.get(l) or {}) and rest not in keyed[l]]
+        if miss:
+            verdict_rest.append({"text": rest, "where": "fact_check_rebuttals[%d].verdict (subheading)" % i,
+                                 "missing_in": miss})
+    for r_ in verdict_rest:
+        missing.append({"text": r_["text"], "fields": [r_["where"]], "missing_in": r_["missing_in"],
+                        "kind": "verdict_subheading"})
     known = {m["text"] for m in missing}
     for r_ in rendered:
         if r_["text"] not in known:
@@ -142,6 +162,7 @@ def main():
             "missing": len(missing),
             "missing_headlines": sum(1 for m in missing if m["kind"] == "headline"),
             "missing_rendered_news_timeline": len(rendered),
+            "missing_verdict_subheadings": len(verdict_rest),
         },
         "missing": missing,
     }
