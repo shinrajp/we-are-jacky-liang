@@ -162,7 +162,9 @@
           "source_url": "https://www.bbc.com/news/articles/cj5y175vxe9ko"
         }
       ],
-      "note": "The family GoFundMe page describes the attack as occurring on the evening of Nov 24, 2026; most news reports and Wikipedia give Nov 25."
+      "note": "The family GoFundMe page describes the attack as occurring on the evening of Nov 24, 2026; most news reports and Wikipedia give Nov 25.",
+      "short": "Liang, a 42-year-old chef, was attacked at Fort Hamilton Parkway station after a confrontation on a D train.",
+      "thumb_ref": "place:fortham"
     },
     {
       "date": "2026-11-26",
@@ -174,7 +176,9 @@
           "source_name": "NYSenate.gov: Sen. Stephen T. Chan statement",
           "source_url": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort"
         }
-      ]
+      ],
+      "short": "Office of State Sen. Stephen T. Chan (R) issued a statement on the subway attack.",
+      "thumb_ref": "people:Stephen T. Chan"
     },
     {
       "date": "2026-11-27",
@@ -186,7 +190,9 @@
           "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
           "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
-      ]
+      ],
+      "short": "Police arrested the boy, who was 12 at the time and is now 13.",
+      "thumb_ref": "icon:police"
     },
     {
       "date": "2026-12-01",
@@ -202,7 +208,9 @@
           "source_name": "New York Post (Dec 3, 2026)",
           "source_url": "https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/"
         }
-      ]
+      ],
+      "short": "The 17-year-old was arrested Dec 1; prosecutors said at arraignment that Liang had a fractured skull and brain bleeding.",
+      "thumb_ref": "icon:court"
     },
     {
       "date": "2026-12-02",
@@ -214,7 +222,9 @@
           "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
           "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
-      ]
+      ],
+      "short": "The 15-year-old girl was arrested; Mayor Mamdani called the assault 'horrific and despicable' on Dec 2, per Wikipedia.",
+      "thumb_ref": "people:Zohran Mamdani"
     },
     {
       "date": "2026-12-03",
@@ -226,7 +236,9 @@
           "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
           "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
-      ]
+      ],
+      "short": "The New York Post published redacted cell-phone footage of the attack, which drew wide attention.",
+      "thumb_ref": "icon:video"
     },
     {
       "date": "2026-12-04",
@@ -246,7 +258,9 @@
           "source_name": "Brooklyn DA's Office (Dec 4, 2026)",
           "source_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
         }
-      ]
+      ],
+      "short": "Liang was pronounced dead at Maimonides Medical Center; a grand jury indicted the 17-year-old on second-degree attempted murder.",
+      "thumb_ref": "icon:vigil"
     },
     {
       "date": "2026-12-04",
@@ -267,7 +281,9 @@
           "source_url": "https://www.foxnews.com/us/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries"
         }
       ],
-      "note": "Some summaries date the Mamdani family visit to Dec 5; the mayor's own post (reported Dec 4 by World Journal and Wikipedia) indicates Dec 4."
+      "note": "Some summaries date the Mamdani family visit to Dec 5; the mayor's own post (reported Dec 4 by World Journal and Wikipedia) indicates Dec 4.",
+      "short": "Mayor Mamdani visited Liang's family home; Schumer, Jeffries, Zhuang and Williams also issued statements.",
+      "thumb_ref": "people:Zohran Mamdani|Chuck Schumer"
     },
     {
       "date": "2026-12-05",
@@ -287,7 +303,9 @@
           "source_name": "Quartz",
           "source_url": "https://qz.com/susan-zhuang-leads-brooklyn-bridge-march-chef-subway-death-120526"
         }
-      ]
+      ],
+      "short": "Marchers went from Cadman Plaza to City Hall; Gothamist reported 'thousands', World Journal estimated over 10,000.",
+      "thumb_ref": "place:bbridge"
     },
     {
       "date": "2026-12-05",
@@ -299,7 +317,9 @@
           "source_name": "Gov. Hochul on Threads (Dec 5, 2026)",
           "source_url": "https://www.threads.com/@govkathyhochul/post/DglWIoZFPQD/my-heart-is-with-jacky-liangs-family-and-all-new-yorkers-who-marched-in-his/"
         }
-      ]
+      ],
+      "short": "Gov. Hochul: 'Jacky and his family deserve justice.'",
+      "thumb_ref": "people:Kathy Hochul"
     },
     {
       "date": "2026-12-06",
@@ -319,7 +339,9 @@
           "source_name": "Euronews (Dec 7, 2026)",
           "source_url": "https://www.euronews.com/2026/12/07/chinese-consulate-urges-us-to-strictly-punish-killers-of-immigrant-chef-state-media-says"
         }
-      ]
+      ],
+      "short": "The consulate urged fair handling and severe punishment of those responsible, and offered help to the family.",
+      "thumb_ref": "icon:globe"
     },
     {
       "date": "2026-12-06",
@@ -336,7 +358,9 @@
           "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
       ],
-      "note": "NBC New York says the ruling came Sunday (Dec 6); Wikipedia gives Dec 5."
+      "note": "NBC New York says the ruling came Sunday (Dec 6); Wikipedia gives Dec 5.",
+      "short": "The medical examiner ruled the death a homicide caused by blunt force trauma to the head.",
+      "thumb_ref": "icon:law"
     },
     {
       "date": "2026-12-07",
@@ -356,7 +380,9 @@
           "source_name": "Associated Press",
           "source_url": "https://apnews.com/article/china-new-york-chef-attack-liang-jie-cai-938481103c649846969bd1b281ade301"
         }
-      ]
+      ],
+      "short": "17-year-old indicted for second-degree murder; 13-year-old charged in Family Court; 15-year-old's charges reduced to misdemeanors.",
+      "thumb_ref": "icon:court"
     },
     {
       "date": "2026-12-07",
@@ -368,7 +394,9 @@
           "source_name": "PRC Ministry of Foreign Affairs: Regular press conference, Dec 7, 2026",
           "source_url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/202612/t20261207_12074629.html"
         }
-      ]
+      ],
+      "short": "Mao Ning said China mourned Liang and urged fair handling and severe punishment.",
+      "thumb_ref": "icon:globe"
     },
     {
       "date": "2026-12-07",
@@ -392,7 +420,9 @@
           "source_name": "Rep. Judy Chu press release",
           "source_url": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang"
         }
-      ]
+      ],
+      "short": "Trump offered federal help and the National Guard; Malliotakis asked for a federal charges review; Chu issued a statement.",
+      "thumb_ref": "people:Donald Trump|Nicole Malliotakis"
     },
     {
       "date": "2026-12-08",
@@ -408,7 +438,9 @@
           "source_name": "New York Post (Dec 8, 2026)",
           "source_url": "https://nypost.com/2026/12/08/us-news/nypd-deploying-100-more-officers-on-subways-after-brutal-killing-of-jacky-liang/"
         }
-      ]
+      ],
+      "short": "NYPD: 100 additional officers each day; Hochul: National Guard expanded to 35 more stations.",
+      "thumb_ref": "place:subway"
     },
     {
       "date": "2026-12-08",
@@ -432,7 +464,9 @@
           "source_name": "San Francisco Standard (Dec 12, 2026)",
           "source_url": "https://sfstandard.com/2026/12/12/every-one-can-see-someone-know-jacky-sf-rallies-slain-chef/"
         }
-      ]
+      ],
+      "short": "Meng led a House moment of silence; San Francisco supervisors named Dec 12 'National Jacky Liang Day'.",
+      "thumb_ref": "people:Grace Meng|Gavin Newsom"
     },
     {
       "date": "2026-12-08",
@@ -448,7 +482,9 @@
           "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
           "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
-      ]
+      ],
+      "short": "The PRC Embassy issued a spokesperson response; per Wikipedia, Mao Ning posted that the consulate 'has lodged a protest'.",
+      "thumb_ref": "icon:globe"
     },
     {
       "date": "2026-12-09",
@@ -476,7 +512,9 @@
           "source_name": "The Guardian (Dec 9, 2026)",
           "source_url": "https://www.theguardian.com/us-news/2026/dec/09/todd-blanche-new-york-police-mamdani-trump"
         }
-      ]
+      ],
+      "short": "Mamdani met more than 30 organizations and apologized for his slow response; Blanche urged deployment at all 472 stations.",
+      "thumb_ref": "people:Zohran Mamdani|Todd Blanche"
     },
     {
       "date": "2026-12-09",
@@ -492,7 +530,9 @@
           "source_name": "NY State Senate: Bill S9938 (2025–26 session)",
           "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
         }
-      ]
+      ],
+      "short": "Chan plans to amend and rename his transit-crime bill S9938 'Jacky's Law'; not yet formally filed.",
+      "thumb_ref": "place:capitol"
     },
     {
       "date": "2026-12-10",
@@ -508,7 +548,9 @@
           "source_name": "TIME (Dec 11, 2026)",
           "source_url": "https://time.com/article/2026/12/11/donald-trump-executive-order-compact-states-violent-crimes-youth-adults-jacky-liang/"
         }
-      ]
+      ],
+      "short": "The order directs DOJ to develop model state laws, including treating minors accused of serious violent offenses as adults.",
+      "thumb_ref": "people:Donald Trump"
     },
     {
       "date": "2026-12-10",
@@ -520,7 +562,9 @@
           "source_name": "Brooklyn Paper",
           "source_url": "https://www.brooklynpaper.com/brooklyn-courthouse-rally-jacky-liang-far-right-counterprotesters/"
         }
-      ]
+      ],
+      "short": "Protesters rallied outside Kings County Family Court; a separate far-right agitator drew counterprotesters.",
+      "thumb_ref": "place:court"
     },
     {
       "date": "2026-12-10",
@@ -532,7 +576,9 @@
           "source_name": "FOX 5 New York (Dec 10, 2026)",
           "source_url": "https://www.fox5ny.com/news/gofundme-brooklyn-subway-victims-family-tops-10m-becoming-largest-2026"
         }
-      ]
+      ],
+      "short": "The family fundraiser passed $10 million, GoFundMe's largest of 2026.",
+      "thumb_ref": "icon:fundraiser"
     },
     {
       "date": "2026-12-11",
@@ -556,7 +602,9 @@
           "source_name": "The Guardian (Dec 11, 2026)",
           "source_url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack"
         }
-      ]
+      ],
+      "short": "Judge excused the 13-year-old, who stays in a non-secure group home; the 15-year-old was not immediately released.",
+      "thumb_ref": "place:court"
     },
     {
       "date": "2026-12-11",
@@ -568,7 +616,9 @@
           "source_name": "Boston Globe (Dec 11, 2026)",
           "source_url": "https://www.bostonglobe.com/2026/12/11/metro/jacky-liang-death-michelle-wu/"
         }
-      ]
+      ],
+      "short": "Wu reflected on the killing at Boston vigils.",
+      "thumb_ref": "people:Michelle Wu"
     },
     {
       "id": "son-arrival-2026-12-11",
@@ -598,7 +648,9 @@
           "source_url": "https://www.bbc.com/news/articles/c9n70n1j32m6o"
         }
       ],
-      "note": "Some coverage reported the arrival as Dec 12 (the day Trump posted that the relatives 'have just arrived'); CNN and Mayor Mamdani's Dec 11 statement place the arrival in New York on Friday, Dec 11. The son's name is intentionally omitted."
+      "note": "Some coverage reported the arrival as Dec 12 (the day Trump posted that the relatives 'have just arrived'); CNN and Mayor Mamdani's Dec 11 statement place the arrival in New York on Friday, Dec 11. The son's name is intentionally omitted.",
+      "short": "Liang's 11-year-old son, the boy's mother, and Liang's brother and sister arrived in New York on expedited visas.",
+      "thumb_ref": "icon:travel"
     },
     {
       "date": "2026-12-12",
@@ -618,7 +670,9 @@
           "source_name": "GSM Global (Dec 11–12, 2026)",
           "source_url": "https://gsmglobalnews.com/article/d20261211-liangrally100.html"
         }
-      ]
+      ],
+      "short": "Rallies in more than 100 communities, per UCA, observed a 42-second moment of silence, one second per year of Liang's life.",
+      "thumb_ref": "icon:vigil"
     },
     {
       "date": "2026-12-12",
@@ -634,7 +688,9 @@
           "source_name": "NBC News",
           "source_url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263"
         }
-      ]
+      ],
+      "short": "Trump granted emergency visas, relatives including Liang's 11-year-old son arrived, and Trump thanked President Xi on Truth Social.",
+      "thumb_ref": "people:Donald Trump"
     },
     {
       "date": "2026-12-12",
@@ -654,7 +710,9 @@
           "source_name": "Al Jazeera / AFP / AP (Dec 13, 2026)",
           "source_url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang"
         }
-      ]
+      ],
+      "short": "GoFundMe shows $12,330,498 raised against an $11.1M goal, from about 160K donations.",
+      "thumb_ref": "icon:fundraiser"
     },
     {
       "date": "2026-12-13",
@@ -674,7 +732,9 @@
           "source_name": "Xinhua (Dec 12, 2026)",
           "source_url": "https://english.news.cn/europe/20261212/0066b38523974844bec77bf3658a967f/c.html"
         }
-      ]
+      ],
+      "short": "London: march from near the U.S. Embassy to Richmond Terrace listed for Dec 13; Milan, Berlin, Paris events also listed.",
+      "thumb_ref": "place:london"
     },
     {
       "date": "2026-12-12",
@@ -686,7 +746,9 @@
           "source_name": "ABC7 New York (Dec 12, 2026)",
           "source_url": "https://abc7ny.com/story/new-mural-soho-pays-tribute-jacky-liang/20147441/"
         }
-      ]
+      ],
+      "short": "Artist André Trenier painted a memorial portrait of Liang on the Sing Tao Daily building in SoHo.",
+      "thumb_ref": "icon:art"
     },
     {
       "date": "2026-12-13",
@@ -702,7 +764,9 @@
           "source_name": "FOX 5 New York",
           "source_url": "https://www.fox5ny.com/news/azealia-banks-manhattan-concert-postponed-nyc-lawmakers-push-cancel-show-over-jacky-liang-remarks"
         }
-      ]
+      ],
+      "short": "Mamdani said there was no evidence of specific hate animus; Banks' Dec 14 Sony Hall concert was canceled.",
+      "thumb_ref": "people:Zohran Mamdani"
     },
     {
       "date": "2026-12-14",
@@ -718,7 +782,9 @@
           "source_name": "ABC7 New York (Dec 11, 2026)",
           "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
         }
-      ]
+      ],
+      "short": "Expected arraignment in Kings County Supreme Court on the upgraded murder indictment; prosecutors will seek to keep it in adult court.",
+      "thumb_ref": "icon:court"
     },
     {
       "date": "2026-12-18",
@@ -734,7 +800,9 @@
           "source_name": "Al Jazeera / AFP / AP (Dec 13, 2026)",
           "source_url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang"
         }
-      ]
+      ],
+      "short": "The family scheduled the funeral for Friday, Dec 18; the service time has not been announced.",
+      "thumb_ref": "icon:vigil"
     }
   ],
   "legal_accountability": [
@@ -3781,7 +3849,9 @@
         "width": 450,
         "height": 800,
         "size_kb": 53.4
-      }
+      },
+      "short": "A passenger posted video saying he was kicked three times and threatened with remarks invoking Liang; no police confirmation found.",
+      "thumb_ref": "still"
     },
     {
       "id": "boston-rally-2026-12-12",
@@ -3836,7 +3906,9 @@
         "width": 360,
         "height": 640,
         "size_kb": 41
-      }
+      },
+      "short": "A social-media video reports a woman threatening a sign-holding Liang supporter; not confirmed by police or mainstream outlets.",
+      "thumb_ref": "still"
     },
     {
       "id": "les-nail-salon-2026-12-05",
@@ -3880,7 +3952,9 @@
         }
       ],
       "thumbnail": null,
-      "thumbnail_note": "No image embedded: outlet photos show the private victim."
+      "thumbnail_note": "No image embedded: outlet photos show the private victim.",
+      "short": "A 24-year-old woman was arraigned on assault charges; the mayor said the NYPD confirmed a hate crime.",
+      "thumb_ref": "place:les"
     },
     {
       "id": "brooklyn-family-court-2026-12-10",
@@ -3916,7 +3990,9 @@
         "width": 640,
         "height": 512,
         "size_kb": 55.4
-      }
+      },
+      "short": "A demonstration for Liang took place alongside a far-right activist's rally, which counterprotesters opposed; no arrests were reported.",
+      "thumb_ref": "place:court"
     },
     {
       "id": "bleecker-st-2026-12-07",
@@ -3940,7 +4016,9 @@
         }
       ],
       "thumbnail": null,
-      "thumbnail_note": "No image embedded: outlet photo shows private individuals."
+      "thumbnail_note": "No image embedded: outlet photo shows private individuals.",
+      "short": "NYPD took a report of a woman struck with an unknown object; no motive reported; attacker at large as of Dec 10.",
+      "thumb_ref": "place:bleecker"
     }
   ],
   "related_incidents_meta": {

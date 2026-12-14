@@ -25,3 +25,5 @@
 
 # Never track the private minor-name blocklist, even if rules change.
 **/minor_name_blocklist.txt
+
+!/thumbs/
