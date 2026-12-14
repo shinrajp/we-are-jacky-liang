@@ -174,3 +174,7 @@ The free GitHub Action (.github/workflows/auto-refresh.yml, every 6 hours) now u
   The Fact-Check section builds one chip per name found there (plus an "All" chip), so a new public figure gets a chip automatically once a card names them. Only public figures; never minors.
 - Each name gets the anchor `#fc-<slug>` (lowercase Latin letters, digits and hyphens), e.g. `#fc-azealia-banks`. Opening it filters to that person's cards and scrolls to the section. Names stay in Latin script.
 - An Amplifiers entry whose `name` matches a figure gets a "See fact-checks" link to that anchor.
+
+### Profanity masking and rendered check (Dec 14, 2026)
+- Strong profanity in any rendered text (quoted posts, their translations, headlines, summaries) is masked when the page renders (`maskProfanityDom` in template.html): f*ck, bullsh*t, and a translated `[profanity masked]` note (`prof.masked`) after the quote. It runs after every render and DOM update, so routine-added quotes are covered automatically.
+- `name_leak_check.py` also runs `scripts/rendered_language_check.cjs` (node + google-chrome), which renders all 8 languages with posts expanded and fails if unmasked profanity or slurs appear. If node or Chrome is missing it prints that the check was skipped.

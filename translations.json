@@ -691,7 +691,8 @@
     "hero.fcLink": "Fact-checking public figures",
     "fc.allPeople": "All",
     "fc.peopleLbl": "By public figure:",
-    "amp.seeFc": "See fact-checks"
+    "amp.seeFc": "See fact-checks",
+    "prof.masked": "[profanity masked]"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1372,7 +1373,8 @@
     "hero.fcLink": "公众人物事实核查",
     "fc.allPeople": "全部",
     "fc.peopleLbl": "按公众人物：",
-    "amp.seeFc": "查看事实核查"
+    "amp.seeFc": "查看事实核查",
+    "prof.masked": "［脏话已遮盖］"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2053,7 +2055,8 @@
     "hero.fcLink": "公眾人物事實查核",
     "fc.allPeople": "全部",
     "fc.peopleLbl": "按公眾人物：",
-    "amp.seeFc": "查看事實查核"
+    "amp.seeFc": "查看事實查核",
+    "prof.masked": "［粗口已遮蓋］"
   },
   "ko": {
     "lang.label": "언어",
@@ -2734,7 +2737,8 @@
     "hero.fcLink": "공인 팩트체크",
     "fc.allPeople": "전체",
     "fc.peopleLbl": "공인별:",
-    "amp.seeFc": "팩트체크 보기"
+    "amp.seeFc": "팩트체크 보기",
+    "prof.masked": "[욕설 가림]"
   },
   "ja": {
     "lang.label": "言語",
@@ -3415,7 +3419,8 @@
     "hero.fcLink": "著名人のファクトチェック",
     "fc.allPeople": "すべて",
     "fc.peopleLbl": "著名人別：",
-    "amp.seeFc": "ファクトチェックを見る"
+    "amp.seeFc": "ファクトチェックを見る",
+    "prof.masked": "［汚い言葉を伏せています］"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4095,7 +4100,8 @@
     "hero.fcLink": "Kiểm chứng phát ngôn của người nổi tiếng",
     "fc.allPeople": "Tất cả",
     "fc.peopleLbl": "Theo người nổi tiếng:",
-    "amp.seeFc": "Xem kiểm chứng"
+    "amp.seeFc": "Xem kiểm chứng",
+    "prof.masked": "[đã che từ tục]"
   },
   "tl": {
     "lang.label": "Wika",
@@ -4775,7 +4781,8 @@
     "hero.fcLink": "Pagsusuri sa mga pahayag ng mga kilalang tao",
     "fc.allPeople": "Lahat",
     "fc.peopleLbl": "Ayon sa kilalang tao:",
-    "amp.seeFc": "Tingnan ang mga fact-check"
+    "amp.seeFc": "Tingnan ang mga fact-check",
+    "prof.masked": "[tinakpan ang malaswang salita]"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5455,7 +5462,8 @@
     "hero.fcLink": "सार्वजनिक हस्तियों की फैक्ट-चेकिंग",
     "fc.allPeople": "सभी",
     "fc.peopleLbl": "सार्वजनिक हस्ती के अनुसार:",
-    "amp.seeFc": "फ़ैक्ट-चेक देखें"
+    "amp.seeFc": "फ़ैक्ट-चेक देखें",
+    "prof.masked": "[अपशब्द छिपाया गया]"
   },
   "dt": {
     "zh-Hans": {
