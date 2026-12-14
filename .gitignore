@@ -13,7 +13,8 @@
 /scripts/*
 !/scripts/auto_refresh.py
 !/scripts/build_index.py
-!/scripts/missing_translations.py
+!!/scripts/missing_translations.py
+!/scripts/mt_translate.py
 !/scripts/BUILD.md
 !/scripts/watch_queue.json
 

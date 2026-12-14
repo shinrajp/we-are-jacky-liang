@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-14T03:30:03-08:00",
+  "last_updated": "2026-12-14T07:58:30-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-14T03:30:03-08:00",
-    "last_updated_display": "Dec 14, 2026, 3:30 AM PT",
+    "last_updated": "2026-12-14T07:58:30-08:00",
+    "last_updated_display": "Dec 14, 2026, 7:58 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -28,8 +28,8 @@
     {
       "id": "fundraiser",
       "title": "Family fundraiser",
-      "display": "$12.33M",
-      "value": 12330502,
+      "display": "$12.35M",
+      "value": 12348820,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -64,7 +64,7 @@
       "display": "100+",
       "value": 100,
       "unit": "events",
-      "label": "UCA via AP/Al Jazeera; NPR",
+      "label": "United Chinese Americans (UCA), via AP/Al Jazeera; NPR",
       "sources": [
         {
           "source_name": "Al Jazeera / AFP / AP (Dec 13, 2026)",
@@ -2249,9 +2249,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12330502,
+          "value": 12348820,
           "unit": "USD",
-          "label": "$12,330,502 GoFundMe (page, Dec 13)",
+          "label": "$12,348,820 GoFundMe (page, Dec 14)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -2896,7 +2896,7 @@
     }
   ],
   "party_action_breakdown": {
-    "method": "Counts of officials listed in this tracker by party and action tier; based only on cited sources; not a rating.",
+    "method": "Counts of officials listed in this tracker by party and type of action; based only on cited sources; not a rating.",
     "table": [
       {
         "action_tier": "Charges / Prosecution",
@@ -2983,9 +2983,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12330502,
+      "value": 12348820,
       "unit": "USD",
-      "label": "$12,330,502 raised of $11.1M goal (page retrieved Dec 13, 2026)",
+      "label": "$12,348,820 raised of $11.1M goal (page retrieved Dec 14, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3253,6 +3253,61 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-14",
+      "outlet": "Fox News",
+      "headline": "Jacky Liang protesters call for juvenile justice reform outside Brooklyn court",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54V1NMb3VRNnNjRFRuV0dOcGFWMDNNNEFISGFJX0xLRmp1R2hnelhtN3QxU2kyZ1NxLUliTG0xTjdfSXRObnBSNUtjVU00ZkJZUzhBQUdn?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T07:56:55-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "WPDE",
+      "headline": "17-year-old charged in Brooklyn chef Jacky Liang's deadly beating to face arraignment",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOeGljRFFRS3pqUnJEaGNsOXJiLXNERTdYNmVOdjd0d1hVbUltbmxBZ3NVZWZiVzMwTFFqclBIV2xHVlpaTDJNU1hhVjIwNnVQamVNRTUwQ1loVkFGenRUT1BER3RUM3hocjNXTWpmcUZlTFV1djdnNHVHSmxEZ2ZXRTJ3UFVqcE9BRXdJaEtHUmJqa1R4NW0wcUJhb1NWcEY1ZmM3Nld4VlhwR3JsNTBHQ2J5YXhFS1JxX1c4MzlhaHFPTHltWnVMVXlGYTNlTlBaSmU3ZnJqSWkwV0JVQTJGbTdYRXlTcG11b3E1NWlwVlJId2VUU2JXY3NSZUNKWl9WNVh6NnRIbmhXbXlxLUotM3ZXbUNCbUJWbnk2WEMwNnNFX3NodkJDeDI2bzJXZEtZZ3pHckd4cVRUckF5UXhBTDZnMnk4b2FlQVdtUFJqUllwSmpENjloUXFPaFJFaXVXeGpPWFRxZTFMUThZa1hMVWtUT29tQU9oMUJtMHRSemdVbkJIQk5V?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T07:56:55-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "Gothamist",
+      "headline": "Brooklyn judge delays hearing for girl charged in connection with Jie Cai Liang's death",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0dGbkNQVHlDSXk1Zndkc2RXZVdTcHhQc0pvMDR5V205aTZYTnVGQ3p6OU52YXRqdUk0SXZMd3JSYUFoM1hNQ1dJcjcydTBTU3d5OHp6T1BucnZaMXM1LU12ZVhRR0wza2ZKeVN1MExoN1RTY2x4Z3pjU2dDS2t5endhUi01S2xkTExNV0tJdjF6Ym4tRXVIaVljcVZwbmJpSkFpbXFaYUxldUZEc01hMzFRYw?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T07:56:55-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "FOX 5 New York",
+      "headline": "Brooklyn DA set to reveal new details in Jacky Liang murder case as 17-year-old faces judge",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeTBvTmNJYlpKZDNDTVlzUGx2cTlXUl9EbS1rZ1ppTWhsckI0aGZid3dSOWcwTkUtZDNEQUlrWFZUR3VSQW9yaTFET0MxTEt3bHVZTmxQMzJ6TGlxeE5MRER4N0lfUXpOMkFIVmdmQ1M2eXNBQ2U0Mm16UmhzQkxFTdIBhgFBVV95cUxQdmcyMHlUTmRXYjR1WC1KcnZFRzV5YUloSVZDYUNuaC1mcW1NVjY1YWdCMVJ6X3hJVEJYbWczSGVMdllGN09EMERYVTcwNTgzMGM1aVozOWZsc0FQdnkwSl95dDdiS21hTDhzZ1hRWjNOYzF2OWVHX2E0ekN5bUVyMTdfVS1EQQ?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T07:56:55-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "Washington Square News",
+      "headline": "NYU students join thousands in Brooklyn to mourn Jacky Liang",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Rallies",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BLXlUTjhhQzJfdERnYlpMaTF2QmRwanpaX1JxSjRFSDlKbmZ5YWdNaU03QnEzSHlQbEMyNFF0bHR0MEF5QUpLRW51UHZueTZSZjNXSFNYbW1rM3ZLMFVsT0htU3FvektTRDdSWXBWRC1VMjF2WDM5QnUyYjk?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T07:56:55-08:00"
+    },
     {
       "date": "2026-12-14",
       "outlet": "WCNC",

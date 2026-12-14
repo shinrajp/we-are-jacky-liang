@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads and public_figure_candidate / public_voice_candidate entries (regex hints only). Not published on the site until editorial review.",
-  "updated_at": "2026-12-14T03:30:03-08:00",
+  "updated_at": "2026-12-14T07:59:17-08:00",
   "items": [
     {
       "category": "misinformation_or_factcheck",
@@ -45,6 +45,15 @@
       "published": "2026-12-14T00:24:29-08:00",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Va0RGTHYxNzVpWm0yYXNYazFYRXI4Q3NEQktxOEpmYjJRUkhNcV9nTjVsRmx0SHBPRF85OGs3NF9qN0RRTlFZNHdoNklFQ2loelI1cFNfV0ZEWXVMZ0NfenliaGttanEyVmJlS2swT0wxN3lqRmRYNU9qX2Fidw?oc=5",
       "detected_at": "2026-12-14T03:29:57-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "misinformation_or_factcheck",
+      "title": "Azealia Banks’ NYC Concert Officially CANCELED After Jacky Liang Backlash, Rapper Doubles Down",
+      "outlet": "That Grape Juice",
+      "published": "2026-12-14T06:46:36-08:00",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMy1fUEQybWRMMEVER0F0UzF2dXg1VXluamZjVnZfazU4ZzdjbmJFN3YtemRiaDVpNC1BS0xHaTJpRE43WU5raUpmU3J5c3o1dzhHbVpJV2ViaW1mTy1sb29WNU5kdUZUTmxSWDZ4aVZUemtNUHpFOXZnekZJLVVBSl8yTU1YMlYwRlVqTTZYZldTaHplQnNUeWNQU08yZVBKN3hPd2o3RVlJbHNuY2JSeDRmdUNkNUJFNlB2LXBxU2xKRzZyRWw0?oc=5",
+      "detected_at": "2026-12-14T07:58:26-08:00",
       "review_status": "pending_editorial_review"
     }
   ]

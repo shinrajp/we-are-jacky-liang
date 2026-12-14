@@ -102,6 +102,37 @@ def main():
                 "missing_in": miss,
                 "kind": "headline" if "headline" in fields else "text",
             })
+    # v3.13: explicit check of the fields readers see as English + translation line:
+    # news-feed headlines and summaries (including auto_added items), latest/top story
+    # title and short, timeline titles. Reported separately so the daily routine
+    # catches a headline the generic scan might skip.
+    rendered = []
+    def need(s, where):
+        s = (s or "").strip() if isinstance(s, str) else ""
+        if not s or s.startswith("Auto-added from"):
+            return
+        miss = [l for l in langs if s not in (dt.get(l) or {}) and s not in keyed[l]]
+        if miss:
+            rendered.append({"text": s, "where": where, "missing_in": miss})
+    for i, n in enumerate(data.get("latest_news_feed") or []):
+        if isinstance(n, dict):
+            tag = "latest_news_feed[%d]" % i + (" auto_added" if n.get("auto_added") else "")
+            need(n.get("headline"), tag + ".headline")
+            need(n.get("summary"), tag + ".summary")
+            need(n.get("short"), tag + ".short")
+    hl = data.get("headline") or {}
+    if isinstance(hl, dict):
+        need(hl.get("title"), "headline.title")
+        need(hl.get("short"), "headline.short")
+    for i, e in enumerate(data.get("case_timeline") or []):
+        if isinstance(e, dict):
+            need(e.get("title"), "case_timeline[%d].title" % i)
+    known = {m["text"] for m in missing}
+    for r_ in rendered:
+        if r_["text"] not in known:
+            missing.append({"text": r_["text"], "fields": [r_["where"]], "missing_in": r_["missing_in"],
+                            "kind": "headline" if "headline" in r_["where"] or "title" in r_["where"] else "text"})
+            known.add(r_["text"])
     missing.sort(key=lambda m: (m["kind"] != "headline", m["fields"], m["text"]))
     result = {
         "languages": langs,
@@ -110,6 +141,7 @@ def main():
             "skipped_non_translatable_fields": skipped,
             "missing": len(missing),
             "missing_headlines": sum(1 for m in missing if m["kind"] == "headline"),
+            "missing_rendered_news_timeline": len(rendered),
         },
         "missing": missing,
     }

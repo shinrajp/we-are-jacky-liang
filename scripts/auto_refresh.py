@@ -1517,6 +1517,31 @@ def atomic_write(path, text):
         raise
 
 
+
+def mt_step(root, news_res, write):
+    """v3.13: machine-translate new/untranslated news text into translations.json
+    (zero tokens, no API key). Never raises; failures leave English headlines."""
+    mt_texts = []
+    for n in (news_res.get("added") or []):
+        if isinstance(n, dict) and n.get("headline"):
+            mt_texts.append(n["headline"])
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import mt_translate
+        if not write:
+            # dry-run: the dataset on disk does not include newly added items yet
+            pass
+        mt_texts += mt_translate.untranslated_feed_texts(root)
+        if not mt_texts:
+            return False
+        st = mt_translate.fill_translations(root, mt_texts, write=write)
+        log("MT: " + json.dumps(st, ensure_ascii=False) + ("" if write else " (dry-run: translations.json not written)"))
+        return bool(st.get("changed"))
+    except Exception as e:
+        warn(f"MT: translation step failed ({type(e).__name__}: {e}); headlines stay English until translated.")
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     g = ap.add_mutually_exclusive_group()
@@ -1585,6 +1610,13 @@ def main():
     qdesc = f"{len(watch_res.get('new_items') or [])} watch item(s) + {fig_new} public-figure candidate(s) + {voice_new} public-voice candidate(s)"
     if not changed and not cutoff_changed:
         log("No real data changes. dataset.json / index.html left untouched.")
+        if mt_step(root, news_res, write) and write:
+            try:
+                import subprocess
+                subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_index.py")], check=True, cwd=root)
+                log("WRITE: rebuilt index.html with new machine translations.")
+            except Exception as e:
+                warn(f"build_index.py failed ({type(e).__name__}: {e}).")
         if queue_new and write:
             write_watch_queue(watch_res)
             log(f"WRITE: appended {qdesc} to scripts/watch_queue.json (not published).")
@@ -1617,6 +1649,7 @@ def main():
     except Exception as e:
         print(f"ERROR: JSON round-trip validation failed: {e}")
         return 1
+    mt_step(root, news_res, write)
     new_index = template.replace("@@DATA@@", embed_json(rt))
     m = re.search(r'<script id="case-data" type="application/json">(.*?)</script>', new_index, re.S)
     if not m or json.loads(m.group(1)) != d:
@@ -1632,6 +1665,11 @@ def main():
     atomic_write(p_data, out)
     atomic_write(p_index, new_index)
     log("WRITE: dataset.json updated and index.html rebuilt from template.html.")
+    try:
+        import subprocess
+        subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_index.py")], check=True, cwd=root)
+    except Exception as e:
+        warn(f"build_index.py after refresh failed ({type(e).__name__}: {e}); run it manually.")
     if queue_new:
         write_watch_queue(watch_res)
         log(f"WRITE: appended {qdesc} to scripts/watch_queue.json (not published).")

@@ -30,7 +30,30 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run mechanical refresh (stdlib only, no pip install)
+      - name: Cache Argos Translate language packages
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.local/share/argos-translate
+            ~/.local/cache/argos-translate
+          key: argos-mt-v1-${{ runner.os }}
+
+      - name: Install free offline translation (Argos Translate + OpenCC, no API key)
+        continue-on-error: true
+        run: |
+          python3 -m pip install --quiet argostranslate opencc-python-reimplemented
+          python3 - <<'PY'
+          import argostranslate.package as p
+          p.update_package_index()
+          want = {"zh", "ja", "ko", "hi", "vi", "tl"}
+          have = {(x.from_code, x.to_code) for x in p.get_installed_packages()}
+          for x in p.get_available_packages():
+              if x.from_code == "en" and x.to_code in want and ("en", x.to_code) not in have:
+                  p.install_from_path(x.download())
+                  print("installed en->" + x.to_code)
+          PY
+
+      - name: Run mechanical refresh (dataset refresh is stdlib only; translation step is optional)
         env:
           # Optional secrets:
           NYSENATE_API_KEY: ${{ secrets.NYSENATE_API_KEY }}
@@ -39,7 +62,7 @@ jobs:
 
       - name: Commit and push if dataset changed
         run: |
-          if git diff --quiet -- dataset.json index.html scripts/watch_queue.json && \
+          if git diff --quiet -- dataset.json index.html translations.json template.html scripts/watch_queue.json && \
              [ -z "$(git ls-files --others --exclude-standard -- scripts/watch_queue.json)" ]; then
             echo "No changes to commit."
             exit 0
@@ -47,6 +70,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add dataset.json index.html
+          if [ -f translations.json ]; then
+            git add translations.json
+          fi
+          if [ -f template.html ]; then
+            git add template.html
+          fi
           if [ -f scripts/watch_queue.json ]; then
             git add scripts/watch_queue.json
           fi
