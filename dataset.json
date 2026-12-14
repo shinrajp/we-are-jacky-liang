@@ -4796,6 +4796,10 @@
           "source_url": "https://leadstories.com/hoax-alert/2026/12/fact-check-elon-musk-did-not-say-he-would-give-jacky-liangs-son-a-fully-funded-college-scholarship-and-spacex-job.html"
         },
         {
+          "source_name": "Claim post on X identified by Lead Stories (@jimmieX07)",
+          "source_url": "https://x.com/jimmieX07/status/2129942630737793238"
+        },
+        {
           "source_name": "Newsweek (Dec 8, 2026) — celebrities donating to the family; Musk 'publicly pledged his support' (donation), no scholarship/job offer reported",
           "source_url": "https://www.newsweek.com/entertainment/celebrities-donate-nyc-subway-victim-family-12803969"
         },
@@ -4806,9 +4810,9 @@
       ],
       "thumb_ref": "icon:news",
       "reach": {
-        "views": null,
-        "post_url": null,
-        "as_of": null
+        "views": 961159,
+        "post_url": "https://x.com/jimmieX07/status/2129942630737793238",
+        "as_of": "2026-12-14"
       },
       "date": "2026-12-07"
     },
