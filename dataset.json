@@ -5660,7 +5660,12 @@
       "added_at": "2026-12-14T09:54:47-08:00",
       "figures": [
         "Azealia Banks"
-      ]
+      ],
+      "reasoning": {
+        "text": "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”",
+        "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+        "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+      }
     },
     {
       "id": "fc-13-banks-drunk-high-captive",
@@ -5854,7 +5859,12 @@
       "added_at": "2026-12-14T11:14:58-08:00",
       "figures": [
         "Lil Tjay"
-      ]
+      ],
+      "reasoning": {
+        "text": "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.",
+        "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+        "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+      }
     },
     {
       "id": "fc-18-tjay-183rd-station",

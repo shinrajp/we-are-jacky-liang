@@ -695,7 +695,8 @@
     "prof.masked": "[profanity masked]",
     "amp.viewPost": "View original post",
     "fc.v.needs": "NEEDS CONTEXT",
-    "fc.v.context": "CONTEXT"
+    "fc.v.context": "CONTEXT",
+    "fc.reasoning": "Reasoning check"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1380,7 +1381,8 @@
     "prof.masked": "［脏话已遮盖］",
     "amp.viewPost": "查看原始帖子",
     "fc.v.needs": "需要背景说明",
-    "fc.v.context": "背景资料"
+    "fc.v.context": "背景资料",
+    "fc.reasoning": "推理检查"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2065,7 +2067,8 @@
     "prof.masked": "［粗口已遮蓋］",
     "amp.viewPost": "查看原始貼文",
     "fc.v.needs": "需要背景說明",
-    "fc.v.context": "背景資料"
+    "fc.v.context": "背景資料",
+    "fc.reasoning": "推理檢查"
   },
   "ko": {
     "lang.label": "언어",
@@ -2750,7 +2753,8 @@
     "prof.masked": "[욕설 가림]",
     "amp.viewPost": "원본 게시물 보기",
     "fc.v.needs": "맥락 필요",
-    "fc.v.context": "맥락"
+    "fc.v.context": "맥락",
+    "fc.reasoning": "논리 점검"
   },
   "ja": {
     "lang.label": "言語",
@@ -3435,7 +3439,8 @@
     "prof.masked": "［汚い言葉を伏せています］",
     "amp.viewPost": "元の投稿を見る",
     "fc.v.needs": "文脈が必要",
-    "fc.v.context": "背景"
+    "fc.v.context": "背景",
+    "fc.reasoning": "論理チェック"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4119,7 +4124,8 @@
     "prof.masked": "[đã che từ tục]",
     "amp.viewPost": "Xem bài gốc",
     "fc.v.needs": "CẦN BỐI CẢNH",
-    "fc.v.context": "BỐI CẢNH"
+    "fc.v.context": "BỐI CẢNH",
+    "fc.reasoning": "Kiểm tra lập luận"
   },
   "tl": {
     "lang.label": "Wika",
@@ -4803,7 +4809,8 @@
     "prof.masked": "[tinakpan ang malaswang salita]",
     "amp.viewPost": "Tingnan ang orihinal na post",
     "fc.v.needs": "KAILANGAN NG KONTEKSTO",
-    "fc.v.context": "KONTEKSTO"
+    "fc.v.context": "KONTEKSTO",
+    "fc.reasoning": "Pagsusuri ng katwiran"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5487,7 +5494,8 @@
     "prof.masked": "[अपशब्द छिपाया गया]",
     "amp.viewPost": "मूल पोस्ट देखें",
     "fc.v.needs": "संदर्भ ज़रूरी",
-    "fc.v.context": "संदर्भ"
+    "fc.v.context": "संदर्भ",
+    "fc.reasoning": "तर्क जाँच"
   },
   "dt": {
     "zh-Hans": {
@@ -6597,7 +6605,9 @@
       "On the morning of Monday, Dec 14, after the 17-year-old's arraignment in Brooklyn Supreme Court, video posted by Dean Moses on X shows an exchange in a courthouse hallway: a member of the defendant's group made an obscene gesture toward the cameras, and New York State court officers then took hold of a Jacky Liang supporter, an Asian woman holding a sign, and led her down the hall. Moses captioned the video: \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\" Other posts describe her as taken into custody or handcuffed. No news outlet report on the incident, and no statement from the NY State Unified Court System or court officers on whether she was arrested, charged or released, had been found as of Dec 14, 2026, 11:30 AM PT. The video is not reproduced here.": "12月14日（星期一）上午，17岁被告在布鲁克林最高法院提讯后，Dean Moses在X发布的影片显示法院大楼走廊内的一幕：被告一方的一名成员向镜头作出猥亵手势，其后纽约州法院人员抓住一名手持标语的亚裔女子（梁杰财支持者），把她沿走廊带走。Moses为影片加上说明：\"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\"（一名女子在责骂涉嫌杀害梁杰财的17岁被告的家属时被捕。）其他帖文称她被拘留或戴上手铐。截至2026年12月14日上午11:30（太平洋时间），未找到新闻媒体对此事的报道，亦未找到纽约州统一法院系统或法院人员就是否拘捕、起诉或释放她所作的说明。此处不转载影片。",
       "Jacky Liang supporter detained by court officers after courthouse exchange with defendant's family; video also shows obscene gesture from defendant's group": "梁杰财支持者在法院大楼与被告家属发生交流后被法院人员带走；影片亦显示被告一方有人作出猥亵手势",
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "影片显示，在布鲁克林法院大楼走廊，一名梁杰财支持者与被告家属发生交流后被法院人员带走；被告一方的一名成员曾向镜头作出猥亵手势。",
-      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "提出的疑问：支持者质疑，为何该名支持者被带走，而被告一方一名成员的手势却未见任何处理（@ginamilan_及@SarahisCensored于12月14日在X上的帖文）。这是支持者的看法。截至2026年12月14日，法院系统未有公开解释该次带走事件。"
+      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "提出的疑问：支持者质疑，为何该名支持者被带走，而被告一方一名成员的手势却未见任何处理（@ginamilan_及@SarahisCensored于12月14日在X上的帖文）。这是支持者的看法。截至2026年12月14日，法院系统未有公开解释该次带走事件。",
+      "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "时间长短不能衡量严重程度；据布鲁克林地区检察官称，两人据称在他倒地不动后仍继续拳打并踩踏他的头部。",
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "选择性取材：略去梁杰财跑下列车一事；据布鲁克林地区检察官称，被告“据称是第一个追赶被害人并打他的人”。"
     },
     "zh-Hant": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "布魯克林廚師梁傑財，42歲，紀念肖像",
@@ -7706,7 +7716,9 @@
       "On the morning of Monday, Dec 14, after the 17-year-old's arraignment in Brooklyn Supreme Court, video posted by Dean Moses on X shows an exchange in a courthouse hallway: a member of the defendant's group made an obscene gesture toward the cameras, and New York State court officers then took hold of a Jacky Liang supporter, an Asian woman holding a sign, and led her down the hall. Moses captioned the video: \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\" Other posts describe her as taken into custody or handcuffed. No news outlet report on the incident, and no statement from the NY State Unified Court System or court officers on whether she was arrested, charged or released, had been found as of Dec 14, 2026, 11:30 AM PT. The video is not reproduced here.": "12月14日（星期一）上午，17歲被告在布魯克林最高法院提訊後，Dean Moses在X發布的影片顯示法院大樓走廊內的一幕：被告一方的一名成員向鏡頭作出猥褻手勢，其後紐約州法院人員抓住一名手持標語的亞裔女子（梁傑財支持者），把她沿走廊帶走。Moses為影片加上說明：\"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\"（一名女子在責罵涉嫌殺害梁傑財的17歲被告的家屬時被捕。）其他帖文稱她被拘留或戴上手銬。截至2026年12月14日上午11:30（太平洋時間），未找到新聞媒體對此事的報道，亦未找到紐約州統一法院系統或法院人員就是否拘捕、起訴或釋放她所作的說明。此處不轉載影片。",
       "Jacky Liang supporter detained by court officers after courthouse exchange with defendant's family; video also shows obscene gesture from defendant's group": "梁傑財支持者在法院大樓與被告家屬發生交流後被法院人員帶走；影片亦顯示被告一方有人作出猥褻手勢",
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "影片顯示，在布魯克林法院大樓走廊，一名梁傑財支持者與被告家屬發生交流後被法院人員帶走；被告一方的一名成員曾向鏡頭作出猥褻手勢。",
-      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "提出的疑問：支持者質疑，為何該名支持者被帶走，而被告一方一名成員的手勢卻未見任何處理（@ginamilan_及@SarahisCensored於12月14日在X上的帖文）。這是支持者的看法。截至2026年12月14日，法院系統未有公開解釋該次帶走事件。"
+      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "提出的疑問：支持者質疑，為何該名支持者被帶走，而被告一方一名成員的手勢卻未見任何處理（@ginamilan_及@SarahisCensored於12月14日在X上的帖文）。這是支持者的看法。截至2026年12月14日，法院系統未有公開解釋該次帶走事件。",
+      "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "時間長短不能衡量嚴重程度；據布魯克林地區檢察官稱，兩人據稱在他倒地不動後仍繼續拳打並踩踏他的頭部。",
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "選擇性取材：略去梁傑財跑下列車一事；據布魯克林地區檢察官稱，被告「據稱是第一個追趕被害人並打他的人」。"
     },
     "ko": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "브루클린 요리사 Jacky Liang(梁傑財), 42세, 추모 초상",
@@ -8815,7 +8827,9 @@
       "On the morning of Monday, Dec 14, after the 17-year-old's arraignment in Brooklyn Supreme Court, video posted by Dean Moses on X shows an exchange in a courthouse hallway: a member of the defendant's group made an obscene gesture toward the cameras, and New York State court officers then took hold of a Jacky Liang supporter, an Asian woman holding a sign, and led her down the hall. Moses captioned the video: \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\" Other posts describe her as taken into custody or handcuffed. No news outlet report on the incident, and no statement from the NY State Unified Court System or court officers on whether she was arrested, charged or released, had been found as of Dec 14, 2026, 11:30 AM PT. The video is not reproduced here.": "12월 14일 월요일 오전, 17세 피고인이 브루클린 대법원에서 기소 인부 절차를 마친 뒤, Dean Moses가 X에 올린 영상은 법원 복도에서의 상황을 보여 준다. 피고인 측 일행 중 한 명이 카메라를 향해 외설적인 손짓을 했고, 이어 뉴욕주 법원 직원들이 손팻말을 든 아시아계 여성, 즉 Jacky Liang 지지자를 붙잡아 복도를 따라 데려갔다. Moses는 영상에 \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\"(Jacky Liang을 살해한 혐의를 받는 17세 피고인의 가족에게 야유를 보내던 여성이 체포된다.)라는 설명을 달았다. 다른 게시물들은 그녀가 구금되거나 수갑이 채워졌다고 설명한다. 2026년 12월 14일 오전 11시 30분(PT) 현재 이 사건에 대한 언론 보도나, 그녀가 체포·기소·석방되었는지에 관한 뉴욕주 통합 법원 시스템 또는 법원 직원들의 발표는 확인되지 않았다. 영상은 여기에 싣지 않는다.",
       "Jacky Liang supporter detained by court officers after courthouse exchange with defendant's family; video also shows obscene gesture from defendant's group": "법원에서 피고인 가족과 언쟁이 벌어진 뒤 법원 직원에게 연행된 Jacky Liang 지지자, 영상에는 피고인 측 일행의 외설적인 손짓도 담겨",
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "영상은 브루클린 법원 복도에서 Jacky Liang 지지자가 피고인 가족과 언쟁을 벌인 뒤 법원 직원들에게 끌려가는 모습을 보여 준다. 피고인 측 일행 중 한 명은 카메라를 향해 외설적인 손짓을 했다.",
-      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "제기된 의문: 지지자들은 그 지지자는 왜 연행되었고 피고인 측 일행 중 한 명의 손짓에는 아무런 조치가 없었는지 묻고 있다(@ginamilan_ 및 @SarahisCensored의 12월 14일 X 게시물). 이는 지지자들의 견해이다. 2026년 12월 14일 현재 법원 측은 이 연행에 대해 공개적으로 설명하지 않았다."
+      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "제기된 의문: 지지자들은 그 지지자는 왜 연행되었고 피고인 측 일행 중 한 명의 손짓에는 아무런 조치가 없었는지 묻고 있다(@ginamilan_ 및 @SarahisCensored의 12월 14일 X 게시물). 이는 지지자들의 견해이다. 2026년 12월 14일 현재 법원 측은 이 연행에 대해 공개적으로 설명하지 않았다.",
+      "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "지속 시간이 심각성의 척도는 아닙니다. 브루클린 지방검사에 따르면 두 사람은 피해자가 꼼짝 않고 누운 뒤에도 머리를 계속 때리고 짓밟았다고 합니다.",
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "선택적 인용: Liang이 열차에서 달아났다는 점을 빼고 있습니다. 브루클린 지방검사에 따르면 피고인은 “피해자를 가장 먼저 쫓아가 때린 것으로 알려졌다”고 합니다."
     },
     "ja": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "ブルックリンの料理人 Jacky Liang（梁傑財）さん（42）の追悼ポートレート",
@@ -9924,7 +9938,9 @@
       "On the morning of Monday, Dec 14, after the 17-year-old's arraignment in Brooklyn Supreme Court, video posted by Dean Moses on X shows an exchange in a courthouse hallway: a member of the defendant's group made an obscene gesture toward the cameras, and New York State court officers then took hold of a Jacky Liang supporter, an Asian woman holding a sign, and led her down the hall. Moses captioned the video: \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\" Other posts describe her as taken into custody or handcuffed. No news outlet report on the incident, and no statement from the NY State Unified Court System or court officers on whether she was arrested, charged or released, had been found as of Dec 14, 2026, 11:30 AM PT. The video is not reproduced here.": "12月14日（月）の朝、17歳の被告がブルックリンの州最高裁判所で罪状認否を行った後、Dean MosesがXに投稿した動画は裁判所の廊下でのやり取りを映している。被告側のグループの一員がカメラに向かって下品なジェスチャーをし、その後ニューヨーク州の裁判所職員が、プラカードを持ったアジア系の女性、つまりJacky Liangさんの支援者をつかんで廊下を連行した。Mosesは動画に\"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\"（Jacky Liangさんを殺害したとされる17歳の被告の家族に野次を飛ばした女性が逮捕される。）という説明を付けた。他の投稿は、彼女が身柄を拘束された、または手錠をかけられたと述べている。2026年12月14日午前11時30分（太平洋時間）時点で、この件に関する報道機関の報道や、彼女が逮捕、起訴、釈放されたかどうかについてのニューヨーク州統一裁判所システムまたは裁判所職員の声明は見つかっていない。動画はここには掲載しない。",
       "Jacky Liang supporter detained by court officers after courthouse exchange with defendant's family; video also shows obscene gesture from defendant's group": "裁判所で被告の家族と言葉のやり取りをした後、裁判所職員に連行されたJacky Liangさんの支援者。動画には被告側のグループによる下品なジェスチャーも",
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "動画は、ブルックリンの裁判所の廊下で、Jacky Liangさんの支援者が被告の家族と言葉のやり取りをした後、裁判所職員に連行される様子を映している。被告側のグループの一員はカメラに向かって下品なジェスチャーをした。",
-      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "提起された疑問：支援者たちは、なぜその支援者が連行され、被告側のグループの一員のジェスチャーには何の対応もなかったのかと問いかけている（@ginamilan_および@SarahisCensoredの12月14日のX投稿）。これは支援者側の見方である。2026年12月14日時点で、裁判所側はこの連行について公に説明していない。"
+      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "提起された疑問：支援者たちは、なぜその支援者が連行され、被告側のグループの一員のジェスチャーには何の対応もなかったのかと問いかけている（@ginamilan_および@SarahisCensoredの12月14日のX投稿）。これは支援者側の見方である。2026年12月14日時点で、裁判所側はこの連行について公に説明していない。",
+      "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "時間の長さは深刻さの尺度ではありません。ブルックリン地区検事によると、2人は被害者が動かなくなった後も頭部を殴り、踏みつけ続けたとされます。",
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "都合のよい部分だけの引用：Liang さんが列車から逃げたことに触れていません。ブルックリン地区検事によると、被告は「被害者を最初に追いかけて殴ったとされる」人物です。"
     },
     "vi": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "Ảnh chân dung tưởng niệm Jacky Liang, 42 tuổi, đầu bếp ở Brooklyn",
@@ -11033,7 +11049,9 @@
       "On the morning of Monday, Dec 14, after the 17-year-old's arraignment in Brooklyn Supreme Court, video posted by Dean Moses on X shows an exchange in a courthouse hallway: a member of the defendant's group made an obscene gesture toward the cameras, and New York State court officers then took hold of a Jacky Liang supporter, an Asian woman holding a sign, and led her down the hall. Moses captioned the video: \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\" Other posts describe her as taken into custody or handcuffed. No news outlet report on the incident, and no statement from the NY State Unified Court System or court officers on whether she was arrested, charged or released, had been found as of Dec 14, 2026, 11:30 AM PT. The video is not reproduced here.": "Sáng thứ Hai, ngày 14/12, sau phiên luận tội bị cáo 17 tuổi tại Tòa án Tối cao Brooklyn, video do Dean Moses đăng trên X cho thấy một diễn biến trong hành lang tòa án: một thành viên trong nhóm của bị cáo có cử chỉ tục tĩu về phía máy quay, sau đó các nhân viên tòa án bang New York giữ một người ủng hộ Jacky Liang, một phụ nữ châu Á đang cầm biểu ngữ, và dẫn bà đi dọc hành lang. Moses chú thích video: \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\" (“Một phụ nữ bị bắt khi bà la ó gia đình của bị cáo 17 tuổi bị buộc tội giết Jacky Liang.”) Các bài đăng khác mô tả bà bị tạm giữ hoặc bị còng tay. Tính đến 11:30 sáng (giờ PT) ngày 14/12/2026, chưa tìm thấy bản tin nào của các hãng thông tấn về sự việc, cũng như tuyên bố nào của Hệ thống Tòa án Thống nhất bang New York hoặc nhân viên tòa án về việc bà có bị bắt, bị buộc tội hay được thả hay không. Video không được đăng lại ở đây.",
       "Jacky Liang supporter detained by court officers after courthouse exchange with defendant's family; video also shows obscene gesture from defendant's group": "Người ủng hộ Jacky Liang bị nhân viên tòa án đưa đi sau cuộc trao đổi qua lại với gia đình bị cáo tại tòa án; video cũng cho thấy cử chỉ tục tĩu từ nhóm của bị cáo",
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "Video cho thấy một người ủng hộ Jacky Liang bị nhân viên tòa án dẫn đi trong hành lang tòa án ở Brooklyn sau cuộc trao đổi qua lại với gia đình bị cáo; một thành viên trong nhóm của bị cáo đã có cử chỉ tục tĩu về phía máy quay.",
-      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "Câu hỏi được đặt ra: Những người ủng hộ hỏi vì sao người ủng hộ này bị đưa đi trong khi cử chỉ của một thành viên trong nhóm của bị cáo không bị xử lý (các bài đăng của @ginamilan_ và @SarahisCensored trên X, ngày 14/12). Đây là quan điểm của những người ủng hộ. Tính đến ngày 14/12/2026, hệ thống tòa án chưa công khai giải thích việc đưa đi này."
+      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "Câu hỏi được đặt ra: Những người ủng hộ hỏi vì sao người ủng hộ này bị đưa đi trong khi cử chỉ của một thành viên trong nhóm của bị cáo không bị xử lý (các bài đăng của @ginamilan_ và @SarahisCensored trên X, ngày 14/12). Đây là quan điểm của những người ủng hộ. Tính đến ngày 14/12/2026, hệ thống tòa án chưa công khai giải thích việc đưa đi này.",
+      "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "Thời lượng không đo được mức độ nghiêm trọng; theo Biện lý Brooklyn, hai người bị cho là vẫn tiếp tục đấm và giẫm vào đầu ông ngay cả khi ông nằm bất động.",
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "Chọn lọc dữ kiện: bỏ qua việc Liang chạy khỏi tàu; theo Biện lý Brooklyn, bị cáo “bị cho là người đầu tiên đuổi theo nạn nhân và đánh ông”."
     },
     "tl": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "Larawang pang-alaala ni Jacky Liang, 42, chef sa Brooklyn",
@@ -12142,7 +12160,9 @@
       "On the morning of Monday, Dec 14, after the 17-year-old's arraignment in Brooklyn Supreme Court, video posted by Dean Moses on X shows an exchange in a courthouse hallway: a member of the defendant's group made an obscene gesture toward the cameras, and New York State court officers then took hold of a Jacky Liang supporter, an Asian woman holding a sign, and led her down the hall. Moses captioned the video: \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\" Other posts describe her as taken into custody or handcuffed. No news outlet report on the incident, and no statement from the NY State Unified Court System or court officers on whether she was arrested, charged or released, had been found as of Dec 14, 2026, 11:30 AM PT. The video is not reproduced here.": "Noong umaga ng Lunes, Dis 14, matapos ang arraignment ng 17-anyos sa Brooklyn Supreme Court, ipinapakita ng video na in-post ni Dean Moses sa X ang isang pangyayari sa pasilyo ng hukuman: isang miyembro ng grupo ng akusado ang gumawa ng malaswang galaw patungo sa mga kamera, at pagkatapos ay hinawakan ng mga court officer ng New York State ang isang tagasuporta ni Jacky Liang, isang babaeng Asyano na may hawak na karatula, at dinala siya sa pasilyo. Nilagyan ni Moses ng caption ang video: \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\" (“Inaresto ang isang babae habang hinahamak niya ang pamilya ng 17-anyos na akusado sa pagpatay kay Jacky Liang.”) Inilalarawan ng ibang mga post na siya ay dinala sa kustodiya o kinapos. Hanggang Dis 14, 2026, 11:30 AM PT, walang nakitang ulat ng news outlet tungkol sa insidente, at walang pahayag mula sa NY State Unified Court System o mga court officer kung siya ay inaresto, kinasuhan o pinalaya. Hindi inilalathala dito ang video.",
       "Jacky Liang supporter detained by court officers after courthouse exchange with defendant's family; video also shows obscene gesture from defendant's group": "Tagasuporta ni Jacky Liang na dinala ng mga court officer matapos ang palitan ng sagutan sa pamilya ng akusado sa hukuman; ipinapakita rin ng video ang malaswang galaw mula sa grupo ng akusado",
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "Ipinapakita ng video ang isang tagasuporta ni Jacky Liang na inilayo ng mga court officer sa pasilyo ng isang hukuman sa Brooklyn matapos ang palitan ng sagutan sa pamilya ng akusado; isang miyembro ng grupo ng akusado ang gumawa ng malaswang galaw patungo sa mga kamera.",
-      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "Tanong na ibinangon: Itinatanong ng mga tagasuporta kung bakit dinala ang tagasuporta habang walang ginawang aksyon sa galaw ng isang miyembro ng grupo ng akusado (mga post nina @ginamilan_ at @SarahisCensored sa X, Dis 14). Ito ay pananaw ng mga tagasuporta. Hanggang Dis 14, 2026, hindi pa hayagang ipinaliwanag ng sistema ng hukuman ang pagdadala sa kanya."
+      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "Tanong na ibinangon: Itinatanong ng mga tagasuporta kung bakit dinala ang tagasuporta habang walang ginawang aksyon sa galaw ng isang miyembro ng grupo ng akusado (mga post nina @ginamilan_ at @SarahisCensored sa X, Dis 14). Ito ay pananaw ng mga tagasuporta. Hanggang Dis 14, 2026, hindi pa hayagang ipinaliwanag ng sistema ng hukuman ang pagdadala sa kanya.",
+      "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "Hindi sukatan ng bigat ang haba ng oras; ayon sa Brooklyn DA, diumano’y patuloy nilang sinuntok at tinapakan ang ulo niya kahit nakahiga na siyang hindi gumagalaw.",
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "Pili-piling datos: iniwan ang katotohanang tumakbo si Liang palabas ng tren; ayon sa Brooklyn DA, ang nasasakdal ay “diumano’y ang unang humabol sa biktima at sumuntok sa kaniya.”"
     },
     "hi": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "ब्रुकलिन के शेफ़ जैकी लिआंग, 42, का स्मृति-चित्र",
@@ -13251,7 +13271,9 @@
       "On the morning of Monday, Dec 14, after the 17-year-old's arraignment in Brooklyn Supreme Court, video posted by Dean Moses on X shows an exchange in a courthouse hallway: a member of the defendant's group made an obscene gesture toward the cameras, and New York State court officers then took hold of a Jacky Liang supporter, an Asian woman holding a sign, and led her down the hall. Moses captioned the video: \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\" Other posts describe her as taken into custody or handcuffed. No news outlet report on the incident, and no statement from the NY State Unified Court System or court officers on whether she was arrested, charged or released, had been found as of Dec 14, 2026, 11:30 AM PT. The video is not reproduced here.": "सोमवार, 14 दिसंबर की सुबह, ब्रुकलिन सुप्रीम कोर्ट में 17 साल के आरोपी की पेशी के बाद, Dean Moses द्वारा X पर पोस्ट किया गया वीडियो अदालत के गलियारे की एक घटना दिखाता है: प्रतिवादी के समूह के एक सदस्य ने कैमरों की ओर अश्लील इशारा किया, और फिर न्यूयॉर्क राज्य के अदालत कर्मचारियों ने Jacky Liang की एक समर्थक, तख्ती पकड़े एक एशियाई महिला, को पकड़कर गलियारे में ले गए। Moses ने वीडियो पर कैप्शन लिखा: \"A woman is arrested as she heckles the family of the 17-year-old accused of killing Jacky Liang.\" (“एक महिला को गिरफ्तार किया गया जब वह Jacky Liang की हत्या के आरोपी 17 साल के युवक के परिवार पर चिल्ला रही थी।”) अन्य पोस्ट बताती हैं कि उसे हिरासत में लिया गया या हथकड़ी लगाई गई। 14 दिसंबर 2026, सुबह 11:30 बजे PT तक इस घटना पर किसी समाचार संस्थान की रिपोर्ट, और न्यूयॉर्क राज्य की एकीकृत अदालत प्रणाली या अदालत कर्मचारियों का यह बयान नहीं मिला कि उसे गिरफ्तार किया गया, उस पर आरोप लगा या उसे छोड़ा गया। वीडियो यहाँ नहीं दिखाया गया है।",
       "Jacky Liang supporter detained by court officers after courthouse exchange with defendant's family; video also shows obscene gesture from defendant's group": "अदालत में प्रतिवादी के परिवार के साथ हुई कहासुनी के बाद अदालत कर्मचारियों द्वारा ले जाई गईं Jacky Liang की समर्थक; वीडियो में प्रतिवादी के समूह की ओर से अश्लील इशारा भी",
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "वीडियो में दिखता है कि ब्रुकलिन की एक अदालत के गलियारे में प्रतिवादी के परिवार के साथ कहासुनी के बाद Jacky Liang की एक समर्थक को अदालत कर्मचारी ले जाते हैं; प्रतिवादी के समूह के एक सदस्य ने कैमरों की ओर अश्लील इशारा किया।",
-      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "उठाया गया सवाल: समर्थक पूछते हैं कि समर्थक को क्यों ले जाया गया जबकि प्रतिवादी के समूह के एक सदस्य के इशारे पर कोई कार्रवाई नहीं हुई (@ginamilan_ और @SarahisCensored की X पर 14 दिसंबर की पोस्ट)। यह समर्थकों का दृष्टिकोण है। 14 दिसंबर 2026 तक अदालत प्रणाली ने इस घटना की सार्वजनिक रूप से व्याख्या नहीं की है।"
+      "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "उठाया गया सवाल: समर्थक पूछते हैं कि समर्थक को क्यों ले जाया गया जबकि प्रतिवादी के समूह के एक सदस्य के इशारे पर कोई कार्रवाई नहीं हुई (@ginamilan_ और @SarahisCensored की X पर 14 दिसंबर की पोस्ट)। यह समर्थकों का दृष्टिकोण है। 14 दिसंबर 2026 तक अदालत प्रणाली ने इस घटना की सार्वजनिक रूप से व्याख्या नहीं की है।",
+      "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "अवधि गंभीरता का पैमाना नहीं है; ब्रुकलिन जिला अभियोजक के अनुसार, कथित तौर पर दोनों उनके सिर पर मुक्के मारते और कुचलते रहे, तब भी जब वे निश्चल पड़े थे।",
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "चुनिंदा तथ्य: यह नहीं बताता कि Liang ट्रेन से भाग गए थे; ब्रुकलिन जिला अभियोजक के अनुसार प्रतिवादी “कथित तौर पर पीड़ित का पीछा करने और उसे मारने वाला पहला व्यक्ति था।”"
     }
   },
   "dtPrefix": [

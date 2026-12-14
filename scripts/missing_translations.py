@@ -151,6 +151,37 @@ def main():
     for r_ in verdict_rest:
         missing.append({"text": r_["text"], "fields": [r_["where"]], "missing_in": r_["missing_in"],
                         "kind": "verdict_subheading"})
+    # Reasoning-check lines (fact-check card field "reasoning": {text, more?, source_*}).
+    # Rendered under the verdict via txh(pre+'reasoning', text) and looked up in dt like any
+    # other card text. Also verify the keyed UI label "fc.reasoning" exists in every language.
+    reasoning = []
+    for i, x in enumerate(data.get("fact_check_rebuttals") or []):
+        r0 = x.get("reasoning") if isinstance(x, dict) else None
+        if r0 is None:
+            continue
+        if not isinstance(r0, dict) or not isinstance(r0.get("text"), str) or not r0["text"].strip():
+            reasoning.append({"text": "(malformed reasoning field)", "where": "fact_check_rebuttals[%d].reasoning" % i,
+                              "missing_in": list(langs)})
+            continue
+        for fld in ("text", "more"):
+            v = r0.get(fld)
+            if isinstance(v, str) and v.strip():
+                v = v.strip()
+                miss = [l for l in langs if v not in (dt.get(l) or {}) and v not in keyed[l]]
+                if miss:
+                    reasoning.append({"text": v, "where": "fact_check_rebuttals[%d].reasoning.%s" % (i, fld),
+                                      "missing_in": miss})
+        if not r0.get("source_url"):
+            reasoning.append({"text": "(reasoning line has no source_url)", "where": "fact_check_rebuttals[%d].reasoning" % i,
+                              "missing_in": []})
+    if any(isinstance(x, dict) and x.get("reasoning") for x in (data.get("fact_check_rebuttals") or [])):
+        lbl_miss = [l for l in langs if not (tr.get(l) or {}).get("fc.reasoning")
+                    or (tr.get(l) or {}).get("fc.reasoning") == (tr.get("en") or {}).get("fc.reasoning")]
+        if lbl_miss:
+            reasoning.append({"text": "UI label fc.reasoning", "where": "translations.json", "missing_in": lbl_miss})
+    for r_ in reasoning:
+        missing.append({"text": r_["text"], "fields": [r_["where"]], "missing_in": r_["missing_in"],
+                        "kind": "reasoning"})
     known = {m["text"] for m in missing}
     for r_ in rendered:
         if r_["text"] not in known:
@@ -167,6 +198,7 @@ def main():
             "missing_headlines": sum(1 for m in missing if m["kind"] == "headline"),
             "missing_rendered_news_timeline": len(rendered),
             "missing_verdict_subheadings": len(verdict_rest),
+            "missing_reasoning_lines": len(reasoning),
         },
         "missing": missing,
     }
