@@ -676,7 +676,11 @@
     "fc.filter": "Filter by verdict",
     "fc.claimedBy": "Claimed by",
     "fc.views": "{n} views",
-    "top.back": "Back to top"
+    "top.back": "Back to top",
+    "fc.viewsWord": "views",
+    "fc.sortLbl": "Sort:",
+    "fc.sortViews": "Most viewed",
+    "fc.sortNew": "Newest"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1342,7 +1346,11 @@
     "fc.filter": "按结论筛选",
     "fc.claimedBy": "发布者",
     "fc.views": "{n}次浏览",
-    "top.back": "返回顶部"
+    "top.back": "返回顶部",
+    "fc.viewsWord": "次浏览",
+    "fc.sortLbl": "排序：",
+    "fc.sortViews": "最多浏览",
+    "fc.sortNew": "最新"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2008,7 +2016,11 @@
     "fc.filter": "按結論篩選",
     "fc.claimedBy": "發佈者",
     "fc.views": "{n}次瀏覽",
-    "top.back": "返回頂部"
+    "top.back": "返回頂部",
+    "fc.viewsWord": "次瀏覽",
+    "fc.sortLbl": "排序：",
+    "fc.sortViews": "最多瀏覽",
+    "fc.sortNew": "最新"
   },
   "ko": {
     "lang.label": "언어",
@@ -2674,7 +2686,11 @@
     "fc.filter": "판정별 필터",
     "fc.claimedBy": "주장한 사람",
     "fc.views": "조회 {n}",
-    "top.back": "맨 위로"
+    "top.back": "맨 위로",
+    "fc.viewsWord": "조회",
+    "fc.sortLbl": "정렬:",
+    "fc.sortViews": "조회수 많은 순",
+    "fc.sortNew": "최신순"
   },
   "ja": {
     "lang.label": "言語",
@@ -3340,7 +3356,11 @@
     "fc.filter": "判定で絞り込む",
     "fc.claimedBy": "主張した人",
     "fc.views": "{n}回表示",
-    "top.back": "ページの先頭へ"
+    "top.back": "ページの先頭へ",
+    "fc.viewsWord": "回表示",
+    "fc.sortLbl": "並び替え：",
+    "fc.sortViews": "表示回数が多い順",
+    "fc.sortNew": "新しい順"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4005,7 +4025,11 @@
     "fc.filter": "Lọc theo kết luận",
     "fc.claimedBy": "Người đưa ra",
     "fc.views": "{n} lượt xem",
-    "top.back": "Lên đầu trang"
+    "top.back": "Lên đầu trang",
+    "fc.viewsWord": "lượt xem",
+    "fc.sortLbl": "Sắp xếp:",
+    "fc.sortViews": "Xem nhiều nhất",
+    "fc.sortNew": "Mới nhất"
   },
   "tl": {
     "lang.label": "Wika",
@@ -4670,7 +4694,11 @@
     "fc.filter": "I-filter ayon sa hatol",
     "fc.claimedBy": "Ipinahayag ni",
     "fc.views": "{n} view",
-    "top.back": "Bumalik sa itaas"
+    "top.back": "Bumalik sa itaas",
+    "fc.viewsWord": "view",
+    "fc.sortLbl": "Ayusin:",
+    "fc.sortViews": "Pinakamaraming view",
+    "fc.sortNew": "Pinakabago"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5335,7 +5363,11 @@
     "fc.filter": "निष्कर्ष के अनुसार फ़िल्टर करें",
     "fc.claimedBy": "दावा करने वाले",
     "fc.views": "{n} व्यूज़",
-    "top.back": "ऊपर जाएँ"
+    "top.back": "ऊपर जाएँ",
+    "fc.viewsWord": "व्यूज़",
+    "fc.sortLbl": "क्रम:",
+    "fc.sortViews": "सबसे ज़्यादा देखे गए",
+    "fc.sortNew": "नवीनतम"
   },
   "dt": {
     "zh-Hans": {

@@ -4598,7 +4598,13 @@
           "source_url": "https://www.nbcnewyork.com/brooklyn/jacky-liang-video-subway-cousin-beating-death/6583871/"
         }
       ],
-      "thumb_ref": "icon:video"
+      "thumb_ref": "icon:video",
+      "reach": {
+        "views": null,
+        "post_url": null,
+        "as_of": null
+      },
+      "date": "2026-12-04"
     },
     {
       "id": "fc-02-self-defense-deserved",
@@ -4637,7 +4643,13 @@
           "source_url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
         }
       ],
-      "thumb_ref": "icon:court"
+      "thumb_ref": "icon:court",
+      "reach": {
+        "views": null,
+        "post_url": null,
+        "as_of": null
+      },
+      "date": "2026-12-04"
     },
     {
       "id": "fc-03-model-resident",
@@ -4671,7 +4683,13 @@
           "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
         }
       ],
-      "thumb_ref": "icon:police"
+      "thumb_ref": "icon:police",
+      "reach": {
+        "views": null,
+        "post_url": null,
+        "as_of": null
+      },
+      "date": "2026-12-07"
     },
     {
       "id": "fc-04-banks-character-attacks",
@@ -4699,7 +4717,13 @@
           "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
       ],
-      "thumb_ref": "icon:statement"
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 630359,
+        "post_url": "https://x.com/iiwasinthee212/status/2130142028356874509",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-07"
     },
     {
       "id": "fc-05-judge-said-punched-first",
@@ -4724,7 +4748,13 @@
           "source_url": "https://x.com/FoxNews/status/2131564011946709319"
         }
       ],
-      "thumb_ref": "icon:court"
+      "thumb_ref": "icon:court",
+      "reach": {
+        "views": 1277305,
+        "post_url": "https://x.com/FoxNews/status/2131564011946709319",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-11"
     },
     {
       "id": "fc-06-jackie-chan",
@@ -4744,7 +4774,13 @@
           "source_url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263"
         }
       ],
-      "thumb_ref": "icon:globe"
+      "thumb_ref": "icon:globe",
+      "reach": {
+        "views": 30000,
+        "post_url": "https://www.tiktok.com/@cosy.pup/video/7716883778236468493",
+        "as_of": "2026-12-10"
+      },
+      "date": "2026-12-08"
     },
     {
       "id": "fc-07-musk-scholarship",
@@ -4768,7 +4804,13 @@
           "source_url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
         }
       ],
-      "thumb_ref": "icon:news"
+      "thumb_ref": "icon:news",
+      "reach": {
+        "views": null,
+        "post_url": null,
+        "as_of": null
+      },
+      "date": "2026-12-07"
     },
     {
       "id": "fc-08-gofundme-scam",
@@ -4792,7 +4834,13 @@
           "source_url": "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/"
         }
       ],
-      "thumb_ref": "icon:fundraiser"
+      "thumb_ref": "icon:fundraiser",
+      "reach": {
+        "views": null,
+        "post_url": null,
+        "as_of": null
+      },
+      "date": "2026-12-08"
     },
     {
       "id": "fc-09-celebrity-donation-pressure",
@@ -4837,7 +4885,13 @@
           "source_url": "https://sinoprism.com/hot-search/eileen-gu-111111-donation-slain-chef-debate/"
         }
       ],
-      "thumb_ref": "people:Eileen Gu"
+      "thumb_ref": "people:Eileen Gu",
+      "reach": {
+        "views": 3145,
+        "post_url": "https://x.com/WildYousong/status/2131375072212595077",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-11"
     },
     {
       "id": "fc-10-prior-warning-signs",
@@ -4963,7 +5017,13 @@
         "views": "~320K",
         "url": "https://x.com/SarahisCensored/status/2132278328241652074"
       },
-      "thumb_ref": "icon:law"
+      "thumb_ref": "icon:law",
+      "reach": {
+        "views": 348859,
+        "post_url": "https://x.com/SarahisCensored/status/2132278328241652074",
+        "as_of": "2026-12-14"
+      },
+      "date": "2026-12-13"
     }
   ],
   "transit_safety_callout": {

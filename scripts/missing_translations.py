@@ -40,7 +40,7 @@ SKIP_FIELDS = {
     "id", "url", "source_url", "href", "handle", "file", "original_file", "path",
     "relative_path", "sha256", "review_status", "timezone", "date", "dates",
     "window", "auto_added_at", "last_updated", "outlet", "source_name",
-    "sourceName", "platform", "state", "year", "party", "name", "thumb_ref", "auto", "icon", "link_anchor", "source_label",
+    "sourceName", "platform", "state", "year", "party", "name", "thumb_ref", "auto", "icon", "link_anchor", "source_label", "post_url", "as_of",
 }
 URLISH = re.compile(r"^(https?:|data:|\./|/|#|assets/)")
 DATEISH = re.compile(r"^\d{4}-\d{2}-\d{2}")

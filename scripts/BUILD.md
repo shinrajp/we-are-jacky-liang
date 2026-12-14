@@ -82,3 +82,12 @@ Each card shows: tile (4:3) + date + title + at most one short line + one source
 - Fact-check cards are collapsed by default and filterable by verdict (counts are computed from the verdicts). Each card has id=<card id>, so #<card id> opens it, and a share button (Web Share API, falling back to copying the link). media_link stays visible while the card is collapsed.
 - v3.11b: the law-history list and the law-reform summary sit behind "More" to keep visible text short.
 - missing_translations.py also skips auto, icon, link_anchor and source_label.
+
+
+## v3.12 fact-check reach and sorting
+
+- **fact_check_rebuttals[].reach**: {views, post_url, as_of}. views is the view count (integer) of the most-viewed attributed post that spread the claim, taken from X API public_metrics.impression_count for X posts linked in the card's attribution/sources. If the card links no X post with a view count, use a view count stated by a cited source (fc-06: Snopes says the original TikTok had "around 30,000 views", as_of = the Snopes article date). If there is none, set views, post_url and as_of to null; never estimate. post_url is the post the count belongs to; as_of is the date (YYYY-MM-DD) the count was read.
+- **fact_check_rebuttals[].date** (YYYY-MM-DD): the date the claim was made or began circulating, as stated on the card (claimed_by.date or the attribution text). If the card gives no claim date, the earliest dated cited source (fc-02: DA statement Dec 4; fc-03: Dec 7 reporting). Used by the "Newest" sort.
+- Rendering: default order is reach.views descending; cards with null reach come last, newest first. The visible "#N" is gone; in its place each card shows "~" + compact views (Intl compact notation in the page locale) linked to post_url. Null reach shows nothing.
+- Sort toggle "Most viewed | Newest" above the cards. Newest sorts by date descending. It combines with the verdict filter, and the choice is saved in localStorage key jl-fcsort.
+- The refresh routine should update reach (views and as_of) whenever it touches a card, and every new fact-check card needs a reach object (null values if no count is available) and a date.
