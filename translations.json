@@ -676,8 +676,7 @@
     "fc.filter": "Filter by verdict",
     "fc.claimedBy": "Claimed by",
     "fc.views": "{n} views",
-    "top.back": "Back to top",
-    "rb.opinion": "Opinion"
+    "top.back": "Back to top"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1343,8 +1342,7 @@
     "fc.filter": "按结论筛选",
     "fc.claimedBy": "发布者",
     "fc.views": "{n}次浏览",
-    "top.back": "返回顶部",
-    "rb.opinion": "个人观点"
+    "top.back": "返回顶部"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2010,8 +2008,7 @@
     "fc.filter": "按結論篩選",
     "fc.claimedBy": "發佈者",
     "fc.views": "{n}次瀏覽",
-    "top.back": "返回頂部",
-    "rb.opinion": "個人觀點"
+    "top.back": "返回頂部"
   },
   "ko": {
     "lang.label": "언어",
@@ -2677,8 +2674,7 @@
     "fc.filter": "판정별 필터",
     "fc.claimedBy": "주장한 사람",
     "fc.views": "조회 {n}",
-    "top.back": "맨 위로",
-    "rb.opinion": "의견"
+    "top.back": "맨 위로"
   },
   "ja": {
     "lang.label": "言語",
@@ -3344,8 +3340,7 @@
     "fc.filter": "判定で絞り込む",
     "fc.claimedBy": "主張した人",
     "fc.views": "{n}回表示",
-    "top.back": "ページの先頭へ",
-    "rb.opinion": "意見"
+    "top.back": "ページの先頭へ"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4010,8 +4005,7 @@
     "fc.filter": "Lọc theo kết luận",
     "fc.claimedBy": "Người đưa ra",
     "fc.views": "{n} lượt xem",
-    "top.back": "Lên đầu trang",
-    "rb.opinion": "Ý kiến"
+    "top.back": "Lên đầu trang"
   },
   "tl": {
     "lang.label": "Wika",
@@ -4676,8 +4670,7 @@
     "fc.filter": "I-filter ayon sa hatol",
     "fc.claimedBy": "Ipinahayag ni",
     "fc.views": "{n} view",
-    "top.back": "Bumalik sa itaas",
-    "rb.opinion": "Opinyon"
+    "top.back": "Bumalik sa itaas"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5342,8 +5335,7 @@
     "fc.filter": "निष्कर्ष के अनुसार फ़िल्टर करें",
     "fc.claimedBy": "दावा करने वाले",
     "fc.views": "{n} व्यूज़",
-    "top.back": "ऊपर जाएँ",
-    "rb.opinion": "राय"
+    "top.back": "ऊपर जाएँ"
   },
   "dt": {
     "zh-Hans": {
@@ -6286,7 +6278,6 @@
       "School records show years of warning signs before the killing, NY Post reports": "《纽约邮报》报道：学校纪录显示命案前多年已有警号",
       "The case in 60 seconds": "60秒看懂案件",
       "The sentencing gap": "刑罚落差",
-      "@QueenEmyB1 on X (Dec 13, 2026; about 12.8K views)": "X用户@QueenEmyB1（2026年12月13日；约1.28万次浏览）",
       "Family attorney Jenny Wu": "家属律师Jenny Wu",
       "Meta-analysis of 60 studies (2023; average age about 10)": "60项研究的综合分析（2023年；平均年龄约10岁）",
       "Missouri Division of Youth Services (Annie E. Casey Foundation, 2010)": "密苏里州青少年服务部（Annie E. Casey基金会，2010年）",
@@ -7241,7 +7232,6 @@
       "School records show years of warning signs before the killing, NY Post reports": "《紐約郵報》報道：學校紀錄顯示命案前多年已有警號",
       "The case in 60 seconds": "60秒看懂案件",
       "The sentencing gap": "刑罰落差",
-      "@QueenEmyB1 on X (Dec 13, 2026; about 12.8K views)": "X用戶@QueenEmyB1（2026年12月13日；約1.28萬次瀏覽）",
       "Family attorney Jenny Wu": "家屬律師Jenny Wu",
       "Meta-analysis of 60 studies (2023; average age about 10)": "60項研究的綜合分析（2023年；平均年齡約10歲）",
       "Missouri Division of Youth Services (Annie E. Casey Foundation, 2010)": "密蘇里州青少年服務部（Annie E. Casey基金會，2010年）",
@@ -8196,7 +8186,6 @@
       "School records show years of warning signs before the killing, NY Post reports": "뉴욕포스트 “학교 기록, 살해 전 수년간 경고 신호 보여”",
       "The case in 60 seconds": "60초 만에 보는 사건",
       "The sentencing gap": "형량 격차",
-      "@QueenEmyB1 on X (Dec 13, 2026; about 12.8K views)": "X의 @QueenEmyB1(2026년 12월 13일, 조회 약 1.28만)",
       "Family attorney Jenny Wu": "유족 측 변호사 Jenny Wu",
       "Meta-analysis of 60 studies (2023; average age about 10)": "60개 연구 메타분석(2023년, 평균 연령 약 10세)",
       "Missouri Division of Youth Services (Annie E. Casey Foundation, 2010)": "미주리주 청소년서비스국(Annie E. Casey 재단, 2010년)",
@@ -9151,7 +9140,6 @@
       "School records show years of warning signs before the killing, NY Post reports": "学校の記録に事件前から何年も警告サイン、とニューヨーク・ポストが報道",
       "The case in 60 seconds": "60秒でわかる事件",
       "The sentencing gap": "量刑の差",
-      "@QueenEmyB1 on X (Dec 13, 2026; about 12.8K views)": "Xの@QueenEmyB1（2026年12月13日、約1.28万回表示）",
       "Family attorney Jenny Wu": "遺族の弁護士 Jenny Wu",
       "Meta-analysis of 60 studies (2023; average age about 10)": "60件の研究のメタ分析（2023年、平均年齢約10歳）",
       "Missouri Division of Youth Services (Annie E. Casey Foundation, 2010)": "ミズーリ州青少年サービス局（アニー・E・ケイシー財団、2010年）",
@@ -10106,7 +10094,6 @@
       "School records show years of warning signs before the killing, NY Post reports": "NY Post: Hồ sơ nhà trường cho thấy nhiều năm dấu hiệu cảnh báo trước vụ giết người",
       "The case in 60 seconds": "Vụ án trong 60 giây",
       "The sentencing gap": "Chênh lệch mức án",
-      "@QueenEmyB1 on X (Dec 13, 2026; about 12.8K views)": "@QueenEmyB1 trên X (13/12/2026; khoảng 12.800 lượt xem)",
       "Family attorney Jenny Wu": "Luật sư của gia đình Jenny Wu",
       "Meta-analysis of 60 studies (2023; average age about 10)": "Phân tích tổng hợp 60 nghiên cứu (2023; tuổi trung bình khoảng 10)",
       "Missouri Division of Youth Services (Annie E. Casey Foundation, 2010)": "Sở Dịch vụ Thanh thiếu niên Missouri (Quỹ Annie E. Casey, 2010)",
@@ -11061,7 +11048,6 @@
       "School records show years of warning signs before the killing, NY Post reports": "Ayon sa NY Post, ipinakikita ng mga rekord ng paaralan ang ilang taon ng babala bago ang pagpatay",
       "The case in 60 seconds": "Ang kaso sa loob ng 60 segundo",
       "The sentencing gap": "Ang agwat ng sentensiya",
-      "@QueenEmyB1 on X (Dec 13, 2026; about 12.8K views)": "@QueenEmyB1 sa X (Dis 13, 2026; mga 12.8K view)",
       "Family attorney Jenny Wu": "Abogado ng pamilya na si Jenny Wu",
       "Meta-analysis of 60 studies (2023; average age about 10)": "Meta-analysis ng 60 pag-aaral (2023; karaniwang edad mga 10)",
       "Missouri Division of Youth Services (Annie E. Casey Foundation, 2010)": "Missouri Division of Youth Services (Annie E. Casey Foundation, 2010)",
@@ -12016,7 +12002,6 @@
       "School records show years of warning signs before the killing, NY Post reports": "NY Post की रिपोर्ट: स्कूल रिकॉर्ड में हत्या से पहले सालों तक चेतावनी के संकेत",
       "The case in 60 seconds": "60 सेकंड में मामला",
       "The sentencing gap": "सज़ा का अंतर",
-      "@QueenEmyB1 on X (Dec 13, 2026; about 12.8K views)": "X पर @QueenEmyB1 (13 दिसंबर 2026; लगभग 12.8 हज़ार व्यूज़)",
       "Family attorney Jenny Wu": "परिवार की वकील Jenny Wu",
       "Meta-analysis of 60 studies (2023; average age about 10)": "60 अध्ययनों का मेटा-विश्लेषण (2023; औसत उम्र लगभग 10)",
       "Missouri Division of Youth Services (Annie E. Casey Foundation, 2010)": "मिसौरी युवा सेवा विभाग (Annie E. Casey फ़ाउंडेशन, 2010)",
