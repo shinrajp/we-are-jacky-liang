@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads and public_figure_candidate / public_voice_candidate entries (regex hints only). Not published on the site until editorial review.",
-  "updated_at": "2026-12-13T13:07:28-08:00",
+  "updated_at": "2026-12-14T03:30:03-08:00",
   "items": [
     {
       "category": "misinformation_or_factcheck",
@@ -36,6 +36,15 @@
       "published": "2026-12-13T11:39:33-08:00",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWXNvczdDUjFtY051ZlY3U3c5R1otVmZlOU42STFZUUtvVXVQREN3ZktNQXRrMEZmT3VEWnpVYS1fUDRybmVabUFsOTQ4NW5CM1VjVko1VmhtOHYwQU5RS2UtTDhBS2psR3Jra2txODBiSldMaWpiZl9DX2ZCTW9XdHdIaVZzZmtJNmFOWk13UDZuM3Zv0gGaAUFVX3lxTFBpald2OFRnZ2lRY0NmeDkwdTJHal9aa2UyU0lZVEtqVGM5SDJxeTJWNldvd0l6dWNXWXJTYXpzSFJfWEh1ME00NmxWMTB0cDhrT2JoWjhDTHptMkFvaVppS3pKOU9lQ3ZKWm5fanRXdUZnUHpJaEVOaDZOTExhQ2NCazFGenFhZG9uRjlzR3g3dmNEa0xjMkFZNFE?oc=5",
       "detected_at": "2026-12-13T13:07:27-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "court_argument",
+      "title": "Teen charged in Jacky Liang’s killing faces arraignment Monday after a weekend of rallies",
+      "outlet": "Yahoo News Singapore",
+      "published": "2026-12-14T00:24:29-08:00",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Va0RGTHYxNzVpWm0yYXNYazFYRXI4Q3NEQktxOEpmYjJRUkhNcV9nTjVsRmx0SHBPRF85OGs3NF9qN0RRTlFZNHdoNklFQ2loelI1cFNfV0ZEWXVMZ0NfenliaGttanEyVmJlS2swT0wxN3lqRmRYNU9qX2Fidw?oc=5",
+      "detected_at": "2026-12-14T03:29:57-08:00",
       "review_status": "pending_editorial_review"
     }
   ]

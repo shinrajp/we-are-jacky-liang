@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-13T13:07:28-08:00",
+  "last_updated": "2026-12-14T03:30:03-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-13T13:07:28-08:00",
-    "last_updated_display": "Dec 13, 2026, 1:07 PM PT",
+    "last_updated": "2026-12-14T03:30:03-08:00",
+    "last_updated_display": "Dec 14, 2026, 3:30 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -3253,6 +3253,61 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-14",
+      "outlet": "WCNC",
+      "headline": "Family of Jacky Liang attends Brooklyn vigil as calls for justice grow",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Rallies",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQc0M4MF9uR1dLRWV5LUdnd1k0bDdjT0g5b2VrSEdlVnUwOEFtaTRSVjBtUkgza0NsR0E4ZFd6OWNXclZsMElxMEYyOVkwYVhVUWxXTHhiTU44Rjd1VFNua2RMNGpsU21QbWNhX29Ic1RieDkxV0luNlRpM0xvYVNidnVtcEtxYkdMeUtxVE02WkVqYVFHanNkbGl5VlFnU0xyaVF0UzNIU2ptZ255NmtRZ1lKdDlmNjR2OXRXZkxBZENJVndycWhTSmxOTF9aT1VZRzc3YnZLUTU2Y3NEQ2tReWZHVC13MGVaVzBqTw?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T03:28:50-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "ABC7 New York",
+      "headline": "Jacky Liang subway beating death: 3 teen suspects due in Brooklyn court Monday",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjMtb05lODVvY2hpc0lwUzBCejQxSVpsU1Q1WlU5N0VOVkREYlFmYk5MLUNheGFONmkzb1RCbERQbGt1SzdBSUpfVTl0MFJYelU0dGM3UnhNYXJSZ0lrcUlPNFNnMDVDQmpuSGpLSVdPbmpkYnppaEdsMHpNc0ZWWDlNRWIyM1ZuaDNCMElMaklfWHpnbUR2N19ub0F6V1lJYl9iUWN2Q1NVR1lR0gGyAUFVX3lxTE1zdkRlR3cwbEdDejNFWFB4TDdTby14Wm5Pc0dDbjZ0c2xPMEp0by1UdU10WEJkU1VXT3FGenM5ZXlZQmdCV2EzZnhDLUxaa0tzVXM1RHUyeDEwVmw1aFN0SWJaYUlVY0JMREM5dXp5emd4Q2ZvdGNqUVl4eXBDeDRNc2IyNTVmX3BMS3hVTk1hX1Q0VElROUZyY3ctRDQtUmhGdzJ6alRBSGVfV25KVThpNXc?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T03:28:50-08:00"
+    },
+    {
+      "date": "2026-12-13",
+      "outlet": "South China Morning Post",
+      "headline": "Hundreds, including family, hold vigil in Brooklyn for Jacky Liang",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Rallies",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGZJdERrdFBGa2thS1NWUkJYTWVPRXBmSnpQMnppYzV4NzJ3WE5rS0J4TlNXQjg0SFphTU5iQ00za2JRc1B6NTZUM1J5WGxYNVBjNE5ZMFQ2WEhXQ1pSRDQtbGd5ZlhXMDJaR3dma2pwTUtpWGttQzkyU29hNjJSaV9CZ241QllUNzlESGFoTkx4MElTN3VYQXZnRTQ1YUE?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T03:28:50-08:00"
+    },
+    {
+      "date": "2026-12-13",
+      "outlet": "Block Club Chicago",
+      "headline": "Chinatown Rally Sees Huge Crowd Pay Tribune To Jacky Liang, Chef Killed In Brooklyn Attack",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "International",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSk9Hb0U1RGRyWDJUSkNsc1hRdW1Zd0hDMlZhT1VTTTg0aGxIVkE5Q3NFeFIyVkJPNWJPZ3VvWUlmNGt5Umc0aDBsc2tBT0l2Z005SVBVSmQtTEpvNVFZR2pOYzQtamdGSXRFU2lUTWpHamxoNmwzOXcxTlNqN0UtaEcwMnFEVjg5a0NyWjZ1YmQ1bHBqSEpxTGYwRUpIYVREbnJCT1NCdmJOY0JXTTl3Q0dZNGNqNTNOdzlUaHM2NzFoMVVSWnp0UDRn?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T03:28:50-08:00"
+    },
+    {
+      "date": "2026-12-13",
+      "outlet": "News12 | Brooklyn",
+      "headline": "Funeral arrangements underway for slain Brooklyn chef 'Jacky' Jie Cai Liang as community calls for safety",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWHRaNG5BV2t1LXVaRzFYX2xDQ0pNY2RmNmZENFhrSFpTTm9vX0FYRDFaZTJpY052VlJaMXdzbkp1Qmg4R0dZUFpoZWVMS0hoejlib1dZbmRHNlhOcXFORFNqdnowaVVmTjFOZzF6VzFEalVXci1kQmRKODhOLTEtMlRXMWxub0tVeTI2ZTN6VDFhdV9WeUxzYlJKb2NrVEt4dWhmNUJKRGdqc2NsRFA3c1BxMEx6Q3JXak1fenhBSEdESzFZTlNBZlhLc3oxakNoTmllWUlGNGoyS3cxX19OR3JmNHBaOVQ1YkdFVGljV1BBY25mRko4YQ?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T03:28:50-08:00"
+    },
     {
       "date": "2026-12-13",
       "outlet": "Gothamist",
