@@ -40,12 +40,20 @@ jobs:
 
       - name: Install free offline translation (Argos Translate + OpenCC, no API key)
         continue-on-error: true
+        env:
+          MT_LANGS: zh-Hans,zh-Hant
         run: |
           python3 -m pip install --quiet argostranslate opencc-python-reimplemented
           python3 - <<'PY'
           import argostranslate.package as p
           p.update_package_index()
-          want = {"zh", "ja", "ko", "hi", "vi", "tl"}
+          import os
+          # v3.13b: only install packages for the languages the MT step translates (MT_LANGS)
+          mt = os.environ.get("MT_LANGS", "zh-Hans,zh-Hant")
+          codes = {"zh-Hans": "zh", "zh-Hant": "zh", "ja": "ja", "ko": "ko", "hi": "hi", "vi": "vi", "tl": "tl"}
+          langs = list(codes) if mt.strip().lower() == "all" else [x.strip() for x in mt.split(",")]
+          want = {codes[l] for l in langs if l in codes}
+          print("MT languages:", langs, "packages:", sorted(want))
           have = {(x.from_code, x.to_code) for x in p.get_installed_packages()}
           for x in p.get_available_packages():
               if x.from_code == "en" and x.to_code in want and ("en", x.to_code) not in have:
@@ -55,6 +63,8 @@ jobs:
 
       - name: Run mechanical refresh (dataset refresh is stdlib only; translation step is optional)
         env:
+          # v3.13b: languages the Action machine-translates (others are left for hand translation)
+          MT_LANGS: zh-Hans,zh-Hant
           # Optional secrets:
           NYSENATE_API_KEY: ${{ secrets.NYSENATE_API_KEY }}
           MINOR_NAME_BLOCKLIST: ${{ secrets.MINOR_NAME_BLOCKLIST }}

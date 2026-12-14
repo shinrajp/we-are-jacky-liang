@@ -29,7 +29,25 @@ import time
 import urllib.parse
 import urllib.request
 
-LANGS = ["zh-Hant", "zh-Hans", "ko", "ja", "vi", "tl", "hi"]
+ALL_LANGS = ["zh-Hant", "zh-Hans", "ko", "ja", "vi", "tl", "hi"]
+# v3.13b: the Action machine-translates only these languages (Argos quality is poor for
+# ko/ja/vi/hi and unverified for tl). Override with env MT_LANGS="zh-Hant,zh-Hans" (comma list,
+# or "all"). Other languages stay untranslated so missing_translations.py flags them for
+# hand translation by the daily routine.
+DEFAULT_MT_LANGS = ["zh-Hans", "zh-Hant"]
+
+
+def mt_langs():
+    env = os.environ.get("MT_LANGS", "").strip()
+    if not env:
+        return [l for l in ALL_LANGS if l in DEFAULT_MT_LANGS]
+    if env.lower() == "all":
+        return list(ALL_LANGS)
+    want = [x.strip() for x in env.split(",") if x.strip()]
+    return [l for l in ALL_LANGS if l in want]
+
+
+LANGS = mt_langs()
 ARGOS_TO = {"zh-Hans": "zh", "zh-Hant": "zh", "ko": "ko", "ja": "ja", "vi": "vi", "tl": "tl", "hi": "hi"}
 MYMEMORY_TO = {"zh-Hant": "zh-TW", "zh-Hans": "zh-CN", "ko": "ko", "ja": "ja", "vi": "vi", "tl": "tl", "hi": "hi"}
 
