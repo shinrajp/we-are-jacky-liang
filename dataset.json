@@ -776,7 +776,7 @@
       "date": "2026-12-14",
       "category": "Case & Legal",
       "title": "17-year-old pleads not guilty to murder at arraignment",
-      "detail": "In Kings County Supreme Court in Brooklyn, the 17-year-old, prosecuted as an adult, pleaded not guilty to murder charges through his attorney and waived a public reading of the charges (CNN, NBC New York/AP, NY Post). The prosecutor argued at the hearing that he was \"at the center of everything\" (CNN, NY Post). No next court date had been reported as of 8:15 AM PT. The 15-year-old's and 13-year-old's Family Court proceedings were scheduled for Monday afternoon (Fox News); no outcome reported yet.",
+      "detail": "In Kings County Supreme Court in Brooklyn, the 17-year-old, whose case is in adult court, pleaded not guilty to murder charges through his attorney and waived a public reading of the charges (CNN, NBC New York/AP, NY Post). At a hearing on whether his case stays in adult court, the prosecutor argued he was \"at the center of everything.\" No ruling on adult court reported (CNN). No next court date had been reported as of 8:15 AM PT. The 15-year-old's and 13-year-old's Family Court proceedings were scheduled for Monday afternoon (Fox News); no outcome reported yet.",
       "sources": [
         {
           "source_name": "CNN (Dec 14, 2026)",
@@ -795,7 +795,7 @@
           "source_url": "https://www.foxnews.com/us/nyc-teen-enters-plea-murder-charge-deadly-subway-beating-chinese-chef-jacky-liang"
         }
       ],
-      "short": "The 17-year-old, prosecuted as an adult, pleaded not guilty to murder charges through his attorney. No next court date reported yet.",
+      "short": "The 17-year-old pleaded not guilty to murder charges through his attorney. At a hearing on whether his case stays in adult court, the prosecutor argued he was \"at the center of everything\"; no ruling reported.",
       "thumb_ref": "icon:court"
     },
     {
@@ -935,7 +935,7 @@
         ],
         "arrested": "2026-12-01",
         "judge": "Justice Craig Walker presided at the initial Youth Part arraignment (reported Dec 3). Judge for the Dec 14 arraignment on the murder indictment not confirmed in retrieved sources.",
-        "status": "Indicted for second-degree murder Dec 7; remanded to juvenile detention. Dec 14: pleaded not guilty to murder charges at arraignment in Kings County Supreme Court, through his attorney (CNN, NBC New York/AP, NY Post, Fox News). Prosecutors seek to keep the case in adult court; possible sentence 25 years to life if convicted (per Wikipedia citing NYT; WaPo).",
+        "status": "Indicted for second-degree murder Dec 7; remanded to juvenile detention. Dec 14: pleaded not guilty to murder charges at arraignment in Kings County Supreme Court, through his attorney (CNN, NBC New York/AP, NY Post, Fox News). At a hearing on whether his case stays in adult court, the prosecutor argued he was \"at the center of everything\"; no ruling on keeping the case in adult court reported (CNN). Possible sentence 25 years to life if convicted (per Wikipedia citing NYT; WaPo).",
         "next_hearing": {
           "date": null,
           "event": "Dec 14 arraignment held: pleaded not guilty. Next court date not reported as of Dec 14, 8:15 AM PT.",
@@ -952,7 +952,8 @@
         },
         "rulings": [
           "Remanded at initial arraignment (NY Post, Dec 3).",
-          "Dec 14: arraigned on the murder indictment; pleaded not guilty through his attorney (CNN, NBC New York/AP)."
+          "Dec 14: arraigned on the murder indictment; pleaded not guilty through his attorney (CNN, NBC New York/AP).",
+          "Dec 14: hearing held on whether the case stays in adult court; no ruling reported (CNN)."
         ],
         "sources": [
           {
@@ -1337,7 +1338,7 @@
     "transfer_and_statutory_limits": [
       {
         "item": "17-year-old",
-        "detail": "Charged in adult court (Youth Part under NY's Raise the Age framework); DA will argue to retain the case in adult court at the Dec 14 proceeding.",
+        "detail": "Charged in adult court (Youth Part under NY's Raise the Age framework). A hearing on keeping the case in adult court was held Dec 14; no ruling reported (CNN).",
         "sources": [
           {
             "source_name": "NBC New York (Dec 7, 2026)",
@@ -1346,6 +1347,10 @@
           {
             "source_name": "Washington Post (Dec 7, 2026)",
             "source_url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
+          },
+          {
+            "source_name": "CNN (Dec 14, 2026)",
+            "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
           }
         ]
       },
@@ -1476,7 +1481,7 @@
           },
           {
             "date": "2026-12-14",
-            "event": "UPCOMING: arraignment on murder indictment; retention in adult court to be addressed"
+            "event": "Arraignment on murder indictment: pleaded not guilty; hearing on keeping the case in adult court held, no ruling reported (CNN)"
           }
         ],
         "defense_arguments": [
@@ -1491,11 +1496,11 @@
           "DA Gonzalez: 'no doubt in my mind' the suspects were the physical aggressors and Liang acted in self-defense; DA intends to try the 17-year-old as an adult.",
           "CBS News reports prior assault, gun and burglary arrests."
         ],
-        "court_ruling_status": "Bail denied / remanded to juvenile detention. Indicted for murder Dec 7. Faces 25 years to life if convicted as an adult. Dec 14: pleaded not guilty at arraignment on the murder indictment (CNN, NBC New York/AP).",
+        "court_ruling_status": "Bail denied / remanded to juvenile detention. Indicted for murder Dec 7. Faces 25 years to life if convicted as an adult. A hearing on keeping the case in adult court was held Dec 14; no ruling reported (CNN). Dec 14: pleaded not guilty at arraignment on the murder indictment (CNN, NBC New York/AP).",
         "key_takeaways": [
           "The defense's public record so far is about release conditions, not a justification for the beating.",
           "The charging documents describe punches to Liang's head while he lay on the platform — incompatible with self-defense.",
-          "The Dec 14 hearing decides whether the case stays in adult court."
+          "A hearing on whether the case stays in adult court was held Dec 14; no ruling reported (CNN)."
         ],
         "sources": [
           {
@@ -3048,7 +3053,7 @@
         }
       ]
     },
-    "status_note": "Newsweek (Dec 13) reports the campaign page has not been accepting donations since the evening of Dec 12; the total stood at $12,330,472 (160K donations) when re-checked Dec 13. No GoFundMe or organizer statement on the reason found. The ~$13.2M figure could NOT be verified. GoFundMe told the Washington Post it is among its 10 largest ever.",
+    "status_note": "Newsweek (Dec 13) reports the campaign page has not been accepting donations since the evening of Dec 12; the total stood at $12,330,472 (160K donations) when re-checked Dec 13. No GoFundMe or organizer statement on the reason found. The ~$13.2M figure could NOT be verified. GoFundMe told the Washington Post it is among its 10 largest ever. CNN (Dec 14) reports the GoFundMe is no longer accepting donations and is the largest fundraiser on the platform this year.",
     "status_sources": [
       {
         "source_name": "Newsweek (Dec 13, 2026)",
@@ -3065,6 +3070,10 @@
       {
         "source_name": "Washington Post (Dec 12, 2026)",
         "source_url": "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/"
+      },
+      {
+        "source_name": "CNN (Dec 14, 2026)",
+        "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
       }
     ],
     "milestones": [
@@ -3909,7 +3918,7 @@
         },
         {
           "postedAt": "2026-12-14T12:31:33.000Z",
-          "quote": "'Proof Jacky Liang was just another disposable chink is how much they are making Me the star of the show.'",
+          "quote": "'Proof Jacky Liang was just another disposable ch*nk is how much they are making Me the star of the show.' [slur masked]",
           "url": "https://x.com/iiwasinthee212/status/2132453436985659806",
           "engagement": {
             "likes": 280,
@@ -6221,7 +6230,7 @@
   },
   "headline": {
     "title": "17-year-old pleads not guilty to murder at arraignment in Jacky Liang killing",
-    "short": "His attorney entered the plea in Brooklyn Supreme Court on Monday, Dec 14. The 15-year-old's Family Court hearing was set for Monday afternoon; no outcome reported yet.",
+    "short": "His attorney entered the plea in Brooklyn Supreme Court on Monday, Dec 14. At a hearing on whether his case stays in adult court, the prosecutor argued he was \"at the center of everything.\" No ruling on adult court reported. The 15-year-old's Family Court hearing was set for Monday afternoon; no outcome reported yet.",
     "date": "2026-12-14",
     "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next",
     "source_label": "CNN (Dec 14, 2026)",
