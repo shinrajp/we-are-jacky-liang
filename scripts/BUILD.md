@@ -47,3 +47,11 @@ Each entry: `name`, `role`, `party` (+ `party_source`), `duty`, `status` ("No pu
 ### Headshots
 
 `template.html` embeds a `<script type="application/json" id="hs-data">` block (name -> 96px JPEG data URI), so the page still makes no external requests. Source files and provenance are committed in `headshots/` (`headshots/credits.json`). Priority: official U.S. Congress portrait (public domain, unitedstates.io images project), then the person's own public X profile image (400x400, resized), then an initials avatar. Public figures only; never minors or private individuals. The footer credit line is the `hs.credit` UI key.
+
+## v3.6 infographics
+
+Four graphics (legal-path flowchart, accountability scorecard, case timeline, claim vs. fact cards) are rendered client-side in template.html from dataset.json -> `infographics` (plus `judicial_proceedings`, `expected_to_act`, `case_timeline`, `fact_checks`). Both build_index.py and auto_refresh.py only inject the dataset, so the graphics stay current automatically.
+
+- Daily routine: keep `infographics.legal_path.markers` (defendant matched by AGE string only; lane 12-13|14-15|16-17; at F = Family Court, Y = Youth Part), `infographics.timeline_keys` ([date, title] pairs that must exist in case_timeline) and `infographics.claims` (fact-check ids; the claim must be attributed to a specific public account, never a private person) up to date.
+- New strings need dt entries in translations.json; missing_translations.py must stay at 0.
+- "Save as image" draws a 1200x675 PNG on a canvas (no libraries, no network) in the current language and theme, with the site URL and a source line. Never draw the attack photo or the son's photo.

@@ -723,8 +723,8 @@
     {
       "date": "2026-12-18",
       "category": "Case & Legal",
-      "title": "UPCOMING: Funeral in Brooklyn",
-      "detail": "Funeral reported for Friday, Dec 18 in Brooklyn.",
+      "title": "UPCOMING: Funeral at Wan Shou Funeral Home, Brooklyn",
+      "detail": "The family scheduled the funeral for Friday, Dec 18 at Wan Shou Funeral Home in Brooklyn; the service time has not been announced.",
       "sources": [
         {
           "source_name": "The Brooklyn Current",
@@ -5389,6 +5389,200 @@
       },
       {
         "name": "Sam Sutton"
+      }
+    ]
+  },
+  "infographics": {
+    "legal_path": {
+      "title": "How New York handles a minor charged with a violent felony",
+      "intro": "The path depends on the child's age on the day of the offense, not their age today.",
+      "lanes": [
+        {
+          "id": "12-13",
+          "label": "Age 12–13",
+          "text": "A 12-year-old cannot be prosecuted as an adult for any crime: the case goes to Family Court as juvenile delinquency. A 13-year-old also goes to Family Court unless charged with second-degree murder, which makes them a 'juvenile offender' in the Youth Part of adult court.",
+          "removal": "",
+          "statutes": "FCA § 301.2 · PL § 30.00(2)",
+          "sources": [
+            {
+              "source_name": "Family Court Act § 301.2 (definitions)",
+              "source_url": "https://elyphived.com/us-ny/fca/301.2"
+            },
+            {
+              "source_name": "N.Y. Penal Law § 30.00 (infancy)",
+              "source_url": "https://newyork.public.law/laws/n.y._penal_law_section_30.00"
+            }
+          ]
+        },
+        {
+          "id": "14-15",
+          "label": "Age 14–15",
+          "text": "Charged with a listed serious felony (such as second-degree murder, first-degree manslaughter, assault or robbery): 'juvenile offender', and the case starts in the Youth Part of adult court. Other charges go to Family Court.",
+          "removal": "The Youth Part can send a juvenile offender's case to Family Court in the interests of justice; for second-degree murder, only with the DA's consent.",
+          "statutes": "PL § 30.00(2) · CPL § 722.10 · CPL § 722.22",
+          "sources": [
+            {
+              "source_name": "N.Y. Penal Law § 30.00 (infancy)",
+              "source_url": "https://newyork.public.law/laws/n.y._penal_law_section_30.00"
+            },
+            {
+              "source_name": "CPL § 722.10 (Youth Part)",
+              "source_url": "https://elyphived.com/us-ny/cpl/722.10"
+            },
+            {
+              "source_name": "CPL § 722.22 (removal of juvenile offender)",
+              "source_url": "https://elyphived.com/us-ny/cpl/722.22"
+            },
+            {
+              "source_name": "NYS DCJS: Youth Part of Criminal Court processing",
+              "source_url": "https://criminaljustice.ny.gov/youth-part-criminal-court-processing"
+            }
+          ]
+        },
+        {
+          "id": "16-17",
+          "label": "Age 16–17",
+          "text": "Since Raise the Age, every felony charge against a 16- or 17-year-old ('adolescent offender') starts in the Youth Part of adult court.",
+          "removal": "Non-violent felonies move to Family Court within 30 days unless the DA shows extraordinary circumstances. For a class A or violent felony, the case stays in the Youth Part only if the DA proves significant physical injury, display of a firearm or deadly weapon, or unlawful sexual conduct.",
+          "statutes": "CPL § 722.10 · CPL § 722.23",
+          "sources": [
+            {
+              "source_name": "CPL § 722.10 (Youth Part)",
+              "source_url": "https://elyphived.com/us-ny/cpl/722.10"
+            },
+            {
+              "source_name": "CPL § 722.23 (removal of adolescent offender)",
+              "source_url": "https://elyphived.com/us-ny/cpl/722.23"
+            },
+            {
+              "source_name": "NYSenate.gov: CPL § 722.23",
+              "source_url": "https://www.nysenate.gov/legislation/laws/CPL/722.23"
+            },
+            {
+              "source_name": "NY Courts: Adolescent offenders",
+              "source_url": "https://www.nycourts.gov/help/criminal/adolescent-offenders"
+            },
+            {
+              "source_name": "NYS DCJS: Youth Part of Criminal Court processing",
+              "source_url": "https://criminaljustice.ny.gov/youth-part-criminal-court-processing"
+            }
+          ]
+        }
+      ],
+      "family_label": "Family Court",
+      "family_text": "Juvenile delinquency case. For a felony, initial placement is capped at 18 months and can be extended a year at a time.",
+      "family_sources": [
+        {
+          "source_name": "Family Court Act § 353.3 (placement)",
+          "source_url": "https://elyphived.com/us-ny/fca/353.3"
+        },
+        {
+          "source_name": "Family Court Act § 355.3 (extension of placement)",
+          "source_url": "https://elyphived.com/us-ny/fca/355.3"
+        }
+      ],
+      "youth_label": "Youth Part of adult court",
+      "youth_text": "Criminal prosecution in a superior court part whose judges are trained in juvenile justice.",
+      "youth_sources": [
+        {
+          "source_name": "CPL § 722.10 (Youth Part)",
+          "source_url": "https://elyphived.com/us-ny/cpl/722.10"
+        },
+        {
+          "source_name": "NYS DCJS: Youth Part of Criminal Court processing",
+          "source_url": "https://criminaljustice.ny.gov/youth-part-criminal-court-processing"
+        }
+      ],
+      "footnote": "Raise the Age was passed on April 10, 2017. It applied to 16-year-olds from Oct 1, 2018 and to 17-year-olds from Oct 1, 2019.",
+      "footnote_sources": [
+        {
+          "source_name": "NY Courts law library: When was Raise the Age passed?",
+          "source_url": "https://askalawlibrarian.nycourts.gov/legalresearch/faq/274748"
+        },
+        {
+          "source_name": "NYS DCJS: Raise the Age Task Force final report",
+          "source_url": "https://criminaljustice.ny.gov/system/files/documents/2026/07/final-report-raise-the-age-task-force-12-22-20.pdf"
+        }
+      ],
+      "markers": [
+        {
+          "match": "17-year-old",
+          "lane": "16-17",
+          "at": "Y"
+        },
+        {
+          "match": "13-year-old",
+          "lane": "12-13",
+          "at": "F"
+        },
+        {
+          "match": "15-year-old",
+          "lane": "14-15",
+          "at": "F"
+        }
+      ]
+    },
+    "timeline_keys": [
+      [
+        "2026-11-25",
+        "Attack at Fort Hamilton Parkway station, Brooklyn"
+      ],
+      [
+        "2026-11-27",
+        "12-year-old boy arrested"
+      ],
+      [
+        "2026-12-01",
+        "17-year-old arrested; arraigned"
+      ],
+      [
+        "2026-12-02",
+        "15-year-old girl arrested; Mayor's first public comment"
+      ],
+      [
+        "2026-12-04",
+        "Jacky Liang dies; first indictment"
+      ],
+      [
+        "2026-12-05",
+        "Thousands march across the Brooklyn Bridge"
+      ],
+      [
+        "2026-12-06",
+        "Medical examiner rules homicide"
+      ],
+      [
+        "2026-12-11",
+        "Family Court hearings for the 13- and 15-year-olds"
+      ],
+      [
+        "2026-12-12",
+        "National Jacky Liang Day"
+      ],
+      [
+        "2026-12-14",
+        "UPCOMING: 17-year-old's arraignment on murder indictment"
+      ],
+      [
+        "2026-12-18",
+        "UPCOMING: Funeral at Wan Shou Funeral Home, Brooklyn"
+      ]
+    ],
+    "claims": [
+      {
+        "id": "fc-01-swung-first",
+        "attributed": "Reposted by Azealia Banks (@iiwasinthee212) on X, Dec 12, 2026 (original post by @celebrikid)",
+        "truth": "Video and an NYPD detective's account show the then-12-year-old approached Liang first and knocked off his hat; the DA said the suspects were the physical aggressors. Liang then fled and was chased onto the platform."
+      },
+      {
+        "id": "fc-04-banks-character-attacks",
+        "attributed": "Azealia Banks (@iiwasinthee212) on X, Dec 7–8, 2026",
+        "truth": "Reporting describes Liang as a U.S. permanent resident chef. No police statement, court filing or credible outlet reported he was undocumented, trafficked or using drugs; X added a Community Note to the post."
+      },
+      {
+        "id": "fc-05-judge-said-punched-first",
+        "attributed": "Fox News (@FoxNews) on X, Dec 11, 2026",
+        "truth": "The judge made no such finding. ABC7 reported the judge did not address the allegation; the ruling was that the city had not shown the 15-year-old instigated the confrontation."
       }
     ]
   }
