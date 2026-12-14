@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-14T07:58:30-08:00",
+  "last_updated": "2026-12-14T08:14:50-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-14T07:58:30-08:00",
-    "last_updated_display": "Dec 14, 2026, 7:58 AM PT",
+    "last_updated": "2026-12-14T08:14:50-08:00",
+    "last_updated_display": "Dec 14, 2026, 8:14 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -29,7 +29,7 @@
       "id": "fundraiser",
       "title": "Family fundraiser",
       "display": "$12.35M",
-      "value": 12348820,
+      "value": 12349519,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -115,15 +115,19 @@
     },
     {
       "id": "next_court",
-      "title": "Next court date",
-      "display": "Mon Dec 14",
-      "value": "2026-12-14",
-      "unit": "date",
-      "label": "17-year-old arraignment on murder indictment",
+      "title": "Arraignment, 17-year-old",
+      "display": "Not guilty",
+      "value": "not guilty plea",
+      "unit": "plea",
+      "label": "Pleaded not guilty to murder charges, Dec 14; next date not yet reported",
       "sources": [
         {
-          "source_name": "NBC New York (Dec 7, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        },
+        {
+          "source_name": "NBC New York / AP (Dec 14, 2026)",
+          "source_url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/"
         }
       ]
     },
@@ -771,19 +775,27 @@
     {
       "date": "2026-12-14",
       "category": "Case & Legal",
-      "title": "UPCOMING: 17-year-old's arraignment on murder indictment",
-      "detail": "Expected arraignment in Kings County Supreme Court (Youth Part) on the upgraded murder indictment; prosecutors will seek to keep the case in adult court. The 15-year-old's Family Court matter also returns Monday.",
+      "title": "17-year-old pleads not guilty to murder at arraignment",
+      "detail": "In Kings County Supreme Court in Brooklyn, the 17-year-old, prosecuted as an adult, pleaded not guilty to murder charges through his attorney and waived a public reading of the charges (CNN, NBC New York/AP, NY Post). The prosecutor argued at the hearing that he was \"at the center of everything\" (CNN, NY Post). No next court date had been reported as of 8:15 AM PT. The 15-year-old's and 13-year-old's Family Court proceedings were scheduled for Monday afternoon (Fox News); no outcome reported yet.",
       "sources": [
         {
-          "source_name": "NBC New York (Dec 7, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
         },
         {
-          "source_name": "ABC7 New York (Dec 11, 2026)",
-          "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
+          "source_name": "NBC New York / AP (Dec 14, 2026)",
+          "source_url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/"
+        },
+        {
+          "source_name": "New York Post live updates (Dec 14, 2026)",
+          "source_url": "https://nypost.com/2026/12/14/us-news/jacky-liang-subway-beating-case-live-updates/"
+        },
+        {
+          "source_name": "Fox News (Dec 14, 2026)",
+          "source_url": "https://www.foxnews.com/us/nyc-teen-enters-plea-murder-charge-deadly-subway-beating-chinese-chef-jacky-liang"
         }
       ],
-      "short": "Expected arraignment in Kings County Supreme Court on the upgraded murder indictment; prosecutors will seek to keep it in adult court.",
+      "short": "The 17-year-old, prosecuted as an adult, pleaded not guilty to murder charges through his attorney. No next court date reported yet.",
       "thumb_ref": "icon:court"
     },
     {
@@ -923,23 +935,24 @@
         ],
         "arrested": "2026-12-01",
         "judge": "Justice Craig Walker presided at the initial Youth Part arraignment (reported Dec 3). Judge for the Dec 14 arraignment on the murder indictment not confirmed in retrieved sources.",
-        "status": "Indicted for second-degree murder Dec 7; remanded to juvenile detention. Prosecutors seek to keep the case in adult court; possible sentence 25 years to life if convicted (per Wikipedia citing NYT; WaPo).",
+        "status": "Indicted for second-degree murder Dec 7; remanded to juvenile detention. Dec 14: pleaded not guilty to murder charges at arraignment in Kings County Supreme Court, through his attorney (CNN, NBC New York/AP, NY Post, Fox News). Prosecutors seek to keep the case in adult court; possible sentence 25 years to life if convicted (per Wikipedia citing NYT; WaPo).",
         "next_hearing": {
-          "date": "2026-12-14",
-          "event": "Arraignment on murder indictment; retention in adult court (removal to Family Court) to be addressed",
+          "date": null,
+          "event": "Dec 14 arraignment held: pleaded not guilty. Next court date not reported as of Dec 14, 8:15 AM PT.",
           "sources": [
             {
-              "source_name": "NBC New York (Dec 7, 2026)",
-              "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+              "source_name": "CNN (Dec 14, 2026)",
+              "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
             },
             {
-              "source_name": "Washington Post (Dec 7, 2026)",
-              "source_url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
+              "source_name": "NBC New York / AP (Dec 14, 2026)",
+              "source_url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/"
             }
           ]
         },
         "rulings": [
-          "Remanded at initial arraignment (NY Post, Dec 3)."
+          "Remanded at initial arraignment (NY Post, Dec 3).",
+          "Dec 14: arraigned on the murder indictment; pleaded not guilty through his attorney (CNN, NBC New York/AP)."
         ],
         "sources": [
           {
@@ -957,6 +970,18 @@
           {
             "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
             "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+          },
+          {
+            "source_name": "CNN (Dec 14, 2026)",
+            "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+          },
+          {
+            "source_name": "NBC New York / AP (Dec 14, 2026)",
+            "source_url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/"
+          },
+          {
+            "source_name": "New York Post live updates (Dec 14, 2026)",
+            "source_url": "https://nypost.com/2026/12/14/us-news/jacky-liang-subway-beating-case-live-updates/"
           }
         ],
         "crime_sources": [
@@ -1028,12 +1053,12 @@
         "judge": "Judge Raymi Ramseur-Usher (Family Court)",
         "status": "Cannot be tried as an adult because he was 12 at the time; faces up to 18 months' placement, extendable a year at a time until age 18. On Dec 11 the judge excused his appearance and kept him in a non-secure group home, rejecting prosecutors' request for secure detention; prosecutors were granted a one-week delay.",
         "next_hearing": {
-          "date": null,
-          "event": "Next Family Court date not confirmed in retrieved sources (a one-week delay was reported)",
+          "date": "2026-12-14",
+          "event": "Family Court proceedings continued Monday, Dec 14, afternoon (Fox News); outcome not yet reported",
           "sources": [
             {
-              "source_name": "FOX 5 New York",
-              "source_url": "https://www.fox5ny.com/news/brooklyn-subway-murder-jacky-liang-suspects-due-in-nyc-family-court"
+              "source_name": "Fox News (Dec 14, 2026)",
+              "source_url": "https://www.foxnews.com/us/nyc-teen-enters-plea-murder-charge-deadly-subway-beating-chinese-chef-jacky-liang"
             }
           ]
         },
@@ -1215,10 +1240,10 @@
         ],
         "arrested": "2026-12-02",
         "judge": "Judge Raymi Ramseur-Usher (Family Court)",
-        "status": "Dec 11: judge declined immediate release but said she could reconsider with adequate Connecticut supervision; rejected the city's claim the girl instigated the confrontation; fact-finding hearing delayed at least a week.",
+        "status": "Dec 11: judge declined immediate release but said she could reconsider with adequate Connecticut supervision; rejected the city's claim the girl instigated the confrontation; fact-finding hearing delayed at least a week. Gothamist (Dec 11): the judge agreed to delay the fact-finding hearing for at least a week, and the girl was to remain in juvenile detention until at least Monday, when the judge said she would decide on release after the court looked at at-home supervision. Dec 14 afternoon proceedings were scheduled (Fox News); no outcome reported as of 8:15 AM PT.",
         "next_hearing": {
           "date": "2026-12-14",
-          "event": "Return to Family Court on release/supervision (reported for Monday)",
+          "event": "Return to Family Court on release/supervision (Monday, Dec 14, afternoon); outcome not yet reported",
           "sources": [
             {
               "source_name": "ABC7 New York (Dec 11, 2026)",
@@ -1227,6 +1252,10 @@
             {
               "source_name": "The Guardian (Dec 11, 2026)",
               "source_url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack"
+            },
+            {
+              "source_name": "Gothamist (Dec 11, 2026)",
+              "source_url": "https://gothamist.com/news/brooklyn-judge-delays-hearing-for-girl-charged-in-connection-with-jie-cai-liangs-death"
             }
           ]
         },
@@ -1462,7 +1491,7 @@
           "DA Gonzalez: 'no doubt in my mind' the suspects were the physical aggressors and Liang acted in self-defense; DA intends to try the 17-year-old as an adult.",
           "CBS News reports prior assault, gun and burglary arrests."
         ],
-        "court_ruling_status": "Bail denied / remanded to juvenile detention. Indicted for murder Dec 7. Faces 25 years to life if convicted as an adult. Next: Dec 14 arraignment on the murder indictment.",
+        "court_ruling_status": "Bail denied / remanded to juvenile detention. Indicted for murder Dec 7. Faces 25 years to life if convicted as an adult. Dec 14: pleaded not guilty at arraignment on the murder indictment (CNN, NBC New York/AP).",
         "key_takeaways": [
           "The defense's public record so far is about release conditions, not a justification for the beating.",
           "The charging documents describe punches to Liang's head while he lay on the platform — incompatible with self-defense.",
@@ -2249,9 +2278,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12348820,
+          "value": 12349519,
           "unit": "USD",
-          "label": "$12,348,820 GoFundMe (page, Dec 14)",
+          "label": "$12,349,519 GoFundMe (page, Dec 14)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -2983,9 +3012,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12348820,
+      "value": 12349519,
       "unit": "USD",
-      "label": "$12,348,820 raised of $11.1M goal (page retrieved Dec 14, 2026)",
+      "label": "$12,349,519 raised of $11.1M goal (page retrieved Dec 14, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3253,6 +3282,61 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-14",
+      "outlet": "Fox News",
+      "headline": "Trucks outside Brooklyn courthouse demand justice for Jacky Liang",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ucThrcWJBZ05VNzhURjUzUWJvNklodXhyd2VnX0xIQTRIYWNWSU5fV0w4T3NwTHVkdGJnaVhkVldQS1c5bG5ER1V3MGVTTHZhTG1jNnFB?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T08:13:17-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "CBS News",
+      "headline": "3 teens accused of killing Jacky Liang in NYC subway attack due in court",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2QweVk4NkZwbVRQV3BVbV9LOEdUZ011ME83cWRSUElhQzd4MnpzQklIdHdKSXVvMGo5SkJPYzhLQzlIME1ac1VGOHNuTzE2TnVCM0NhSzJKQzJJSUFIampPZVktQ1ljVDdlajZyeXB4VFpvS0lzamN1Q2lJaXVGT0VnR0lxVXp3WXRaTmNZT0k?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T08:13:17-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "South China Morning Post",
+      "headline": "Jacky Liang’s son attends New York subway vigil in weekend of global protest",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Rallies",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUx5ZUlnTFdRZV9FVWZLQVV6Q3ViMmJHS2V2LXJxX2JiRzVLUEd3REZTVDRPTkxCbnY3TmdpWnlXb0ZYOWM4TGM0QTBBbzVqazdoZUN2dEZiYnJzQlNaVmxxN1RlMnFxbmRiaVhUS1JaRmdBeFdJenhHWTBwV2g5X3RHQzhrY21hN1pvWFNkSWh5ZUVzYVpucG1PRTUzUFA1S0VBOWN3QjZjdWJmdHI4T19jSmY0bzlzeHVrYlRIUWJacHFuVGc?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T08:13:17-08:00"
+    },
+    {
+      "date": "2026-12-13",
+      "outlet": "ABC7 New York",
+      "headline": "Jacky Liang rallies held as teen suspects return to court",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYUljeTlCVnFMdzl6MEt1akdJczRIcmpMcjg4YUItVkM1alRRSllTS3dnTkwweThaTjBzZVJ6RktUUGhVZUZzN1ljUU9sa0RBMXh2SWlkR0dSX1lnaWl5MjUyTENYSktIQXB6MXNzT1NmcmNBa2l2Mk9TMDk5bk1zVExGVdIBiAFBVV95cUxQS3lGTEFDRWJHYy1GSXFlQ3RhR21PRTVhME9tNmNvWUFGT3VSOG9SR3FzajBHdU5YWGZLVDJfYVFzU0VtUEVHU1FrS2owUTRaNG9DSnAtb1dHWG9RNUhIcWd1RVo3eGZHc3VVTjRPeVNjOGxXQnJEWjBmZVdNOWxYSmRWZlhxUGxP?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T08:13:17-08:00"
+    },
+    {
+      "date": "2026-12-13",
+      "outlet": "NBC New York",
+      "headline": "Mamdani on killing of Jacky Liang as 17-year-old heads to court",
+      "summary": "Auto-added from Google News RSS; pending editorial review.",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQUktRlR2LWw2VUdZT09xbTh0SVRlQV9uaFVVTFYzSVZmVHpXd0ItUmpMLVZ6bVlqX0twRDRjeGJfRk1lWXhaOG8ybmFPdzN1TVpDR0hnUGhrclhOdVhuUTB2dHRkcDJpeEdUUHZ2dlBZZjQ4NFlIa0c3cVl2TVlXRnZtOUNQb0k2bERXU2o2X3RULUhtbTlkNU91eU1WeWE2dy01YkxmeU5jN1doTHVJcnVvWTZGRjRITzZBVFdycVh6bDhUcVHSAc4BQVVfeXFMTTV6dGFiYVNZbnczOWdmVmNiazB3ek90eDNFMXBVQkRKWlZmV2lEQm8wLUIzbEVuRFVaSmdKZi16enEteWJQOWt3a1Zrdm1DT2VjSTRjRWt5RlVERGowTnBFLTNpamItdGJUNnlqV0phZnhoNE5PeGZzR2szU2UyNjk5bUxBb1QtZlc5LV9PZWdjX3VlaTJEcW53ZW96UkJiaTRSWnAzbkNoU3lOdHpuYkQ0NEhndU81c1hUM1JSTE1lRlc0WktoS2ZZR29ucnc?oc=5",
+      "auto_added": true,
+      "review_status": "pending_editorial_review",
+      "auto_added_at": "2026-12-14T08:13:17-08:00"
+    },
     {
       "date": "2026-12-14",
       "outlet": "Fox News",
@@ -3656,7 +3740,7 @@
       "name": "Azealia Banks",
       "handle": "@iiwasinthee212",
       "role": "Recording artist (public figure)",
-      "dates": "2026-12-07 to 2026-12-13 (PT)",
+      "dates": "2026-12-07 to 2026-12-14 (PT)",
       "statements": [
         {
           "postedAt": "2026-12-08T03:26:50.000Z",
@@ -3768,6 +3852,24 @@
           "factCheckSourceUrl": null
         },
         {
+          "postedAt": "2026-12-13T12:24:52.000Z",
+          "quote": "'Another part of this is that I live in Israel. The chinese are superantisemitic and trying to make a point. The show is postponed to a later date. Im going to enjoy my holiday'",
+          "url": "https://x.com/iiwasinthee212/status/2132089368563077182",
+          "engagement": {
+            "likes": 115,
+            "reposts": 2,
+            "views": 14591,
+            "retrieved_at": "2026-12-13T07:53:00-08:00"
+          },
+          "majorNewsPickup": false,
+          "response": "Her response to the Sony Hall show's removal; Speaker Menin later said Blue Note Entertainment Group officially canceled it (FOX 5 NY).",
+          "flaggedAs": [
+            "hateful generalization about an ethnic group"
+          ],
+          "factCheck": null,
+          "factCheckSourceUrl": null
+        },
+        {
           "postedAt": "2026-12-13T14:01:50.000Z",
           "quote": "'You constitutionally cannot defame a dead person, im well within my rights to assert that jacky liang is a victim of some elaborate human trafficking scheme involving counterfeit visa mills and was certainly on drugs the moment he tried fighting five kids and hilariously lost.'",
           "url": "https://x.com/iiwasinthee212/status/2132113770289779093",
@@ -3787,19 +3889,57 @@
           "factCheckSourceUrl": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         },
         {
-          "postedAt": "2026-12-13T12:24:52.000Z",
-          "quote": "'Another part of this is that I live in Israel. The chinese are superantisemitic and trying to make a point. The show is postponed to a later date. Im going to enjoy my holiday'",
-          "url": "https://x.com/iiwasinthee212/status/2132089368563077182",
+          "postedAt": "2026-12-13T22:26:51.000Z",
+          "quote": "'Whoa so the plot Twist is that Jacky Liang married his male cousin for a green card ..... \n\n@PaperboyPrince @trillionarian 🤣'",
+          "url": "https://x.com/iiwasinthee212/status/2132240862960849228",
           "engagement": {
-            "likes": 115,
-            "reposts": 2,
-            "views": 14591,
-            "retrieved_at": "2026-12-13T07:53:00-08:00"
+            "likes": 301,
+            "reposts": 24,
+            "views": 36746,
+            "retrieved_at": "2026-12-14T08:17:00-08:00"
           },
           "majorNewsPickup": false,
-          "response": "Her response to the Sony Hall show's removal; Speaker Menin later said Blue Note Entertainment Group officially canceled it (FOX 5 NY).",
+          "response": "Posted after the Sony Hall cancellation was confirmed. No specific news pickup of this post found.",
           "flaggedAs": [
-            "hateful generalization about an ethnic group"
+            "false claim (unsupported allegation)",
+            "mocks the victim"
+          ],
+          "factCheck": "No police statement, court filing or credible outlet has reported this claim about Liang.",
+          "factCheckSourceUrl": null
+        },
+        {
+          "postedAt": "2026-12-14T12:31:33.000Z",
+          "quote": "'Proof Jacky Liang was just another disposable chink is how much they are making Me the star of the show.'",
+          "url": "https://x.com/iiwasinthee212/status/2132453436985659806",
+          "engagement": {
+            "likes": 280,
+            "reposts": 18,
+            "views": 20690,
+            "retrieved_at": "2026-12-14T08:17:00-08:00"
+          },
+          "majorNewsPickup": false,
+          "response": "Posted on the morning of the scheduled (canceled) Dec 14 Sony Hall show. No specific news pickup of this post found.",
+          "flaggedAs": [
+            "hate speech (ethnic slur)",
+            "victim-dismissive"
+          ],
+          "factCheck": null,
+          "factCheckSourceUrl": null
+        },
+        {
+          "postedAt": "2026-12-14T12:35:57.000Z",
+          "quote": "'The chinese kill each other and harvest each others organs everyday. I dont want to hear about nor do i care about the chinese and their stone age bullshit. Leave me the fuck alone!'",
+          "url": "https://x.com/iiwasinthee212/status/2132454546093863302",
+          "engagement": {
+            "likes": 64,
+            "reposts": 5,
+            "views": 7363,
+            "retrieved_at": "2026-12-14T08:17:00-08:00"
+          },
+          "majorNewsPickup": false,
+          "response": "No specific news pickup of this post found.",
+          "flaggedAs": [
+            "hate speech (generalization about an ethnic group)"
           ],
           "factCheck": null,
           "factCheckSourceUrl": null
@@ -3858,7 +3998,7 @@
       "venueActions": [
         {
           "venue": "Sony Hall (Manhattan)",
-          "action": "Dec 14 'Liquorice Champagne' concert officially CANCELED: NYC Council Speaker Julie Menin said on X on Sunday, Dec 13 that she confirmed with Blue Note Entertainment Group the show was canceled. (Earlier: listing removed Dec 11; Banks called it 'postponed'.)",
+          "action": "Dec 14 'Liquorice Champagne' concert officially CANCELED: NYC Council Speaker Julie Menin said on X on Sunday, Dec 13 that she confirmed with Blue Note Entertainment Group the show was canceled. (Earlier: listing removed Dec 11; Banks called it 'postponed'.) That Grape Juice (Dec 14) reports Ticketmaster told ticketholders the organizer canceled the event and refunds would go back to the original payment method; Banks continued to say she had postponed it herself.",
           "date": "2026-12-13",
           "sourceName": "FOX 5 New York; New York Post",
           "sourceUrl": "https://www.fox5ny.com/news/azealia-banks-manhattan-concert-postponed-nyc-lawmakers-push-cancel-show-over-jacky-liang-remarks"
@@ -3900,6 +4040,10 @@
         {
           "source_name": "@nypmetro on X — NY Post: concert canceled (Dec 13, 2026)",
           "source_url": "https://x.com/nypmetro/status/2132140118475436336"
+        },
+        {
+          "name": "That Grape Juice (Dec 14, 2026)",
+          "url": "https://thatgrapejuice.net/2026/12/azealia-banks-nyc-concert-officially-canceled-after-jacky-liang-backlash-rapper-doubles-down/"
         }
       ],
       "notes": "Engagement counts are X API public metrics retrieved Dec 12, 2026 ~11:12 PM PT. Posts listed are those directly referencing Liang/the case or Chinese people in this period; tracker does not endorse any characterization beyond cited coverage."
@@ -5678,7 +5822,7 @@
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
   },
   "expected_to_act": {
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
     "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were checked on Dec 13, 2026. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
@@ -5702,8 +5846,8 @@
         "role": "NYC Council Member (District 38)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 13, 2026",
-        "lastChecked": "2026-12-13",
+        "status": "No public statement or action found as of Dec 14, 2026",
+        "lastChecked": "2026-12-14",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-38",
@@ -5732,8 +5876,8 @@
         "role": "NYC Council Member (District 44)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 13, 2026",
-        "lastChecked": "2026-12-13",
+        "status": "No public statement or action found as of Dec 14, 2026",
+        "lastChecked": "2026-12-14",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-44",
@@ -5762,8 +5906,8 @@
         "role": "U.S. Representative (NY-10)",
         "party": "Democratic",
         "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 13, 2026",
-        "lastChecked": "2026-12-13",
+        "status": "No public statement or action found as of Dec 14, 2026",
+        "lastChecked": "2026-12-14",
         "checked": [
           {
             "source_name": "goldman.house.gov press releases",
@@ -6076,17 +6220,12 @@
     }
   },
   "headline": {
-    "title": "School records show years of warning signs before the killing, NY Post reports",
-    "short": "DOE records describe a knife incident at age 10, four suspensions in 2026 and a May assault; some details are reported only by the NY Post.",
-    "date": "2026-12-12",
-    "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/",
-    "source_label": "New York Post (Dec 12, 2026)",
-    "link_anchor": "fc-10-prior-warning-signs",
-    "cta": {
-      "label": "View photo and video on NY Post",
-      "url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
-    },
-    "thumb_ref": "icon:law"
+    "title": "17-year-old pleads not guilty to murder at arraignment in Jacky Liang killing",
+    "short": "His attorney entered the plea in Brooklyn Supreme Court on Monday, Dec 14. The 15-year-old's Family Court hearing was set for Monday afternoon; no outcome reported yet.",
+    "date": "2026-12-14",
+    "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next",
+    "source_label": "CNN (Dec 14, 2026)",
+    "thumb_ref": "icon:court"
   },
   "case_in_60": {
     "title": "The case in 60 seconds",
