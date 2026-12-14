@@ -4597,7 +4597,8 @@
           "source_name": "NBC New York (Dec 11, 2026) — bystander and MTA video account of how the attack unfolded",
           "source_url": "https://www.nbcnewyork.com/brooklyn/jacky-liang-video-subway-cousin-beating-death/6583871/"
         }
-      ]
+      ],
+      "thumb_ref": "icon:video"
     },
     {
       "id": "fc-02-self-defense-deserved",
@@ -4635,7 +4636,8 @@
           "source_name": "ABC7 New York (Dec 5, 2026) — exclusive DA interview: defendants were the aggressors, Liang acted in self-defense",
           "source_url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
         }
-      ]
+      ],
+      "thumb_ref": "icon:court"
     },
     {
       "id": "fc-03-model-resident",
@@ -4668,7 +4670,8 @@
           "source_name": "ABC7 New York (Dec 9, 2026) — suspects' history of arrests",
           "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
         }
-      ]
+      ],
+      "thumb_ref": "icon:police"
     },
     {
       "id": "fc-04-banks-character-attacks",
@@ -4695,7 +4698,8 @@
           "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
           "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
-      ]
+      ],
+      "thumb_ref": "icon:statement"
     },
     {
       "id": "fc-05-judge-said-punched-first",
@@ -4719,7 +4723,8 @@
           "source_name": "Fox News on X (Dec 11, 2026 ET) — post saying 'the judge ... saying Liang punched her first'",
           "source_url": "https://x.com/FoxNews/status/2131564011946709319"
         }
-      ]
+      ],
+      "thumb_ref": "icon:court"
     },
     {
       "id": "fc-06-jackie-chan",
@@ -4738,7 +4743,8 @@
           "source_name": "NBC News (Dec 12, 2026) — family arrives after joint effort by Trump and Mamdani",
           "source_url": "https://www.nbcnews.com/politics/donald-trump/family-slain-nyc-chef-arrives-funeral-joint-effort-trump-mamdani-rcna614263"
         }
-      ]
+      ],
+      "thumb_ref": "icon:globe"
     },
     {
       "id": "fc-07-musk-scholarship",
@@ -4761,7 +4767,8 @@
           "source_name": "GoFundMe campaign page",
           "source_url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
         }
-      ]
+      ],
+      "thumb_ref": "icon:news"
     },
     {
       "id": "fc-08-gofundme-scam",
@@ -4784,7 +4791,8 @@
           "source_name": "Washington Post (Dec 12, 2026) — fundraiser surpasses $12M",
           "source_url": "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/"
         }
-      ]
+      ],
+      "thumb_ref": "icon:fundraiser"
     },
     {
       "id": "fc-09-celebrity-donation-pressure",
@@ -4828,7 +4836,8 @@
           "source_name": "SinoPrism (Dec 10, 2026) — Eileen Gu's $111,111 donation; pressure on her sponsors",
           "source_url": "https://sinoprism.com/hot-search/eileen-gu-111111-donation-slain-chef-debate/"
         }
-      ]
+      ],
+      "thumb_ref": "people:Eileen Gu"
     },
     {
       "id": "fc-10-prior-warning-signs",
@@ -4947,7 +4956,14 @@
       "media_link": {
         "label": "View photo and video on NY Post",
         "url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
-      }
+      },
+      "claimed_by": {
+        "handle": "@SarahisCensored",
+        "date": "2026-12-13",
+        "views": "~320K",
+        "url": "https://x.com/SarahisCensored/status/2132278328241652074"
+      },
+      "thumb_ref": "icon:law"
     }
   ],
   "transit_safety_callout": {
@@ -5825,6 +5841,332 @@
         "attributed": "Fox News (@FoxNews) on X, Dec 11, 2026",
         "truth": "The judge made no such finding. ABC7 reported the judge did not address the allegation; the ruling was that the city had not shown the 15-year-old instigated the confrontation."
       }
+    ],
+    "sentencing_gap": {
+      "title": "18 months vs. 25 years to life",
+      "intro": "Same attack, different courts: the 13-year-old was 12 at the time.",
+      "lanes": [
+        {
+          "id": "adult",
+          "label": "17-year-old",
+          "court": "Adult court",
+          "charge": "Charged with murder",
+          "max": "25 years to life",
+          "years": 25,
+          "sources": [
+            {
+              "source_name": "ABC News",
+              "source_url": "https://abcnews.com/US/2-charged-murder-nyc-subway-beating-chef-jacky/story?id=138783448"
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "label": "13-year-old",
+          "court": "Family Court",
+          "charge": "Charged with murder",
+          "max": "18 months",
+          "years": 1.5,
+          "note": "Initial maximum; can be extended a year at a time, up to age 21",
+          "sources": [
+            {
+              "source_name": "ABC7 New York (Dec 8, 2026)",
+              "source_url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
+            },
+            {
+              "source_name": "NY Family Court Act § 353.3 (FindLaw)",
+              "source_url": "https://codes.findlaw.com/ny/family-court-act/fct-sect-353-3/"
+            },
+            {
+              "source_name": "NY Family Court Act § 355.3 (FindLaw)",
+              "source_url": "https://codes.findlaw.com/ny/family-court-act/fct-sect-355-3/"
+            }
+          ]
+        },
+        {
+          "id": "hypo",
+          "label": "If he had been 13 at the time",
+          "court": "Per Brooklyn DA Eric Gonzalez",
+          "charge": "",
+          "max": "9 years to life",
+          "years": 9,
+          "sources": [
+            {
+              "source_name": "ABC News",
+              "source_url": "https://abcnews.com/US/2-charged-murder-nyc-subway-beating-chef-jacky/story?id=138783448"
+            }
+          ]
+        }
+      ],
+      "footnote": "Bars compare the first number of each sentence: 25 years, 9 years and 18 months."
+    }
+  },
+  "headline": {
+    "title": "School records show years of warning signs before the killing, NY Post reports",
+    "short": "DOE records describe a knife incident at age 10, four suspensions in 2026 and a May assault; some details are reported only by the NY Post.",
+    "date": "2026-12-12",
+    "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/",
+    "source_label": "New York Post (Dec 12, 2026)",
+    "link_anchor": "fc-10-prior-warning-signs",
+    "cta": {
+      "label": "View photo and video on NY Post",
+      "url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
+    },
+    "thumb_ref": "icon:law"
+  },
+  "case_in_60": {
+    "title": "The case in 60 seconds",
+    "tiles": [
+      {
+        "id": "attacked",
+        "icon": "transit",
+        "date": "2026-11-25",
+        "label": "Attacked on a D train in Brooklyn",
+        "sources": [
+          {
+            "source_name": "NBC News (Dec 7, 2026)",
+            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+          }
+        ]
+      },
+      {
+        "id": "died",
+        "icon": "vigil",
+        "date": "2026-12-04",
+        "label": "Died in hospital",
+        "sources": [
+          {
+            "source_name": "NBC News (Dec 7, 2026)",
+            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+          }
+        ]
+      },
+      {
+        "id": "charged",
+        "icon": "police",
+        "big": "3",
+        "label": "Minors arrested and charged",
+        "sources": [
+          {
+            "source_name": "NBC News (Dec 7, 2026)",
+            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+          },
+          {
+            "source_name": "ABC7 New York (Dec 8, 2026)",
+            "source_url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
+          }
+        ]
+      },
+      {
+        "id": "gap",
+        "icon": "court",
+        "big": "18 mo vs 25–life",
+        "label": "Sentencing gap: 13-year-old vs 17-year-old",
+        "sources": [
+          {
+            "source_name": "ABC News",
+            "source_url": "https://abcnews.com/US/2-charged-murder-nyc-subway-beating-chef-jacky/story?id=138783448"
+          }
+        ],
+        "href": "#ig-gap-card"
+      },
+      {
+        "id": "next",
+        "icon": "law",
+        "auto": "next_hearing",
+        "label": "Next court date"
+      }
     ]
+  },
+  "rehab_debate": {
+    "title": "Can he be rehabilitated? An open debate",
+    "lead": "The 13-year-old was 12 at the time, so his case is in Family Court: the initial placement is capped at 18 months and can be extended a year at a time, up to age 21.",
+    "lead_sources": [
+      {
+        "source_name": "NY Family Court Act § 353.3 (FindLaw)",
+        "source_url": "https://codes.findlaw.com/ny/family-court-act/fct-sect-353-3/"
+      },
+      {
+        "source_name": "NY Family Court Act § 355.3 (FindLaw)",
+        "source_url": "https://codes.findlaw.com/ny/family-court-act/fct-sect-355-3/"
+      },
+      {
+        "source_name": "ABC7 New York (Dec 8, 2026)",
+        "source_url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
+      }
+    ],
+    "pro_title": "Evidence for rehabilitation",
+    "con_title": "Concerns and limits",
+    "pro": [
+      {
+        "who": "U.S. special-education rules (34 CFR 300.8)",
+        "text": "List “emotional disturbance” as a disability for which a child needs special education and related services.",
+        "sources": [
+          {
+            "source_name": "eCFR — 34 CFR 300.8",
+            "source_url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-A/subject-group-ECFRf5ec82e313862f0/section-300.8"
+          }
+        ],
+        "icon": "law"
+      },
+      {
+        "who": "U.S. Supreme Court, Roper v. Simmons (2005)",
+        "text": "“A greater possibility exists that a minor’s character deficiencies will be reformed.”",
+        "sources": [
+          {
+            "source_name": "Cornell LII — Roper v. Simmons",
+            "source_url": "https://www.law.cornell.edu/supremecourt/text/03-633"
+          }
+        ],
+        "icon": "court"
+      },
+      {
+        "who": "National Academies (2013)",
+        "text": "Evidence-based programs “reduce reoffending”; there is “no convincing evidence” that confinement beyond the minimum needed (about six months) “appreciably reduces” reoffending.",
+        "sources": [
+          {
+            "source_name": "National Research Council — Reforming Juvenile Justice (2013)",
+            "source_url": "https://cdpsdocs.state.co.us/ccjj/Resources/Ref/2013_ReformingJJ-DevApproach.pdf"
+          }
+        ],
+        "icon": "law"
+      },
+      {
+        "who": "U.S. Supreme Court, Miller v. Alabama (2012)",
+        "text": "Juveniles have “diminished culpability and greater prospects for reform.”",
+        "sources": [
+          {
+            "source_name": "Cornell LII — Miller v. Alabama",
+            "source_url": "https://www.law.cornell.edu/supremecourt/text/10-9646"
+          }
+        ],
+        "icon": "court"
+      },
+      {
+        "who": "U.S. Supreme Court, Graham v. Florida (2010)",
+        "text": "Most juvenile offenders have “the capacity for change.”",
+        "sources": [
+          {
+            "source_name": "Cornell LII — Graham v. Florida",
+            "source_url": "https://www.law.cornell.edu/supct/html/08-7412.ZS.html"
+          }
+        ],
+        "icon": "court"
+      },
+      {
+        "who": "Pathways to Desistance study (1,354 serious adolescent offenders)",
+        "text": "Over seven years, about 42% showed early or late desistance; less than 10% kept a persistently high level of self-reported offending.",
+        "sources": [
+          {
+            "source_name": "Mulvey & Schubert — Pathways to Desistance (PMC)",
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830484/"
+          }
+        ],
+        "icon": "globe"
+      },
+      {
+        "who": "National Institute of Justice",
+        "text": "Multisystemic therapy reduces recidivism, rearrests and days incarcerated, based on three randomized controlled trials.",
+        "sources": [
+          {
+            "source_name": "NIJ — Five things about juvenile delinquency intervention",
+            "source_url": "https://nij.ojp.gov/topics/articles/five-things-about-juvenile-delinquency-intervention-and-treatment"
+          }
+        ],
+        "icon": "federal"
+      },
+      {
+        "who": "Missouri Division of Youth Services (Annie E. Casey Foundation, 2010)",
+        "text": "65.4% of the 1,120 youth released in 2005 stayed law-abiding over the next three years.",
+        "sources": [
+          {
+            "source_name": "Annie E. Casey Foundation — The Missouri Model (2010)",
+            "source_url": "https://assets.aecf.org/m/resourcedoc/aecf-MissouriModelFullreport-2010.pdf"
+          }
+        ],
+        "icon": "globe"
+      },
+      {
+        "who": "Meta-analysis of 60 studies (2023; average age about 10)",
+        "text": "Children with callous-unemotional traits improved with treatment; parenting-focused programs also reduced those traits.",
+        "sources": [
+          {
+            "source_name": "Journal of Child Psychology and Psychiatry (2023, PMC)",
+            "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10471785/"
+          }
+        ],
+        "icon": "globe"
+      }
+    ],
+    "con": [
+      {
+        "who": "New York Post (Dec 12, 2026)",
+        "text": "Reports DOE records showing four suspensions in 2026 and 0% attendance at the alternative learning centers he was assigned to, so the help reportedly never reached him. Reported only by the NY Post.",
+        "sources": [
+          {
+            "source_name": "New York Post (Dec 12, 2026) — school records",
+            "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
+          }
+        ],
+        "icon": "news"
+      },
+      {
+        "who": "Brooklyn DA Eric Gonzalez",
+        "text": "Said he is not sure people think 18 months is “a significant deterrent or any type of accountability sufficient for what the crime was.”",
+        "sources": [
+          {
+            "source_name": "ABC News",
+            "source_url": "https://abcnews.com/US/2-charged-murder-nyc-subway-beating-chef-jacky/story?id=138783448"
+          }
+        ],
+        "icon": "court",
+        "name": "Eric Gonzalez"
+      },
+      {
+        "who": "Family attorney Jenny Wu",
+        "text": "Said the family finds the 18-month maximum “hard to accept.”",
+        "sources": [
+          {
+            "source_name": "Fox News (Dec 12, 2026)",
+            "source_url": "https://www.foxnews.com/media/killed-nyc-chefs-family-believes-system-failed-them-says-18-month-max-sentence-hard-accept"
+          }
+        ],
+        "icon": "statement",
+        "name": "Jenny Wu"
+      },
+      {
+        "who": "NBC News (Dec 7, 2026)",
+        "text": "Reported, from court, that the 13-year-old has two other open cases, including attempted murder in a separate assault.",
+        "sources": [
+          {
+            "source_name": "NBC News (Dec 7, 2026)",
+            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+          }
+        ],
+        "icon": "court"
+      },
+      {
+        "who": "New York State OCFS evaluation",
+        "text": "Found multisystemic therapy “was not effective in decreasing recidivism rates among OCFS youth”; about 85–90% of boys in both groups were rearrested within three years.",
+        "sources": [
+          {
+            "source_name": "NCJRS abstract — MST and recidivism among OCFS youth",
+            "source_url": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/effects-multisystemic-therapy-mst-recidivism-among-juvenile-0"
+          }
+        ],
+        "icon": "federal"
+      }
+    ],
+    "opinion": {
+      "who": "@QueenEmyB1 on X (Dec 13, 2026; about 12.8K views)",
+      "text": "Argues that students with emotional or behavioral disorders (EBD) are “damn near impossible to rehabilitate.” We found no published report that the 13-year-old was classified EBD or had an IEP.",
+      "sources": [
+        {
+          "source_name": "X post by @QueenEmyB1 (Dec 13, 2026)",
+          "source_url": "https://x.com/QueenEmyB1/status/2132282096018391166"
+        }
+      ]
+    },
+    "notice": "This site takes no side. Each line is attributed to its source."
   }
 }
