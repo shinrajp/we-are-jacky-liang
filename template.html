@@ -84,6 +84,12 @@ h3{font-size:17px;margin:18px 0 8px;font-weight:800}
 .chip{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;text-decoration:none;border:1px solid}
 .chip.p-Dem{background:var(--demL);color:var(--dem);border-color:var(--l93c5fd)}.chip.p-GOP{background:var(--gopL);color:var(--gop);border-color:var(--lfca5a5)}.chip.p-Other{background:var(--othL);color:var(--oth);border-color:var(--lc4b5fd)}
 .chip:after{content:" ↗";opacity:.6}
+/* v3.7: round headshots on scorecard name chips */
+#accountability .chip{display:inline-flex;align-items:center;gap:6px;padding:2px 9px 2px 3px;max-width:100%;line-height:1.35}
+#accountability .chip .chip-n{min-width:0;overflow-wrap:anywhere}
+#accountability .chip .hs-chip{flex:0 0 auto;width:24px;height:24px;border-radius:50%;object-fit:cover;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;border:2px solid currentColor;background:var(--surf2)}
+#accountability .chip .hs-chip-i{font-size:9px;font-weight:800;line-height:1;letter-spacing:.02em}
+@media (max-width:420px){#accountability .chip .hs-chip{width:22px;height:22px}}
 .act-card{border-left:5px solid var(--l94a3b8)}.act-card.feat{border-left-color:var(--crit);background:linear-gradient(90deg,var(--bfff5f5),var(--bfff) 40%)}
 .act-card .ty{font-size:11px;text-transform:uppercase;letter-spacing:.06em;font-weight:800;color:var(--mut)}.act-card h4{font-size:16px;margin:2px 0 6px}
 .kv{font-size:30px;font-weight:900;line-height:1}.kv small{font-size:13px;font-weight:700;color:var(--mut)}
@@ -735,8 +741,11 @@ function renderScorecard(){
  rows.forEach(function(r){var k=isStm(r.action_tier)?'stm':'act';agg[k].d+=+r.dem||0;agg[k].g+=+r.gop||0;agg[k].o+=+r.other||0;arr(r.officials).forEach(function(s){names[k].push(s)})});
  function stack(a,max){var t=a.d+a.g+a.o;max=max||t||1;return '<div class="stack" role="img" aria-label="Dem '+a.d+', GOP '+a.g+', Other '+a.o+'"><span class="seg-dem" style="width:'+(a.d/max*100)+'%"></span><span class="seg-gop" style="width:'+(a.g/max*100)+'%"></span><span class="seg-oth" style="width:'+(a.o/max*100)+'%"></span></div>'}
  function cnt(a){return '<div class="cnt"><span class="d">'+th('sc.cntDem',{n:a.d})+'</span><span class="r">'+th('sc.cntGop',{n:a.g})+'</span><span class="o">'+th('sc.cntOther',{n:a.o})+'</span></div>'}
- function chipOf(s){var o=offByName(s),u=o&&safeUrl(o.source_url),p=party(o?o.party:(String(s).match(/\(([^)]*)\)/)||[])[1]);
-  return u?'<a class="chip p-'+p+'" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer" title="'+th('sc.sourceTitle',{name:esc(o.source_name)})+'">'+esc(s)+'</a>':'<span class="chip p-'+p+'">'+esc(s)+' <span class="src src-missing">'+th('src.noUrl')+'</span></span>'}
+ function chipAv(s){var nm=String(s).replace(/\s*\(.*$/,'').trim(),h=HS[nm];
+  if(h&&/^data:image\//.test(h.src))return '<img class="hs-chip" src="'+h.src+'" alt="" width="24" height="24" decoding="async">';
+  return '<span class="hs-chip hs-chip-i" aria-hidden="true">'+esc(nm.split(/\s+/).filter(Boolean).map(function(w){return w[0]}).slice(0,2).join('').toUpperCase())+'</span>'}
+ function chipOf(s){var o=offByName(s),u=o&&safeUrl(o.source_url),p=party(o?o.party:(String(s).match(/\(([^)]*)\)/)||[])[1]),av=chipAv(s);
+  return u?'<a class="chip p-'+p+'" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer" title="'+th('sc.sourceTitle',{name:esc(o.source_name)})+'">'+av+'<span class="chip-n">'+esc(s)+'</span></a>':'<span class="chip p-'+p+'">'+av+'<span class="chip-n">'+esc(s)+'</span> <span class="src src-missing">'+th('src.noUrl')+'</span></span>'}
  var ta=agg.act.d+agg.act.g+agg.act.o,ts=agg.stm.d+agg.stm.g+agg.stm.o,mx=Math.max(ta,ts,1);
  h+='<div class="sum-tiles"><div class="tile act"><div class="big">'+ta+' <span class="biglbl">'+th('sc.actions')+'</span></div><div class="cap">'+th('sc.actionsCap')+'</div>'+stack(agg.act,mx)+cnt(agg.act)+'<div class="chips" style="margin-top:8px">'+names.act.map(chipOf).join('')+'</div></div>'+
   '<div class="tile stm"><div class="big">'+ts+' <span class="biglbl">'+th('sc.statements')+'</span></div><div class="cap">'+th('sc.statementsCap')+'</div>'+stack(agg.stm,mx)+cnt(agg.stm)+'<div class="chips" style="margin-top:8px">'+names.stm.map(chipOf).join('')+'</div></div></div>';
