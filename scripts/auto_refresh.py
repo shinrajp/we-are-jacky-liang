@@ -765,6 +765,64 @@ def parse_when(s):
     return t.astimezone(dt.timezone.utc)
 
 
+
+# --------------------------------------------------------------------------- 4b. "Expected to act" officials (v3.5)
+# Free and token-free: polls each listed official's press-page RSS and a Google News RSS query
+# (dataset.json expected_to_act.entries[].watch.feeds). Any item that mentions the case is queued
+# as "expected_to_act_mention" for the daily verification step, which also runs one X search per
+# official (from:<watch.handle>). A confirmed statement/action moves the official to
+# elected_officials ("Who Actually Acted?") and removes the entry from expected_to_act.
+def check_expected(d, timeout, urls, queued_titles):
+    out = []
+    eta = d.get("expected_to_act") if isinstance(d.get("expected_to_act"), dict) else None
+    if not eta:
+        return out
+    since = parse_when(eta.get("last_checked") or "")
+    for e in eta.get("entries") or []:
+        if not isinstance(e, dict):
+            continue
+        name = str(e.get("name") or "").strip()
+        last = name.split()[-1].lower() if name else ""
+        for url in ((e.get("watch") or {}).get("feeds") or []):
+            status, body = fetch(url, timeout=timeout)
+            if status != 200 or not body or looks_blocked(body):
+                warn(f"Expected: {name}: feed HTTP {status}.")
+                continue
+            try:
+                items = parse_feed_items(body)
+            except ET.ParseError as ex:
+                warn(f"Expected: {name}: parse error {ex}.")
+                continue
+            press = "news.google.com" not in url
+            n_hit = 0
+            for title, outlet, published, link in items:
+                if not mentions_case(title):
+                    continue
+                if not press and last and last not in title.lower():
+                    continue
+                when = parse_when(published or "")
+                try:
+                    if since and when and when < since:
+                        continue
+                except TypeError:
+                    pass
+                nu, nt = norm_url(link), norm_title(title)
+                if nu in urls or nt in queued_titles:
+                    continue
+                urls.add(nu); queued_titles.append(nt); n_hit += 1
+                out.append({
+                    "category": "expected_to_act_mention",
+                    "official": name,
+                    "title": title,
+                    "outlet": outlet or ("official press page" if press else ""),
+                    "published": published,
+                    "url": link,
+                    "detected_at": now_pt().isoformat(),
+                    "review_status": "pending_editorial_review",
+                })
+            log(f"Expected: {name}: {len(items)} item(s) from {'press feed' if press else 'Google News'}, {n_hit} new mention(s).")
+    return out
+
 def check_watch(d, timeout, baseline=None, skip_figures=False, write_mode=False, skip_voices=False):
     res = {"changed": False, "new_items": [], "feeds": {}}
     urls, titles = set(), []
@@ -936,6 +994,14 @@ def check_watch(d, timeout, baseline=None, skip_figures=False, write_mode=False,
             log(f"   [voices] {c['name']} | {c['distinct_headlines']} headline(s), {c['distinct_sources']} source(s) | "
                 f"{c['published']} | {c['source_name']} | {c['headlines'][0]}")
         log(f"[voices] {len(vcands)} new candidate(s) " + ("queued" if write_mode else "would be queued (dry run)"))
+    try:
+        eta_items = check_expected(d, timeout, urls, titles)
+    except Exception as e:
+        warn(f"Expected: watcher failed ({type(e).__name__}: {e}); skipped.")
+        eta_items = []
+    eta_items = [it for it in eta_items if not minor_name_suspect(it["title"], blocklist)]
+    res["new_items"].extend(eta_items)
+    log(f"Expected: {len(eta_items)} new mention(s) of expected-to-act officials queued for verification.")
     res["status"] = f"{len(res['new_items'])} new flagged item(s) for editorial review (not published)"
     return res
 

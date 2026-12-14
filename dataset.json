@@ -2709,6 +2709,122 @@
           "source_url": "https://www.theguardian.com/us-news/2026/dec/09/todd-blanche-new-york-police-mamdani-trump"
         }
       ]
+    },
+    {
+      "name": "Janno Lieber",
+      "title": "MTA Chair and CEO",
+      "state": "NY",
+      "city": "New York City",
+      "party": "Appointed (nonpartisan post)",
+      "response_date": "2026-12-08",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Dec 8 on FOX 5: said that when people see what happened to Jacky Liang they 'lose that sense of safety' and the MTA must reestablish it; attended the Dec 7 Brooklyn Family Court hearing to 'speak up for subway riders'.",
+      "source_name": "MTA transcript (Dec 8, 2026)",
+      "source_url": "https://www.mta.info/press-release/transcript-mta-chair-and-ceo-lieber-appears-fox-5-good-day-new-york",
+      "additional_sources": [],
+      "verified_at": "2026-12-13"
+    },
+    {
+      "name": "Jessica S. Tisch",
+      "title": "NYPD Police Commissioner",
+      "state": "NY",
+      "city": "New York City",
+      "party": "Appointed (nonpartisan post)",
+      "response_date": "2026-12-09",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Dec 9 FOX 5 interview on Liang's death and subway safety: said the subway has 'a real recidivism problem' and 'something has to be done'; said she wants to work with district attorneys, lawmakers and the governor.",
+      "source_name": "FOX 5 New York interview (Dec 9, 2026)",
+      "source_url": "https://www.fox5ny.com/video/fmc-d1jb0v3o18g72msu",
+      "additional_sources": [
+        {
+          "source_name": "FOX 5 New York on YouTube (Dec 9, 2026)",
+          "source_url": "https://www.youtube.com/watch?v=vkN51JPx_qI"
+        }
+      ],
+      "verified_at": "2026-12-13"
+    },
+    {
+      "name": "Marcela Mitaynes",
+      "title": "NY State Assembly Member (District 51)",
+      "state": "NY",
+      "city": "Brooklyn",
+      "party": "Dem",
+      "response_date": "2026-12-05",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Dec 5: posted a statement on the passing of Jacky Jie Cai Liang. Part of the Fort Hamilton Parkway station is in her district.",
+      "source_name": "@MMitaynes on X (Dec 5, 2026)",
+      "source_url": "https://x.com/MMitaynes/status/2129364093366604178",
+      "additional_sources": [],
+      "verified_at": "2026-12-13"
+    },
+    {
+      "name": "Simcha Eichenstein",
+      "title": "NY State Assembly Member (District 48)",
+      "state": "NY",
+      "city": "Brooklyn",
+      "party": "Dem",
+      "response_date": "2026-12-05",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Dec 5: said 'we stand in solidarity with the Asian American community' after Liang was 'brutally attacked in our neighborhood'. Part of the station is in his district.",
+      "source_name": "@SEichenstein on X (Dec 5, 2026)",
+      "source_url": "https://x.com/SEichenstein/status/2129388689067298818",
+      "additional_sources": [],
+      "verified_at": "2026-12-13"
+    },
+    {
+      "name": "Sam Sutton",
+      "title": "NY State Senator (District 22)",
+      "state": "NY",
+      "city": "Brooklyn",
+      "party": "Dem",
+      "response_date": "2026-12-01",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Dec 1: called the attack 'truly despicable' and said his district stands with Liang 'for full justice'. The station is in his district.",
+      "source_name": "@SenatorSutton on X (Dec 1, 2026)",
+      "source_url": "https://x.com/SenatorSutton/status/2127911935194841400",
+      "additional_sources": [],
+      "verified_at": "2026-12-13"
+    },
+    {
+      "name": "Antonio Reynoso",
+      "title": "Brooklyn Borough President",
+      "state": "NY",
+      "city": "Brooklyn",
+      "party": "Dem",
+      "response_date": "2026-12-04",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Dec 4: posted 'Brooklyn mourns Jacky (Jie Cai) Liang' and said 'he should have made it home'.",
+      "source_name": "@BKBPReynoso on X (Dec 4, 2026)",
+      "source_url": "https://x.com/BKBPReynoso/status/2129003064598392914",
+      "additional_sources": [],
+      "verified_at": "2026-12-13"
+    },
+    {
+      "name": "Letitia James",
+      "title": "New York Attorney General",
+      "state": "NY",
+      "city": "New York City",
+      "party": "Dem",
+      "response_date": "2026-12-04",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Dec 4 and Dec 7: posted condolence statements; marched in the Dec 5 march for justice; Dec 12: thanked organizers of a joint AAPI and Black community event honoring Liang.",
+      "source_name": "@NewYorkStateAG on X (Dec 4, 2026)",
+      "source_url": "https://x.com/NewYorkStateAG/status/2129025151333204349",
+      "additional_sources": [
+        {
+          "source_name": "@NewYorkStateAG on X (Dec 6, 2026)",
+          "source_url": "https://x.com/NewYorkStateAG/status/2129676323404513593"
+        },
+        {
+          "source_name": "@NewYorkStateAG on X (Dec 7, 2026)",
+          "source_url": "https://x.com/NewYorkStateAG/status/2130126646568956369"
+        },
+        {
+          "source_name": "@NewYorkStateAG on X (Dec 12, 2026)",
+          "source_url": "https://x.com/NewYorkStateAG/status/2131809190486102035"
+        }
+      ],
+      "verified_at": "2026-12-13"
     }
   ],
   "party_action_breakdown": {
@@ -5129,5 +5245,151 @@
       }
     ],
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
+  },
+  "expected_to_act": {
+    "last_checked": "2026-12-13",
+    "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
+    "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were checked on Dec 13, 2026. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
+    "district_sources": [
+      {
+        "source_name": "MTA subway entrance coordinates (data.ny.gov)",
+        "source_url": "https://data.ny.gov/Transportation/MTA-Subway-Entrances-and-Exits-2024/i9wp-a4ja"
+      },
+      {
+        "source_name": "NYC Planning: City Council districts",
+        "source_url": "https://www.nyc.gov/content/planning/pages/resources/datasets/city-council-districts"
+      },
+      {
+        "source_name": "NYC Planning district map layer (ArcGIS)",
+        "source_url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/NYC_City_Council_Districts/FeatureServer/0"
+      }
+    ],
+    "entries": [
+      {
+        "id": "aviles",
+        "name": "Alexa Avilés",
+        "role": "NYC Council Member (District 38)",
+        "party": "Democratic",
+        "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
+        "status": "No public statement or action found as of Dec 13, 2026",
+        "lastChecked": "2026-12-13",
+        "checked": [
+          {
+            "source_name": "council.nyc.gov/district-38",
+            "source_url": "https://council.nyc.gov/district-38/"
+          },
+          {
+            "source_name": "@CMAlexaAviles on X",
+            "source_url": "https://x.com/CMAlexaAviles"
+          }
+        ],
+        "party_source": {
+          "source_name": "Wikipedia: Alexa Avilés",
+          "source_url": "https://en.wikipedia.org/wiki/Alexa_Avil%C3%A9s"
+        },
+        "watch": {
+          "feeds": [
+            "https://council.nyc.gov/alexa-aviles/feed/",
+            "https://news.google.com/rss/search?q=%22Alexa%20Avil%C3%A9s%22%20%28%22Jacky%20Liang%22%20OR%20%22Jie%20Cai%20Liang%22%29&hl=en-US&gl=US&ceid=US:en"
+          ],
+          "handle": "CMAlexaAviles"
+        }
+      },
+      {
+        "id": "felder",
+        "name": "Simcha Felder",
+        "role": "NYC Council Member (District 44)",
+        "party": "Democratic",
+        "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
+        "status": "No public statement or action found as of Dec 13, 2026",
+        "lastChecked": "2026-12-13",
+        "checked": [
+          {
+            "source_name": "council.nyc.gov/district-44",
+            "source_url": "https://council.nyc.gov/district-44/"
+          },
+          {
+            "source_name": "@SimchaFelderNY on X",
+            "source_url": "https://x.com/SimchaFelderNY"
+          }
+        ],
+        "party_source": {
+          "source_name": "Wikipedia: Simcha Felder",
+          "source_url": "https://en.wikipedia.org/wiki/Simcha_Felder"
+        },
+        "watch": {
+          "feeds": [
+            "https://council.nyc.gov/simcha-felder/feed/",
+            "https://news.google.com/rss/search?q=%22Simcha%20Felder%22%20%28%22Jacky%20Liang%22%20OR%20%22Jie%20Cai%20Liang%22%29&hl=en-US&gl=US&ceid=US:en"
+          ],
+          "handle": "SimchaFelderNY"
+        }
+      },
+      {
+        "id": "goldman",
+        "name": "Dan Goldman",
+        "role": "U.S. Representative (NY-10)",
+        "party": "Democratic",
+        "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
+        "status": "No public statement or action found as of Dec 13, 2026",
+        "lastChecked": "2026-12-13",
+        "checked": [
+          {
+            "source_name": "goldman.house.gov press releases",
+            "source_url": "https://goldman.house.gov/media/press-releases"
+          },
+          {
+            "source_name": "@RepDanGoldman on X",
+            "source_url": "https://x.com/RepDanGoldman"
+          }
+        ],
+        "party_source": {
+          "source_name": "U.S. House directory",
+          "source_url": "https://www.house.gov/representatives"
+        },
+        "watch": {
+          "feeds": [
+            "https://goldman.house.gov/rss.xml",
+            "https://news.google.com/rss/search?q=%22Dan%20Goldman%22%20%28%22Jacky%20Liang%22%20OR%20%22Jie%20Cai%20Liang%22%29&hl=en-US&gl=US&ceid=US:en"
+          ],
+          "handle": "RepDanGoldman"
+        }
+      }
+    ],
+    "already_acted": [
+      {
+        "name": "Eric Gonzalez"
+      },
+      {
+        "name": "Zohran Mamdani"
+      },
+      {
+        "name": "Jessica S. Tisch"
+      },
+      {
+        "name": "Janno Lieber"
+      },
+      {
+        "name": "Kathy Hochul"
+      },
+      {
+        "name": "Letitia James"
+      },
+      {
+        "name": "Antonio Reynoso"
+      },
+      {
+        "name": "Jumaane Williams"
+      },
+      {
+        "name": "Marcela Mitaynes"
+      },
+      {
+        "name": "Simcha Eichenstein"
+      },
+      {
+        "name": "Sam Sutton"
+      }
+    ]
   }
 }

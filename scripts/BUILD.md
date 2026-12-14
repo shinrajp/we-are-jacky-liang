@@ -1,4 +1,4 @@
-# Build notes (v3.4)
+# Build notes (v3.5)
 
 The site is one static file, `index.html`, generated from three sources:
 
@@ -30,3 +30,20 @@ Add each missing string to `translations.json` under `dt.<lang>` for all 7 non-E
 ## History
 
 The v3.4 translations were produced with helper scripts kept outside the repository (`merge_i18n.py`, `patch_template.py`, `build.py`). They are not needed for rebuilding: everything they produced lives in `template.html` and `translations.json`, and `scripts/build_index.py` replaces `build.py`.
+
+## v3.5: "Expected to act" and headshots
+
+`dataset.json` has an `expected_to_act` block, rendered as a sub-block right after "Officials: Who Did What" inside "Who Actually Acted?". It lists sitting officials whose role directly covers the case (Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, governor, NY attorney general, Brooklyn borough president, NYC public advocate, and the council / assembly / state senate / U.S. House members whose districts contain the Fort Hamilton Parkway (D) station) for whom no public statement or action was found. Districts were matched from MTA station-entrance coordinates (data.ny.gov i9wp-a4ja) against NYC DCP district layers; the station straddles Council 38/44 and Assembly 51/48, and lies in State Senate 22 and NY-10.
+
+Each entry: `name`, `role`, `party` (+ `party_source`), `duty`, `status` ("No public statement or action found as of <date>"), `checked` (official site + X links, HTTP-checked), `lastChecked`, and `watch` (`handle`, `feeds`). Never write "did nothing", "silent" or anything similar.
+
+### Moving someone from "Expected to act" to "Who Acted"
+
+1. `scripts/auto_refresh.py` (free GitHub Action, every 6h) polls each entry's `watch.feeds` (press-page RSS + a Google News RSS query) and queues any case mention in `scripts/watch_queue.json` as `"category": "expected_to_act_mention"` with the `official` name. No tokens are used.
+2. The daily verification routine checks each queued mention once at its source and runs one X search per entry: `from:<watch.handle> (Jacky OR Liang)` since `lastChecked`.
+3. If a statement or action is confirmed: add the official to `elected_officials` with `source_name` / `source_url`, the date and an `action_tier`; delete the entry from `expected_to_act.entries`; add `{"name": ...}` to `expected_to_act.already_acted`; add `dt` translations for any new strings (`python3 scripts/missing_translations.py` must report 0); rebuild.
+4. If nothing is found, update `lastChecked` and the date in `status` (and its `dt` translations).
+
+### Headshots
+
+`template.html` embeds a `<script type="application/json" id="hs-data">` block (name -> 96px JPEG data URI), so the page still makes no external requests. Source files and provenance are committed in `headshots/` (`headshots/credits.json`). Priority: official U.S. Congress portrait (public domain, unitedstates.io images project), then the person's own public X profile image (400x400, resized), then an initials avatar. Public figures only; never minors or private individuals. The footer credit line is the `hs.credit` UI key.
