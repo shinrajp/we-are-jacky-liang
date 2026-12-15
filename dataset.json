@@ -802,7 +802,7 @@
       "date": "2026-12-14",
       "category": "Case & Legal",
       "title": "Naizaya Gaddist, 17, arraigned on murder indictment; pleads not guilty",
-      "detail": "In Kings County Supreme Court in Brooklyn, Naizaya Gaddist, 17, whom the Brooklyn DA identified as the defendant, was arraigned before Justice Craig Walker on an indictment charging two counts of second-degree murder, first-degree manslaughter, second-degree attempted murder, assault and attempted assault counts and theft of services. He pleaded not guilty through his attorney (Brooklyn DA, CNN, NBC New York/AP, NY Post). The 15-year-old's and 13-year-old's Family Court proceedings were scheduled for Monday afternoon (Fox News, ABC7); no outcome reported yet. Outside court, an LED truck sponsored by Brooklyn parent group HOPE displayed 'Adult crime = adult time' (Yiatin Chu on X; Fox News).",
+      "detail": "In Kings County Supreme Court in Brooklyn, Naizaya Gaddist, 17, whom the Brooklyn DA identified as the defendant, was arraigned before Justice Craig Walker on an indictment charging two counts of second-degree murder, first-degree manslaughter, second-degree attempted murder, assault and attempted assault counts and theft of services. He pleaded not guilty through his attorney (Brooklyn DA, CNN, NBC New York/AP, NY Post). The 15-year-old's and 13-year-old's Family Court proceedings were scheduled for Monday afternoon (Fox News, ABC7); later that day, a Family Court judge kept the 15-year-old in custody, and both younger cases return to court Thursday, Dec 17 (ABC7). Outside court, an LED truck sponsored by Brooklyn parent group HOPE displayed 'Adult crime = adult time' (Yiatin Chu on X; Fox News).",
       "sources": [
         {
           "source_name": "Brooklyn DA press release (Dec 14, 2026)",
@@ -835,6 +835,10 @@
         {
           "source_name": "Fox News (Dec 14, 2026): Trucks outside Brooklyn courthouse demand justice for Jacky Liang",
           "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ucThrcWJBZ05VNzhURjUzUWJvNklodXhyd2VnX0xIQTRIYWNWSU5fV0w4T3NwTHVkdGJnaVhkVldQS1c5bG5ER1V3MGVTTHZhTG1jNnFB?oc=5"
+        },
+        {
+          "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+          "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
         }
       ],
       "short": "Naizaya Gaddist, 17, named by the Brooklyn DA, pleaded not guilty to murder charges through his attorney at his arraignment.",
@@ -898,6 +902,33 @@
       "short": "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.",
       "thumb_ref": "icon:court",
       "anchor": "tl-courthouse-2026-12-14"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "Case & Legal",
+      "title": "Prosecutors release subway-car video showing the teens allegedly instigating the confrontation",
+      "short": "The Brooklyn DA released subway-car surveillance video, played in court Monday; prosecutors say it shows the teenagers instigated the confrontation.",
+      "detail": "The Brooklyn District Attorney's Office released subway-car surveillance video, which prosecutors played in open court on Monday, Dec 14 (ABC7, FOX 5). Per ABC7, the video shows Liang sitting alone after an 11-hour shift. Gaddist allegedly approached him and hit him in the stomach while his arms were raised; Liang sat down and the teens left him alone. A few minutes later the teens approached again: Gaddist allegedly did a backflip in front of him, and the 13-year-old (12 at the time) allegedly shook his hand as if making peace and knocked off his hat. Liang grabbed his hat and took a defensive stance, then pushed past them and ran off the train when it stopped at Fort Hamilton Parkway. The video cuts before the platform, where the cell-phone video already in circulation shows the beating. Brooklyn DA Eric Gonzalez said: \"You saw that the 17-year-old was really the agitator of this crime.\" The video is not embedded or shown here.",
+      "sources": [
+        {
+          "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+          "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+        },
+        {
+          "source_name": "FOX 5 New York (Dec 14, 2026) — DA releases surveillance video",
+          "source_url": "https://www.fox5ny.com/news/jacky-liang-murder-suspect-17-year-old-in-court"
+        },
+        {
+          "source_name": "ABC7 New York raw clip (Dec 14, 2026)",
+          "source_url": "https://abc7ny.com/videoClip/20162552/"
+        },
+        {
+          "source_name": "CBS New York on YouTube (Dec 14, 2026): New video played in court in deadly subway attack on Jacky Liang",
+          "source_url": "https://www.youtube.com/watch?v=EKIFEp9vSgA"
+        }
+      ],
+      "thumb_ref": "icon:video",
+      "anchor": "tl-subway-video-2026-12-14"
     },
     {
       "date": "2026-12-18",
@@ -1169,19 +1200,20 @@
         ],
         "arrested": "2026-11-27",
         "judge": "Judge Raymi Ramseur-Usher (Family Court)",
-        "status": "Cannot be tried as an adult because he was 12 at the time; faces up to 18 months' placement, extendable a year at a time until age 18. On Dec 11 the judge excused his appearance and kept him in a non-secure group home, rejecting prosecutors' request for secure detention; prosecutors were granted a one-week delay.",
+        "status": "Cannot be tried as an adult because he was 12 at the time; faces up to 18 months' placement, extendable a year at a time until age 18. On Dec 11 the judge excused his appearance and kept him in a non-secure group home, rejecting prosecutors' request for secure detention; prosecutors were granted a one-week delay. Dec 14: ABC7 reports the cases of the 13-year-old and the 15-year-old return to Family Court on Thursday, Dec 17.",
         "next_hearing": {
-          "date": "2026-12-14",
-          "event": "Family Court hearing scheduled for Monday, Dec 14, afternoon (Fox News); outcome not yet reported",
+          "date": "2026-12-17",
+          "event": "Family Court: the 13-year-old's and 15-year-old's cases return Thursday, Dec 17 (ABC7)",
           "sources": [
             {
-              "source_name": "Fox News (Dec 14, 2026)",
-              "source_url": "https://www.foxnews.com/us/nyc-teen-enters-plea-murder-charge-deadly-subway-beating-chinese-chef-jacky-liang"
+              "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+              "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
             }
           ]
         },
         "rulings": [
-          "Dec 11: non-secure placement continued; secure detention request rejected."
+          "Dec 11: non-secure placement continued; secure detention request rejected.",
+          "Dec 14: cases of the 13- and 15-year-olds return to Family Court Thursday, Dec 17 (ABC7)."
         ],
         "sources": [
           {
@@ -1358,28 +1390,21 @@
         ],
         "arrested": "2026-12-02",
         "judge": "Judge Raymi Ramseur-Usher (Family Court)",
-        "status": "Dec 11: judge declined immediate release but said she could reconsider with adequate Connecticut supervision; rejected the city's claim the girl instigated the confrontation; fact-finding hearing delayed at least a week. Gothamist (Dec 11): the judge agreed to delay the fact-finding hearing for at least a week, and the girl was to remain in juvenile detention until at least Monday, when the judge said she would decide on release after the court looked at at-home supervision. Dec 14 afternoon proceedings were scheduled (Fox News); no outcome reported as of 8:15 AM PT.",
+        "status": "Dec 11: judge declined immediate release but said she could reconsider with adequate Connecticut supervision; rejected the city's claim the girl instigated the confrontation; fact-finding hearing delayed at least a week. Gothamist (Dec 11): the judge agreed to delay the fact-finding hearing for at least a week, and the girl was to remain in juvenile detention until at least Monday, when the judge said she would decide on release after the court looked at at-home supervision. Dec 14: a Family Court judge decided to keep the 15-year-old in custody; her case and the 13-year-old's case return to court on Thursday, Dec 17 (ABC7).",
         "next_hearing": {
-          "date": "2026-12-14",
-          "event": "Family Court hearing on release/supervision scheduled (Monday, Dec 14, afternoon); outcome not yet reported",
+          "date": "2026-12-17",
+          "event": "Family Court: kept in custody Dec 14; her case and the 13-year-old's case return Thursday, Dec 17 (ABC7)",
           "sources": [
             {
-              "source_name": "ABC7 New York (Dec 11, 2026)",
-              "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
-            },
-            {
-              "source_name": "The Guardian (Dec 11, 2026)",
-              "source_url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack"
-            },
-            {
-              "source_name": "Gothamist (Dec 11, 2026)",
-              "source_url": "https://gothamist.com/news/brooklyn-judge-delays-hearing-for-girl-charged-in-connection-with-jie-cai-liangs-death"
+              "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+              "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
             }
           ]
         },
         "rulings": [
           "Dec 7: charges downgraded to misdemeanors.",
-          "Dec 11: immediate release denied; instigation claim rejected."
+          "Dec 11: immediate release denied; instigation claim rejected.",
+          "Dec 14: kept in custody; cases of the 13- and 15-year-olds return Thursday, Dec 17 (ABC7)."
         ],
         "sources": [
           {
@@ -1698,7 +1723,7 @@
           },
           {
             "date": "2026-12-14",
-            "event": "Detention status review expected Monday afternoon (ABC7)"
+            "event": "Family Court cases of the 13- and 15-year-olds set to return Thursday, Dec 17 (ABC7)"
           }
         ],
         "defense_arguments": [
