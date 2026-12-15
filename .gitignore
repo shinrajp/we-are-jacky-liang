@@ -40,3 +40,5 @@
 !/assets/
 /assets/*
 !/assets/timeline-nov25.jpg
+!/assets/poster/
+!/assets/poster/*.webp
