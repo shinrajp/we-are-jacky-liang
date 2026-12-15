@@ -7900,5 +7900,125 @@
         "source_url": "https://www.worldjournal.com/wj/story/121382/9902930"
       }
     ]
+  },
+  "story_deck": {
+    "duration_ms": 7000,
+    "cards": [
+      {
+        "id": "who",
+        "icon": "vigil",
+        "kicker": "Who he was",
+        "title": "Jie Cai \"Jacky\" Liang, 42",
+        "text": "A Chinese immigrant chef. Reporting describes him as a US permanent resident from Guangdong who moved to New York in 2022 and supported his family in China.",
+        "sources": [
+          {
+            "source_name": "NBC New York (Dec 7, 2026)",
+            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+          },
+          {
+            "source_name": "Globe Magazine / Yahoo — Community Note on Azealia Banks's claims",
+            "source_url": "https://globemagazine.com/rapper-azealia-banks-slammed-for-racist-rant-spewing-false-allegations-about-jacky-liang/"
+          }
+        ]
+      },
+      {
+        "id": "what",
+        "icon": "transit",
+        "kicker": "What happened",
+        "title": "Attacked Nov 25; died Dec 4",
+        "text": "Per the Brooklyn DA's account, video allegedly shows Liang accosted unprovoked on a D train. He ran off at Fort Hamilton Parkway station, was allegedly chased, punched and stomped, and never regained consciousness. On Dec 14 the DA released subway-car video that prosecutors say shows the teenagers instigated the confrontation.",
+        "sources": [
+          {
+            "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+            "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+          },
+          {
+            "source_name": "NBC News (Dec 7, 2026)",
+            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+          },
+          {
+            "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+            "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+          }
+        ]
+      },
+      {
+        "id": "court",
+        "icon": "court",
+        "kicker": "The accused and the courts",
+        "title": "One in adult court; two in Family Court",
+        "text": "Naizaya Gaddist, 17, is being prosecuted in adult court on murder charges, held without bail, and due back Feb 8, 2027. The two younger accused, aged 13 and 15, have cases in Family Court and are not named. On Dec 14 a Family Court judge kept the 15-year-old in custody; both younger cases return Thursday, Dec 17.",
+        "sources": [
+          {
+            "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+            "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+          },
+          {
+            "source_name": "FOX 5 New York (Dec 11, 2026)",
+            "source_url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
+          },
+          {
+            "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+            "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+          }
+        ]
+      },
+      {
+        "id": "hate",
+        "icon": "law",
+        "kicker": "The hate-crime question",
+        "title": "Not currently charged as a hate crime",
+        "text": "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out.",
+        "sources": [
+          {
+            "source_name": "ABC News (Dec 4, 2026) — DA not ruling out a hate crime",
+            "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+          },
+          {
+            "source_name": "NBC News (Dec 13, 2026)",
+            "source_url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241"
+          }
+        ]
+      },
+      {
+        "id": "community",
+        "icon": "fundraiser",
+        "kicker": "Community response",
+        "title": "A record fundraiser; funeral Dec 18",
+        "text": "The family GoFundMe shows $12,390,724 raised; it has not been accepting donations since the evening of Dec 12. The family scheduled the funeral for Friday, Dec 18, in Brooklyn.",
+        "sources": [
+          {
+            "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
+            "source_url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
+          },
+          {
+            "source_name": "CNN (Dec 14, 2026)",
+            "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+          },
+          {
+            "source_name": "The Brooklyn Current",
+            "source_url": "https://thebrooklyncurrent.com/jacky-liang-funeral-december-18-brooklyn/"
+          }
+        ]
+      },
+      {
+        "id": "ask",
+        "icon": "rally",
+        "kicker": "What's being asked for",
+        "title": "Calls to change the law",
+        "text": "As of Dec 13, no new bill written specifically for this case had been formally introduced. Existing transit-crime bills (S9938 / A11222) are slated to be amended and renamed in Jacky's memory; the family is calling on the NY Legislature to change the law.",
+        "sources": [
+          {
+            "source_name": "GSM Global (Dec 9, 2026)",
+            "source_url": "https://gsmglobalnews.com/article/d20261209-liangjackyslaw1.html"
+          },
+          {
+            "source_name": "CBS New York",
+            "source_url": "https://www.cbsnews.com/newyork/news/shelley-mayer-jacky-liang-attack/"
+          }
+        ],
+        "explore": true
+      }
+    ]
   }
 }

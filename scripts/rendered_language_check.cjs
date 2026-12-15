@@ -21,6 +21,8 @@ for(const L of LANGS){
  await send('Page.navigate',{url:'file://'+file+'?lang='+L});await sleep(2500);
  await ev('[...document.querySelectorAll("button[data-ampall]")].forEach(b=>b.click())');await sleep(600);
  await ev('document.querySelectorAll("details").forEach(d=>d.open=true)');await sleep(400);
+ // d1214k: tabbed layout shows one tab at a time; reveal every page tab panel (and both Officials sub-views) and every story card before scanning.
+ await ev('document.querySelectorAll(".pt-hide").forEach(e=>e.classList.remove("pt-hide"));document.querySelectorAll(".sd-card").forEach(c=>{c.classList.add("on");c.style.display="flex"})');await sleep(200);
  await ev('(()=>{const b=document.getElementById("t-news");if(b)b.click();for(let i=0;i<20;i++){const x=document.querySelector("#nf-more button");if(!x)break;x.click()}})()');await sleep(800);
  const expr=`(()=>{const out=[];const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
  const prof=[/(^|[^A-Za-z])(mother)?f(uc?k)(ing|ed|er|ers|in|s)?(?![A-Za-z])/i,/(^|[^A-Za-z])(bull|dip|horse)?shit\w*(?![A-Za-z])/i,/\u4ed6\u5988|\u4ed6\u5abd|\u5979\u5988|\u5979\u5abd/];
