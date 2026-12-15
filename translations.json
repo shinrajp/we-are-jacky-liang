@@ -730,7 +730,9 @@
     "amp.responsesTitle": "Platform, lawmaker and venue responses",
     "amp.tracked1": "1 post tracked",
     "s3.gfmAsOf": "GoFundMe as of {when}",
-    "s3.gfmClosed": "(fundraiser closed)"
+    "s3.gfmClosed": "(fundraiser closed)",
+    "vh.title": "Video: Jacky Liang was seated when the teens confronted him",
+    "vh.sub": "Brooklyn DA: 'no doubt in my mind' the suspects were the aggressors."
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1452,7 +1454,9 @@
     "amp.responsesTitle": "平台、议员及场地的回应",
     "amp.tracked1": "追踪 1 则帖文",
     "s3.gfmAsOf": "GoFundMe 截至 {when}",
-    "s3.gfmClosed": "（募捐已结束）"
+    "s3.gfmClosed": "（募捐已结束）",
+    "vh.title": "视频：梁杰财在少年们上前挑衅时坐在座位上",
+    "vh.sub": "布鲁克林地区检察官：“我心里毫无疑问”，嫌疑人是挑衅的一方。"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2174,7 +2178,9 @@
     "amp.responsesTitle": "平台、議員及場地的回應",
     "amp.tracked1": "追蹤 1 則貼文",
     "s3.gfmAsOf": "GoFundMe 截至 {when}",
-    "s3.gfmClosed": "（募款已結束）"
+    "s3.gfmClosed": "（募款已結束）",
+    "vh.title": "影片：梁傑財在少年們上前挑釁時坐在座位上",
+    "vh.sub": "布魯克林地區檢察官：「我心裡毫無疑問」，嫌疑人是挑釁的一方。"
   },
   "ko": {
     "lang.label": "언어",
@@ -2896,7 +2902,9 @@
     "amp.responsesTitle": "플랫폼, 의원 및 공연장 대응",
     "amp.tracked1": "추적 게시물 1개",
     "s3.gfmAsOf": "GoFundMe 기준 {when}",
-    "s3.gfmClosed": "(모금 종료)"
+    "s3.gfmClosed": "(모금 종료)",
+    "vh.title": "영상: 십대들이 시비를 걸었을 때 재키 량은 자리에 앉아 있었다",
+    "vh.sub": "브루클린 지방검사: '내 마음에는 의심의 여지가 없다', 피의자들이 가해자였다."
   },
   "ja": {
     "lang.label": "言語",
@@ -3618,7 +3626,9 @@
     "amp.responsesTitle": "プラットフォーム・議員・会場の対応",
     "amp.tracked1": "追跡中の投稿 1 件",
     "s3.gfmAsOf": "GoFundMe {when} 時点",
-    "s3.gfmClosed": "（募金終了）"
+    "s3.gfmClosed": "（募金終了）",
+    "vh.title": "動画：少年らが絡んできたとき、ジャッキー・リャンさんは座っていた",
+    "vh.sub": "ブルックリン地区検事：「私の心に疑いの余地はない」、容疑者らが加害者だった。"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4339,7 +4349,9 @@
     "amp.responsesTitle": "Phản hồi từ nền tảng, nghị sĩ và địa điểm",
     "amp.tracked1": "1 bài đăng được theo dõi",
     "s3.gfmAsOf": "GoFundMe tính đến {when}",
-    "s3.gfmClosed": "(đã đóng quyên góp)"
+    "s3.gfmClosed": "(đã đóng quyên góp)",
+    "vh.title": "Video: Jacky Liang đang ngồi khi các thiếu niên gây sự với ông",
+    "vh.sub": "Biện lý Brooklyn: 'không còn nghi ngờ gì trong tâm trí tôi', các nghi phạm là bên gây hấn."
   },
   "tl": {
     "lang.label": "Wika",
@@ -5060,7 +5072,9 @@
     "amp.responsesTitle": "Mga tugon ng platform, mambabatas at venue",
     "amp.tracked1": "1 post na sinusubaybayan",
     "s3.gfmAsOf": "GoFundMe hanggang {when}",
-    "s3.gfmClosed": "(sarado na ang fundraiser)"
+    "s3.gfmClosed": "(sarado na ang fundraiser)",
+    "vh.title": "Video: Nakaupo si Jacky Liang nang harapin siya ng mga tinedyer",
+    "vh.sub": "Brooklyn DA: 'walang duda sa isip ko' na ang mga suspek ang nagsimula ng pananakit."
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5781,7 +5795,9 @@
     "amp.responsesTitle": "प्लेटफ़ॉर्म, सांसदों/विधायकों और आयोजन स्थलों की प्रतिक्रियाएँ",
     "amp.tracked1": "1 पोस्ट ट्रैक",
     "s3.gfmAsOf": "GoFundMe {when} तक",
-    "s3.gfmClosed": "(फंडरेज़र बंद)"
+    "s3.gfmClosed": "(फंडरेज़र बंद)",
+    "vh.title": "वीडियो: जब किशोरों ने उन्हें घेरा तब जैकी लियांग बैठे हुए थे",
+    "vh.sub": "ब्रुकलिन जिला अभियोजक: 'मेरे मन में कोई संदेह नहीं' कि संदिग्ध ही हमलावर थे।"
   },
   "dt": {
     "zh-Hans": {
@@ -7221,7 +7237,9 @@
       "Other counts: at least 85 cities (SCMP), 80+ (China Daily), 78 confirmed (GSM)": "其他统计：至少85个城市（南华早报）、80多个（中国日报）、78个已确认（GSM）",
       "No comparable quantitative media-volume count (e.g., total articles) for the Jacky Liang case was found.": "未找到针对梁杰财案可比的媒体量定量统计（如文章总数）。",
       "Party per the New York City Council's Council Members & Districts list.": "党籍依据纽约市议会“议员与选区”名单。",
-      "amNY": "amNY"
+      "amNY": "amNY",
+      "ABC News (Dec 4, 2026)": "ABC News（2026年12月4日）",
+      "CBS News New York — new video played in court": "CBS News New York — 法庭播放的新视频"
     },
     "zh-Hant": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "布魯克林廚師梁傑財，42歲，紀念肖像",
@@ -8660,7 +8678,9 @@
       "Other counts: at least 85 cities (SCMP), 80+ (China Daily), 78 confirmed (GSM)": "其他統計：至少85個城市（南華早報）、80多個（中國日報）、78個已確認（GSM）",
       "No comparable quantitative media-volume count (e.g., total articles) for the Jacky Liang case was found.": "未找到針對梁傑財案可比的媒體量定量統計（如文章總數）。",
       "Party per the New York City Council's Council Members & Districts list.": "黨籍依據紐約市議會「議員與選區」名單。",
-      "amNY": "amNY"
+      "amNY": "amNY",
+      "ABC News (Dec 4, 2026)": "ABC News（2026年12月4日）",
+      "CBS News New York — new video played in court": "CBS News New York — 法庭播放的新影片"
     },
     "ko": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "브루클린 요리사 Jacky Liang(梁傑財), 42세, 추모 초상",
@@ -10099,7 +10119,9 @@
       "Other counts: at least 85 cities (SCMP), 80+ (China Daily), 78 confirmed (GSM)": "기타 집계: 최소 85개 도시 (SCMP), 80개 이상 (China Daily), 78개 확인 (GSM)",
       "No comparable quantitative media-volume count (e.g., total articles) for the Jacky Liang case was found.": "Jacky Liang 사건에 대해 비교 가능한 언론 보도량(예: 기사 총수) 정량 집계는 발견되지 않음.",
       "Party per the New York City Council's Council Members & Districts list.": "정당은 뉴욕시의회 의원·선거구 목록에 따름.",
-      "amNY": "amNY"
+      "amNY": "amNY",
+      "ABC News (Dec 4, 2026)": "ABC News(2026년 12월 4일)",
+      "CBS News New York — new video played in court": "CBS News New York — 법정에서 재생된 새 영상"
     },
     "ja": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "ブルックリンの料理人 Jacky Liang（梁傑財）さん（42）の追悼ポートレート",
@@ -11538,7 +11560,9 @@
       "Other counts: at least 85 cities (SCMP), 80+ (China Daily), 78 confirmed (GSM)": "その他の集計：少なくとも85都市（SCMP）、80以上（チャイナ・デイリー）、78確認済み（GSM）",
       "No comparable quantitative media-volume count (e.g., total articles) for the Jacky Liang case was found.": "Jacky Liang 事件について比較可能な報道量の定量的集計（記事総数など）は見つからなかった。",
       "Party per the New York City Council's Council Members & Districts list.": "所属政党はニューヨーク市議会の「議員と選挙区」一覧による。",
-      "amNY": "amNY"
+      "amNY": "amNY",
+      "ABC News (Dec 4, 2026)": "ABC News（2026年12月4日）",
+      "CBS News New York — new video played in court": "CBS News New York — 法廷で再生された新しい映像"
     },
     "vi": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "Ảnh chân dung tưởng niệm Jacky Liang, 42 tuổi, đầu bếp ở Brooklyn",
@@ -12977,7 +13001,9 @@
       "Other counts: at least 85 cities (SCMP), 80+ (China Daily), 78 confirmed (GSM)": "Các số liệu khác: ít nhất 85 thành phố (SCMP), hơn 80 (China Daily), 78 đã xác nhận (GSM)",
       "No comparable quantitative media-volume count (e.g., total articles) for the Jacky Liang case was found.": "Không tìm thấy số liệu định lượng tương đương về lượng đưa tin (ví dụ tổng số bài) cho vụ Jacky Liang.",
       "Party per the New York City Council's Council Members & Districts list.": "Đảng theo danh sách Ủy viên Hội đồng & Khu vực của Hội đồng Thành phố New York.",
-      "amNY": "amNY"
+      "amNY": "amNY",
+      "ABC News (Dec 4, 2026)": "ABC News (4/12/2026)",
+      "CBS News New York — new video played in court": "CBS News New York — video mới được chiếu tại tòa"
     },
     "tl": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "Larawang pang-alaala ni Jacky Liang, 42, chef sa Brooklyn",
@@ -14416,7 +14442,9 @@
       "Other counts: at least 85 cities (SCMP), 80+ (China Daily), 78 confirmed (GSM)": "Iba pang bilang: hindi bababa sa 85 lungsod (SCMP), 80+ (China Daily), 78 kumpirmado (GSM)",
       "No comparable quantitative media-volume count (e.g., total articles) for the Jacky Liang case was found.": "Walang nakitang maihahambing na kwantitatibong bilang ng dami ng media (hal. kabuuang artikulo) para sa kaso ni Jacky Liang.",
       "Party per the New York City Council's Council Members & Districts list.": "Partido ayon sa listahan ng Council Members & Districts ng New York City Council.",
-      "amNY": "amNY"
+      "amNY": "amNY",
+      "ABC News (Dec 4, 2026)": "ABC News (Dis 4, 2026)",
+      "CBS News New York — new video played in court": "CBS News New York — bagong video na ipinakita sa korte"
     },
     "hi": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "ब्रुकलिन के शेफ़ जैकी लिआंग, 42, का स्मृति-चित्र",
@@ -15855,7 +15883,9 @@
       "Other counts: at least 85 cities (SCMP), 80+ (China Daily), 78 confirmed (GSM)": "अन्य गिनतियाँ: कम से कम 85 शहर (SCMP), 80+ (चाइना डेली), 78 पुष्ट (GSM)",
       "No comparable quantitative media-volume count (e.g., total articles) for the Jacky Liang case was found.": "Jacky Liang मामले के लिए मीडिया-मात्रा (जैसे कुल लेख) की कोई तुलनीय मात्रात्मक गिनती नहीं मिली.",
       "Party per the New York City Council's Council Members & Districts list.": "पार्टी न्यूयॉर्क सिटी काउंसिल की काउंसिल सदस्य एवं ज़िला सूची के अनुसार।",
-      "amNY": "amNY"
+      "amNY": "amNY",
+      "ABC News (Dec 4, 2026)": "ABC News (4 दिसंबर 2026)",
+      "CBS News New York — new video played in court": "CBS News New York — अदालत में चलाया गया नया वीडियो"
     }
   },
   "dtPrefix": [
