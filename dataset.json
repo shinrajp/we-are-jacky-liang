@@ -1325,16 +1325,7 @@
                 "source_name": "FOX 5 New York (Dec 8, 2026) — 13-year-old's prior violent cases",
                 "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
               }
-            ],
-            "thumbnail": {
-              "path": "/workspace/jacky-liang-site/assets/prior-assault-13yo.jpg",
-              "relative_path": "./assets/prior-assault-13yo.jpg",
-              "origin_url": "https://pbs.twimg.com/amplify_video_thumb/2131963629750648832/img/eY5qzDfgtao5Wtr0.jpg",
-              "note": "Video still from the X post; faces already blurred in the source image.",
-              "width": 640,
-              "height": 360,
-              "size_kb": 36.4
-            }
+            ]
           },
           {
             "id": "prior-coney-island-sep-2026",
