@@ -1016,8 +1016,8 @@
           "source_url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241"
         },
         {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+          "source_name": "ABC News (Dec 4, 2026) — DA not ruling out a hate crime",
+          "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
         },
         {
           "source_name": "NY Senate: Sen. Stephen T. Chan statement (Nov 26, 2026, PDF)",
@@ -2565,8 +2565,8 @@
           "source_url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
         },
         {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang (DA not ruling out a hate crime)",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+          "source_name": "ABC News (Dec 4, 2026) — DA not ruling out a hate crime",
+          "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
         }
       ],
       "note": "Party affiliation not stated in cited articles."
@@ -5983,15 +5983,15 @@
       {
         "who": "Brooklyn DA Eric Gonzalez",
         "date": "2026-12-07",
-        "statement": "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges. Wikipedia reports he said he was not ruling out a hate crime.",
+        "statement": "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges. ABC News reports he told WABC he was not ruling out the possibility it was a hate crime.",
         "sources": [
           {
             "source_name": "Al Jazeera (Dec 12, 2026)",
             "source_url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means"
           },
           {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+            "source_name": "ABC News (Dec 4, 2026) — DA not ruling out a hate crime",
+            "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
           }
         ]
       },
@@ -6040,8 +6040,8 @@
         "statement": "Called for the attack to be investigated \"as a possible hate crime.\"",
         "sources": [
           {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+            "source_name": "TheWrap (Dec 5, 2026)",
+            "source_url": "https://www.thewrap.com/media-platforms/politics/daniel-dae-kim-zohran-mamdani-hakeem-jeffries-jacky-liang-death-reactions/"
           }
         ]
       },
@@ -6116,8 +6116,8 @@
         "source_url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241"
       },
       {
-        "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-        "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+        "source_name": "ABC News (Dec 4, 2026) — DA not ruling out a hate crime",
+        "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
       }
     ],
     "views": [
@@ -6127,19 +6127,23 @@
         "statement": "At the Dec 5 City Hall vigil said \"the case of Jacky is nothing but a hate crime.\"",
         "sources": [
           {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+            "source_name": "San Francisco Chronicle (Dec 6, 2026)",
+            "source_url": "https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php"
           }
         ]
       },
       {
         "who": "NYC Council Member Susan Zhuang",
         "date": "2026-12-04",
-        "statement": "Wikipedia reports she said she believed the attack was a hate crime and called for a hate-crime investigation.",
+        "statement": "Newsweek reports she said: \"More investigation has to be done, but personally, I feel it's a hate crime.\" NBC New York reports she called for the case to be investigated as a hate crime.",
         "sources": [
           {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+            "source_name": "Newsweek (Dec 4, 2026)",
+            "source_url": "https://www.newsweek.com/nyc-subway-attack-victim-dies-before-family-secures-us-visas-12796061"
+          },
+          {
+            "source_name": "NBC New York (Dec 4, 2026)",
+            "source_url": "https://www.nbcnewyork.com/brooklyn/subway-rider-dies-brooklyn-subway-attack/6579776/"
           }
         ]
       }
