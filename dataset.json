@@ -6109,6 +6109,131 @@
       "figures": [
         "Lil Tjay"
       ]
+    },
+    {
+      "id": "fc-mc-nbc-no-evidence",
+      "media_check": true,
+      "outlet": "NBC News",
+      "date": "2026-12-13",
+      "claim": "Headline: NYC mayor says there's been 'no evidence' to suggest subway attack on chef was a hate crime",
+      "item_url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
+      "verdict": "MISSING CONTEXT",
+      "wrong": "Headline quotes 'no evidence'; Mamdani actually said 'at this time, there hasn't been evidence of specific hate animus.' The full quote appears in the article body.",
+      "sources": [
+        {
+          "source_name": "NBC News (Dec 13, 2026) — NYC mayor says there's been 'no evidence' to suggest subway attack on chef was a hate crime",
+          "source_url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241"
+        },
+        {
+          "source_name": "NBC News — Meet the Press transcript, December 13, 2026",
+          "source_url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
+    },
+    {
+      "id": "fc-mc-fox-fatal-blow",
+      "media_check": true,
+      "outlet": "Fox News",
+      "date": "2026-12-14",
+      "claim": "Fox News (Dec 14): the 13-year-old accused was \"allegedly delivering the fatal blow by stomping on his head and neck\"",
+      "item_url": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating",
+      "verdict": "MISSING CONTEXT",
+      "wrong": "Fox says the 13-year-old accused 'allegedly' delivered the fatal blow without saying who alleges it. A judge said it's unclear whose strikes killed Liang.",
+      "sources": [
+        {
+          "source_name": "Fox News (Dec 14, 2026) — newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
+          "source_url": "https://www.foxnews.com/us/newly-released-subway-video-appears-show-teens-harass-surround-jacky-liang-fatal-beating"
+        },
+        {
+          "source_name": "Gothamist (Dec 14, 2026) — judge: not yet clear whose strikes ultimately killed Liang",
+          "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
+    },
+    {
+      "id": "fc-mc-cbs-seven-arrests",
+      "media_check": true,
+      "outlet": "CBS News",
+      "date": "2026-12-09",
+      "claim": "Headline: NYC subway attack suspect had previous assault, gun and burglary arrests, records show",
+      "item_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/",
+      "verdict": "ACCURATE",
+      "wrong": "CBS reported seven prior arrests from sealed records, and its itemized list adds up to seven. It says outcomes of the cases are unknown.",
+      "more_note": "The headline also mentions burglary; none of the seven itemized arrests is listed as a burglary.",
+      "sources": [
+        {
+          "source_name": "CBS News (Dec 9, 2026) — sealed records: the 17-year-old was arrested seven times",
+          "source_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
+    },
+    {
+      "id": "fc-mc-abc7-hate-crime",
+      "media_check": true,
+      "outlet": "ABC7 New York",
+      "date": "2026-12-05",
+      "claim": "ABC7 (Dec 5): Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says",
+      "item_url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+      "verdict": "ACCURATE",
+      "wrong": "ABC7 reported the DA was not ruling out a hate crime but saw not enough evidence at this time, matching his Dec 7 briefing.",
+      "sources": [
+        {
+          "source_name": "ABC7 New York (Dec 5, 2026) — Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says",
+          "source_url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+        },
+        {
+          "source_name": "Forbes Breaking News on YouTube — live NYC DA press briefing on the fatal subway beating of Jacky Liang",
+          "source_url": "https://www.youtube.com/watch?v=NVAvIywXHSM"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
+    },
+    {
+      "id": "fc-mc-watters-nine-arrests",
+      "media_check": true,
+      "outlet": "Jesse Watters · Fox News, Primetime",
+      "date": "2026-12-09",
+      "claim": "Jesse Watters on Fox News' Primetime said the 17-year-old was arrested 9 times.",
+      "item_url": "https://www.foxnews.com/video/6409494775112",
+      "verdict": "FACTUAL ERROR",
+      "wrong": "Watters said on Fox the 17-year-old had nine prior arrests. CBS's sealed-records list shows seven, and Fox's own correspondent also said seven.",
+      "sources": [
+        {
+          "source_name": "Fox News Video — \"17-year-old alleged subway killer arrested nine times prior to murder\" (Jesse Watters Primetime, Dec 9, 2026)",
+          "source_url": "https://www.foxnews.com/video/6409494775112"
+        },
+        {
+          "source_name": "Fox News Video (Dec 10, 2026) — correspondent: the 17-year-old suspect had seven prior arrests",
+          "source_url": "https://www.foxnews.com/video/6409525292112"
+        },
+        {
+          "source_name": "CBS News (Dec 9, 2026) — sealed records: the 17-year-old was arrested seven times",
+          "source_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
     }
   ],
   "transit_safety_callout": {
@@ -7423,5 +7548,8 @@
     ],
     "opinion": null,
     "notice": "This site takes no side. Each line is attributed to its source."
+  },
+  "media_check": {
+    "explainer": "Media Check flags specific, verifiable framing problems in coverage of this case, using the same standard for every outlet."
   }
 }
