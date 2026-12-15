@@ -90,10 +90,6 @@
           "source_url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
         },
         {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        },
-        {
           "source_name": "Xinhua (Dec 12, 2026)",
           "source_url": "https://english.news.cn/europe/20261212/0066b38523974844bec77bf3658a967f/c.html"
         }
@@ -108,8 +104,8 @@
       "label": "NYPD statement",
       "sources": [
         {
-          "source_name": "NBC New York / AP (Dec 8, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/nypd-deploys-additional-officers-deadly-nyc-subway-beating-jie-cai-liang/6581000/"
+          "source_name": "NY1 (Dec 11, 2026)",
+          "source_url": "https://ny1.com/nyc/all-boroughs/news/2026/12/11/asian-community-members-raise-concerns-about-safety-after-jacky-liang-killing-and-other-recent-crimes"
         }
       ]
     },
@@ -140,8 +136,8 @@
       "label": "Family Court cap",
       "sources": [
         {
-          "source_name": "NBC New York (Dec 7, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+          "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+          "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
         }
       ]
     }
@@ -154,12 +150,8 @@
       "detail": "Jie Cai \"Jacky\" Liang, 42, a Chinese immigrant chef, was attacked around 9:20 p.m. on Thanksgiving Eve after a confrontation aboard a D train; three minors (the 13-year-old accused, who was 12 at the time; the 17-year-old; and the 15-year-old accused) were involved. The 17-year-old and the 13-year-old accused chased him onto the platform and beat him; he lost consciousness and never regained it.",
       "sources": [
         {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        },
-        {
-          "source_name": "NBC New York (Dec 7, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+          "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+          "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
         },
         {
           "source_name": "BBC News",
@@ -185,64 +177,18 @@
       "thumb_ref": "people:Stephen T. Chan"
     },
     {
-      "date": "2026-11-27",
-      "category": "Case & Legal",
-      "title": "13-year-old accused arrested (12 at the time)",
-      "detail": "Police arrested the 13-year-old accused (12 at the time, now 13).",
-      "sources": [
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        }
-      ],
-      "short": "Police arrested the 13-year-old accused (12 at the time, now 13).",
-      "thumb_ref": "icon:police"
-    },
-    {
       "date": "2026-12-01",
       "category": "Case & Legal",
       "title": "17-year-old arrested; arraigned",
-      "detail": "The 17-year-old was arrested Dec 1. At arraignment, prosecutors said Liang had a fractured skull and brain bleeding. The New York Post (Dec 3) reported Justice Craig Walker told the teen the charges were 'just charges' and remanded him.",
+      "detail": "The 17-year-old was arrested Dec 1.",
       "sources": [
         {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        },
-        {
-          "source_name": "New York Post (Dec 3, 2026)",
-          "source_url": "https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/"
+          "source_name": "ABC News — chef assaulted on NYC subway platform dies",
+          "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
         }
       ],
-      "short": "The 17-year-old was arrested Dec 1; prosecutors said at arraignment that Liang had a fractured skull and brain bleeding.",
+      "short": "The 17-year-old was arrested Dec 1.",
       "thumb_ref": "icon:court"
-    },
-    {
-      "date": "2026-12-02",
-      "category": "Case & Legal",
-      "title": "15-year-old accused arrested; Mayor's first public comment",
-      "detail": "The 15-year-old accused was arrested. Per Wikipedia (citing ABC News/Newsweek), Mayor Zohran Mamdani called the assault 'horrific and despicable' on Dec 2.",
-      "sources": [
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        }
-      ],
-      "short": "The 15-year-old accused was arrested; Mayor Mamdani called the assault 'horrific and despicable' on Dec 2, per Wikipedia.",
-      "thumb_ref": "people:Zohran Mamdani"
-    },
-    {
-      "date": "2026-12-03",
-      "category": "Case & Legal",
-      "title": "Cell-phone video published",
-      "detail": "The New York Post published redacted cell-phone footage of the attack, which drew wide attention.",
-      "sources": [
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        }
-      ],
-      "short": "The New York Post published redacted cell-phone footage of the attack, which drew wide attention.",
-      "thumb_ref": "icon:video"
     },
     {
       "date": "2026-12-04",
@@ -250,10 +196,6 @@
       "title": "Jacky Liang dies; first indictment",
       "detail": "Liang was pronounced dead at 12:29 p.m. at Maimonides Medical Center; his family chose organ donation. A grand jury indicted the 17-year-old on second-degree attempted murder; DA Eric Gonzalez issued a statement and said he would seek to try him as an adult.",
       "sources": [
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        },
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
           "source_url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
@@ -272,10 +214,6 @@
       "title": "Mamdani visits family; statements from Schumer, Jeffries, Zhuang, Williams",
       "detail": "Mayor Mamdani visited Liang's family home and posted a statement in English and Chinese. Sen. Chuck Schumer, Rep. Hakeem Jeffries, Council Member Susan Zhuang and Public Advocate Jumaane Williams issued statements.",
       "sources": [
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        },
         {
           "source_name": "World Journal",
           "source_url": "https://www.worldjournal.com/wj/story/121470/9922690"
@@ -298,10 +236,6 @@
         {
           "source_name": "Gothamist (Dec 5, 2026)",
           "source_url": "https://gothamist.com/news/thousands-of-asian-new-yorkers-attend-rallies-and-vigils-for-slain-chef-jie-cai-liang"
-        },
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         },
         {
           "source_name": "Quartz",
@@ -354,12 +288,8 @@
       "detail": "The medical examiner ruled the death a homicide caused by blunt force trauma to the head.",
       "sources": [
         {
-          "source_name": "NBC New York (Dec 7, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
-        },
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+          "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+          "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
         }
       ],
       "note": "NBC New York says the ruling came Sunday (Dec 6); Wikipedia gives Dec 5.",
@@ -373,8 +303,8 @@
       "detail": "A grand jury indicted the 17-year-old on second-degree murder, first-degree manslaughter, second-degree attempted murder and first-degree assault; arraignment set for Dec 14 in adult court. The 13-year-old accused was charged in Family Court with two counts of second-degree murder and first-degree manslaughter (max 18 months' placement). The 15-year-old accused's charges were reduced to misdemeanors.",
       "sources": [
         {
-          "source_name": "NBC New York (Dec 7, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+          "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+          "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
         },
         {
           "source_name": "Washington Post (Dec 7, 2026)",
@@ -409,10 +339,6 @@
       "detail": "President Trump said on Truth Social that the federal government 'stands ready, willing, and able to help New York City' and offered the National Guard. Rep. Nicole Malliotakis wrote to U.S. Attorney Joseph Nocella Jr. asking him to review federal charges. Rep. Judy Chu issued a statement.",
       "sources": [
         {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        },
-        {
           "source_name": "Rep. Malliotakis press release",
           "source_url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder"
         },
@@ -434,10 +360,6 @@
       "title": "NYPD adds 100 officers a day to the subway; Hochul expands National Guard",
       "detail": "NYPD: 'an additional 100 officers each day' on top of nearly 2,500 transit officers. Hochul: National Guard expanded to 35 more stations (more than 200 total), with 300 more members to be trained if needed.",
       "sources": [
-        {
-          "source_name": "NBC New York / AP (Dec 8, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/nypd-deploys-additional-officers-deadly-nyc-subway-beating-jie-cai-liang/6581000/"
-        },
         {
           "source_name": "New York Post (Dec 8, 2026)",
           "source_url": "https://nypost.com/2026/12/08/us-news/nypd-deploying-100-more-officers-on-subways-after-brutal-killing-of-jacky-liang/"
@@ -481,10 +403,6 @@
         {
           "source_name": "PRC Embassy in the US: Spokesperson response (Dec 8, 2026)",
           "source_url": "https://us.china-embassy.gov.cn/eng/lcbt/sgfyrbt/202612/t20261208_12075479.htm"
-        },
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
       ],
       "short": "The PRC Embassy issued a spokesperson response; per Wikipedia, Mao Ning posted that the consulate 'has lodged a protest'.",
@@ -563,8 +481,8 @@
       "detail": "Protesters rallied outside the court; a separate far-right agitator drew counterprotesters.",
       "sources": [
         {
-          "source_name": "Brooklyn Paper",
-          "source_url": "https://www.brooklynpaper.com/brooklyn-courthouse-rally-jacky-liang-far-right-counterprotesters/"
+          "source_name": "Citizen live incident log (Dec 10, 2026)",
+          "source_url": "https://citizen.com/incident/2026/12/10/brooklyn-family-court-protest-jacky-liang-case/"
         }
       ],
       "short": "Protesters rallied outside Kings County Family Court; a separate far-right agitator drew counterprotesters.",
@@ -593,14 +511,6 @@
         {
           "source_name": "FOX 5 New York (Dec 11, 2026)",
           "source_url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
-        },
-        {
-          "source_name": "New York Post (Dec 11, 2026)",
-          "source_url": "https://nypost.com/2026/12/11/us-news/youngest-suspect-in-fatal-beating-of-jacky-liang-staying-in-group-home-with-cushy-perks-called-model-resident-by-nyc-judge/"
-        },
-        {
-          "source_name": "ABC7 New York (Dec 11, 2026)",
-          "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
         },
         {
           "source_name": "The Guardian (Dec 11, 2026)",
@@ -729,10 +639,6 @@
           "source_url": "https://www.eventbrite.co.uk/e/justice-for-jacky-london-memorial-march-stop-asian-hate-tickets-2006254041846"
         },
         {
-          "source_name": "Houniao Home gathering tracker (community-compiled)",
-          "source_url": "https://houniaohome.com/en/tracker/jacky-liang/"
-        },
-        {
           "source_name": "Xinhua (Dec 12, 2026)",
           "source_url": "https://english.news.cn/europe/20261212/0066b38523974844bec77bf3658a967f/c.html"
         }
@@ -787,10 +693,6 @@
           "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/lil-tjay-slams-life-sentence-173843754.html"
         },
         {
-          "source_name": "Daily Mail (Dec 14, 2026)",
-          "source_url": "https://www.dailymail.com/news/article-16368043/lil-tjay-nyc-subway-murder-suspect.html"
-        },
-        {
           "source_name": "SSZ Radio (Dec 14, 2026)",
           "source_url": "https://www.sszradio.com/p/video-lil-tjay-faces-backlash-after-defending-young-suspects-in-fatal-nyc-subway-attack-on-jacky-lia"
         }
@@ -817,12 +719,8 @@
           "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
         },
         {
-          "source_name": "NBC New York / AP (Dec 14, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/"
-        },
-        {
-          "source_name": "New York Post live updates (Dec 14, 2026)",
-          "source_url": "https://nypost.com/2026/12/14/us-news/jacky-liang-subway-beating-case-live-updates/"
+          "source_name": "CBS News — 17-year-old pleads not guilty, will be tried as an adult",
+          "source_url": "https://www.cbsnews.com/video/17-year-old-suspect-in-jacky-liangs-death-pleads-not-guilty-will-be-tried-as-an-adult-judge-says/"
         },
         {
           "source_name": "Fox News (Dec 14, 2026)",
@@ -837,8 +735,8 @@
           "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ucThrcWJBZ05VNzhURjUzUWJvNklodXhyd2VnX0xIQTRIYWNWSU5fV0w4T3NwTHVkdGJnaVhkVldQS1c5bG5ER1V3MGVTTHZhTG1jNnFB?oc=5"
         },
         {
-          "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-          "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+          "source_name": "CBS News New York — new video played in court",
+          "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
         }
       ],
       "short": "Naizaya Gaddist, 17, named by the Brooklyn DA, pleaded not guilty to murder charges through his attorney at his arraignment.",
@@ -868,8 +766,8 @@
           "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
         },
         {
-          "source_name": "NBC News (Dec 14, 2026)",
-          "source_url": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099"
+          "source_name": "CBS News — 17-year-old pleads not guilty, will be tried as an adult",
+          "source_url": "https://www.cbsnews.com/video/17-year-old-suspect-in-jacky-liangs-death-pleads-not-guilty-will-be-tried-as-an-adult-judge-says/"
         },
         {
           "source_name": "CNN (Dec 14, 2026)",
@@ -924,12 +822,12 @@
       "detail": "",
       "sources": [
         {
-          "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-          "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+          "source_name": "CBS News New York — new video played in court",
+          "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
         },
         {
-          "source_name": "Raw DA footage (ABC7)",
-          "source_url": "https://abc7ny.com/videoClip/20162552/"
+          "source_name": "CBS News New York — new video played in court",
+          "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
         },
         {
           "source_name": "FOX 5 New York (Dec 14, 2026) — DA releases surveillance video",
@@ -962,8 +860,8 @@
             "text": "Liang sits alone after an 11-hour shift and stretches, arms raised (ABC7).",
             "sources": [
               {
-                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+                "source_name": "CBS News New York — new video played in court",
+                "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
               }
             ]
           },
@@ -971,8 +869,8 @@
             "text": "Gaddist allegedly approaches and hits him in the stomach while his arms are up; Liang sits down (ABC7).",
             "sources": [
               {
-                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+                "source_name": "CBS News New York — new video played in court",
+                "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
               }
             ]
           },
@@ -984,8 +882,8 @@
                 "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
               },
               {
-                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+                "source_name": "CBS News New York — new video played in court",
+                "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
               }
             ]
           },
@@ -993,8 +891,8 @@
             "text": "The 13-year-old accused allegedly shakes his hand \"as if to make peace\" and knocks his hat off (ABC7, DA).",
             "sources": [
               {
-                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+                "source_name": "CBS News New York — new video played in court",
+                "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
               },
               {
                 "source_name": "Brooklyn DA press release (Dec 14, 2026)",
@@ -1006,8 +904,8 @@
             "text": "Liang gets up, grabs his hat and takes a defensive stance; the three surround him (ABC7, DA).",
             "sources": [
               {
-                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+                "source_name": "CBS News New York — new video played in court",
+                "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
               },
               {
                 "source_name": "Brooklyn DA press release (Dec 14, 2026)",
@@ -1039,8 +937,8 @@
             "text": "Brooklyn DA Eric Gonzalez: \"Mr. Liang had to get up to defend himself. And then he fled, and they should have been over at that point. This should have never happened.\" He also said: \"You saw how this incident started. You saw that the 17-year-old was really the agitator of this crime.\"",
             "sources": [
               {
-                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+                "source_name": "CBS News New York — new video played in court",
+                "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
               }
             ]
           },
@@ -1048,8 +946,8 @@
             "text": "The video cuts before the platform, where the cell-phone video already in circulation shows the beating (ABC7).",
             "sources": [
               {
-                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+                "source_name": "CBS News New York — new video played in court",
+                "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
               }
             ]
           }
@@ -1082,16 +980,12 @@
       "detail": "Murder indictment of the 17-year-old in adult court (Dec 7); murder petition against the 13-year-old accused in Family Court; called for juvenile sentencing laws to be reviewed.",
       "sources": [
         {
-          "source_name": "NBC New York (Dec 7, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+          "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+          "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
         },
         {
           "source_name": "Washington Post (Dec 7, 2026)",
           "source_url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
-        },
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
       ]
     },
@@ -1231,32 +1125,20 @@
             "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
           },
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
           },
           {
             "source_name": "Washington Post (Dec 7, 2026)",
             "source_url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
           },
           {
-            "source_name": "New York Post (Dec 3, 2026)",
-            "source_url": "https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/"
-          },
-          {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-          },
-          {
             "source_name": "CNN (Dec 14, 2026)",
             "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
           },
           {
-            "source_name": "NBC New York / AP (Dec 14, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/jacky-liang-beating-suspects-court-monday/6584572/"
-          },
-          {
-            "source_name": "New York Post live updates (Dec 14, 2026)",
-            "source_url": "https://nypost.com/2026/12/14/us-news/jacky-liang-subway-beating-case-live-updates/"
+            "source_name": "CBS News — 17-year-old pleads not guilty, will be tried as an adult",
+            "source_url": "https://www.cbsnews.com/video/17-year-old-suspect-in-jacky-liangs-death-pleads-not-guilty-will-be-tried-as-an-adult-judge-says/"
           }
         ],
         "crime_sources": [
@@ -1273,8 +1155,8 @@
             "summary": "NYPD: the 13-year-old accused (12 at the time) and the 17-year-old approached the victim after he left a D train on Nov 25 and repeatedly punched him at the Fort Hamilton Parkway station; both charged with attempted murder and assault; third suspect (a woman) being pursued."
           },
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte",
             "type": "news",
             "summary": "Charges upgraded to murder after the victim's death; covers all three defendants."
           },
@@ -1297,8 +1179,8 @@
             "charge_documented": "Indicted on a murder charge"
           },
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte",
             "type": "news",
             "charge_documented": "Murder charges upgraded after victim's death"
           },
@@ -1307,12 +1189,6 @@
             "source_url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/",
             "type": "news",
             "charge_documented": "Arrested Dec 1; attempted murder and assault"
-          },
-          {
-            "source_name": "New York Post (Dec 3, 2026)",
-            "source_url": "https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/",
-            "type": "news",
-            "charge_documented": "Initial Youth Part arraignment; remanded"
           }
         ]
       },
@@ -1332,8 +1208,8 @@
           "event": "Family Court: the 13-year-old accused's and the 15-year-old accused's cases return Thursday, Dec 17 (ABC7)",
           "sources": [
             {
-              "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-              "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              "source_name": "CBS News New York — new video played in court",
+              "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
             }
           ]
         },
@@ -1343,24 +1219,16 @@
         ],
         "sources": [
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
           },
           {
             "source_name": "FOX 5 New York (Dec 11, 2026)",
             "source_url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
           },
           {
-            "source_name": "New York Post (Dec 11, 2026)",
-            "source_url": "https://nypost.com/2026/12/11/us-news/youngest-suspect-in-fatal-beating-of-jacky-liang-staying-in-group-home-with-cushy-perks-called-model-resident-by-nyc-judge/"
-          },
-          {
             "source_name": "FOX 5 New York",
             "source_url": "https://www.fox5ny.com/news/brooklyn-subway-murder-jacky-liang-suspects-due-in-nyc-family-court"
-          },
-          {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
           }
         ],
         "crime_sources": [
@@ -1377,8 +1245,8 @@
             "summary": "NYPD: the 13-year-old accused (12 at the time) and the 17-year-old approached the victim after he left a D train on Nov 25 and repeatedly punched him at the Fort Hamilton Parkway station; both charged with attempted murder and assault; third suspect (a woman) being pursued."
           },
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte",
             "type": "news",
             "summary": "Charges upgraded to murder after the victim's death; covers all three defendants."
           },
@@ -1389,14 +1257,8 @@
             "summary": "Two defendants charged with murder, but only one (the 17-year-old) could face prison time."
           },
           {
-            "source_name": "New York Post (Dec 7, 2026)",
-            "source_url": "https://nypost.com/2026/12/07/us-news/youngest-suspect-in-jacky-liang-subway-beating-officially-charged-with-murder/",
-            "type": "news",
-            "charge_documented": "Charged with murder (Family Court juvenile delinquency petition) after victim's death; prosecutors cited prior arrests"
-          },
-          {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte",
             "type": "news",
             "charge_documented": "Murder charges upgraded"
           },
@@ -1419,44 +1281,14 @@
             "type": "prior_arrest_and_school_suspension",
             "incident_date": "2026-05-26",
             "location": "Brighton Beach, Brooklyn (sidewalk outside a school)",
-            "summary": "New York Post (Dec 12, 2026) published video it obtained, and Department of Education records, of an alleged afterschool attack on a female classmate in which the defendant (then 12) allegedly hit her with a filled trash bag, pulled her down, and repeatedly punched and kicked her face; she suffered a broken nose, black eye and scratches. Per the Post's DOE records he was arrested and suspended from school for 34 days. The victim (a minor) is not identified. ABC7 (Dec 9) and the NY Post (Dec 7) separately report prosecutors cited this May incident as a prior arrest.",
-            "reported_as": "alleged; juvenile records are sealed — details come from NY Post-obtained video/DOE records and prosecutors' statements in court",
+            "summary": "Court disclosures reported by FOX 5 (Dec 8) say the 13-year-old accused already has two other open cases; in one, he is accused of violently attacking a classmate and breaking her nose. The victim (a minor) is not identified.",
+            "reported_as": "alleged; juvenile records are sealed — details come from court disclosures reported by FOX 5",
             "sources": [
               {
-                "source_name": "New York Post (Dec 12, 2026) — Exclusive: video of May 26 schoolgirl attack",
-                "source_url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/",
-                "type": "news"
-              },
-              {
-                "source_name": "ABC7 New York (Dec 9, 2026) — suspects' history of arrests",
-                "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
-                "type": "news"
-              },
-              {
-                "source_name": "New York Post (Dec 7, 2026) — prosecutors cite prior arrests",
-                "source_url": "https://nypost.com/2026/12/07/us-news/youngest-suspect-in-jacky-liang-subway-beating-officially-charged-with-murder/",
-                "type": "news"
+                "source_name": "FOX 5 New York (Dec 8, 2026) — 13-year-old's prior violent cases",
+                "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
               }
             ],
-            "social_post": {
-              "platform": "X",
-              "handle": "@MarioNawfal",
-              "url": "https://x.com/MarioNawfal/status/2131966088900423695",
-              "posted_at": "2026-12-12T20:15:00-08:00",
-              "posted_at_display": "Dec 12, 2026, 8:15 PM PT",
-              "video_duration_s": 33,
-              "quoted_claim": "\"…the same 13-year-old accused was caught on video BEATING A SCHOOLGIRL in the street. She ended up with a broken nose, and he walked away with an arrest and a 34 day school suspension.\" (post cites NY Post / @CollinRugg as source)",
-              "engagement": {
-                "views": 172931,
-                "likes": 1324,
-                "reposts": 426,
-                "replies": 117,
-                "quotes": 23,
-                "bookmarks": 202,
-                "retrieved_at": "2026-12-13T00:24:00-08:00"
-              },
-              "verification": "Post's factual claims (May video, broken nose, arrest, 34-day suspension) match the NY Post Dec 12 report. The post's opinions/commentary are the poster's own and are not reproduced as findings."
-            },
             "thumbnail": {
               "path": "/workspace/jacky-liang-site/assets/prior-assault-13yo.jpg",
               "relative_path": "./assets/prior-assault-13yo.jpg",
@@ -1468,38 +1300,16 @@
             }
           },
           {
-            "id": "prior-knife-jan-2024",
-            "type": "prior_school_incident",
-            "incident_date": "2024-01-19",
-            "location": "Brooklyn school",
-            "summary": "NY Post (Dec 12, 2026), citing Department of Education documents, reports that at age 10 the defendant brought a 3-inch knife disguised as a comb to school, pointed it at a female classmate and said he would use it; he was suspended 10 days and school officials never reported it to police (per NYPD sources). The Post also reports four school suspensions in 2026 ranging from two weeks to 61 days.",
-            "reported_as": "alleged per DOE documents reviewed by the NY Post; juvenile records are sealed",
-            "sources": [
-              {
-                "source_name": "New York Post (Dec 12, 2026)",
-                "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/",
-                "type": "news"
-              }
-            ],
-            "thumbnail": null
-          },
-          {
             "id": "prior-coney-island-sep-2026",
             "type": "prior_arrest",
             "incident_date": "2026-09",
             "location": "Coney Island boardwalk, Brooklyn",
-            "summary": "Prosecutors told the court (per NY Post Dec 7 and ABC7 Dec 9) that the defendant had at least two prior arrests, including September 2026 allegations that he was among a group of seven teens who beat a sleeping homeless man on the Coney Island boardwalk. ABC7 reports six arrests or police interactions since April; records are sealed.",
-            "reported_as": "alleged; stated by prosecutors / reported from sources",
+            "summary": "Court disclosures reported by FOX 5 (Dec 8) say the 13-year-old accused already has two other open cases; in the second, he is accused of attacking a homeless man sleeping on a bench, beating him so badly that he suffered internal bleeding and a brain bleed.",
+            "reported_as": "alleged; court disclosures reported by FOX 5",
             "sources": [
               {
-                "source_name": "New York Post (Dec 7, 2026)",
-                "source_url": "https://nypost.com/2026/12/07/us-news/youngest-suspect-in-jacky-liang-subway-beating-officially-charged-with-murder/",
-                "type": "news"
-              },
-              {
-                "source_name": "ABC7 New York (Dec 9, 2026)",
-                "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
-                "type": "news"
+                "source_name": "FOX 5 New York (Dec 8, 2026) — 13-year-old's prior violent cases",
+                "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
               }
             ],
             "thumbnail": null
@@ -1522,8 +1332,8 @@
           "event": "Family Court: kept in custody Dec 14; her case and the 13-year-old accused's case return Thursday, Dec 17 (ABC7)",
           "sources": [
             {
-              "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-              "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              "source_name": "CBS News New York — new video played in court",
+              "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
             }
           ]
         },
@@ -1534,12 +1344,8 @@
         ],
         "sources": [
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
-          },
-          {
-            "source_name": "ABC7 New York (Dec 11, 2026)",
-            "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
           },
           {
             "source_name": "The Guardian (Dec 11, 2026)",
@@ -1564,8 +1370,8 @@
             "summary": "NYPD: the 13-year-old accused (12 at the time) and the 17-year-old approached the victim after he left a D train on Nov 25 and repeatedly punched him at the Fort Hamilton Parkway station; both charged with attempted murder and assault; third suspect (a woman) being pursued."
           },
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte",
             "type": "news",
             "summary": "Charges upgraded to murder after the victim's death; covers all three defendants."
           },
@@ -1576,16 +1382,10 @@
             "summary": "Two defendants charged with murder, but only one (the 17-year-old) could face prison time."
           },
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte",
             "type": "news",
             "charge_documented": "Initially charged with attempted murder and assault; attempted murder dropped and charges downgraded to misdemeanors (theft of services, attempted assault 3rd degree, menacing 3rd degree) in Family Court"
-          },
-          {
-            "source_name": "ABC7 New York (Dec 11, 2026)",
-            "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/",
-            "type": "news",
-            "charge_documented": "Judge rejected claim she set the killing in motion; trial delay weighed"
           },
           {
             "source_name": "NBC New York (Dec 11, 2026)",
@@ -1617,8 +1417,8 @@
             "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
           },
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
           },
           {
             "source_name": "Washington Post (Dec 7, 2026)",
@@ -1635,12 +1435,8 @@
         "detail": "No adult-court transfer possible: NY law bars criminal prosecution of a child under 13 at the time of the offense; Family Court placement capped at 18 months (extendable yearly to 18). No adult transfer has been sought.",
         "sources": [
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
-          },
-          {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
           },
           {
             "source_name": "BBC News",
@@ -1653,8 +1449,8 @@
         "detail": "Case remains in Family Court; with only misdemeanor charges, no adult transfer reported or sought.",
         "sources": [
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
           }
         ]
       }
@@ -1667,10 +1463,6 @@
           "item": "Criticism of Justice Craig Walker's remarks to the 17-year-old ('just charges')",
           "sources": [
             {
-              "source_name": "New York Post (Dec 3, 2026)",
-              "source_url": "https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/"
-            },
-            {
               "source_name": "Fox News",
               "source_url": "https://www.foxnews.com/us/judge-faces-mounting-calls-step-reportedly-comforting-teen-suspect-fatal-jacky-liang-beating"
             }
@@ -1682,11 +1474,13 @@
           "sources": [
             {
               "source_name": "New York Post (Dec 7, 2026)",
-              "source_url": "https://nypost.com/2026/12/07/us-news/13k-sign-online-petition-to-remove-softie-judge-from-fatal-subway-beating-of-jie-cai-liang/"
+              "source_url": "",
+              "unlinked": true
             },
             {
               "source_name": "NTD",
-              "source_url": "https://www.ntd.com/more-than-166000-sign-petition-to-remove-judge-from-jacky-liang-murder-case_1190382.html"
+              "source_url": "",
+              "unlinked": true
             }
           ]
         },
@@ -1695,8 +1489,8 @@
           "item": "Rally outside Kings County Family Court; separate far-right agitator drew counterprotesters",
           "sources": [
             {
-              "source_name": "Brooklyn Paper",
-              "source_url": "https://www.brooklynpaper.com/brooklyn-courthouse-rally-jacky-liang-far-right-counterprotesters/"
+              "source_name": "Citizen live incident log (Dec 10, 2026)",
+              "source_url": "https://citizen.com/incident/2026/12/10/brooklyn-family-court-protest-jacky-liang-case/"
             }
           ]
         },
@@ -1792,20 +1586,12 @@
             "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
           },
           {
-            "source_name": "Chinese Wikipedia: 梁傑財遇害案 — 17-year-old's defense attorney's bail argument (citing NY Post reporting)",
-            "source_url": "https://zh.wikipedia.org/wiki/%E6%A2%81%E5%82%91%E8%B2%A1%E9%81%87%E5%AE%B3%E6%A1%88"
-          },
-          {
-            "source_name": "New York Post (Dec 3, 2026) — criminal complaint; Youth Part arraignment",
-            "source_url": "https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/"
-          },
-          {
             "source_name": "Brooklyn DA Eric Gonzalez — official statement (Dec 4, 2026)",
             "source_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
           },
           {
-            "source_name": "NBC New York (Dec 7, 2026) — murder charges",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
           },
           {
             "source_name": "Washington Post (Dec 7, 2026) — 17-year-old indicted on murder charge",
@@ -1818,10 +1604,6 @@
           {
             "source_name": "CBS News — 17-year-old suspect's previous assault, gun and burglary arrests",
             "source_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
-          },
-          {
-            "source_name": "New York Post (Dec 11, 2026) — 'model resident'; video account",
-            "source_url": "https://nypost.com/2026/12/11/us-news/youngest-suspect-in-fatal-beating-of-jacky-liang-staying-in-group-home-with-cushy-perks-called-model-resident-by-nyc-judge/"
           }
         ]
       },
@@ -1870,32 +1652,8 @@
         ],
         "sources": [
           {
-            "source_name": "NBC News (Dec 7, 2026) — prosecutor on MTA footage, stomping, prior open cases",
-            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-          },
-          {
-            "source_name": "Gothamist (Dec 7, 2026) — Family Court detention arguments",
-            "source_url": "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating"
-          },
-          {
             "source_name": "FOX 5 New York (published Dec 10, 2026) — excused absence; locked detention denied",
             "source_url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
-          },
-          {
-            "source_name": "Fox News (Dec 11, 2026) — Family Court hearings; judge's finding on the initial altercation",
-            "source_url": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death"
-          },
-          {
-            "source_name": "New York Post (Dec 11, 2026) — 'model resident'; video account",
-            "source_url": "https://nypost.com/2026/12/11/us-news/youngest-suspect-in-fatal-beating-of-jacky-liang-staying-in-group-home-with-cushy-perks-called-model-resident-by-nyc-judge/"
-          },
-          {
-            "source_name": "Mothership (Dec 5, 2026) — the 15-year-old accused's mother claims 'self-defense'",
-            "source_url": "https://mothership.sg/2026/12/jacky-liang-death-new-york-subway-assault-teen-mum-defends/"
-          },
-          {
-            "source_name": "ABC7 New York (Dec 11, 2026) — judge rejects claim the 15-year-old accused set the killing in motion; NYPD detective's deposition on surveillance video",
-            "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
           }
         ]
       },
@@ -1949,36 +1707,12 @@
         ],
         "sources": [
           {
-            "source_name": "NBC News (Dec 10, 2026) — trial delayed; defense claims the 15-year-old accused is a victim",
-            "source_url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
-          },
-          {
-            "source_name": "NBC New York / AP (Dec 10, 2026) — defense arguments in Family Court",
-            "source_url": "https://www.nbcnewyork.com/brooklyn/teens-arrested-in-brooklyn-chefs-beating-death-set-to-appear-in-family-court/6583316/"
-          },
-          {
             "source_name": "NY1 / AP (Dec 10, 2026)",
             "source_url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/2-arrested-in-ny-subway-violence-that-led-to-death-set-to-appear-in-family-court"
           },
           {
             "source_name": "Gothamist (Dec 10, 2026) — prosecutors vs. defense on the train confrontation",
             "source_url": "https://gothamist.com/news/15-year-old-girl-may-have-started-incident-that-killed-jie-cai-liang-prosecutors-say"
-          },
-          {
-            "source_name": "Gothamist (Dec 7, 2026) — Family Court detention arguments",
-            "source_url": "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating"
-          },
-          {
-            "source_name": "ABC7 New York (Dec 11, 2026) — judge rejects claim the 15-year-old accused set the killing in motion; NYPD detective's deposition on surveillance video",
-            "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
-          },
-          {
-            "source_name": "Fox News (Dec 11, 2026) — Family Court hearings; judge's finding on the initial altercation",
-            "source_url": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death"
-          },
-          {
-            "source_name": "Mothership (Dec 5, 2026) — the 15-year-old accused's mother claims 'self-defense'",
-            "source_url": "https://mothership.sg/2026/12/jacky-liang-death-new-york-subway-assault-teen-mum-defends/"
           }
         ]
       }
@@ -2073,19 +1807,8 @@
         "label": "More than 90 rallies (Fox News live updates)",
         "sources": [
           {
-            "source_name": "Fox News live updates (Dec 12, 2026)",
-            "source_url": "https://www.foxnews.com/live-news/national-jacky-liang-day-new-york-subway-beating-12-12-26"
-          }
-        ]
-      },
-      {
-        "value": 85,
-        "unit": "US cities",
-        "label": "More than 85 U.S. cities (Wikipedia)",
-        "sources": [
-          {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+            "source_name": "World Journal (Dec 12, 2026) — National Jacky Liang Day",
+            "source_url": "https://www.worldjournal.com/wj/story/121172/9937344"
           }
         ]
       },
@@ -2163,8 +1886,8 @@
         "label": "At least 600 at Foley Square (Fox News), growing to more than 3,000 at City Hall Park (per Gothamist/Guardian reporting)",
         "sources": [
           {
-            "source_name": "Fox News live updates (Dec 12, 2026)",
-            "source_url": "https://www.foxnews.com/live-news/national-jacky-liang-day-new-york-subway-beating-12-12-26"
+            "source_name": "World Journal (Dec 12, 2026) — National Jacky Liang Day",
+            "source_url": "https://www.worldjournal.com/wj/story/121172/9937344"
           },
           {
             "source_name": "Gothamist (Dec 12, 2026)",
@@ -2262,10 +1985,6 @@
           {
             "source_name": "Gothamist (Dec 5, 2026)",
             "source_url": "https://gothamist.com/news/thousands-of-asian-new-yorkers-attend-rallies-and-vigils-for-slain-chef-jie-cai-liang"
-          },
-          {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
           }
         ]
       }
@@ -2317,10 +2036,6 @@
           {
             "source_name": "Xinhua (Dec 12, 2026)",
             "source_url": "https://english.news.cn/europe/20261212/0066b38523974844bec77bf3658a967f/c.html"
-          },
-          {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
           }
         ]
       },
@@ -2331,10 +2046,6 @@
           {
             "source_name": "Xinhua (Dec 12, 2026)",
             "source_url": "https://english.news.cn/europe/20261212/0066b38523974844bec77bf3658a967f/c.html"
-          },
-          {
-            "source_name": "Houniao Home gathering tracker (community-compiled)",
-            "source_url": "https://houniaohome.com/en/tracker/jacky-liang/"
           }
         ]
       },
@@ -2345,10 +2056,6 @@
           {
             "source_name": "NPR (Dec 12, 2026)",
             "source_url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
-          },
-          {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
           }
         ]
       },
@@ -2361,34 +2068,6 @@
             "source_url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
           }
         ]
-      },
-      {
-        "country": "Italy",
-        "status": "Milan listed for Dec 13",
-        "sources": [
-          {
-            "source_name": "Houniao Home gathering tracker (community-compiled)",
-            "source_url": "https://houniaohome.com/en/tracker/jacky-liang/"
-          },
-          {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-          }
-        ]
-      },
-      {
-        "country": "France",
-        "status": "Paris Dec 12 event cancelled; Paris/Bordeaux listed for Dec 13",
-        "sources": [
-          {
-            "source_name": "Houniao Home gathering tracker (community-compiled)",
-            "source_url": "https://houniaohome.com/en/tracker/jacky-liang/"
-          },
-          {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-          }
-        ]
       }
     ],
     "country_count": {
@@ -2399,10 +2078,6 @@
         {
           "source_name": "NPR (Dec 12, 2026)",
           "source_url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
-        },
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         },
         {
           "source_name": "Xinhua (Dec 12, 2026)",
@@ -2482,10 +2157,6 @@
             {
               "source_name": "NPR (Dec 12, 2026)",
               "source_url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
-            },
-            {
-              "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-              "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
             },
             {
               "source_name": "Xinhua (Dec 12, 2026)",
@@ -2708,8 +2379,8 @@
       "source_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
       "additional_sources": [
         {
-          "source_name": "NBC New York (Dec 7, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+          "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+          "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
         },
         {
           "source_name": "Washington Post (Dec 7, 2026)",
@@ -2731,17 +2402,9 @@
       "response_date": "2026-12-02",
       "action_tier": "Policy / Executive Directive",
       "action_summary": "Dec 2: called the assault 'horrific and despicable'. Dec 4: visited family; bilingual statement. Dec 8: NYPD added 100 officers a day to the subway. Dec 9: met 30+ Asian American groups, apologized for slow response, committed to quarterly meetings; told Trump NYC does not need federal troops. Asked for visas for the family. Did not attend Dec 12 rallies (no public explanation reported). Dec 13 (Meet the Press): said there was 'no evidence' of specific hate animus in the attack, as reflected in the charges, while acknowledging a 'reckoning' for Asian and Chinese Americans; thanked Trump for help bringing the family over.",
-      "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-      "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+      "source_name": "World Journal",
+      "source_url": "https://www.worldjournal.com/wj/story/121470/9922690",
       "additional_sources": [
-        {
-          "source_name": "World Journal",
-          "source_url": "https://www.worldjournal.com/wj/story/121470/9922690"
-        },
-        {
-          "source_name": "NBC New York / AP (Dec 8, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/nypd-deploys-additional-officers-deadly-nyc-subway-beating-jie-cai-liang/6581000/"
-        },
         {
           "source_name": "Gothamist",
           "source_url": "https://gothamist.com/news/mamdani-apologizes-for-response-to-fatal-beating-of-immigrant-chef"
@@ -2777,36 +2440,10 @@
       "source_url": "https://www.threads.com/@govkathyhochul/post/DglWIoZFPQD/my-heart-is-with-jacky-liangs-family-and-all-new-yorkers-who-marched-in-his/",
       "additional_sources": [
         {
-          "source_name": "NBC New York / AP (Dec 8, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/nypd-deploys-additional-officers-deadly-nyc-subway-beating-jie-cai-liang/6581000/"
+          "source_name": "NY1 (Dec 11, 2026)",
+          "source_url": "https://ny1.com/nyc/all-boroughs/news/2026/12/11/asian-community-members-raise-concerns-about-safety-after-jacky-liang-killing-and-other-recent-crimes"
         }
       ]
-    },
-    {
-      "name": "Chuck Schumer",
-      "title": "U.S. Senator",
-      "state": "NY",
-      "city": "",
-      "party": "Dem",
-      "response_date": "2026-12-04",
-      "action_tier": "Statement / Visit Only",
-      "action_summary": "Said he was 'shocked and saddened' and would push for 'swift and sure justice'; office worked on family visas.",
-      "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-      "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-      "additional_sources": []
-    },
-    {
-      "name": "Hakeem Jeffries",
-      "title": "U.S. Representative, House Minority Leader",
-      "state": "NY",
-      "city": "Brooklyn",
-      "party": "Dem",
-      "response_date": "2026-12-04",
-      "action_tier": "Statement / Visit Only",
-      "action_summary": "Called for the attack to be investigated 'as a possible hate crime'; office worked on family visas.",
-      "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-      "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-      "additional_sources": []
     },
     {
       "name": "Susan Zhuang",
@@ -2817,29 +2454,10 @@
       "response_date": "2026-12-04",
       "action_tier": "Statement / Visit Only",
       "action_summary": "Called for a hate-crime investigation; organized the Dec 5 Brooklyn Bridge march; pledged to push for more police, safer subways, language access.",
-      "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-      "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-      "additional_sources": [
-        {
-          "source_name": "Quartz",
-          "source_url": "https://qz.com/susan-zhuang-leads-brooklyn-bridge-march-chef-subway-death-120526"
-        }
-      ],
-      "note": "Party per Wikipedia article on Susan Zhuang (not shown in cited excerpt)."
-    },
-    {
-      "name": "Jumaane Williams",
-      "title": "NYC Public Advocate",
-      "state": "NY",
-      "city": "New York City",
-      "party": "Dem",
-      "response_date": "2026-12-04",
-      "action_tier": "Statement / Visit Only",
-      "action_summary": "Called the death 'senseless' and said more must be done to prevent violence against Asian Americans.",
-      "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-      "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+      "source_name": "Quartz",
+      "source_url": "https://qz.com/susan-zhuang-leads-brooklyn-bridge-march-chef-subway-death-120526",
       "additional_sources": [],
-      "note": "Party not stated in cited source."
+      "note": "Party per Wikipedia article on Susan Zhuang (not shown in cited excerpt)."
     },
     {
       "name": "Grace Meng",
@@ -2856,25 +2474,8 @@
         {
           "source_name": "Congressional Black Caucus: Joint Tri-Caucus statement",
           "source_url": "https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3262"
-        },
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
       ]
-    },
-    {
-      "name": "Alexandria Ocasio-Cortez",
-      "title": "U.S. Representative",
-      "state": "NY",
-      "city": "",
-      "party": "Dem",
-      "response_date": "2026-12-08",
-      "action_tier": "Statement / Visit Only",
-      "action_summary": "Said she was 'horrified' by the 'brutal killing'.",
-      "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-      "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-      "additional_sources": []
     },
     {
       "name": "Shelley Mayer",
@@ -2968,14 +2569,9 @@
       "response_date": "2026-12-05",
       "action_tier": "Statement / Visit Only",
       "action_summary": "At the Dec 5 City Hall vigil: 'the case of Jacky is nothing but a hate crime'.",
-      "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-      "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-      "additional_sources": [
-        {
-          "source_name": "KRON4",
-          "source_url": "https://www.kron4.com/news/bay-area/asian-hate-persists-sf-aapi-leaders-react-to-killing-of-chef-on-new-york-subway/"
-        }
-      ],
+      "source_name": "KRON4",
+      "source_url": "https://www.kron4.com/news/bay-area/asian-hate-persists-sf-aapi-leaders-react-to-killing-of-chef-on-new-york-subway/",
+      "additional_sources": [],
       "note": "SF supervisor seats are officially nonpartisan; party not verified in retrieved sources."
     },
     {
@@ -3069,13 +2665,9 @@
       "response_date": "2026-12-07",
       "action_tier": "Policy / Executive Directive",
       "action_summary": "Dec 7: offered federal help/National Guard on Truth Social. Dec 10: signed executive order directing DOJ to draft model state laws treating minors accused of serious violent crimes as adults. Granted emergency visas for the family; Dec 12 post thanked President Xi.",
-      "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-      "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+      "source_name": "The White House (Dec 2026)",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
       "additional_sources": [
-        {
-          "source_name": "The White House (Dec 2026)",
-          "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/"
-        },
         {
           "source_name": "TIME (Dec 11, 2026)",
           "source_url": "https://time.com/article/2026/12/11/donald-trump-executive-order-compact-states-violent-crimes-youth-adults-jacky-liang/"
@@ -3370,18 +2962,6 @@
     ],
     "milestones": [
       {
-        "date": "2026-12-05",
-        "value": 2000000,
-        "unit": "USD",
-        "label": ">$2M from 37,000+ donors",
-        "sources": [
-          {
-            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-          }
-        ]
-      },
-      {
         "date": "2026-12-07",
         "value": 5000000,
         "unit": "USD",
@@ -3441,12 +3021,8 @@
       "label": "+100 officers each day, on top of nearly 2,500 transit officers",
       "sources": [
         {
-          "source_name": "NBC New York / AP (Dec 8, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/nypd-deploys-additional-officers-deadly-nyc-subway-beating-jie-cai-liang/6581000/"
-        },
-        {
-          "source_name": "New York Post (Dec 8, 2026)",
-          "source_url": "https://nypost.com/2026/12/08/us-news/nypd-deploying-100-more-officers-on-subways-after-brutal-killing-of-jacky-liang/"
+          "source_name": "NY1 (Dec 11, 2026)",
+          "source_url": "https://ny1.com/nyc/all-boroughs/news/2026/12/11/asian-community-members-raise-concerns-about-safety-after-jacky-liang-killing-and-other-recent-crimes"
         }
       ]
     },
@@ -3460,7 +3036,8 @@
       "sources": [
         {
           "source_name": "NBC New York / AP (Dec 8, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/nypd-deploys-additional-officers-deadly-nyc-subway-beating-jie-cai-liang/6581000/"
+          "source_url": "",
+          "unlinked": true
         }
       ]
     },
@@ -3473,8 +3050,8 @@
       "label": "+35 stations, reaching more than 200 of 472 stations; 300 more members to be trained if needed; continues at least through holidays",
       "sources": [
         {
-          "source_name": "NBC New York / AP (Dec 8, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/nypd-deploys-additional-officers-deadly-nyc-subway-beating-jie-cai-liang/6581000/"
+          "source_name": "Al Jazeera (Dec 12, 2026)",
+          "source_url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means"
         }
       ]
     },
@@ -3541,17 +3118,6 @@
       ]
     },
     {
-      "date": "2026-12-08",
-      "body": "Mao Ning (X post)",
-      "summary": "Said the consulate 'has lodged a protest with the U.S. side' and stands ready to help the family.",
-      "sources": [
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-        }
-      ]
-    },
-    {
       "date": "2026-12",
       "body": "State media (Global Times, China Daily)",
       "summary": "Commentary criticizing U.S. political/media attention and Mayor Mamdani's response timing.",
@@ -3563,10 +3129,6 @@
         {
           "source_name": "Global Times",
           "source_url": "https://www.globaltimes.cn/page/202612/1375887.shtml"
-        },
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
       ]
     },
@@ -3585,11 +3147,11 @@
   "latest_news_feed": [
     {
       "date": "2026-12-14",
-      "outlet": "ABC7 New York",
+      "outlet": "CBS News New York",
       "headline": "Newly released subway video shows moments leading up to Jacky Liang's death",
       "summary": "Prosecutors say the footage shows the teenagers instigated the confrontation; the video was played in court on Monday.",
       "topic": "Legal",
-      "url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/",
+      "url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/",
       "thumb_ref": "icon:video"
     },
     {
@@ -4034,7 +3596,8 @@
       "headline": "Judge rejects claim that 15-year-old accused set killing in motion",
       "summary": "Fact-finding hearing delayed; release reconsideration possible.",
       "topic": "Legal",
-      "url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
+      "url": "",
+      "unlinked": true
     },
     {
       "date": "2026-12-11",
@@ -4090,7 +3653,8 @@
       "headline": "NYPD deploys 100 more officers per day to subways",
       "summary": "Hochul expands National Guard to 35 more stations.",
       "topic": "Policy",
-      "url": "https://www.nbcnewyork.com/news/local/nypd-deploys-additional-officers-deadly-nyc-subway-beating-jie-cai-liang/6581000/"
+      "url": "",
+      "unlinked": true
     },
     {
       "date": "2026-12-08",
@@ -4102,11 +3666,11 @@
     },
     {
       "date": "2026-12-07",
-      "outlet": "NBC New York",
+      "outlet": "FOX 5 New York",
       "headline": "Murder charges filed in Brooklyn subway beating of Jacky Liang",
       "summary": "17-year-old indicted; the 13-year-old accused charged; the 15-year-old accused's charges downgraded.",
       "topic": "Legal",
-      "url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+      "url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
     },
     {
       "date": "2026-12-07",
@@ -4156,8 +3720,8 @@
             "false claim",
             "hate speech (as characterized by Deadline/amNY: 'racist')"
           ],
-          "factCheck": "Reporting and Wikipedia describe Liang as a U.S. permanent resident who moved to New York in 2022 to work as a chef; no police statement, court filing or credible outlet has reported he was undocumented, trafficked or using drugs. amNY and Deadline describe these claims as made 'without evidence' / 'false'. A Community Note on the claims was reported by Globe Magazine (note text not independently retrieved).",
-          "factCheckSourceUrl": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+          "factCheck": "A community note cited by Globe Magazine describes Liang as a legal Chinese immigrant chef who moved to the US in 2022 to support his family; no police statement, court filing or credible outlet has reported he was undocumented, trafficked or using drugs. amNY and Deadline describe these claims as made 'without evidence' / 'false'. A Community Note on the claims was reported by Globe Magazine (note text not independently retrieved).",
+          "factCheckSourceUrl": "https://globemagazine.com/rapper-azealia-banks-slammed-for-racist-rant-spewing-false-allegations-about-jacky-liang/"
         },
         {
           "postedAt": "2026-12-08T03:56:05.000Z",
@@ -4283,8 +3847,8 @@
             "false claim",
             "victim-blaming"
           ],
-          "factCheck": "No police statement, court filing or credible outlet has reported Liang was trafficked, used a counterfeit visa or was on drugs; reporting describes him as a U.S. permanent resident chef attacked while commuting home. Police and news accounts describe three juveniles chasing and assaulting him, not him 'fighting five kids'.",
-          "factCheckSourceUrl": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+          "factCheck": "No police statement, court filing or credible outlet has reported Liang was trafficked, used a counterfeit visa or was on drugs; a community note cited by Globe Magazine describes him as a legal Chinese immigrant chef who moved to the US in 2022 to support his family. Police and news accounts describe three juveniles chasing and assaulting him, not him 'fighting five kids'.",
+          "factCheckSourceUrl": "https://globemagazine.com/rapper-azealia-banks-slammed-for-racist-rant-spewing-false-allegations-about-jacky-liang/"
         },
         {
           "postedAt": "2026-12-13T18:38:11.000Z",
@@ -4501,10 +4065,6 @@
           "source_url": "https://www.instagram.com/liltjay/reel/Dg3wfexxAgs/"
         },
         {
-          "source_name": "Daily Mail (Dec 14, 2026)",
-          "source_url": "https://www.dailymail.com/news/article-16368043/lil-tjay-nyc-subway-murder-suspect.html"
-        },
-        {
           "source_name": "Globe / Yahoo (Dec 14, 2026)",
           "source_url": "https://www.yahoo.com/entertainment/celebrity/articles/lil-tjay-slams-life-sentence-173843754.html"
         },
@@ -4700,11 +4260,6 @@
       "follow_up": "None needed; no arrests reported.",
       "primary_source": null,
       "sources": [
-        {
-          "source_name": "Brooklyn Paper (Dec 11, 2026)",
-          "source_url": "https://www.brooklynpaper.com/brooklyn-courthouse-rally-jacky-liang-far-right-counterprotesters/",
-          "type": "news"
-        },
         {
           "source_name": "Citizen live incident log (Dec 10, 2026)",
           "source_url": "https://citizen.com/incident/2026/12/10/brooklyn-family-court-protest-jacky-liang-case/",
@@ -4988,20 +4543,6 @@
         ]
       },
       {
-        "id": "call-petition",
-        "date": "2026-12-05",
-        "actor": "Change.org public petition",
-        "kind": "Public petition",
-        "proposal": "Calls on Gov. Kathy Hochul and legislative leaders to remove age restrictions on prosecuting heinous crimes by overhauling Penal Law § 30.00, and questions Raise the Age. More than 6,200 signatures as of Dec 12.",
-        "status": "Petition — not legislation",
-        "sources": [
-          {
-            "source_name": "New York Post (Dec 12, 2026) — Petition against NY's youth-offender laws tops 6,200 signatures",
-            "source_url": "https://nypost.com/2026/12/12/us-news/petition-against-nys-lax-laws-for-youth-offenders-gets-support-after-nyc-chef-jacky-liangs-murder/"
-          }
-        ]
-      },
-      {
         "id": "eo-trump",
         "date": "2026-12-10",
         "actor": "President Trump",
@@ -5146,20 +4687,12 @@
             "source_url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
           },
           {
-            "source_name": "New York Post (Dec 11, 2026) — 13-year-old accused remains in non-secure group home",
-            "source_url": "https://nypost.com/2026/12/11/us-news/youngest-suspect-in-fatal-beating-of-jacky-liang-staying-in-group-home-with-cushy-perks-called-model-resident-by-nyc-judge/"
-          },
-          {
             "source_name": "ABC News (Dec 9, 2026) — 2 charged with murder, but only 1 could face prison time",
             "source_url": "https://abcnews.com/US/2-charged-murder-nyc-subway-beating-chef-jacky/story?id=138783448"
           },
           {
             "source_name": "Newsweek (Dec 8, 2026) — Why the 13-year-old accused faces an 18-month maximum",
             "source_url": "https://www.newsweek.com/why-liang-jie-cai-murder-suspect-faces-18-month-maximum-sentence-12803794"
-          },
-          {
-            "source_name": "New York Post (Dec 12, 2026) — DOE records: school knife incident at age 10; suspensions",
-            "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
           }
         ]
       },
@@ -5168,7 +4701,7 @@
         "title": "3. Adult-court eligibility or judicial transfer discretion for children under 13",
         "problem": "Penal Law § 30.00 leaves no path to adult court for a child under 13, however serious the crime.",
         "proposed_change": "Options under discussion include allowing children under 13 to be tried as adults for murder or violent felonies, or giving judges discretion to transfer such cases.",
-        "supporters_or_context": "Liang's family is calling for 12-year-olds 'and maybe even younger' who commit adult crimes to be charged as adults (Jennifer Wu, ABC News). Manhattan Institute fellow Rafael Mangual supports allowing under-13s to be tried in adult court for violent felonies. A Change.org petition seeks to overhaul § 30.00. The Dec 10 executive order directs model state laws treating minors who commit serious violent offenses as adults.",
+        "supporters_or_context": "Liang's family is calling for 12-year-olds 'and maybe even younger' who commit adult crimes to be charged as adults (Jennifer Wu, ABC News). Manhattan Institute fellow Rafael Mangual supports allowing under-13s to be tried in adult court for violent felonies. The Dec 10 executive order directs model state laws treating minors who commit serious violent offenses as adults.",
         "tradeoffs": "New York Law School professor Kirk Burkhalter says bright-line age rules exist for a reason and this case is extreme, not typical; Mayer said the issue is not really about Raise the Age, which concerns 16–17-year-olds.",
         "sources": [
           {
@@ -5182,10 +4715,6 @@
           {
             "source_name": "Gothamist (Dec 11, 2026) — Brooklyn subway killing reignites debate over how NY treats young offenders",
             "source_url": "https://gothamist.com/news/brooklyn-subway-killing-reignites-debate-over-how-ny-treats-young-offenders"
-          },
-          {
-            "source_name": "New York Post (Dec 12, 2026) — Petition against NY's youth-offender laws tops 6,200 signatures",
-            "source_url": "https://nypost.com/2026/12/12/us-news/petition-against-nys-lax-laws-for-youth-offenders-gets-support-after-nyc-chef-jacky-liangs-murder/"
           },
           {
             "source_name": "The White House (Dec 10, 2026) — Executive order: National Compact to Defeat Violent Crime",
@@ -5218,15 +4747,11 @@
       {
         "id": "reform-intervention",
         "title": "5. School-to-court early intervention and transit safety",
-        "problem": "NY Post reporting on Department of Education records describes earlier school violence, including a knife threat at age 10 that school officials did not report to police, and repeated suspensions in 2026.",
+        "problem": "Earlier alleged violence by the 13-year-old accused, including two other open cases described from court disclosures, has raised questions about early intervention.",
         "proposed_change": "Connect documented school violence records and repeat violent incidents to mandatory intervention before escalation, and strengthen subway safety.",
         "supporters_or_context": "Jennifer Wu said the family believes more police presence on the platform could have prevented the killing. Kirk Burkhalter urged looking at prevention, not only punishment. The executive order's model legislation would require expulsion of minors who commit violent offenses on school grounds.",
         "tradeoffs": "School discipline and record-sharing raise privacy and due-process concerns; allegations about school records come from reporting on documents, not court findings.",
         "sources": [
-          {
-            "source_name": "New York Post (Dec 12, 2026) — DOE records: school knife incident at age 10; suspensions",
-            "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
-          },
           {
             "source_name": "Fox News (Dec 12, 2026) — Family attorney: 18-month max is 'hard to accept'",
             "source_url": "https://www.foxnews.com/media/killed-nyc-chefs-family-believes-system-failed-them-says-18-month-max-sentence-hard-accept"
@@ -5311,14 +4836,6 @@
       "nuance": "Bystander-video descriptions differ on whether Liang struck the 15-year-old accused: NBC NY and the NY Post describe Liang punching/pushing the 15-year-old accused into a seat after she rushed toward him; the detective's deposition says Liang swung toward the group before the 15-year-old accused kicked at him. The rebuttal does not deny a strike occurred; it establishes who started the confrontation and what followed.",
       "sources": [
         {
-          "source_name": "ABC7 New York (Dec 11, 2026) — judge rejects claim the 15-year-old accused set the killing in motion; NYPD detective's deposition on surveillance video",
-          "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
-        },
-        {
-          "source_name": "NBC News (Dec 7, 2026) — prosecutor on MTA footage, stomping, prior open cases",
-          "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-        },
-        {
           "source_name": "ABC News (Dec 4, 2026) — DA Gonzalez: 'no doubt in my mind' the suspects were the physical aggressors and Liang acted in self-defense",
           "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
         },
@@ -5327,8 +4844,8 @@
           "source_url": "https://www.nbcnewyork.com/brooklyn/jacky-liang-video-subway-cousin-beating-death/6583871/"
         },
         {
-          "source_name": "ABC7 New York (Dec 14, 2026) — newly released DA subway-car footage",
-          "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+          "source_name": "CBS News New York — new video played in court",
+          "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
         }
       ],
       "thumb_ref": "icon:video",
@@ -5360,16 +4877,12 @@
           "source_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/"
         },
         {
-          "source_name": "NBC New York (Dec 7, 2026) — murder charges",
-          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+          "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+          "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
         },
         {
           "source_name": "Washington Post (Dec 7, 2026) — 17-year-old indicted on murder charge",
           "source_url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
-        },
-        {
-          "source_name": "NBC News (Dec 7, 2026) — prosecutor on MTA footage, stomping, prior open cases",
-          "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
         },
         {
           "source_name": "ABC7 New York (Dec 5, 2026) — exclusive DA interview: defendants were the aggressors, Liang acted in self-defense",
@@ -5392,28 +4905,15 @@
         "Viral social media framing of the suspect as an 'innocent child' / 'sweet little boy'"
       ],
       "verdict": "MISLEADING — DOCUMENTED PRIOR VIOLENT INCIDENTS (ALLEGED)",
-      "rebuttal": "'Model resident' described his behavior inside the group home after his arrest, not his history. Prosecutors told the court the 13-year-old accused had two other open cases: an alleged assault on a homeless person on the Coney Island boardwalk (Sept 2026) that left the victim with brain bleeding, and allegedly punching a female classmate in the face and breaking her nose (May 26, 2026). The NY Post published video of the May attack and DOE records showing an arrest and a 34-day suspension, and separately reported a Jan 2024 incident in which, at age 10, he allegedly brought a knife disguised as a comb to school and pointed it at a classmate. ABC7 reports six arrests or police interactions since April. These are allegations and juvenile records are sealed, but they directly contradict the 'one-time mistake' framing.",
+      "rebuttal": "'Model resident' described his behavior inside the group home after his arrest, not his history. Court disclosures reported by FOX 5 say the 13-year-old accused already has two other open cases: he is accused of violently attacking a classmate and breaking her nose, and of attacking a homeless man sleeping on a bench, beating him so badly that he suffered internal bleeding and a brain bleed. These are allegations and juvenile records are sealed, but they directly contradict the 'one-time mistake' framing.",
       "key_facts": [
-        "May 26, 2026 schoolgirl assault, broken nose, arrest, 34-day suspension (NY Post; prosecutors via ABC7 / NY Post Dec 7).",
-        "Sept 2026 Coney Island boardwalk assault on a sleeping homeless man, brain bleeding (NBC News; NY Post).",
-        "Jan 19, 2024 knife-comb incident (NY Post, DOE documents)."
+        "May 2026: accused of violently attacking a classmate and breaking her nose (FOX 5, court disclosures).",
+        "2026: accused of attacking a homeless man sleeping on a bench, internal bleeding and a brain bleed (FOX 5, court disclosures)."
       ],
       "sources": [
         {
-          "source_name": "NBC News (Dec 7, 2026) — prosecutor on MTA footage, stomping, prior open cases",
-          "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-        },
-        {
-          "source_name": "New York Post (Dec 12, 2026) — video of the May 26 schoolgirl assault",
-          "source_url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
-        },
-        {
-          "source_name": "New York Post (Dec 12, 2026) — Jan 2024 knife incident (DOE documents)",
-          "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
-        },
-        {
-          "source_name": "ABC7 New York (Dec 9, 2026) — suspects' history of arrests",
-          "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+          "source_name": "FOX 5 New York (Dec 8, 2026) — 13-year-old's prior violent cases",
+          "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
         }
       ],
       "thumb_ref": "icon:police",
@@ -5444,10 +4944,6 @@
         {
           "source_name": "amNewYork — lawmakers seek cancellation of Azealia Banks concert",
           "source_url": "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
-        },
-        {
-          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
-          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
       ],
       "thumb_ref": "icon:statement",
@@ -5472,20 +4968,12 @@
       "rebuttal": "ABC7 reported that the judge 'did not specifically address the defense's allegation that Liang punched the 15-year-old accused.' The judge's actual ruling was narrower: the city's lawyers had not persuasively shown that the 15-year-old accused instigated the confrontation that led to Liang's death, and the judge noted the 13-year-old accused had already knocked Liang's hat off and punched him before the 15-year-old accused became involved (Fox News). The ruling concerned the 15-year-old accused's role; it did not find that Liang started anything.",
       "sources": [
         {
-          "source_name": "ABC7 New York (Dec 11, 2026) — judge rejects claim the 15-year-old accused set the killing in motion; NYPD detective's deposition on surveillance video",
-          "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/"
-        },
-        {
-          "source_name": "Fox News (Dec 11, 2026) — Family Court hearings; judge's finding on the initial altercation",
-          "source_url": "https://www.foxnews.com/us/supporters-demand-justice-teen-suspects-appear-court-facing-charges-jacky-liangs-subway-death"
-        },
-        {
           "source_name": "Fox News on X (Dec 11, 2026 ET) — post saying 'the judge ... saying Liang punched her first'",
           "source_url": "https://x.com/FoxNews/status/2131564011946709319"
         },
         {
-          "source_name": "ABC7 New York (Dec 14, 2026) — newly released DA subway-car footage",
-          "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+          "source_name": "CBS News New York — new video played in court",
+          "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
         }
       ],
       "thumb_ref": "icon:court",
@@ -5644,118 +5132,19 @@
       "amplified_by": [
         "X post by @SarahisCensored (Dec 13, 2026; about 320K views), headlined \"YEARS OF WARNING SIGNS BEFORE THE K*LLING OF JACKY LIANG\""
       ],
-      "verdict": "MOSTLY ACCURATE — SOME DETAILS SINGLE-SOURCE; ONE OPINION",
-      "rebuttal": "The NY Post reported Department of Education records describing a January 2024 knife incident when the 13-year-old accused was 10, threats and disruptions in early 2026, and four suspensions in 2026; prosecutors cited the May 26, 2026 assault that broke a girl's nose, which was also captured on video. Some details in the post — the threat to kill a teacher, the 61-day suspension, no attendance at alternative programs, and no indication that child-welfare services were contacted — come from the NY Post alone, and reports differ on two suspension lengths (15 vs 18 days; 34 vs 39 days). \"All of this could have been prevented\" is the poster's opinion, and juvenile records are generally sealed; we do not republish the post's photo because it shows the minor's face.",
+      "verdict": "PARTLY SUPPORTED — PRIOR OPEN CASES REPORTED FROM COURT DISCLOSURES; SCHOOL-RECORD DETAILS NOT INDEPENDENTLY SOURCED",
+      "rebuttal": "Court disclosures reported by FOX 5 say the 13-year-old accused already has two other open cases: he is accused of violently attacking a classmate and breaking her nose, and of attacking a homeless man sleeping on a bench, beating him so badly that he suffered internal bleeding and a brain bleed. Details about school records that were reported only by the NY Post and a Substack are not cited here. \"All of this could have been prevented\" is the poster's opinion, and juvenile records are generally sealed.",
       "sources": [
         {
           "source_name": "X post by @SarahisCensored (Dec 13, 2026)",
           "source_url": "https://x.com/SarahisCensored/status/2132278328241652074"
         },
         {
-          "source_name": "New York Post (Dec 12, 2026) — school records",
-          "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
-        },
-        {
-          "source_name": "New York Post (Dec 12, 2026) — video of the May 26 assault",
-          "source_url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
-        },
-        {
-          "source_name": "Susan Edelman on Substack (Dec 12, 2026) — school records",
-          "source_url": "https://susanedelman2.substack.com/p/fell-through-the-cracks-at-every"
-        },
-        {
-          "source_name": "NBC News (Dec 7, 2026) — prosecutor on prior open cases",
-          "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-        },
-        {
-          "source_name": "ABC7 New York (Dec 9, 2026) — suspects' history of arrests; juvenile records sealed",
-          "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+          "source_name": "FOX 5 New York (Dec 8, 2026) — 13-year-old's prior violent cases",
+          "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
         }
       ],
-      "timeline_title": "Timeline of documented incidents and lapses",
-      "timeline": [
-        {
-          "text": "Jan 19, 2024 — At age 10, the 13-year-old accused brought a knife hidden inside what appeared to be a comb to school and pointed it at a female classmate; school officials did not call police, NYPD sources told the NY Post. (NY Post)",
-          "sources": [
-            {
-              "source_name": "New York Post (Dec 12, 2026) — school records",
-              "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
-            }
-          ]
-        },
-        {
-          "text": "NY Post reports: February 2026 — he allegedly threatened to kill a teacher and received a 12-day suspension.",
-          "sources": [
-            {
-              "source_name": "New York Post (Dec 12, 2026) — school records",
-              "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
-            }
-          ]
-        },
-        {
-          "text": "Mar 25, 2026 — He allegedly held a plastic bag over a classmate's head, leaving the boy in distress, and later kicked open a classroom door and verbally abused a teacher; police were not called. (NY Post; the suspension was 15 days per the NY Post, 18 days per Susan Edelman)",
-          "sources": [
-            {
-              "source_name": "New York Post (Dec 12, 2026) — school records",
-              "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
-            },
-            {
-              "source_name": "Susan Edelman on Substack (Dec 12, 2026) — school records",
-              "source_url": "https://susanedelman2.substack.com/p/fell-through-the-cracks-at-every"
-            }
-          ]
-        },
-        {
-          "text": "NY Post reports: 2026 — he was suspended four times in 2026, from two weeks to 61 days at a time, for violence and threats.",
-          "sources": [
-            {
-              "source_name": "New York Post (Dec 12, 2026) — school records",
-              "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
-            }
-          ]
-        },
-        {
-          "text": "NY Post reports: 2026 — he was assigned four times in 2026 to alternative learning centers while suspended but had 0% attendance, and a source said there was no indication the DOE alerted the city's Administration for Children's Services (ACS).",
-          "sources": [
-            {
-              "source_name": "New York Post (Dec 12, 2026) — school records",
-              "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
-            }
-          ]
-        },
-        {
-          "text": "May 26, 2026 — In Brighton Beach, he assaulted a girl, who suffered a broken nose; the attack was captured on video, and he was arrested. Prosecutors cited the assault in court. (NY Post; NBC News; the suspension was 34 days per the NY Post, 39 days per Susan Edelman)",
-          "sources": [
-            {
-              "source_name": "New York Post (Dec 12, 2026) — video of the May 26 assault",
-              "source_url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
-            },
-            {
-              "source_name": "NBC News (Dec 7, 2026) — prosecutor on prior open cases",
-              "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-            },
-            {
-              "source_name": "Susan Edelman on Substack (Dec 12, 2026) — school records",
-              "source_url": "https://susanedelman2.substack.com/p/fell-through-the-cracks-at-every"
-            }
-          ]
-        }
-      ],
-      "timeline_note": "The photo and video are viewable at the linked NY Post articles but are not republished here because he is a minor.",
-      "timeline_note_sources": [
-        {
-          "source_name": "New York Post (Dec 12, 2026) — school records",
-          "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
-        },
-        {
-          "source_name": "New York Post (Dec 12, 2026) — video of the May 26 assault",
-          "source_url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
-        }
-      ],
-      "media_link": {
-        "label": "View photo and video on NY Post",
-        "url": "https://nypost.com/2026/12/12/us-news/preteen-terror-charged-in-jacky-liang-murder-caught-on-camera-in-another-brutal-attack-on-schoolgirl-just-months-prior/"
-      },
+      "timeline": [],
       "claimed_by": {
         "handle": "@SarahisCensored",
         "date": "2026-12-13",
@@ -5831,8 +5220,8 @@
           "source_url": "https://x.com/iiwasinthee212/status/2132183675739508847"
         },
         {
-          "source_name": "ABC7 New York (Dec 14, 2026) — newly released DA subway-car footage",
-          "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+          "source_name": "CBS News New York — new video played in court",
+          "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
         }
       ],
       "thumb_ref": "icon:statement",
@@ -5942,12 +5331,8 @@
           "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
         },
         {
-          "source_name": "Daily Mail (Dec 14, 2026)",
-          "source_url": "https://www.dailymail.com/news/article-16368043/lil-tjay-nyc-subway-murder-suspect.html"
-        },
-        {
-          "source_name": "NBC New York (Dec 7, 2026)",
-          "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+          "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+          "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
         }
       ],
       "thumb_ref": "icon:statement",
@@ -5974,10 +5359,6 @@
         {
           "source_name": "Lil Tjay's Instagram reel (posted Sunday, Dec 13, 2026)",
           "source_url": "https://www.instagram.com/liltjay/reel/Dg3wfexxAgs/"
-        },
-        {
-          "source_name": "Daily Mail (Dec 14, 2026)",
-          "source_url": "https://www.dailymail.com/news/article-16368043/lil-tjay-nyc-subway-murder-suspect.html"
         },
         {
           "source_name": "Globe / Yahoo (Dec 14, 2026)",
@@ -6028,10 +5409,6 @@
         {
           "source_name": "Brooklyn DA press release (Dec 14, 2026)",
           "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
-        },
-        {
-          "source_name": "Daily Mail (Dec 14, 2026)",
-          "source_url": "https://www.dailymail.com/news/article-16368043/lil-tjay-nyc-subway-murder-suspect.html"
         }
       ],
       "thumb_ref": "icon:statement",
@@ -6598,7 +5975,8 @@
     "sources": [
       {
         "source_name": "New York Post (Dec 3, 2026) — video of the attack",
-        "source_url": "https://nypost.com/2026/12/03/us-news/stomach-churning-video-shows-moment-12-year-old-nyc-boy-stomps-chef-leaving-him-clinging-to-life/"
+        "source_url": "",
+        "unlinked": true
       }
     ],
     "placement": "Main page, directly after the hero (with the arraignment alert) and before Latest Updates",
@@ -6838,8 +6216,8 @@
               "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing"
             },
             {
-              "source_name": "New York Post (Dec 11, 2026)",
-              "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+              "source_name": "Fox News (Dec 11, 2026)",
+              "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
             }
           ]
         },
@@ -6872,8 +6250,8 @@
           "quote": "I'm fed up with this endless moral coercion. The most important thing is to ensure the perpetrators are severely punished. Not every public figure around the world has to make a statement.",
           "sources": [
             {
-              "source_name": "New York Post (Dec 11, 2026)",
-              "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+              "source_name": "Fox News (Dec 11, 2026)",
+              "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
             }
           ]
         },
@@ -6882,8 +6260,8 @@
           "text": "The New York Post and Fox News reported that former Presidents Joe Biden, George W. Bush and Bill Clinton have also remained silent on the attack; the Post noted all three had issued statements condemning Floyd's death.",
           "sources": [
             {
-              "source_name": "New York Post (Dec 11, 2026)",
-              "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+              "source_name": "Fox News (Dec 11, 2026)",
+              "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
             },
             {
               "source_name": "Fox News (Dec 11, 2026)",
@@ -6896,8 +6274,8 @@
           "text": "The New York Post and Fox News said they had reached out to Obama or his office for comment.",
           "sources": [
             {
-              "source_name": "New York Post (Dec 11, 2026)",
-              "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+              "source_name": "Fox News (Dec 11, 2026)",
+              "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
             },
             {
               "source_name": "Fox News (Dec 11, 2026)",
@@ -7380,10 +6758,6 @@
           "note": "Initial maximum; can be extended a year at a time, up to age 21",
           "sources": [
             {
-              "source_name": "ABC7 New York (Dec 8, 2026)",
-              "source_url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
-            },
-            {
               "source_name": "NY Family Court Act § 353.3 (FindLaw)",
               "source_url": "https://codes.findlaw.com/ny/family-court-act/fct-sect-353-3/"
             },
@@ -7439,8 +6813,8 @@
         "label": "Attacked on a D train in Brooklyn",
         "sources": [
           {
-            "source_name": "NBC News (Dec 7, 2026)",
-            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+            "source_name": "FOX 5 New York — what we know about the 3 teens charged",
+            "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
           }
         ]
       },
@@ -7451,8 +6825,8 @@
         "label": "Died in hospital",
         "sources": [
           {
-            "source_name": "NBC News (Dec 7, 2026)",
-            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+            "source_name": "Newsweek — life sentences",
+            "source_url": "https://www.newsweek.com/trump-juvenile-thugs-life-sentences-nyc-subway-killing-12813090"
           }
         ]
       },
@@ -7463,12 +6837,8 @@
         "label": "Minors arrested and charged",
         "sources": [
           {
-            "source_name": "NBC News (Dec 7, 2026)",
-            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-          },
-          {
-            "source_name": "ABC7 New York (Dec 8, 2026)",
-            "source_url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
+            "source_name": "FOX 5 New York — what we know about the 3 teens charged",
+            "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
           }
         ]
       },
@@ -7504,10 +6874,6 @@
       {
         "source_name": "NY Family Court Act § 355.3 (FindLaw)",
         "source_url": "https://codes.findlaw.com/ny/family-court-act/fct-sect-355-3/"
-      },
-      {
-        "source_name": "ABC7 New York (Dec 8, 2026)",
-        "source_url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/"
       }
     ],
     "pro_title": "Evidence for rehabilitation",
@@ -7615,17 +6981,6 @@
     ],
     "con": [
       {
-        "who": "New York Post (Dec 12, 2026)",
-        "text": "Reports DOE records showing four suspensions in 2026 and 0% attendance at the alternative learning centers he was assigned to, so the help reportedly never reached him. Reported only by the NY Post.",
-        "sources": [
-          {
-            "source_name": "New York Post (Dec 12, 2026) — school records",
-            "source_url": "https://nypost.com/2026/12/12/us-news/nyc-teen-accused-in-jacky-liangs-murder-pointed-knife-at-girl-when-he-was-10-school-never-called-police/"
-          }
-        ],
-        "icon": "news"
-      },
-      {
         "who": "Brooklyn DA Eric Gonzalez",
         "text": "Said he is not sure people think 18 months is “a significant deterrent or any type of accountability sufficient for what the crime was.”",
         "sources": [
@@ -7650,12 +7005,12 @@
         "name": "Jenny Wu"
       },
       {
-        "who": "NBC News (Dec 7, 2026)",
+        "who": "FOX 5 New York (Dec 8, 2026)",
         "text": "Reported, from court, that the 13-year-old accused has two other open cases, including attempted murder in a separate assault.",
         "sources": [
           {
-            "source_name": "NBC News (Dec 7, 2026)",
-            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+            "source_name": "FOX 5 New York — what we know about the 3 teens charged",
+            "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
           }
         ],
         "icon": "court"
@@ -7728,10 +7083,6 @@
         "text": "The 13-year-old accused: ABC7 reports six arrests or police interactions since April. Two alleged incidents, in May and September, were still pending on Nov 25.",
         "sources": [
           {
-            "source_name": "ABC7 New York (Dec 9, 2026) — teen suspects have a history of NYC arrests",
-            "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
-          },
-          {
             "source_name": "R Street Institute (Dec 9, 2026) — Murder on the Subway: What do we do with the children accused of killing Jacky Liang?",
             "source_url": "https://www.rstreet.org/commentary/murder-on-the-subway-what-do-we-do-with-the-children-accused-of-killing-jacky-liang/"
           }
@@ -7741,10 +7092,6 @@
         "when": "Dec 7 & Dec 10",
         "text": "A Family Court judge denied prosecutors' requests to move the 13-year-old accused to secure detention.",
         "sources": [
-          {
-            "source_name": "Gothamist (Dec 7, 2026) — Family Court judge denies secure detention; two other pending assault cases cited",
-            "source_url": "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating"
-          },
           {
             "source_name": "FOX 5 New York (Dec 10, 2026) — judge denies request for locked detention of the 13-year-old accused",
             "source_url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
@@ -7779,7 +7126,8 @@
         "sources": [
           {
             "source_name": "ABC7 New York (Dec 9, 2026) — teen suspects have a history of NYC arrests",
-            "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+            "source_url": "",
+            "unlinked": true
           }
         ]
       },
@@ -7810,7 +7158,8 @@
         "sources": [
           {
             "source_name": "ABC7 New York (Dec 9, 2026) — teen suspects have a history of NYC arrests",
-            "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+            "source_url": "",
+            "unlinked": true
           }
         ]
       }
@@ -7912,8 +7261,8 @@
         "text": "A Chinese immigrant chef. Reporting describes him as a US permanent resident from Guangdong who moved to New York in 2022 and supported his family in China.",
         "sources": [
           {
-            "source_name": "NBC New York (Dec 7, 2026)",
-            "source_url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
+            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte"
           },
           {
             "source_name": "Globe Magazine / Yahoo — Community Note on Azealia Banks's claims",
@@ -7933,12 +7282,8 @@
             "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
           },
           {
-            "source_name": "NBC News (Dec 7, 2026)",
-            "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-          },
-          {
-            "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-            "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+            "source_name": "CBS News New York — new video played in court",
+            "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
           }
         ]
       },
@@ -7958,8 +7303,8 @@
             "source_url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
           },
           {
-            "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
-            "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+            "source_name": "CBS News New York — new video played in court",
+            "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
           }
         ]
       },
@@ -8052,8 +7397,8 @@
                 "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing"
               },
               {
-                "source_name": "New York Post (Dec 11, 2026)",
-                "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+                "source_name": "Fox News (Dec 11, 2026)",
+                "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
               }
             ]
           },
@@ -8086,8 +7431,8 @@
             "quote": "I'm fed up with this endless moral coercion. The most important thing is to ensure the perpetrators are severely punished. Not every public figure around the world has to make a statement.",
             "sources": [
               {
-                "source_name": "New York Post (Dec 11, 2026)",
-                "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+                "source_name": "Fox News (Dec 11, 2026)",
+                "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
               }
             ]
           },
@@ -8096,8 +7441,8 @@
             "text": "The New York Post and Fox News reported that former Presidents Joe Biden, George W. Bush and Bill Clinton have also remained silent on the attack; the Post noted all three had issued statements condemning Floyd's death.",
             "sources": [
               {
-                "source_name": "New York Post (Dec 11, 2026)",
-                "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+                "source_name": "Fox News (Dec 11, 2026)",
+                "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
               },
               {
                 "source_name": "Fox News (Dec 11, 2026)",
@@ -8110,8 +7455,8 @@
             "text": "The New York Post and Fox News said they had reached out to Obama or his office for comment.",
             "sources": [
               {
-                "source_name": "New York Post (Dec 11, 2026)",
-                "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+                "source_name": "Fox News (Dec 11, 2026)",
+                "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
               },
               {
                 "source_name": "Fox News (Dec 11, 2026)",
@@ -8127,8 +7472,8 @@
           "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing"
         },
         {
-          "source_name": "New York Post (Dec 11, 2026)",
-          "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+          "source_name": "Fox News (Dec 11, 2026)",
+          "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
         },
         {
           "source_name": "Fox News (Dec 11, 2026)",
@@ -8257,8 +7602,12 @@
             "text": "Charged with second-degree murder, first-degree manslaughter and related counts.",
             "sources": [
               {
-                "source_name": "NBC News (Dec 7, 2026)",
-                "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+                "source_name": "FOX 5 New York — what we know about the 3 teens charged",
+                "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
+              },
+              {
+                "source_name": "Newsweek — life sentences",
+                "source_url": "https://www.newsweek.com/trump-juvenile-thugs-life-sentences-nyc-subway-killing-12813090"
               }
             ]
           },
@@ -8275,17 +7624,18 @@
             "sources": [
               {
                 "source_name": "NBC News (Dec 10, 2026)",
-                "source_url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
+                "source_url": "",
+                "unlinked": true
               }
             ]
           },
           {
             "label": "Defense lawyer",
-            "text": "Adam Starritt (Legal Aid Society)",
+            "text": "Adam Starritt",
             "sources": [
               {
-                "source_name": "NBC News (Dec 7, 2026)",
-                "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+                "source_name": "Newsweek — life sentences",
+                "source_url": "https://www.newsweek.com/trump-juvenile-thugs-life-sentences-nyc-subway-killing-12813090"
               }
             ]
           }
@@ -8306,10 +7656,6 @@
           ],
           "sources": [
             {
-              "source_name": "NBC News (Dec 7, 2026)",
-              "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
-            },
-            {
               "source_name": "FOX 5 New York",
               "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
             }
@@ -8324,11 +7670,11 @@
         "facts": [
           {
             "label": "Charges",
-            "text": "Charged with theft of services, attempted assault in the third degree and menacing in the third degree (misdemeanors).",
+            "text": "Charged with theft of services, attempted assault and menacing (misdemeanors).",
             "sources": [
               {
-                "source_name": "NBC News (Dec 10, 2026)",
-                "source_url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
+                "source_name": "Gothamist",
+                "source_url": "https://gothamist.com/news/15-year-old-girl-may-have-started-incident-that-killed-jie-cai-liang-prosecutors-say"
               }
             ]
           },
@@ -8345,7 +7691,8 @@
             "sources": [
               {
                 "source_name": "NBC News (Dec 10, 2026)",
-                "source_url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
+                "source_url": "",
+                "unlinked": true
               }
             ]
           },
@@ -8354,8 +7701,8 @@
             "text": "Robert Marinelli",
             "sources": [
               {
-                "source_name": "NBC News (Dec 10, 2026)",
-                "source_url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
+                "source_name": "Gothamist",
+                "source_url": "https://gothamist.com/news/15-year-old-girl-may-have-started-incident-that-killed-jie-cai-liang-prosecutors-say"
               }
             ]
           }
