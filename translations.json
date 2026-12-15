@@ -734,7 +734,9 @@
     "vh.title": "Video: Jacky Liang was seated when the teens confronted him",
     "vh.sub": "Brooklyn DA: 'no doubt in my mind' the suspects were the aggressors.",
     "vh.story": "The case in 60 seconds",
-    "v3.alert.then": "Then:"
+    "v3.alert.then": "Then:",
+    "al.fc": "Family Court: the 13-year-old accused (12 at the time) and the 15-year-old accused",
+    "al.gd": "Naizaya Gaddist (17): Kings County Supreme Court, held without bail"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1460,7 +1462,9 @@
     "vh.title": "视频：梁杰财在少年们上前挑衅时坐在座位上",
     "vh.sub": "布鲁克林地区检察官：“我心里毫无疑问”，嫌疑人是挑衅的一方。",
     "vh.story": "60秒看懂案情",
-    "v3.alert.then": "之后："
+    "v3.alert.then": "之后：",
+    "al.fc": "家事法庭：13岁被告（案发时12岁）及15岁被告",
+    "al.gd": "Naizaya Gaddist（17岁）：金斯县最高法院，不得保释"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2186,7 +2190,9 @@
     "vh.title": "影片：梁傑財在少年們上前挑釁時坐在座位上",
     "vh.sub": "布魯克林地區檢察官：「我心裡毫無疑問」，嫌疑人是挑釁的一方。",
     "vh.story": "60秒看懂案情",
-    "v3.alert.then": "之後："
+    "v3.alert.then": "之後：",
+    "al.fc": "家事法庭：13歲被告（案發時12歲）及15歲被告",
+    "al.gd": "Naizaya Gaddist（17歲）：金斯縣最高法院，不得保釋"
   },
   "ko": {
     "lang.label": "언어",
@@ -2912,7 +2918,9 @@
     "vh.title": "영상: 십대들이 시비를 걸었을 때 재키 량은 자리에 앉아 있었다",
     "vh.sub": "브루클린 지방검사: '내 마음에는 의심의 여지가 없다', 피의자들이 가해자였다.",
     "vh.story": "60초 사건 요약",
-    "v3.alert.then": "다음:"
+    "v3.alert.then": "다음:",
+    "al.fc": "가정법원: 13세 피고인(사건 당시 12세)과 15세 피고인",
+    "al.gd": "Naizaya Gaddist(17세): 킹스 카운티 대법원, 보석 없이 구금"
   },
   "ja": {
     "lang.label": "言語",
@@ -3638,7 +3646,9 @@
     "vh.title": "動画：少年らが絡んできたとき、ジャッキー・リャンさんは座っていた",
     "vh.sub": "ブルックリン地区検事：「私の心に疑いの余地はない」、容疑者らが加害者だった。",
     "vh.story": "60秒でわかる事件",
-    "v3.alert.then": "その後："
+    "v3.alert.then": "その後：",
+    "al.fc": "家庭裁判所：13歳の被告（事件当時12歳）と15歳の被告",
+    "al.gd": "Naizaya Gaddist（17歳）：キングス郡最高裁判所、保釈なしで勾留"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4363,7 +4373,9 @@
     "vh.title": "Video: Jacky Liang đang ngồi khi các thiếu niên gây sự với ông",
     "vh.sub": "Biện lý Brooklyn: 'không còn nghi ngờ gì trong tâm trí tôi', các nghi phạm là bên gây hấn.",
     "vh.story": "Vụ án trong 60 giây",
-    "v3.alert.then": "Tiếp theo:"
+    "v3.alert.then": "Tiếp theo:",
+    "al.fc": "Tòa án Gia đình: bị cáo 13 tuổi (12 tuổi vào thời điểm đó) và bị cáo 15 tuổi",
+    "al.gd": "Naizaya Gaddist (17 tuổi): Tòa án Tối cao Quận Kings, bị giam không được bảo lãnh"
   },
   "tl": {
     "lang.label": "Wika",
@@ -5088,7 +5100,9 @@
     "vh.title": "Video: Nakaupo si Jacky Liang nang harapin siya ng mga tinedyer",
     "vh.sub": "Brooklyn DA: 'walang duda sa isip ko' na ang mga suspek ang nagsimula ng pananakit.",
     "vh.story": "Ang kaso sa 60 segundo",
-    "v3.alert.then": "Kasunod:"
+    "v3.alert.then": "Kasunod:",
+    "al.fc": "Family Court: ang 13-taong-gulang na akusado (12 noong panahong iyon) at ang 15-taong-gulang na akusado",
+    "al.gd": "Naizaya Gaddist (17): Kings County Supreme Court, nakakulong nang walang piyansa"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5813,7 +5827,9 @@
     "vh.title": "वीडियो: जब किशोरों ने उन्हें घेरा तब जैकी लियांग बैठे हुए थे",
     "vh.sub": "ब्रुकलिन जिला अभियोजक: 'मेरे मन में कोई संदेह नहीं' कि संदिग्ध ही हमलावर थे।",
     "vh.story": "60 सेकंड में पूरा मामला",
-    "v3.alert.then": "इसके बाद:"
+    "v3.alert.then": "इसके बाद:",
+    "al.fc": "फैमिली कोर्ट: 13 वर्षीय आरोपी (उस समय 12 वर्ष) और 15 वर्षीय आरोपी",
+    "al.gd": "Naizaya Gaddist (17): किंग्स काउंटी सुप्रीम कोर्ट, बिना ज़मानत हिरासत में"
   },
   "dt": {
     "zh-Hans": {
