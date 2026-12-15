@@ -20,8 +20,8 @@
     "hero.updated": "Updated {when}",
     "hero.cycle": "Update #{n}",
     "hero.data": "Data: {origin}",
-    "btn.refresh": "↻ Refresh Data",
-    "btn.refresh.title": "Check for the latest data",
+    "btn.refresh": "↻ Reload site data",
+    "btn.refresh.title": "Reloads the latest saved figures; data updates automatically every few hours.",
     "btn.load": "⬆ Open data file",
     "aria.dataControls": "Data refresh controls",
     "aria.fileInput": "Choose a data file",
@@ -728,7 +728,9 @@
     "amp.showMore": "Show {n} more posts",
     "amp.showFewer": "Show fewer posts",
     "amp.responsesTitle": "Platform, lawmaker and venue responses",
-    "amp.tracked1": "1 post tracked"
+    "amp.tracked1": "1 post tracked",
+    "s3.gfmAsOf": "GoFundMe as of {when}",
+    "s3.gfmClosed": "(fundraiser closed)"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -737,8 +739,8 @@
     "hero.updated": "更新于 {when}",
     "hero.cycle": "第 {n} 次更新",
     "hero.data": "数据：{origin}",
-    "btn.refresh": "↻ 刷新数据",
-    "btn.refresh.title": "检查最新数据",
+    "btn.refresh": "↻ 重新加载网站数据",
+    "btn.refresh.title": "重新加载最新保存的数字；数据每几小时自动更新一次。",
     "btn.load": "⬆ 打开数据文件",
     "aria.dataControls": "数据刷新控件",
     "aria.fileInput": "选择数据文件",
@@ -1448,7 +1450,9 @@
     "amp.showMore": "显示另外 {n} 则帖文",
     "amp.showFewer": "显示较少帖文",
     "amp.responsesTitle": "平台、议员及场地的回应",
-    "amp.tracked1": "追踪 1 则帖文"
+    "amp.tracked1": "追踪 1 则帖文",
+    "s3.gfmAsOf": "GoFundMe 截至 {when}",
+    "s3.gfmClosed": "（募捐已结束）"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -1457,8 +1461,8 @@
     "hero.updated": "更新於 {when}",
     "hero.cycle": "第 {n} 次更新",
     "hero.data": "資料：{origin}",
-    "btn.refresh": "↻ 重新整理資料",
-    "btn.refresh.title": "檢查最新資料",
+    "btn.refresh": "↻ 重新載入網站資料",
+    "btn.refresh.title": "重新載入最新儲存的數字；資料每幾小時自動更新一次。",
     "btn.load": "⬆ 開啟資料檔",
     "aria.dataControls": "資料更新控制項",
     "aria.fileInput": "選擇資料檔案",
@@ -2168,7 +2172,9 @@
     "amp.showMore": "顯示另外 {n} 則貼文",
     "amp.showFewer": "顯示較少貼文",
     "amp.responsesTitle": "平台、議員及場地的回應",
-    "amp.tracked1": "追蹤 1 則貼文"
+    "amp.tracked1": "追蹤 1 則貼文",
+    "s3.gfmAsOf": "GoFundMe 截至 {when}",
+    "s3.gfmClosed": "（募款已結束）"
   },
   "ko": {
     "lang.label": "언어",
@@ -2177,8 +2183,8 @@
     "hero.updated": "업데이트 {when}",
     "hero.cycle": "{n}차 업데이트",
     "hero.data": "데이터: {origin}",
-    "btn.refresh": "↻ 데이터 새로고침",
-    "btn.refresh.title": "최신 데이터 확인",
+    "btn.refresh": "↻ 사이트 데이터 다시 불러오기",
+    "btn.refresh.title": "저장된 최신 수치를 다시 불러옵니다. 데이터는 몇 시간마다 자동으로 업데이트됩니다.",
     "btn.load": "⬆ 데이터 파일 열기",
     "aria.dataControls": "데이터 새로고침 컨트롤",
     "aria.fileInput": "데이터 파일 선택",
@@ -2888,7 +2894,9 @@
     "amp.showMore": "게시물 {n}개 더 보기",
     "amp.showFewer": "게시물 접기",
     "amp.responsesTitle": "플랫폼, 의원 및 공연장 대응",
-    "amp.tracked1": "추적 게시물 1개"
+    "amp.tracked1": "추적 게시물 1개",
+    "s3.gfmAsOf": "GoFundMe 기준 {when}",
+    "s3.gfmClosed": "(모금 종료)"
   },
   "ja": {
     "lang.label": "言語",
@@ -2897,8 +2905,8 @@
     "hero.updated": "更新 {when}",
     "hero.cycle": "更新 #{n}",
     "hero.data": "データ：{origin}",
-    "btn.refresh": "↻ データ更新",
-    "btn.refresh.title": "最新データを確認",
+    "btn.refresh": "↻ サイトデータを再読み込み",
+    "btn.refresh.title": "保存済みの最新の数値を再読み込みします。データは数時間ごとに自動更新されます。",
     "btn.load": "⬆ データファイルを開く",
     "aria.dataControls": "データ更新の操作",
     "aria.fileInput": "データファイルを選択",
@@ -3608,7 +3616,9 @@
     "amp.showMore": "さらに {n} 件の投稿を表示",
     "amp.showFewer": "投稿を折りたたむ",
     "amp.responsesTitle": "プラットフォーム・議員・会場の対応",
-    "amp.tracked1": "追跡中の投稿 1 件"
+    "amp.tracked1": "追跡中の投稿 1 件",
+    "s3.gfmAsOf": "GoFundMe {when} 時点",
+    "s3.gfmClosed": "（募金終了）"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -3617,8 +3627,8 @@
     "hero.updated": "Cập nhật {when}",
     "hero.cycle": "Cập nhật #{n}",
     "hero.data": "Dữ liệu: {origin}",
-    "btn.refresh": "↻ Làm mới dữ liệu",
-    "btn.refresh.title": "Kiểm tra dữ liệu mới nhất",
+    "btn.refresh": "↻ Tải lại dữ liệu trang",
+    "btn.refresh.title": "Tải lại số liệu đã lưu mới nhất; dữ liệu tự động cập nhật vài giờ một lần.",
     "btn.load": "⬆ Mở tệp dữ liệu",
     "aria.dataControls": "Điều khiển làm mới dữ liệu",
     "aria.fileInput": "Chọn tệp dữ liệu",
@@ -4327,7 +4337,9 @@
     "amp.showMore": "Xem thêm {n} bài đăng",
     "amp.showFewer": "Thu gọn bài đăng",
     "amp.responsesTitle": "Phản hồi từ nền tảng, nghị sĩ và địa điểm",
-    "amp.tracked1": "1 bài đăng được theo dõi"
+    "amp.tracked1": "1 bài đăng được theo dõi",
+    "s3.gfmAsOf": "GoFundMe tính đến {when}",
+    "s3.gfmClosed": "(đã đóng quyên góp)"
   },
   "tl": {
     "lang.label": "Wika",
@@ -4336,8 +4348,8 @@
     "hero.updated": "Na-update {when}",
     "hero.cycle": "Update #{n}",
     "hero.data": "Datos: {origin}",
-    "btn.refresh": "↻ I-refresh ang Data",
-    "btn.refresh.title": "Tingnan ang pinakabagong datos",
+    "btn.refresh": "↻ I-reload ang data ng site",
+    "btn.refresh.title": "Nire-reload ang pinakabagong naka-save na figures; awtomatikong nag-a-update ang data kada ilang oras.",
     "btn.load": "⬆ Magbukas ng data file",
     "aria.dataControls": "Mga kontrol sa pag-refresh ng data",
     "aria.fileInput": "Pumili ng data file",
@@ -5046,7 +5058,9 @@
     "amp.showMore": "Ipakita ang {n} pang post",
     "amp.showFewer": "Ipakita ang mas kaunting post",
     "amp.responsesTitle": "Mga tugon ng platform, mambabatas at venue",
-    "amp.tracked1": "1 post na sinusubaybayan"
+    "amp.tracked1": "1 post na sinusubaybayan",
+    "s3.gfmAsOf": "GoFundMe hanggang {when}",
+    "s3.gfmClosed": "(sarado na ang fundraiser)"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5055,8 +5069,8 @@
     "hero.updated": "अपडेट {when}",
     "hero.cycle": "अपडेट #{n}",
     "hero.data": "डेटा: {origin}",
-    "btn.refresh": "↻ डेटा रीफ़्रेश करें",
-    "btn.refresh.title": "नवीनतम डेटा जाँचें",
+    "btn.refresh": "↻ साइट डेटा फिर लोड करें",
+    "btn.refresh.title": "नवीनतम सहेजे गए आँकड़े फिर लोड करता है; डेटा हर कुछ घंटों में अपने आप अपडेट होता है।",
     "btn.load": "⬆ डेटा फ़ाइल खोलें",
     "aria.dataControls": "डेटा रीफ़्रेश नियंत्रण",
     "aria.fileInput": "डेटा फ़ाइल चुनें",
@@ -5765,7 +5779,9 @@
     "amp.showMore": "{n} और पोस्ट दिखाएँ",
     "amp.showFewer": "कम पोस्ट दिखाएँ",
     "amp.responsesTitle": "प्लेटफ़ॉर्म, सांसदों/विधायकों और आयोजन स्थलों की प्रतिक्रियाएँ",
-    "amp.tracked1": "1 पोस्ट ट्रैक"
+    "amp.tracked1": "1 पोस्ट ट्रैक",
+    "s3.gfmAsOf": "GoFundMe {when} तक",
+    "s3.gfmClosed": "(फंडरेज़र बंद)"
   },
   "dt": {
     "zh-Hans": {

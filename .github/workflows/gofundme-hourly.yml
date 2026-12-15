@@ -1,0 +1,51 @@
+# Hourly, no-AI GoFundMe figures update (stdlib Python only, no translation step).
+# No-op when the campaign is closed or paused (deactivated, or donations disabled).
+name: GoFundMe hourly update
+
+on:
+  schedule:
+    - cron: '17 * * * *'   # hourly at :17 (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-refresh-tracker
+  cancel-in-progress: false
+
+jobs:
+  gofundme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Update GoFundMe figures only
+        run: python3 scripts/auto_refresh.py --write --gofundme-only
+
+      - name: Check published files for minors' names (counts only, never prints a name)
+        env:
+          MINOR_NAME_BLOCKLIST: ${{ secrets.MINOR_NAME_BLOCKLIST }}
+          ADULT_COURT_DEFENDANT_NAMES: ${{ secrets.ADULT_COURT_DEFENDANT_NAMES }}
+          SKIP_RENDERED_CHECK: '1'
+        run: python3 scripts/name_leak_check.py
+
+      - name: Commit and push if anything changed
+        run: |
+          FILES="dataset.json index.html template.html"
+          if git diff --quiet -- $FILES; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $FILES
+          git commit -m "GoFundMe hourly: figures update ($(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M PT'))"
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" || { echo "rebase failed; leaving the update for the next run"; git rebase --abort || true; exit 1; }
+          git push

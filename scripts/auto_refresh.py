@@ -167,7 +167,18 @@ def parse_gofundme(page):
     return None, None, None, "not found"
 
 
-def check_gofundme(d, timeout):
+def parse_gofundme_state(page):
+    """Return 'closed' if the campaign is deactivated or donations are disabled, 'open' if both say open, else 'unknown'."""
+    deact = re.search(r'"deactivated":(true|false)', page)
+    den = re.search(r'"donationsEnabled":(true|false)', page)
+    if (deact and deact.group(1) == 'true') or (den and den.group(1) == 'false'):
+        return 'closed'
+    if deact and den:
+        return 'open'
+    return 'unknown'
+
+
+def check_gofundme(d, timeout, hourly=False):
     ff = d.get("family_fundraiser") or {}
     url = ff.get("url") or DEFAULT_GFM_URL
     cur_total = (ff.get("total") or {}).get("value")
@@ -183,6 +194,16 @@ def check_gofundme(d, timeout):
         res["status"] = "skipped (blocked)"
         return res
     total, don, title, how = parse_gofundme(page)
+    gstate = parse_gofundme_state(page)
+    res["campaign_state"] = gstate
+    if hourly and gstate == 'closed':
+        log("GoFundMe: campaign closed/paused (deactivated or donations disabled); hourly job is a no-op.")
+        res["status"] = "no-op (closed/paused)"
+        if not ff.get("closed"):
+            ff["closed"] = True
+            res["changed"] = True
+            res["status"] = "marked closed"
+        return res
     if total is None:
         warn(f"GoFundMe: could not parse raised amount ({how}); skipping.")
         res["status"] = "skipped (unparseable)"
@@ -232,9 +253,18 @@ def check_gofundme(d, timeout):
     elif don is not None:
         warn(f"GoFundMe: donation count {don!r} not usable.")
 
+    if hourly and gstate == 'open' and ff.get("closed"):
+        ff["closed"] = False
+        res["reopened"] = True
     if new_total is None and new_don is None:
         res["status"] = "no change"
+        if hourly and res.get("reopened"):
+            ff["as_of"] = now_pt().isoformat(timespec="minutes")
+            res["changed"] = True
+            res["status"] = "marked open"
         return res
+    if hourly:
+        ff["as_of"] = now_pt().isoformat(timespec="minutes")
 
     t = now_pt()
     sd = short_date(t)
@@ -1736,6 +1766,8 @@ def main():
     ap.add_argument("--needs-review-only", action="store_true",
                     help="rebuild scripts/needs_review.json from scripts/watch_queue.json (no network) and exit")
     ap.add_argument("--skip-gofundme", action="store_true")
+    ap.add_argument("--gofundme-only", action="store_true",
+                    help="hourly no-AI job: GoFundMe figures only; no-op if the campaign is closed/paused")
     ap.add_argument("--skip-news", action="store_true")
     ap.add_argument("--skip-bills", action="store_true")
     ap.add_argument("--skip-watch", action="store_true")
@@ -1772,7 +1804,9 @@ def main():
     d = copy.deepcopy(original)
     baseline = original.get("last_updated") or (original.get("meta") or {}).get("last_updated")
     results = {}
-    checks = (("gofundme", a.skip_gofundme, lambda: check_gofundme(d, a.timeout)),
+    if a.gofundme_only:
+        a.skip_news = a.skip_bills = a.skip_watch = True
+    checks = (("gofundme", a.skip_gofundme, lambda: check_gofundme(d, a.timeout, hourly=a.gofundme_only)),
               ("news", a.skip_news, lambda: check_news(d, a.timeout, max(0, a.max_news), baseline, *_queue_sets())),
               ("bills", a.skip_bills, lambda: check_bills(d, a.timeout)),
               ("watch", a.skip_watch, lambda: check_watch(d, a.timeout, baseline, a.skip_figures, write, a.skip_voices)))
