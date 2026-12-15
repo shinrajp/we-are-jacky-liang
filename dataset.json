@@ -896,7 +896,8 @@
         }
       ],
       "short": "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.",
-      "thumb_ref": "icon:court"
+      "thumb_ref": "icon:court",
+      "anchor": "tl-courthouse-2026-12-14"
     },
     {
       "date": "2026-12-18",
@@ -1004,15 +1005,23 @@
     {
       "actor": "Hate-crime question",
       "type": "Status",
-      "detail": "Police and DA say there is not yet sufficient evidence of bias motive; case not currently charged as a hate crime. Malliotakis, Jeffries and Zhuang have called for hate-crime investigation.",
+      "detail": "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out. Chan, Jeffries and Zhuang have called for a hate-crime investigation; Malliotakis asked for a federal review.",
       "sources": [
+        {
+          "source_name": "Al Jazeera (Dec 12, 2026)",
+          "source_url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means"
+        },
+        {
+          "source_name": "NBC News (Dec 13, 2026)",
+          "source_url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241"
+        },
         {
           "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
           "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         },
         {
-          "source_name": "NPR (Dec 12, 2026)",
-          "source_url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
+          "source_name": "NY Senate: Sen. Stephen T. Chan statement (Nov 26, 2026, PDF)",
+          "source_url": "https://www.nysenate.gov/sites/default/files/file/2026-12/JieChaiLiang%20attack.pdf"
         },
         {
           "source_name": "Rep. Malliotakis press release",
@@ -1306,7 +1315,7 @@
             "incident_date": "2024-01-19",
             "location": "Brooklyn school",
             "summary": "NY Post (Dec 12, 2026), citing Department of Education documents, reports that at age 10 the defendant brought a 3-inch knife disguised as a comb to school, pointed it at a female classmate and said he would use it; he was suspended 10 days and school officials never reported it to police (per NYPD sources). The Post also reports four school suspensions in 2026 ranging from two weeks to 61 days.",
-            "reported_as": "alleged per DOE documents reviewed by the NY Post",
+            "reported_as": "alleged per DOE documents reviewed by the NY Post; juvenile records are sealed",
             "sources": [
               {
                 "source_name": "New York Post (Dec 12, 2026)",
@@ -1614,7 +1623,7 @@
           "Prosecutors: the 17-year-old knocked Liang to the ground and punched him in the head (BBC).",
           "ADA Tziyonah Langsam (Dec 1): Liang had skull fractures and cranial bleeding, was paralyzed, and was likely to be pronounced brain-dead (NY Post, Dec 3).",
           "DA Gonzalez: 'no doubt in my mind' the suspects were the physical aggressors and Liang acted in self-defense; the DA is prosecuting the 17-year-old as an adult, and on Dec 14 a judge kept the case in adult court.",
-          "CBS News reports prior assault, gun and burglary arrests."
+          "CBS News, citing sealed records, reports the 17-year-old was arrested seven times before Liang's death, including for alleged assault, burglary and gun possession."
         ],
         "court_ruling_status": "Bail denied / remanded to juvenile detention. Indicted for murder Dec 7. Dec 14: the judge ruled the case stays in adult court, rejecting the defense request to move it to Family Court; held without bail; due back Feb 8, 2027. Faces 25 years to life on the top count if convicted (Brooklyn DA, Gothamist). Dec 14: pleaded not guilty at arraignment on the murder indictment (CNN, NBC New York/AP).",
         "key_takeaways": [
@@ -1699,10 +1708,10 @@
         ],
         "prosecution_nypd_record": [
           "Prosecutor Meghan Poole (Dec 7): MTA footage shows the then-12-year-old approach Liang, grab his hand and knock his hat off; after Liang lost consciousness he 'is seen stomping on his neck with the force of his entire body'; the group stayed out until 6:30 a.m. (NBC News).",
-          "Prosecutors cited two other open cases: the Coney Island boardwalk assault on a homeless person (brain bleeding) and the schoolgirl assault with a broken nose (NBC News; Toronto Sun).",
+          "Prosecutors cited two other open cases involving alleged assaults: the Coney Island boardwalk assault on a homeless person (brain bleeding) and the schoolgirl assault with a broken nose (NBC News; Toronto Sun).",
           "The city sought secure detention, citing the severity of the attack and the pending cases."
         ],
-        "court_ruling_status": "Secure detention denied; remains in a non-secure group home, described in court as a 'model resident'. Excused from appearances. Maximum placement 18 months (extendable yearly to age 18) because he was 12 at the time; cannot be tried as an adult.",
+        "court_ruling_status": "Secure detention denied; remains in a non-secure group home, described in court as a 'model resident' of the group home (a description of his conduct there after his arrest). Excused from appearances. Maximum placement 18 months (extendable yearly to age 18) because he was 12 at the time; cannot be tried as an adult.",
         "key_takeaways": [
           "The defense's arguments concern placement conditions and the boy's age, not a claim that Liang was the aggressor.",
           "The prosecution's account of the MTA footage identifies the then-12-year-old as the one who initiated contact by knocking off Liang's hat, and describes stomping after Liang was unconscious.",
@@ -2543,7 +2552,7 @@
       "party": "Dem",
       "response_date": "2026-12-04",
       "action_tier": "Charges / Prosecution",
-      "action_summary": "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Prosecuting the 17-year-old as an adult; a judge ruled Dec 14 that the case stays in adult court. Murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive.",
+      "action_summary": "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Prosecuting the 17-year-old as an adult; a judge ruled Dec 14 that the case stays in adult court. Murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive and that he was not ruling out a hate crime.",
       "source_name": "Brooklyn DA's Office (Dec 4, 2026)",
       "source_url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
       "additional_sources": [
@@ -2554,6 +2563,10 @@
         {
           "source_name": "Washington Post (Dec 7, 2026)",
           "source_url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
+        },
+        {
+          "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang (DA not ruling out a hate crime)",
+          "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
         }
       ],
       "note": "Party affiliation not stated in cited articles."
@@ -5954,7 +5967,7 @@
   },
   "hate_crime_question": {
     "question": "Is it a hate crime? An open question",
-    "as_of": "2026-12-13",
+    "as_of": "2026-12-14",
     "official_position": [
       {
         "who": "Mayor Zohran Mamdani",
@@ -5970,11 +5983,15 @@
       {
         "who": "Brooklyn DA Eric Gonzalez",
         "date": "2026-12-07",
-        "statement": "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges.",
+        "statement": "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges. Wikipedia reports he said he was not ruling out a hate crime.",
         "sources": [
           {
             "source_name": "Al Jazeera (Dec 12, 2026)",
             "source_url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means"
+          },
+          {
+            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
+            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
           }
         ]
       },
@@ -5997,8 +6014,8 @@
         "statement": "Demanded \"a full hate crime investigation into whether Mr. Liang was targeted because he is Asian.\"",
         "sources": [
           {
-            "source_name": "NY Senate press release (Nov 26, 2026)",
-            "source_url": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort"
+            "source_name": "NY Senate: Sen. Stephen T. Chan statement (Nov 26, 2026, PDF)",
+            "source_url": "https://www.nysenate.gov/sites/default/files/file/2026-12/JieChaiLiang%20attack.pdf"
           }
         ]
       },
@@ -6014,6 +6031,17 @@
           {
             "source_name": "Newsweek",
             "source_url": "https://www.newsweek.com/teens-accused-in-subway-attack-should-face-hate-crime-probe-councilwoman-12791603"
+          }
+        ]
+      },
+      {
+        "who": "Rep. Hakeem Jeffries",
+        "date": null,
+        "statement": "Called for the attack to be investigated \"as a possible hate crime.\"",
+        "sources": [
+          {
+            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
+            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
           }
         ]
       },
@@ -6076,7 +6104,75 @@
         }
       ]
     },
-    "editorial_note": "This tracker does not declare whether the attack is or is not a hate crime. Each statement is attributed to the named person or organization."
+    "editorial_note": "This tracker does not declare whether the attack is or is not a hate crime. Each statement is attributed to the named person or organization.",
+    "status": "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out.",
+    "status_sources": [
+      {
+        "source_name": "Al Jazeera (Dec 12, 2026)",
+        "source_url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means"
+      },
+      {
+        "source_name": "NBC News (Dec 13, 2026)",
+        "source_url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241"
+      },
+      {
+        "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
+        "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+      }
+    ],
+    "views": [
+      {
+        "who": "SF Supervisor Bilal Mahmood",
+        "date": "2026-12-05",
+        "statement": "At the Dec 5 City Hall vigil said \"the case of Jacky is nothing but a hate crime.\"",
+        "sources": [
+          {
+            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
+            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+          }
+        ]
+      },
+      {
+        "who": "NYC Council Member Susan Zhuang",
+        "date": "2026-12-04",
+        "statement": "Wikipedia reports she said she believed the attack was a hate crime and called for a hate-crime investigation.",
+        "sources": [
+          {
+            "source_name": "Wikipedia: Killing of Jacky Jie Cai Liang",
+            "source_url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+          }
+        ]
+      }
+    ],
+    "community_view": {
+      "text": "Many supporters and Asian American community members see the killing as racially motivated. NPR quotes family attorney Jennifer Wu: \"That doesn't mean that the community and Jacky's family don't see this as a hate crime.\" Newsweek reports that Liang's death \"has become a rallying cry for many Asian Americans, with some calling for investigators to consider race as a factor in his killing and pursue hate crime charges.\"",
+      "sources": [
+        {
+          "source_name": "NPR (Dec 12, 2026)",
+          "source_url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
+        },
+        {
+          "source_name": "Newsweek (Dec 8, 2026)",
+          "source_url": "https://www.newsweek.com/jacky-liang-jie-cai-lawyer-no-evidence-subway-killing-hate-crime-12803896"
+        }
+      ]
+    },
+    "links": {
+      "courthouse": "Dec 14 courthouse exchange: supporters' question about the detention (timeline)",
+      "prior": "Fact check: alleged prior violent incidents of the youngest accused",
+      "separate": "Separate incident: Lower East Side nail-salon attack, confirmed by the NYPD as a hate crime"
+    },
+    "separate_incidents": {
+      "text": "Context, separate incidents: after the case, the NYPD confirmed a hate crime in an attack on a Lower East Side nail-salon owner by a woman who allegedly shouted anti-Chinese slurs while ranting about a nearby Jacky Liang rally. This is not part of the subway case.",
+      "sources": [
+        {
+          "source_name": "ABC7 New York — NYPD confirms hate crime (Dec 10, 2026)",
+          "source_url": "https://abc7ny.com/post/nypd-confirms-hate-crime-lower-east-side-nail-salon-assault/20139809/"
+        }
+      ]
+    },
+    "courthouse_anchor": "tl-courthouse-2026-12-14",
+    "prior_anchor": "fc-03-model-resident"
   },
   "attack_still": {
     "id": "attack_still",

@@ -696,7 +696,12 @@
     "amp.viewPost": "View original post",
     "fc.v.needs": "NEEDS CONTEXT",
     "fc.v.context": "CONTEXT",
-    "fc.reasoning": "Reasoning check"
+    "fc.reasoning": "Reasoning check",
+    "hc.statusLbl": "Status:",
+    "hc.daSays": "What the DA and officials say so far",
+    "hc.views": "Officials who called it a hate crime",
+    "hc.community": "Supporters and community view",
+    "hc.separate": "Separate incidents (context)"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1382,7 +1387,12 @@
     "amp.viewPost": "查看原始帖子",
     "fc.v.needs": "需要背景说明",
     "fc.v.context": "背景资料",
-    "fc.reasoning": "推理检查"
+    "fc.reasoning": "推理检查",
+    "hc.statusLbl": "现状：",
+    "hc.daSays": "地区检察官和官员迄今的说法",
+    "hc.views": "称其为仇恨犯罪的官员",
+    "hc.community": "支持者和社区的看法",
+    "hc.separate": "另一事件（背景）"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2068,7 +2078,12 @@
     "amp.viewPost": "查看原始貼文",
     "fc.v.needs": "需要背景說明",
     "fc.v.context": "背景資料",
-    "fc.reasoning": "推理檢查"
+    "fc.reasoning": "推理檢查",
+    "hc.statusLbl": "現狀：",
+    "hc.daSays": "地區檢察官和官員迄今的說法",
+    "hc.views": "稱其為仇恨犯罪的官員",
+    "hc.community": "支持者和社區的看法",
+    "hc.separate": "另一事件（背景）"
   },
   "ko": {
     "lang.label": "언어",
@@ -2754,7 +2769,12 @@
     "amp.viewPost": "원본 게시물 보기",
     "fc.v.needs": "맥락 필요",
     "fc.v.context": "맥락",
-    "fc.reasoning": "논리 점검"
+    "fc.reasoning": "논리 점검",
+    "hc.statusLbl": "현황:",
+    "hc.daSays": "지방검사와 관계자들의 현재까지의 입장",
+    "hc.views": "이를 증오범죄라고 부른 공직자",
+    "hc.community": "지지자와 지역사회의 시각",
+    "hc.separate": "별개의 사건(배경)"
   },
   "ja": {
     "lang.label": "言語",
@@ -3440,7 +3460,12 @@
     "amp.viewPost": "元の投稿を見る",
     "fc.v.needs": "文脈が必要",
     "fc.v.context": "背景",
-    "fc.reasoning": "論理チェック"
+    "fc.reasoning": "論理チェック",
+    "hc.statusLbl": "現状：",
+    "hc.daSays": "地区検事と当局者のこれまでの見解",
+    "hc.views": "ヘイトクライムだと述べた公職者",
+    "hc.community": "支援者とコミュニティの見方",
+    "hc.separate": "別の事件（背景）"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4125,7 +4150,12 @@
     "amp.viewPost": "Xem bài gốc",
     "fc.v.needs": "CẦN BỐI CẢNH",
     "fc.v.context": "BỐI CẢNH",
-    "fc.reasoning": "Kiểm tra lập luận"
+    "fc.reasoning": "Kiểm tra lập luận",
+    "hc.statusLbl": "Hiện trạng:",
+    "hc.daSays": "Những gì Biện lý và các quan chức nói cho đến nay",
+    "hc.views": "Các quan chức gọi đây là tội ác thù hận",
+    "hc.community": "Quan điểm của những người ủng hộ và cộng đồng",
+    "hc.separate": "Vụ việc riêng biệt (bối cảnh)"
   },
   "tl": {
     "lang.label": "Wika",
@@ -4810,7 +4840,12 @@
     "amp.viewPost": "Tingnan ang orihinal na post",
     "fc.v.needs": "KAILANGAN NG KONTEKSTO",
     "fc.v.context": "KONTEKSTO",
-    "fc.reasoning": "Pagsusuri ng katwiran"
+    "fc.reasoning": "Pagsusuri ng katwiran",
+    "hc.statusLbl": "Katayuan:",
+    "hc.daSays": "Ang sinasabi ng DA at mga opisyal sa ngayon",
+    "hc.views": "Mga opisyal na tumawag dito bilang hate crime",
+    "hc.community": "Pananaw ng mga tagasuporta at komunidad",
+    "hc.separate": "Hiwalay na mga insidente (konteksto)"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5495,7 +5530,12 @@
     "amp.viewPost": "मूल पोस्ट देखें",
     "fc.v.needs": "संदर्भ ज़रूरी",
     "fc.v.context": "संदर्भ",
-    "fc.reasoning": "तर्क जाँच"
+    "fc.reasoning": "तर्क जाँच",
+    "hc.statusLbl": "स्थिति:",
+    "hc.daSays": "जिला अभियोजक और अधिकारियों ने अब तक क्या कहा",
+    "hc.views": "इसे हेट क्राइम बताने वाले अधिकारी",
+    "hc.community": "समर्थकों और समुदाय का दृष्टिकोण",
+    "hc.separate": "अलग घटनाएँ (संदर्भ)"
   },
   "dt": {
     "zh-Hans": {
@@ -6607,7 +6647,25 @@
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "影片显示，在布鲁克林法院大楼走廊，一名梁杰财支持者与被告家属发生交流后被法院人员带走；被告一方的一名成员曾向镜头作出猥亵手势。",
       "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "提出的疑问：支持者质疑，为何该名支持者被带走，而被告一方一名成员的手势却未见任何处理（@ginamilan_及@SarahisCensored于12月14日在X上的帖文）。这是支持者的看法。截至2026年12月14日，法院系统未有公开解释该次带走事件。",
       "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "时间长短不能衡量严重程度；据布鲁克林地区检察官称，两人据称在他倒地不动后仍继续拳打并踩踏他的头部。",
-      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "选择性取材：略去梁杰财跑下列车一事；据布鲁克林地区检察官称，被告“据称是第一个追赶被害人并打他的人”。"
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "选择性取材：略去梁杰财跑下列车一事；据布鲁克林地区检察官称，被告“据称是第一个追赶被害人并打他的人”。",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out.": "目前未按仇恨犯罪起诉。布鲁克林地区检察官和Mamdani市长表示，目前尚无足够证据证明存在偏见动机；地区检察官并未排除这一可能。",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out. Chan, Jeffries and Zhuang have called for a hate-crime investigation; Malliotakis asked for a federal review.": "目前未按仇恨犯罪起诉。布鲁克林地区检察官和Mamdani市长表示，目前尚无足够证据证明存在偏见动机；地区检察官并未排除这一可能。Chan、Jeffries和Zhuang已呼吁展开仇恨犯罪调查；Malliotakis要求联邦审查。",
+      "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges. Wikipedia reports he said he was not ruling out a hate crime.": "表示目前的证据不足以证明存在种族偏见以提出仇恨犯罪指控，但如果出现进一步的偏见证据，他愿意加上这些指控。维基百科报道，他表示并未排除仇恨犯罪的可能。",
+      "Called for the attack to be investigated \"as a possible hate crime.\"": "要求将此次袭击作为“可能的仇恨犯罪”进行调查。",
+      "At the Dec 5 City Hall vigil said \"the case of Jacky is nothing but a hate crime.\"": "在12月5日市政厅烛光悼念会上表示，“梁杰财一案无非就是一起仇恨犯罪”。",
+      "Wikipedia reports she said she believed the attack was a hate crime and called for a hate-crime investigation.": "维基百科报道，她表示相信这起袭击是仇恨犯罪，并呼吁展开仇恨犯罪调查。",
+      "Rep. Hakeem Jeffries": "联邦众议员Hakeem Jeffries",
+      "SF Supervisor Bilal Mahmood": "旧金山市参议员Bilal Mahmood",
+      "Many supporters and Asian American community members see the killing as racially motivated. NPR quotes family attorney Jennifer Wu: \"That doesn't mean that the community and Jacky's family don't see this as a hate crime.\" Newsweek reports that Liang's death \"has become a rallying cry for many Asian Americans, with some calling for investigators to consider race as a factor in his killing and pursue hate crime charges.\"": "许多支持者和亚裔美国社区成员认为这起杀害事件出于种族动机。NPR引述家属律师Jennifer Wu的话：“这并不意味着社区和梁杰财的家人不把这看作仇恨犯罪。”Newsweek报道，梁杰财之死“已成为许多亚裔美国人的集结号召，其中一些人呼吁调查人员考虑种族是否为杀害动机之一，并追究仇恨犯罪指控”。",
+      "Context, separate incidents: after the case, the NYPD confirmed a hate crime in an attack on a Lower East Side nail-salon owner by a woman who allegedly shouted anti-Chinese slurs while ranting about a nearby Jacky Liang rally. This is not part of the subway case.": "背景资料，属另一事件：此案之后，纽约市警察局确认一起袭击曼哈顿下东城一家美甲店店主的案件为仇恨犯罪；一名女子据称在高喊反华蔑称的同时，怒斥附近的梁杰财集会。这不属于地铁案件本身。",
+      "Dec 14 courthouse exchange: supporters' question about the detention (timeline)": "12月14日法院大楼交涉：支持者对拘留提出的疑问（时间线）",
+      "Fact check: alleged prior violent incidents of the youngest accused": "事实核查：最年幼被告涉嫌的此前暴力事件",
+      "Separate incident: Lower East Side nail-salon attack, confirmed by the NYPD as a hate crime": "另一事件：曼哈顿下东城美甲店袭击案，纽约市警察局确认为仇恨犯罪",
+      "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Prosecuting the 17-year-old as an adult; a judge ruled Dec 14 that the case stays in adult court. Murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive and that he was not ruling out a hate crime.": "12月4日在梁杰财去世后发表宣告；大陪审团起诉17岁被告（12月4日以谋杀未遂起诉，12月7日升级为二级谋杀）。正以成年人身份起诉该17岁被告；12月14日法官裁定案件留在成人法庭。已在家事法庭对13岁被告提出谋杀申诉。表示尚无足够证据证明存在偏见动机。并表示并未排除仇恨犯罪的可能。",
+      "CBS News, citing sealed records, reports the 17-year-old was arrested seven times before Liang's death, including for alleged assault, burglary and gun possession.": "CBS新闻引述已封存的记录报道，这名17岁被告在梁杰财去世前曾被捕七次，包括涉嫌袭击、入室盗窃和持有枪支。",
+      "Prosecutors cited two other open cases involving alleged assaults: the Coney Island boardwalk assault on a homeless person (brain bleeding) and the schoolgirl assault with a broken nose (NBC News; Toronto Sun).": "检方援引另外两起涉及涉嫌袭击的未结案件：科尼岛木板路上对一名无家可归者的袭击（脑出血），以及导致女学生鼻梁骨折的袭击（NBC新闻；多伦多太阳报）。",
+      "Secure detention denied; remains in a non-secure group home, described in court as a 'model resident' of the group home (a description of his conduct there after his arrest). Excused from appearances. Maximum placement 18 months (extendable yearly to age 18) because he was 12 at the time; cannot be tried as an adult.": "封闭羁押被驳回；仍留在非封闭式集体住所，法庭上称其为集体住所的“模范住户”（指他被捕后在那里的表现）。获准免于出庭。由于案发时他12岁，最长安置期限为18个月（可逐年延长至18岁）；不能作为成年人受审。",
+      "alleged per DOE documents reviewed by the NY Post; juvenile records are sealed": "据称，依据《纽约邮报》查阅的教育局文件；少年记录已封存"
     },
     "zh-Hant": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "布魯克林廚師梁傑財，42歲，紀念肖像",
@@ -7718,7 +7776,25 @@
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "影片顯示，在布魯克林法院大樓走廊，一名梁傑財支持者與被告家屬發生交流後被法院人員帶走；被告一方的一名成員曾向鏡頭作出猥褻手勢。",
       "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "提出的疑問：支持者質疑，為何該名支持者被帶走，而被告一方一名成員的手勢卻未見任何處理（@ginamilan_及@SarahisCensored於12月14日在X上的帖文）。這是支持者的看法。截至2026年12月14日，法院系統未有公開解釋該次帶走事件。",
       "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "時間長短不能衡量嚴重程度；據布魯克林地區檢察官稱，兩人據稱在他倒地不動後仍繼續拳打並踩踏他的頭部。",
-      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "選擇性取材：略去梁傑財跑下列車一事；據布魯克林地區檢察官稱，被告「據稱是第一個追趕被害人並打他的人」。"
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "選擇性取材：略去梁傑財跑下列車一事；據布魯克林地區檢察官稱，被告「據稱是第一個追趕被害人並打他的人」。",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out.": "目前未按仇恨犯罪起訴。布魯克林地區檢察官和Mamdani市長表示，目前尚無足夠證據證明存在偏見動機；地區檢察官並未排除這一可能。",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out. Chan, Jeffries and Zhuang have called for a hate-crime investigation; Malliotakis asked for a federal review.": "目前未按仇恨犯罪起訴。布魯克林地區檢察官和Mamdani市長表示，目前尚無足夠證據證明存在偏見動機；地區檢察官並未排除這一可能。Chan、Jeffries和Zhuang已呼籲展開仇恨犯罪調查；Malliotakis要求聯邦審查。",
+      "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges. Wikipedia reports he said he was not ruling out a hate crime.": "表示目前的證據不足以證明存在種族偏見以提出仇恨犯罪指控，但如果出現進一步的偏見證據，他願意加上這些指控。維基百科報道，他表示並未排除仇恨犯罪的可能。",
+      "Called for the attack to be investigated \"as a possible hate crime.\"": "要求將此次襲擊作為“可能的仇恨犯罪”進行調查。",
+      "At the Dec 5 City Hall vigil said \"the case of Jacky is nothing but a hate crime.\"": "在12月5日市政廳燭光悼念會上表示，“梁傑財一案無非就是一起仇恨犯罪”。",
+      "Wikipedia reports she said she believed the attack was a hate crime and called for a hate-crime investigation.": "維基百科報道，她表示相信這起襲擊是仇恨犯罪，並呼籲展開仇恨犯罪調查。",
+      "Rep. Hakeem Jeffries": "聯邦眾議員Hakeem Jeffries",
+      "SF Supervisor Bilal Mahmood": "舊金山市參事Bilal Mahmood",
+      "Many supporters and Asian American community members see the killing as racially motivated. NPR quotes family attorney Jennifer Wu: \"That doesn't mean that the community and Jacky's family don't see this as a hate crime.\" Newsweek reports that Liang's death \"has become a rallying cry for many Asian Americans, with some calling for investigators to consider race as a factor in his killing and pursue hate crime charges.\"": "許多支持者和亞裔美國社區成員認為這起殺害事件出於種族動機。NPR引述家屬律師Jennifer Wu的話：“這並不意味著社區和梁傑財的家人不把這看作仇恨犯罪。”Newsweek報道，梁傑財之死“已成為許多亞裔美國人的集結號召，其中一些人呼籲調查人員考慮種族是否為殺害動機之一，並追究仇恨犯罪指控”。",
+      "Context, separate incidents: after the case, the NYPD confirmed a hate crime in an attack on a Lower East Side nail-salon owner by a woman who allegedly shouted anti-Chinese slurs while ranting about a nearby Jacky Liang rally. This is not part of the subway case.": "背景資料，屬另一事件：此案之後，紐約市警察局確認一起襲擊曼哈頓下東城一家美甲店店主的案件為仇恨犯罪；一名女子據稱在高喊反華蔑稱的同時，怒斥附近的梁傑財集會。這不屬於地鐵案件本身。",
+      "Dec 14 courthouse exchange: supporters' question about the detention (timeline)": "12月14日法院大樓交涉：支持者對拘留提出的疑問（時間線）",
+      "Fact check: alleged prior violent incidents of the youngest accused": "事實核查：最年幼被告涉嫌的此前暴力事件",
+      "Separate incident: Lower East Side nail-salon attack, confirmed by the NYPD as a hate crime": "另一事件：曼哈頓下東城美甲店襲擊案，紐約市警察局確認為仇恨犯罪",
+      "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Prosecuting the 17-year-old as an adult; a judge ruled Dec 14 that the case stays in adult court. Murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive and that he was not ruling out a hate crime.": "12月4日在梁傑財去世後發表宣告；大陪審團起訴17歲被告（12月4日以謀殺未遂起訴，12月7日升級為二級謀殺）。正以成年人身份起訴該17歲被告；12月14日法官裁定案件留在成人法庭。已在家事法庭對13歲被告提出謀殺申訴。表示尚無足夠證據證明存在偏見動機。並表示並未排除仇恨犯罪的可能。",
+      "CBS News, citing sealed records, reports the 17-year-old was arrested seven times before Liang's death, including for alleged assault, burglary and gun possession.": "CBS新聞引述已封存的記錄報道，這名17歲被告在梁傑財去世前曾被捕七次，包括涉嫌襲擊、入室盜竊和持有槍支。",
+      "Prosecutors cited two other open cases involving alleged assaults: the Coney Island boardwalk assault on a homeless person (brain bleeding) and the schoolgirl assault with a broken nose (NBC News; Toronto Sun).": "檢方援引另外兩起涉及涉嫌襲擊的未結案件：科尼島木板路上對一名無家可歸者的襲擊（腦出血），以及導致女學生鼻樑骨折的襲擊（NBC新聞；多倫多太陽報）。",
+      "Secure detention denied; remains in a non-secure group home, described in court as a 'model resident' of the group home (a description of his conduct there after his arrest). Excused from appearances. Maximum placement 18 months (extendable yearly to age 18) because he was 12 at the time; cannot be tried as an adult.": "封閉羈押被駁回；仍留在非封閉式集體住所，法庭上稱其為集體住所的“模範住戶”（指他被捕後在那裡的表現）。獲准免於出庭。由於案發時他12歲，最長安置期限為18個月（可逐年延長至18歲）；不能作為成年人受審。",
+      "alleged per DOE documents reviewed by the NY Post; juvenile records are sealed": "據稱，依據《紐約郵報》查閱的教育局檔案；少年記錄已封存"
     },
     "ko": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "브루클린 요리사 Jacky Liang(梁傑財), 42세, 추모 초상",
@@ -8829,7 +8905,25 @@
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "영상은 브루클린 법원 복도에서 Jacky Liang 지지자가 피고인 가족과 언쟁을 벌인 뒤 법원 직원들에게 끌려가는 모습을 보여 준다. 피고인 측 일행 중 한 명은 카메라를 향해 외설적인 손짓을 했다.",
       "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "제기된 의문: 지지자들은 그 지지자는 왜 연행되었고 피고인 측 일행 중 한 명의 손짓에는 아무런 조치가 없었는지 묻고 있다(@ginamilan_ 및 @SarahisCensored의 12월 14일 X 게시물). 이는 지지자들의 견해이다. 2026년 12월 14일 현재 법원 측은 이 연행에 대해 공개적으로 설명하지 않았다.",
       "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "지속 시간이 심각성의 척도는 아닙니다. 브루클린 지방검사에 따르면 두 사람은 피해자가 꼼짝 않고 누운 뒤에도 머리를 계속 때리고 짓밟았다고 합니다.",
-      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "선택적 인용: Liang이 열차에서 달아났다는 점을 빼고 있습니다. 브루클린 지방검사에 따르면 피고인은 “피해자를 가장 먼저 쫓아가 때린 것으로 알려졌다”고 합니다."
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "선택적 인용: Liang이 열차에서 달아났다는 점을 빼고 있습니다. 브루클린 지방검사에 따르면 피고인은 “피해자를 가장 먼저 쫓아가 때린 것으로 알려졌다”고 합니다.",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out.": "현재 증오범죄로 기소되지 않았습니다. 브루클린 지방검사와 Mamdani 시장은 편견 동기에 대한 증거가 아직 충분하지 않다고 밝혔으며, 지방검사는 그 가능성을 배제하지 않았습니다.",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out. Chan, Jeffries and Zhuang have called for a hate-crime investigation; Malliotakis asked for a federal review.": "현재 증오범죄로 기소되지 않았습니다. 브루클린 지방검사와 Mamdani 시장은 편견 동기에 대한 증거가 아직 충분하지 않다고 밝혔으며, 지방검사는 그 가능성을 배제하지 않았습니다. Chan, Jeffries, Zhuang은 증오범죄 수사를 촉구했고, Malliotakis는 연방 검토를 요청했습니다.",
+      "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges. Wikipedia reports he said he was not ruling out a hate crime.": "현재 증거로는 증오범죄 혐의를 적용할 만큼 인종적 편견을 입증하기에 충분하지 않지만, 편견에 대한 추가 증거가 나오면 이를 추가할 의향이 있다고 말했다. 위키백과에 따르면 그는 증오범죄 가능성을 배제하지 않는다고 말했다.",
+      "Called for the attack to be investigated \"as a possible hate crime.\"": "이 공격을 \"혐오범죄 가능성\"으로 수사해야 한다고 촉구했다.",
+      "At the Dec 5 City Hall vigil said \"the case of Jacky is nothing but a hate crime.\"": "12월 5일 시청 추모 집회에서 \"Jacky 사건은 증오범죄에 지나지 않는다\"고 말했다.",
+      "Wikipedia reports she said she believed the attack was a hate crime and called for a hate-crime investigation.": "위키백과에 따르면 그녀는 이 공격이 증오범죄라고 믿는다고 말하며 증오범죄 수사를 촉구했다.",
+      "Rep. Hakeem Jeffries": "연방 하원의원 Hakeem Jeffries",
+      "SF Supervisor Bilal Mahmood": "샌프란시스코 수퍼바이저 Bilal Mahmood",
+      "Many supporters and Asian American community members see the killing as racially motivated. NPR quotes family attorney Jennifer Wu: \"That doesn't mean that the community and Jacky's family don't see this as a hate crime.\" Newsweek reports that Liang's death \"has become a rallying cry for many Asian Americans, with some calling for investigators to consider race as a factor in his killing and pursue hate crime charges.\"": "많은 지지자와 아시아계 미국인 지역사회 구성원들은 이 살해가 인종적 동기로 이뤄졌다고 봅니다. NPR은 유족 측 변호사 Jennifer Wu의 말을 인용했습니다: \"그렇다고 해서 지역사회와 Jacky Liang의 가족이 이를 증오범죄로 보지 않는다는 뜻은 아닙니다.\" Newsweek는 Liang의 죽음이 \"많은 아시아계 미국인에게 결집의 계기가 되었으며, 일부는 수사관들이 살해 동기로 인종을 고려하고 증오범죄 혐의를 추진할 것을 요구하고 있다\"고 보도했습니다.",
+      "Context, separate incidents: after the case, the NYPD confirmed a hate crime in an attack on a Lower East Side nail-salon owner by a woman who allegedly shouted anti-Chinese slurs while ranting about a nearby Jacky Liang rally. This is not part of the subway case.": "배경 설명, 별개의 사건: 이 사건 이후 뉴욕시 경찰은 로어이스트사이드의 네일숍 주인을 공격한 사건을 증오범죄로 확인했습니다. 한 여성이 근처의 Jacky Liang 집회에 대해 격하게 불만을 늘어놓으며 반중 비하 표현을 외쳤다고 합니다. 이는 지하철 사건의 일부가 아닙니다.",
+      "Dec 14 courthouse exchange: supporters' question about the detention (timeline)": "12월 14일 법원 청사 실랑이: 구금에 대한 지지자들의 의문(타임라인)",
+      "Fact check: alleged prior violent incidents of the youngest accused": "팩트체크: 가장 어린 피고인의 이전 폭력 사건 혐의",
+      "Separate incident: Lower East Side nail-salon attack, confirmed by the NYPD as a hate crime": "별개의 사건: 로어이스트사이드 네일숍 공격, 뉴욕시 경찰이 증오범죄로 확인",
+      "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Prosecuting the 17-year-old as an adult; a judge ruled Dec 14 that the case stays in adult court. Murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive and that he was not ruling out a hate crime.": "Liang 사망 후 12월 4일 성명; 대배심이 17세 피고인을 기소(12월 4일 살인미수, 12월 7일 2급 살인으로 상향). 17세 피고인을 성인으로 기소 중이며, 12월 14일 판사가 사건을 성인 법원에 유지한다고 판결. 13세 피고인에 대해서는 가정법원에 살인 청구를 제기. 편견 동기를 입증할 증거는 아직 충분하지 않다고 밝힘. 또한 증오범죄 가능성을 배제하지 않는다고 밝혔다.",
+      "CBS News, citing sealed records, reports the 17-year-old was arrested seven times before Liang's death, including for alleged assault, burglary and gun possession.": "CBS News는 봉인된 기록을 인용해, 17세 피고인이 Liang 사망 전 일곱 차례 체포됐으며 여기에는 폭행, 주거침입 절도, 총기 소지 혐의가 포함된다고 보도했다.",
+      "Prosecutors cited two other open cases involving alleged assaults: the Coney Island boardwalk assault on a homeless person (brain bleeding) and the schoolgirl assault with a broken nose (NBC News; Toronto Sun).": "검찰은 폭행 혐의가 포함된 다른 두 건의 미결 사건을 언급: 코니아일랜드 보드워크에서 노숙인을 폭행해 뇌출혈을 입힌 사건과, 여학생 코뼈를 부러뜨린 폭행 사건(NBC News; Toronto Sun).",
+      "Secure detention denied; remains in a non-secure group home, described in court as a 'model resident' of the group home (a description of his conduct there after his arrest). Excused from appearances. Maximum placement 18 months (extendable yearly to age 18) because he was 12 at the time; cannot be tried as an adult.": "폐쇄 구금은 기각; 비폐쇄형 그룹홈에 계속 머물며 법정에서 그룹홈의 ‘모범 거주자’로 묘사됨(체포 후 그곳에서의 행동을 가리킴). 출석 면제. 범행 당시 12세였으므로 최대 수용 기간은 18개월(매년 연장 가능, 18세까지)이며 성인으로 재판받을 수 없음.",
+      "alleged per DOE documents reviewed by the NY Post; juvenile records are sealed": "NY Post가 검토한 교육부 문서에 따른 주장; 소년 기록은 봉인되어 있음"
     },
     "ja": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "ブルックリンの料理人 Jacky Liang（梁傑財）さん（42）の追悼ポートレート",
@@ -9940,7 +10034,25 @@
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "動画は、ブルックリンの裁判所の廊下で、Jacky Liangさんの支援者が被告の家族と言葉のやり取りをした後、裁判所職員に連行される様子を映している。被告側のグループの一員はカメラに向かって下品なジェスチャーをした。",
       "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "提起された疑問：支援者たちは、なぜその支援者が連行され、被告側のグループの一員のジェスチャーには何の対応もなかったのかと問いかけている（@ginamilan_および@SarahisCensoredの12月14日のX投稿）。これは支援者側の見方である。2026年12月14日時点で、裁判所側はこの連行について公に説明していない。",
       "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "時間の長さは深刻さの尺度ではありません。ブルックリン地区検事によると、2人は被害者が動かなくなった後も頭部を殴り、踏みつけ続けたとされます。",
-      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "都合のよい部分だけの引用：Liang さんが列車から逃げたことに触れていません。ブルックリン地区検事によると、被告は「被害者を最初に追いかけて殴ったとされる」人物です。"
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "都合のよい部分だけの引用：Liang さんが列車から逃げたことに触れていません。ブルックリン地区検事によると、被告は「被害者を最初に追いかけて殴ったとされる」人物です。",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out.": "現在、ヘイトクライムとしては起訴されていません。ブルックリン地区検事とMamdani市長は、偏見の動機を示す十分な証拠はまだないと述べています。地区検事はその可能性を排除していません。",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out. Chan, Jeffries and Zhuang have called for a hate-crime investigation; Malliotakis asked for a federal review.": "現在、ヘイトクライムとしては起訴されていません。ブルックリン地区検事とMamdani市長は、偏見の動機を示す十分な証拠はまだないと述べています。地区検事はその可能性を排除していません。Chan、Jeffries、Zhuangはヘイトクライム捜査を求め、Malliotakisは連邦による審査を求めました。",
+      "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges. Wikipedia reports he said he was not ruling out a hate crime.": "現時点の証拠ではヘイトクライムの訴追に必要な人種的偏見を示すには不十分だが、偏見を示すさらなる証拠が出れば追加する用意があると述べた。ウィキペディアによると、彼はヘイトクライムの可能性を排除していないと述べた。",
+      "Called for the attack to be investigated \"as a possible hate crime.\"": "この襲撃を「ヘイトクライムの可能性」として捜査するよう求めた。",
+      "At the Dec 5 City Hall vigil said \"the case of Jacky is nothing but a hate crime.\"": "12月5日の市庁舎での追悼集会で、「Jackyの事件はヘイトクライムにほかならない」と述べた。",
+      "Wikipedia reports she said she believed the attack was a hate crime and called for a hate-crime investigation.": "ウィキペディアによると、彼女はこの襲撃がヘイトクライムだと考えていると述べ、ヘイトクライム捜査を求めた。",
+      "Rep. Hakeem Jeffries": "連邦下院議員 Hakeem Jeffries",
+      "SF Supervisor Bilal Mahmood": "サンフランシスコ市監督委員 Bilal Mahmood",
+      "Many supporters and Asian American community members see the killing as racially motivated. NPR quotes family attorney Jennifer Wu: \"That doesn't mean that the community and Jacky's family don't see this as a hate crime.\" Newsweek reports that Liang's death \"has become a rallying cry for many Asian Americans, with some calling for investigators to consider race as a factor in his killing and pursue hate crime charges.\"": "多くの支援者やアジア系アメリカ人コミュニティのメンバーは、この殺害には人種的動機があったと見ています。NPRは遺族の弁護士Jennifer Wuの言葉を引用しています：「だからといって、コミュニティやJacky Liangさんの家族がこれをヘイトクライムと見ていないわけではありません。」Newsweekは、Liangさんの死が「多くのアジア系アメリカ人の結集の呼びかけとなり、一部は捜査当局に殺害の要因として人種を考慮し、ヘイトクライムの罪を追及するよう求めている」と報じています。",
+      "Context, separate incidents: after the case, the NYPD confirmed a hate crime in an attack on a Lower East Side nail-salon owner by a woman who allegedly shouted anti-Chinese slurs while ranting about a nearby Jacky Liang rally. This is not part of the subway case.": "背景、別の事件：この事件の後、ニューヨーク市警察はロウアー・イースト・サイドのネイルサロン経営者が襲われた事件をヘイトクライムと確認しました。ある女性が近くのJacky Liang追悼集会について激しくわめきながら、反中国的な蔑称を叫んだとされます。これは地下鉄事件そのものではありません。",
+      "Dec 14 courthouse exchange: supporters' question about the detention (timeline)": "12月14日の裁判所でのやり取り：拘束についての支援者の疑問（年表）",
+      "Fact check: alleged prior violent incidents of the youngest accused": "ファクトチェック：最年少の被告の過去の暴力事案の疑い",
+      "Separate incident: Lower East Side nail-salon attack, confirmed by the NYPD as a hate crime": "別の事件：ロウアー・イースト・サイドのネイルサロン襲撃、ニューヨーク市警察がヘイトクライムと確認",
+      "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Prosecuting the 17-year-old as an adult; a judge ruled Dec 14 that the case stays in adult court. Murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive and that he was not ruling out a hate crime.": "12月4日、Liangさんの死去後に声明；大陪審が17歳の被告を起訴（12月4日は殺人未遂、12月7日に第2級殺人に引き上げ）。17歳の被告を成人として訴追しており、12月14日に判事は事件が成人裁判所にとどまると判断。13歳の被告については家庭裁判所に殺人の申立てを提出。偏見の動機を示す十分な証拠はまだないと述べた。また、ヘイトクライムの可能性を排除していないと述べた。",
+      "CBS News, citing sealed records, reports the 17-year-old was arrested seven times before Liang's death, including for alleged assault, burglary and gun possession.": "CBSニュースは非公開の記録を引用し、17歳の被告はLiangさんの死去前に7回逮捕されており、暴行、住居侵入窃盗、銃器所持の疑いが含まれると報じている。",
+      "Prosecutors cited two other open cases involving alleged assaults: the Coney Island boardwalk assault on a homeless person (brain bleeding) and the schoolgirl assault with a broken nose (NBC News; Toronto Sun).": "検察は暴行の疑いを含む未決のほかの2件を挙げた：コニーアイランドのボードウォークでホームレスの男性を襲い脳出血を負わせた事件と、女子生徒の鼻の骨を折った暴行事件（NBCニュース；Toronto Sun）。",
+      "Secure detention denied; remains in a non-secure group home, described in court as a 'model resident' of the group home (a description of his conduct there after his arrest). Excused from appearances. Maximum placement 18 months (extendable yearly to age 18) because he was 12 at the time; cannot be tried as an adult.": "厳重拘禁は却下；非保安型グループホームに留まり、法廷ではグループホームの「模範的な入居者」と説明された（逮捕後のそこでの振る舞いを指す）。出廷は免除。事件当時12歳だったため収容は最長18か月（毎年延長可能、18歳まで）で、成人として裁かれることはない。",
+      "alleged per DOE documents reviewed by the NY Post; juvenile records are sealed": "NYポストが確認した教育省の文書に基づく申立て。少年の記録は非公開"
     },
     "vi": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "Ảnh chân dung tưởng niệm Jacky Liang, 42 tuổi, đầu bếp ở Brooklyn",
@@ -11051,7 +11163,25 @@
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "Video cho thấy một người ủng hộ Jacky Liang bị nhân viên tòa án dẫn đi trong hành lang tòa án ở Brooklyn sau cuộc trao đổi qua lại với gia đình bị cáo; một thành viên trong nhóm của bị cáo đã có cử chỉ tục tĩu về phía máy quay.",
       "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "Câu hỏi được đặt ra: Những người ủng hộ hỏi vì sao người ủng hộ này bị đưa đi trong khi cử chỉ của một thành viên trong nhóm của bị cáo không bị xử lý (các bài đăng của @ginamilan_ và @SarahisCensored trên X, ngày 14/12). Đây là quan điểm của những người ủng hộ. Tính đến ngày 14/12/2026, hệ thống tòa án chưa công khai giải thích việc đưa đi này.",
       "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "Thời lượng không đo được mức độ nghiêm trọng; theo Biện lý Brooklyn, hai người bị cho là vẫn tiếp tục đấm và giẫm vào đầu ông ngay cả khi ông nằm bất động.",
-      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "Chọn lọc dữ kiện: bỏ qua việc Liang chạy khỏi tàu; theo Biện lý Brooklyn, bị cáo “bị cho là người đầu tiên đuổi theo nạn nhân và đánh ông”."
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "Chọn lọc dữ kiện: bỏ qua việc Liang chạy khỏi tàu; theo Biện lý Brooklyn, bị cáo “bị cho là người đầu tiên đuổi theo nạn nhân và đánh ông”.",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out.": "Hiện chưa bị truy tố như tội ác thù hận. Biện lý Brooklyn và Thị trưởng Mamdani nói hiện chưa đủ bằng chứng về động cơ định kiến; Biện lý chưa loại trừ khả năng này.",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out. Chan, Jeffries and Zhuang have called for a hate-crime investigation; Malliotakis asked for a federal review.": "Hiện chưa bị truy tố như tội ác thù hận. Biện lý Brooklyn và Thị trưởng Mamdani nói hiện chưa đủ bằng chứng về động cơ định kiến; Biện lý chưa loại trừ khả năng này. Chan, Jeffries và Zhuang đã kêu gọi điều tra tội ác thù hận; Malliotakis yêu cầu xem xét ở cấp liên bang.",
+      "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges. Wikipedia reports he said he was not ruling out a hate crime.": "Nói rằng bằng chứng hiện tại chưa đủ để cho thấy định kiến chủng tộc nhằm buộc tội ác thù hận, nhưng sẵn sàng bổ sung nếu có thêm bằng chứng về định kiến. Wikipedia đưa tin ông nói chưa loại trừ khả năng đây là tội ác thù hận.",
+      "Called for the attack to be investigated \"as a possible hate crime.\"": "Kêu gọi điều tra vụ tấn công \"như một tội ác thù hận có thể xảy ra\".",
+      "At the Dec 5 City Hall vigil said \"the case of Jacky is nothing but a hate crime.\"": "Tại buổi thắp nến ở Tòa thị chính ngày 5/12, nói \"vụ Jacky chẳng là gì khác ngoài một tội ác thù hận\".",
+      "Wikipedia reports she said she believed the attack was a hate crime and called for a hate-crime investigation.": "Wikipedia đưa tin bà nói tin rằng vụ tấn công là tội ác thù hận và kêu gọi điều tra tội ác thù hận.",
+      "Rep. Hakeem Jeffries": "Hạ nghị sĩ Hakeem Jeffries",
+      "SF Supervisor Bilal Mahmood": "Giám sát viên San Francisco Bilal Mahmood",
+      "Many supporters and Asian American community members see the killing as racially motivated. NPR quotes family attorney Jennifer Wu: \"That doesn't mean that the community and Jacky's family don't see this as a hate crime.\" Newsweek reports that Liang's death \"has become a rallying cry for many Asian Americans, with some calling for investigators to consider race as a factor in his killing and pursue hate crime charges.\"": "Nhiều người ủng hộ và thành viên cộng đồng người Mỹ gốc Á cho rằng vụ giết người có động cơ chủng tộc. NPR dẫn lời luật sư của gia đình, Jennifer Wu: \"Điều đó không có nghĩa là cộng đồng và gia đình Jacky Liang không xem đây là tội ác thù hận.\" Newsweek đưa tin cái chết của Liang \"đã trở thành lời kêu gọi tập hợp của nhiều người Mỹ gốc Á, trong đó một số người yêu cầu các nhà điều tra xem xét chủng tộc như một yếu tố trong vụ giết ông và theo đuổi cáo buộc tội ác thù hận\".",
+      "Context, separate incidents: after the case, the NYPD confirmed a hate crime in an attack on a Lower East Side nail-salon owner by a woman who allegedly shouted anti-Chinese slurs while ranting about a nearby Jacky Liang rally. This is not part of the subway case.": "Bối cảnh, vụ việc riêng biệt: sau vụ án, NYPD đã xác nhận một vụ tấn công chủ tiệm nail ở Lower East Side là tội ác thù hận; một phụ nữ bị cho là đã hét những lời miệt thị người Trung Quốc trong khi giận dữ nói về cuộc tuần hành tưởng niệm Jacky Liang gần đó. Đây không phải là một phần của vụ án trên tàu điện ngầm.",
+      "Dec 14 courthouse exchange: supporters' question about the detention (timeline)": "Cuộc trao đổi tại tòa án ngày 14/12: câu hỏi của những người ủng hộ về việc bị tạm giữ (dòng thời gian)",
+      "Fact check: alleged prior violent incidents of the youngest accused": "Kiểm chứng: các vụ bạo lực trước đây bị cáo buộc của bị cáo nhỏ tuổi nhất",
+      "Separate incident: Lower East Side nail-salon attack, confirmed by the NYPD as a hate crime": "Vụ việc riêng biệt: vụ tấn công tiệm nail ở Lower East Side, được NYPD xác nhận là tội ác thù hận",
+      "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Prosecuting the 17-year-old as an adult; a judge ruled Dec 14 that the case stays in adult court. Murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive and that he was not ruling out a hate crime.": "Tuyên bố ngày 4/12 sau khi Liang qua đời; đại bồi thẩm đoàn truy tố bị cáo 17 tuổi (cố ý giết người 4/12, nâng lên giết người cấp độ hai 7/12). Đang truy tố bị cáo 17 tuổi như người lớn; ngày 14/12 thẩm phán phán quyết giữ vụ án ở tòa người lớn. Đã nộp đơn tố cáo giết người đối với bị cáo 13 tuổi tại Tòa Gia đình. Nói chưa đủ bằng chứng về động cơ định kiến. và nói chưa loại trừ khả năng đây là tội ác thù hận.",
+      "CBS News, citing sealed records, reports the 17-year-old was arrested seven times before Liang's death, including for alleged assault, burglary and gun possession.": "CBS News, dẫn hồ sơ đã niêm phong, đưa tin bị cáo 17 tuổi đã bị bắt bảy lần trước khi Liang qua đời, bao gồm các cáo buộc hành hung, trộm đột nhập và tàng trữ súng.",
+      "Prosecutors cited two other open cases involving alleged assaults: the Coney Island boardwalk assault on a homeless person (brain bleeding) and the schoolgirl assault with a broken nose (NBC News; Toronto Sun).": "Công tố viên viện dẫn hai vụ án khác đang mở liên quan đến các vụ hành hung bị cáo buộc: vụ hành hung người vô gia cư trên lối đi lát ván Coney Island (xuất huyết não) và vụ hành hung nữ sinh gãy mũi (NBC News; Toronto Sun).",
+      "Secure detention denied; remains in a non-secure group home, described in court as a 'model resident' of the group home (a description of his conduct there after his arrest). Excused from appearances. Maximum placement 18 months (extendable yearly to age 18) because he was 12 at the time; cannot be tried as an adult.": "Bác giam kín; tiếp tục ở nhà tập thể không khóa kín, được mô tả tại tòa là 'người ở gương mẫu' của nhà tập thể (nói về hành vi của em ở đó sau khi bị bắt). Được miễn có mặt. Thời hạn giam giữ tối đa 18 tháng (gia hạn hằng năm đến 18 tuổi) vì em 12 tuổi lúc xảy ra vụ việc; không thể bị xét xử như người lớn.",
+      "alleged per DOE documents reviewed by the NY Post; juvenile records are sealed": "bị cáo buộc, theo hồ sơ của Bộ Giáo dục do NY Post xem xét; hồ sơ vị thành niên được niêm phong"
     },
     "tl": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "Larawang pang-alaala ni Jacky Liang, 42, chef sa Brooklyn",
@@ -12162,7 +12292,25 @@
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "Ipinapakita ng video ang isang tagasuporta ni Jacky Liang na inilayo ng mga court officer sa pasilyo ng isang hukuman sa Brooklyn matapos ang palitan ng sagutan sa pamilya ng akusado; isang miyembro ng grupo ng akusado ang gumawa ng malaswang galaw patungo sa mga kamera.",
       "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "Tanong na ibinangon: Itinatanong ng mga tagasuporta kung bakit dinala ang tagasuporta habang walang ginawang aksyon sa galaw ng isang miyembro ng grupo ng akusado (mga post nina @ginamilan_ at @SarahisCensored sa X, Dis 14). Ito ay pananaw ng mga tagasuporta. Hanggang Dis 14, 2026, hindi pa hayagang ipinaliwanag ng sistema ng hukuman ang pagdadala sa kanya.",
       "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "Hindi sukatan ng bigat ang haba ng oras; ayon sa Brooklyn DA, diumano’y patuloy nilang sinuntok at tinapakan ang ulo niya kahit nakahiga na siyang hindi gumagalaw.",
-      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "Pili-piling datos: iniwan ang katotohanang tumakbo si Liang palabas ng tren; ayon sa Brooklyn DA, ang nasasakdal ay “diumano’y ang unang humabol sa biktima at sumuntok sa kaniya.”"
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "Pili-piling datos: iniwan ang katotohanang tumakbo si Liang palabas ng tren; ayon sa Brooklyn DA, ang nasasakdal ay “diumano’y ang unang humabol sa biktima at sumuntok sa kaniya.”",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out.": "Hindi kasalukuyang kinakasuhan bilang hate crime. Sinabi ng Brooklyn DA at ni Mayor Mamdani na wala pang sapat na ebidensya ng motibong pagkiling; hindi ito isinasantabi ng DA.",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out. Chan, Jeffries and Zhuang have called for a hate-crime investigation; Malliotakis asked for a federal review.": "Hindi kasalukuyang kinakasuhan bilang hate crime. Sinabi ng Brooklyn DA at ni Mayor Mamdani na wala pang sapat na ebidensya ng motibong pagkiling; hindi ito isinasantabi ng DA. Nanawagan sina Chan, Jeffries at Zhuang ng imbestigasyon sa hate crime; humiling si Malliotakis ng federal na pagsusuri.",
+      "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges. Wikipedia reports he said he was not ruling out a hate crime.": "Sinabing hindi sapat ang kasalukuyang ebidensya upang ipakita ang pagkiling dahil sa lahi para sa mga kasong hate crime, ngunit bukas siyang idagdag ang mga ito kung may lumabas pang ebidensya ng pagkiling. Ayon sa Wikipedia, sinabi niyang hindi niya isinasantabi ang hate crime.",
+      "Called for the attack to be investigated \"as a possible hate crime.\"": "Nanawagan na imbestigahan ang pag-atake \"bilang posibleng hate crime\".",
+      "At the Dec 5 City Hall vigil said \"the case of Jacky is nothing but a hate crime.\"": "Sa vigil sa City Hall noong Dis 5, sinabing \"ang kaso ni Jacky ay walang iba kundi isang hate crime\".",
+      "Wikipedia reports she said she believed the attack was a hate crime and called for a hate-crime investigation.": "Ayon sa Wikipedia, sinabi niyang naniniwala siyang hate crime ang pag-atake at nanawagan ng imbestigasyon sa hate crime.",
+      "Rep. Hakeem Jeffries": "Kinatawan Hakeem Jeffries",
+      "SF Supervisor Bilal Mahmood": "Superbisor ng SF na si Bilal Mahmood",
+      "Many supporters and Asian American community members see the killing as racially motivated. NPR quotes family attorney Jennifer Wu: \"That doesn't mean that the community and Jacky's family don't see this as a hate crime.\" Newsweek reports that Liang's death \"has become a rallying cry for many Asian Americans, with some calling for investigators to consider race as a factor in his killing and pursue hate crime charges.\"": "Maraming tagasuporta at miyembro ng komunidad ng Asian American ang naniniwalang may motibong lahi ang pagpatay. Sinipi ng NPR ang abogado ng pamilya na si Jennifer Wu: \"Hindi ibig sabihin noon na hindi ito itinuturing ng komunidad at ng pamilya ni Jacky Liang bilang hate crime.\" Iniulat ng Newsweek na ang pagkamatay ni Liang ay \"naging panawagan ng maraming Asian American, at ang ilan ay nananawagan sa mga imbestigador na isaalang-alang ang lahi bilang salik sa kanyang pagkamatay at ituloy ang mga kasong hate crime.\"",
+      "Context, separate incidents: after the case, the NYPD confirmed a hate crime in an attack on a Lower East Side nail-salon owner by a woman who allegedly shouted anti-Chinese slurs while ranting about a nearby Jacky Liang rally. This is not part of the subway case.": "Konteksto, hiwalay na insidente: pagkatapos ng kaso, kinumpirma ng NYPD bilang hate crime ang pag-atake sa may-ari ng isang nail salon sa Lower East Side ng isang babaeng diumano'y sumigaw ng mga panlalait laban sa mga Tsino habang nagwawala tungkol sa kalapit na rally para kay Jacky Liang. Hindi ito bahagi ng kaso sa subway.",
+      "Dec 14 courthouse exchange: supporters' question about the detention (timeline)": "Palitan sa courthouse noong Dis 14: tanong ng mga tagasuporta tungkol sa pagkakakulong (timeline)",
+      "Fact check: alleged prior violent incidents of the youngest accused": "Fact check: mga diumanong naunang marahas na insidente ng pinakabatang nasasakdal",
+      "Separate incident: Lower East Side nail-salon attack, confirmed by the NYPD as a hate crime": "Hiwalay na insidente: pag-atake sa nail salon sa Lower East Side, kinumpirma ng NYPD bilang hate crime",
+      "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Prosecuting the 17-year-old as an adult; a judge ruled Dec 14 that the case stays in adult court. Murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive and that he was not ruling out a hate crime.": "Pahayag noong Dis 4 matapos mamatay si Liang; kinasuhan ng grand jury ang 17-taong-gulang (attempted murder noong Dis 4, itinaas sa murder sa ikalawang antas noong Dis 7). Inuusig ang 17-taong-gulang bilang adulto; noong Dis 14 nagpasya ang hukom na mananatili ang kaso sa adult court. Naghain ng petisyon sa murder laban sa 13-taong-gulang sa Family Court. Sinabing wala pang sapat na ebidensya ng motibong pagkiling. at sinabing hindi niya isinasantabi ang hate crime.",
+      "CBS News, citing sealed records, reports the 17-year-old was arrested seven times before Liang's death, including for alleged assault, burglary and gun possession.": "Iniulat ng CBS News, batay sa mga selyadong rekord, na pitong beses nang naaresto ang 17-taong-gulang bago namatay si Liang, kabilang ang diumanong assault, burglary at pag-iingat ng baril.",
+      "Prosecutors cited two other open cases involving alleged assaults: the Coney Island boardwalk assault on a homeless person (brain bleeding) and the schoolgirl assault with a broken nose (NBC News; Toronto Sun).": "Binanggit ng mga taga-usig ang dalawa pang bukas na kaso na may kaugnayan sa diumanong pananakit: ang pananakit sa isang walang tirahan sa boardwalk ng Coney Island (pagdurugo sa utak) at ang pananakit sa isang schoolgirl na nabali ang ilong (NBC News; Toronto Sun).",
+      "Secure detention denied; remains in a non-secure group home, described in court as a 'model resident' of the group home (a description of his conduct there after his arrest). Excused from appearances. Maximum placement 18 months (extendable yearly to age 18) because he was 12 at the time; cannot be tried as an adult.": "Tinanggihan ang secure detention; nananatili sa non-secure group home, na inilarawan sa korte bilang 'huwarang residente' ng group home (tumutukoy sa kanyang asal doon matapos arestuhin). Pinayagang hindi dumalo. Pinakamataas na paglalagay ay 18 buwan (maaaring pahabain taun-taon hanggang edad 18) dahil 12 siya noong panahon ng pangyayari; hindi maaaring litisin bilang adulto.",
+      "alleged per DOE documents reviewed by the NY Post; juvenile records are sealed": "di-umano, ayon sa mga dokumento ng DOE na nasuri ng NY Post; selyado ang mga rekord ng menor de edad"
     },
     "hi": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "ब्रुकलिन के शेफ़ जैकी लिआंग, 42, का स्मृति-चित्र",
@@ -13273,7 +13421,25 @@
       "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.": "वीडियो में दिखता है कि ब्रुकलिन की एक अदालत के गलियारे में प्रतिवादी के परिवार के साथ कहासुनी के बाद Jacky Liang की एक समर्थक को अदालत कर्मचारी ले जाते हैं; प्रतिवादी के समूह के एक सदस्य ने कैमरों की ओर अश्लील इशारा किया।",
       "Question raised: Supporters ask why the supporter was detained while the gesture by a member of the defendant's group drew no action (posts by @ginamilan_ and @SarahisCensored on X, Dec 14). This is the supporters' view. The court system has not publicly explained the detention as of Dec 14, 2026.": "उठाया गया सवाल: समर्थक पूछते हैं कि समर्थक को क्यों ले जाया गया जबकि प्रतिवादी के समूह के एक सदस्य के इशारे पर कोई कार्रवाई नहीं हुई (@ginamilan_ और @SarahisCensored की X पर 14 दिसंबर की पोस्ट)। यह समर्थकों का दृष्टिकोण है। 14 दिसंबर 2026 तक अदालत प्रणाली ने इस घटना की सार्वजनिक रूप से व्याख्या नहीं की है।",
       "Duration does not measure severity; per the Brooklyn DA, the two allegedly continued to punch and stomp his head, even after he lay motionless.": "अवधि गंभीरता का पैमाना नहीं है; ब्रुकलिन जिला अभियोजक के अनुसार, कथित तौर पर दोनों उनके सिर पर मुक्के मारते और कुचलते रहे, तब भी जब वे निश्चल पड़े थे।",
-      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "चुनिंदा तथ्य: यह नहीं बताता कि Liang ट्रेन से भाग गए थे; ब्रुकलिन जिला अभियोजक के अनुसार प्रतिवादी “कथित तौर पर पीड़ित का पीछा करने और उसे मारने वाला पहला व्यक्ति था।”"
+      "Cherry-picking: omits that Liang ran off the train and, per the Brooklyn DA, the defendant “was allegedly the first to chase after the victim and hit him.”": "चुनिंदा तथ्य: यह नहीं बताता कि Liang ट्रेन से भाग गए थे; ब्रुकलिन जिला अभियोजक के अनुसार प्रतिवादी “कथित तौर पर पीड़ित का पीछा करने और उसे मारने वाला पहला व्यक्ति था।”",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out.": "फ़िलहाल हेट क्राइम के रूप में आरोप नहीं लगाए गए हैं। ब्रुकलिन जिला अभियोजक और मेयर Mamdani का कहना है कि पूर्वाग्रह-प्रेरणा का अभी पर्याप्त सबूत नहीं है; जिला अभियोजक ने इसकी संभावना से इनकार नहीं किया है।",
+      "Not currently charged as a hate crime. The Brooklyn DA and Mayor Mamdani say there is not yet sufficient evidence of bias; the DA has not ruled it out. Chan, Jeffries and Zhuang have called for a hate-crime investigation; Malliotakis asked for a federal review.": "फ़िलहाल हेट क्राइम के रूप में आरोप नहीं लगाए गए हैं। ब्रुकलिन जिला अभियोजक और मेयर Mamdani का कहना है कि पूर्वाग्रह-प्रेरणा का अभी पर्याप्त सबूत नहीं है; जिला अभियोजक ने इसकी संभावना से इनकार नहीं किया है। Chan, Jeffries और Zhuang ने हेट-क्राइम जाँच की माँग की है; Malliotakis ने संघीय समीक्षा माँगी है।",
+      "Said current evidence was not sufficient to show racial bias for hate-crime charges, but that he is open to adding them if further evidence of bias emerges. Wikipedia reports he said he was not ruling out a hate crime.": "कहा कि मौजूदा सबूत घृणा-अपराध के आरोपों के लिए नस्लीय पूर्वाग्रह दिखाने के लिए पर्याप्त नहीं थे, लेकिन अगर पूर्वाग्रह के और सबूत सामने आते हैं तो वे उन्हें जोड़ने को तैयार हैं। विकिपीडिया के अनुसार उन्होंने कहा कि वे हेट क्राइम की संभावना से इनकार नहीं कर रहे हैं।",
+      "Called for the attack to be investigated \"as a possible hate crime.\"": "हमले की जाँच \"संभावित हेट क्राइम\" के रूप में करने की माँग की।",
+      "At the Dec 5 City Hall vigil said \"the case of Jacky is nothing but a hate crime.\"": "5 दिसंबर को सिटी हॉल की श्रद्धांजलि सभा में कहा, \"Jacky का मामला हेट क्राइम के सिवा कुछ नहीं है\"।",
+      "Wikipedia reports she said she believed the attack was a hate crime and called for a hate-crime investigation.": "विकिपीडिया के अनुसार उन्होंने कहा कि उनका मानना है कि यह हमला हेट क्राइम था, और हेट-क्राइम जाँच की माँग की।",
+      "Rep. Hakeem Jeffries": "प्रतिनिधि Hakeem Jeffries",
+      "SF Supervisor Bilal Mahmood": "सैन फ़्रांसिस्को सुपरवाइज़र Bilal Mahmood",
+      "Many supporters and Asian American community members see the killing as racially motivated. NPR quotes family attorney Jennifer Wu: \"That doesn't mean that the community and Jacky's family don't see this as a hate crime.\" Newsweek reports that Liang's death \"has become a rallying cry for many Asian Americans, with some calling for investigators to consider race as a factor in his killing and pursue hate crime charges.\"": "कई समर्थक और एशियाई अमेरिकी समुदाय के सदस्य इस हत्या को नस्लीय प्रेरणा से किया गया मानते हैं। NPR ने परिवार की वकील Jennifer Wu को उद्धृत किया: \"इसका मतलब यह नहीं है कि समुदाय और Jacky Liang का परिवार इसे हेट क्राइम नहीं मानता।\" Newsweek ने बताया कि Liang की मृत्यु \"कई एशियाई अमेरिकियों के लिए एकजुट होने का आह्वान बन गई है, जिनमें से कुछ जाँचकर्ताओं से उनकी हत्या में नस्ल को एक कारक मानने और हेट क्राइम के आरोप लगाने की माँग कर रहे हैं।\"",
+      "Context, separate incidents: after the case, the NYPD confirmed a hate crime in an attack on a Lower East Side nail-salon owner by a woman who allegedly shouted anti-Chinese slurs while ranting about a nearby Jacky Liang rally. This is not part of the subway case.": "संदर्भ, अलग घटना: इस मामले के बाद, NYPD ने लोअर ईस्ट साइड के एक नेल सैलून मालिक पर हमले को हेट क्राइम माना; एक महिला ने कथित तौर पर पास की Jacky Liang रैली के बारे में भड़ास निकालते हुए चीन-विरोधी अपशब्द चिल्लाए। यह सबवे मामले का हिस्सा नहीं है।",
+      "Dec 14 courthouse exchange: supporters' question about the detention (timeline)": "14 दिसंबर को अदालत में हुई बातचीत: हिरासत पर समर्थकों का सवाल (समयरेखा)",
+      "Fact check: alleged prior violent incidents of the youngest accused": "फ़ैक्ट-चेक: सबसे कम उम्र के आरोपी की कथित पिछली हिंसक घटनाएँ",
+      "Separate incident: Lower East Side nail-salon attack, confirmed by the NYPD as a hate crime": "अलग घटना: लोअर ईस्ट साइड नेल सैलून पर हमला, जिसे NYPD ने हेट क्राइम माना",
+      "Dec 4 statement after Liang's death; grand jury indicted the 17-year-old (attempted murder Dec 4, upgraded to second-degree murder Dec 7). Prosecuting the 17-year-old as an adult; a judge ruled Dec 14 that the case stays in adult court. Murder petition filed against the 13-year-old in Family Court. Said there was not yet sufficient evidence of bias motive and that he was not ruling out a hate crime.": "Liang की मृत्यु के बाद 4 दिसंबर को बयान; ग्रैंड जूरी ने 17 वर्षीय पर अभियोग लगाया (4 दिसंबर को हत्या का प्रयास, 7 दिसंबर को दूसरे दर्जे की हत्या में बदला)। 17 वर्षीय पर वयस्क के रूप में मुक़दमा चलाया जा रहा है; 14 दिसंबर को न्यायाधीश ने फैसला सुनाया कि मामला वयस्क अदालत में रहेगा। 13 वर्षीय के ख़िलाफ़ फ़ैमिली कोर्ट में हत्या की याचिका दायर। कहा कि पूर्वाग्रह-प्रेरणा का अभी पर्याप्त सबूत नहीं है। और कहा कि वे हेट क्राइम की संभावना से इनकार नहीं कर रहे हैं।",
+      "CBS News, citing sealed records, reports the 17-year-old was arrested seven times before Liang's death, including for alleged assault, burglary and gun possession.": "CBS न्यूज़ ने सीलबंद रिकॉर्ड के हवाले से बताया कि 17 वर्षीय को Liang की मृत्यु से पहले सात बार गिरफ़्तार किया गया था, जिनमें कथित मारपीट, सेंधमारी और बंदूक रखना शामिल है।",
+      "Prosecutors cited two other open cases involving alleged assaults: the Coney Island boardwalk assault on a homeless person (brain bleeding) and the schoolgirl assault with a broken nose (NBC News; Toronto Sun).": "अभियोजकों ने कथित हमलों से जुड़े दो और लंबित मामलों का हवाला दिया: कोनी आइलैंड बोर्डवॉक पर एक बेघर व्यक्ति पर हमला (मस्तिष्क में रक्तस्राव) और टूटी नाक वाली छात्रा पर हमला (NBC न्यूज़; टोरंटो सन)।",
+      "Secure detention denied; remains in a non-secure group home, described in court as a 'model resident' of the group home (a description of his conduct there after his arrest). Excused from appearances. Maximum placement 18 months (extendable yearly to age 18) because he was 12 at the time; cannot be tried as an adult.": "सुरक्षित हिरासत अस्वीकार; गैर-सुरक्षित ग्रुप होम में बना हुआ है, जिसे अदालत में ग्रुप होम का 'आदर्श निवासी' बताया गया (गिरफ़्तारी के बाद वहाँ के उसके व्यवहार के बारे में)। पेशी से छूट। घटना के समय 12 वर्ष का होने के कारण अधिकतम 18 महीने की नियुक्ति (हर साल बढ़ाने योग्य, 18 वर्ष की आयु तक); वयस्क के रूप में मुक़दमा नहीं चल सकता।",
+      "alleged per DOE documents reviewed by the NY Post; juvenile records are sealed": "कथित; NY पोस्ट द्वारा देखे गए शिक्षा विभाग के दस्तावेज़ों के अनुसार; किशोरों के रिकॉर्ड सीलबंद हैं"
     }
   },
   "dtPrefix": [
