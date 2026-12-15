@@ -75,7 +75,7 @@
           "source_url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
         }
       ],
-      "note": "Other counts: 85+ (Wikipedia), 80+ (China Daily), 78 confirmed (GSM)"
+      "note": "Other counts: at least 85 cities (SCMP), 80+ (China Daily), 78 confirmed (GSM)"
     },
     {
       "id": "countries",
@@ -177,6 +177,20 @@
       "thumb_ref": "people:Stephen T. Chan"
     },
     {
+      "date": "2026-11-27",
+      "category": "Case & Legal",
+      "title": "13-year-old accused arrested (12 at the time)",
+      "detail": "Police arrested the 13-year-old accused (12 at the time, now 13).",
+      "sources": [
+        {
+          "source_name": "ABC News — chef assaulted on NYC subway platform dies",
+          "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+        }
+      ],
+      "short": "Police arrested the 13-year-old accused (12 at the time, now 13).",
+      "thumb_ref": "icon:police"
+    },
+    {
       "date": "2026-12-01",
       "category": "Case & Legal",
       "title": "17-year-old arrested; arraigned",
@@ -189,6 +203,24 @@
       ],
       "short": "The 17-year-old was arrested Dec 1.",
       "thumb_ref": "icon:court"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "Case & Legal",
+      "title": "15-year-old accused arrested; Mayor's first public comment",
+      "detail": "The 15-year-old accused was arrested. In a statement posted on X on Wednesday, Dec 2, Mayor Zohran Mamdani called the assault 'horrific and despicable'.",
+      "sources": [
+        {
+          "source_name": "ABC News — chef assaulted on NYC subway platform dies",
+          "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+        },
+        {
+          "source_name": "Newsweek — teens accused in subway attack should face hate-crime probe, councilwoman says",
+          "source_url": "https://www.newsweek.com/teens-accused-in-subway-attack-should-face-hate-crime-probe-councilwoman-12791603"
+        }
+      ],
+      "short": "The 15-year-old accused was arrested; Mayor Mamdani called the assault 'horrific and despicable' on Dec 2.",
+      "thumb_ref": "people:Zohran Mamdani"
     },
     {
       "date": "2026-12-04",
@@ -397,15 +429,19 @@
     {
       "date": "2026-12-08",
       "category": "International",
-      "title": "PRC Embassy spokesperson response; Mao Ning posts on X",
-      "detail": "The PRC Embassy in Washington issued a spokesperson response. Per Wikipedia, Mao Ning posted on X that the consulate 'has lodged a protest with the U.S. side'.",
+      "title": "PRC Embassy spokesperson response; consulate lodged a protest",
+      "detail": "The PRC Embassy in Washington issued a spokesperson response. At the Dec 7 foreign ministry press conference, spokesperson Mao Ning said the New York consulate 'has lodged a protest with the U.S. side'.",
       "sources": [
         {
           "source_name": "PRC Embassy in the US: Spokesperson response (Dec 8, 2026)",
           "source_url": "https://us.china-embassy.gov.cn/eng/lcbt/sgfyrbt/202612/t20261208_12075479.htm"
+        },
+        {
+          "source_name": "PRC Ministry of Foreign Affairs: Regular press conference, Dec 7, 2026",
+          "source_url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/202612/t20261207_12074629.html"
         }
       ],
-      "short": "The PRC Embassy issued a spokesperson response; per Wikipedia, Mao Ning posted that the consulate 'has lodged a protest'.",
+      "short": "The PRC Embassy issued a spokesperson response; on Dec 7, Mao Ning said the consulate 'has lodged a protest' with the U.S.",
       "thumb_ref": "icon:globe"
     },
     {
@@ -424,7 +460,8 @@
         },
         {
           "source_name": "amNewYork",
-          "source_url": "https://www.amny.com/news/mamdani-trump-nyc-doesnt-federal-troops-subways/"
+          "source_url": "",
+          "plain_unlinked": true
         },
         {
           "source_name": "CBS New York",
@@ -1326,7 +1363,7 @@
         ],
         "arrested": "2026-12-02",
         "judge": "Judge Raymi Ramseur-Usher (Family Court)",
-        "status": "Dec 11: judge declined immediate release but said she could reconsider with adequate Connecticut supervision; rejected the city's claim the 15-year-old accused instigated the confrontation; fact-finding hearing delayed at least a week. Gothamist (Dec 11): the judge agreed to delay the fact-finding hearing for at least a week, and the 15-year-old accused was to remain in juvenile detention until at least Monday, when the judge said she would decide on release after the court looked at at-home supervision. Dec 14: a Family Court judge decided to keep the 15-year-old accused in custody; her case and the 13-year-old accused's case return to court on Thursday, Dec 17 (ABC7).",
+        "status": "Dec 11: judge declined immediate release but said she could reconsider with adequate supervision by her mother; rejected the city's claim the 15-year-old accused instigated the confrontation; fact-finding hearing delayed at least a week. Gothamist (Dec 11): the judge agreed to delay the fact-finding hearing for at least a week, and the 15-year-old accused was to remain in juvenile detention until at least Monday, when the judge said she would decide on release after the court looked at at-home supervision. Dec 14: a Family Court judge decided to keep the 15-year-old accused in custody; her case and the 13-year-old accused's case return to court on Thursday, Dec 17 (ABC7).",
         "next_hearing": {
           "date": "2026-12-17",
           "event": "Family Court: kept in custody Dec 14; her case and the 13-year-old accused's case return Thursday, Dec 17 (ABC7)",
@@ -1353,7 +1390,8 @@
           },
           {
             "source_name": "NBC New York",
-            "source_url": "https://www.nbcnewyork.com/brooklyn/girl-involved-nyc-subway-fight-chef-death-remain-behind-bars/6584077/"
+            "source_url": "",
+            "unlinked": true
           }
         ],
         "crime_sources": [
@@ -1389,9 +1427,10 @@
           },
           {
             "source_name": "NBC New York (Dec 11, 2026)",
-            "source_url": "https://www.nbcnewyork.com/brooklyn/girl-involved-nyc-subway-fight-chef-death-remain-behind-bars/6584077/",
+            "source_url": "",
             "type": "news",
-            "charge_documented": "Judge declined release; rejected instigation claim"
+            "charge_documented": "Judge declined release; rejected instigation claim",
+            "unlinked": true
           },
           {
             "source_name": "The Guardian (Dec 11, 2026)",
@@ -1559,7 +1598,6 @@
           }
         ],
         "defense_arguments": [
-          "Dec 1: Defense attorney (Brooklyn Defender Services) sought bail, arguing the teen had turned himself in to police, lived with his mother and brothers, and was not a flight risk (Chinese Wikipedia, citing NY Post reporting).",
           "No public defense argument on the merits (e.g., self-defense) by the 17-year-old's counsel was found in retrieved sources as of Dec 13, 2026.",
           "Possible future issue reported by outlets: a judge could grant 'youthful offender' status, which would reduce the sentence (NY Post Dec 11; Chinese Wikipedia)."
         ],
@@ -1681,7 +1719,7 @@
           },
           {
             "date": "2026-12-14",
-            "event": "UPCOMING: Monday 2:30 p.m. — release/Connecticut supervision review"
+            "event": "UPCOMING: Monday 2:30 p.m. — review of release to her mother's supervision"
           }
         ],
         "defense_arguments": [
@@ -1689,7 +1727,7 @@
           "Marinelli: video shows Liang 'stepped forward two or three steps and threw a punch at [my client]', and she 'fell into a subway chair'; she 'had no involvement in what happened outside the subway car' (NBC News, Dec 10).",
           "Marinelli: the 'only crime' she committed was jumping the turnstile; 'the truth is that (she) did nothing wrong that day'; she has been 'vilified by everybody in the country, including the President' (AP via NBC NY).",
           "Defense said it has video evidence and will present it; said it had not received all discovery, including grand jury transcripts, and requested the autopsy report (Fox News, Dec 11).",
-          "Defense sought her release to her mother in Connecticut, saying her mother could supervise her and counseling was arranged (Gothamist, Dec 7).",
+          "Defense sought her release to her mother's supervision, saying her mother could supervise her and counseling was arranged (Gothamist, Dec 7).",
           "Outside court, the 15-year-old accused's mother claimed Liang pushed her daughter first and called it 'self-defense' (Mothership, Dec 5)."
         ],
         "prosecution_nypd_record": [
@@ -1699,7 +1737,7 @@
           "Prosecutor (Dec 7): alleged the 15-year-old accused kicked Liang during the confrontation but her actions did not directly cause his death (Gothamist).",
           "NYPD detective's deposition: after the 13-year-old accused knocked off Liang's hat and punched him, the 15-year-old accused raised her hands and approached Liang; Liang swung toward the group before the 15-year-old accused kicked at him (ABC7)."
         ],
-        "court_ruling_status": "Dec 11: judge found the city had not persuasively shown the 15-year-old accused instigated the confrontation and that she did not commit a crime that led to Liang's death, based on the detective's account; the judge did not specifically address the defense claim that Liang punched her. Immediate release denied; possible release to Connecticut supervision to be reconsidered Monday. Fact-finding delayed at least a week.",
+        "court_ruling_status": "Dec 11: judge found the city had not persuasively shown the 15-year-old accused instigated the confrontation and that she did not commit a crime that led to Liang's death, based on the detective's account; the judge did not specifically address the defense claim that Liang punched her. Immediate release denied; possible release to her mother's supervision to be reconsidered Monday. Fact-finding delayed at least a week.",
         "key_takeaways": [
           "The defense's 'Liang punched her' claim is an attorney's assertion, not a court finding.",
           "The judge's ruling addressed only whether the 15-year-old accused instigated the fatal chain; it did not find Liang was the aggressor, and the judge noted the 13-year-old accused had already knocked off Liang's hat and punched him.",
@@ -1809,6 +1847,17 @@
           {
             "source_name": "World Journal (Dec 12, 2026) — National Jacky Liang Day",
             "source_url": "https://www.worldjournal.com/wj/story/121172/9937344"
+          }
+        ]
+      },
+      {
+        "value": 85,
+        "unit": "US cities",
+        "label": "At least 85 U.S. cities (SCMP)",
+        "sources": [
+          {
+            "source_name": "South China Morning Post — US rallies over Jacky Liang's death spotlight rising Asian-American political voice",
+            "source_url": "https://www.scmp.com/news/us/article/3377822/us-rallies-over-jacky-liangs-death-spotlight-rising-asian-american-political-voice"
           }
         ]
       },
@@ -2068,6 +2117,26 @@
             "source_url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
           }
         ]
+      },
+      {
+        "country": "Italy",
+        "status": "Milan memorial gathering scheduled for Sunday, Dec 13",
+        "sources": [
+          {
+            "source_name": "Xinhua (Dec 12, 2026)",
+            "source_url": "https://english.news.cn/europe/20261212/0066b38523974844bec77bf3658a967f/c.html"
+          }
+        ]
+      },
+      {
+        "country": "France",
+        "status": "Paris and Bordeaux memorial gatherings scheduled for Sunday, Dec 13",
+        "sources": [
+          {
+            "source_name": "Xinhua (Dec 12, 2026)",
+            "source_url": "https://english.news.cn/europe/20261212/0066b38523974844bec77bf3658a967f/c.html"
+          }
+        ]
       }
     ],
     "country_count": {
@@ -2308,10 +2377,6 @@
             {
               "source_name": "Verisk — Civil unrest 2021: Learning from last year's record losses (Dec 29, 2021)",
               "source_url": "https://www.verisk.com/blog/civil-unrest-2021-learning-from-last-years-record-losses/"
-            },
-            {
-              "source_name": "Wikipedia: George Floyd protests — $1–2 billion insured damage, May 26–June 8, 2020 (citing Axios, Sep 16, 2020)",
-              "source_url": "https://en.wikipedia.org/wiki/George_Floyd_protests"
             }
           ]
         },
@@ -2363,7 +2428,7 @@
         ]
       }
     ],
-    "media_note": "No comparable quantitative media-volume count (e.g., total articles) for the Jacky Liang case was found; Wikipedia reports the case reached Weibo's top-10 searched topics by Dec 8."
+    "media_note": "No comparable quantitative media-volume count (e.g., total articles) for the Jacky Liang case was found."
   },
   "elected_officials": [
     {
@@ -2411,7 +2476,8 @@
         },
         {
           "source_name": "amNewYork",
-          "source_url": "https://www.amny.com/news/mamdani-trump-nyc-doesnt-federal-troops-subways/"
+          "source_url": "",
+          "plain_unlinked": true
         },
         {
           "source_name": "NPR (Dec 12, 2026)",
@@ -2446,6 +2512,32 @@
       ]
     },
     {
+      "name": "Chuck Schumer",
+      "title": "U.S. Senator",
+      "state": "NY",
+      "city": "",
+      "party": "Dem",
+      "response_date": "2026-12-04",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Said he was 'shocked and saddened' and would push for 'swift and sure justice'; office worked on family visas.",
+      "source_name": "Newsweek — NYC subway attack victim dies before family secures US visas",
+      "source_url": "https://www.newsweek.com/nyc-subway-attack-victim-dies-before-family-secures-us-visas-12796061",
+      "additional_sources": []
+    },
+    {
+      "name": "Hakeem Jeffries",
+      "title": "U.S. Representative, House Minority Leader",
+      "state": "NY",
+      "city": "Brooklyn",
+      "party": "Dem",
+      "response_date": "2026-12-04",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Called for the attack to be investigated 'as a possible hate crime'; office worked on family visas.",
+      "source_name": "TheWrap — reactions to Jacky Liang's death",
+      "source_url": "https://www.thewrap.com/media-platforms/politics/daniel-dae-kim-zohran-mamdani-hakeem-jeffries-jacky-liang-death-reactions/",
+      "additional_sources": []
+    },
+    {
       "name": "Susan Zhuang",
       "title": "NYC Council Member (District 43)",
       "state": "NY",
@@ -2456,8 +2548,26 @@
       "action_summary": "Called for a hate-crime investigation; organized the Dec 5 Brooklyn Bridge march; pledged to push for more police, safer subways, language access.",
       "source_name": "Quartz",
       "source_url": "https://qz.com/susan-zhuang-leads-brooklyn-bridge-march-chef-subway-death-120526",
-      "additional_sources": [],
-      "note": "Party per Wikipedia article on Susan Zhuang (not shown in cited excerpt)."
+      "additional_sources": [
+        {
+          "source_name": "New York City Council: Council Members & Districts",
+          "source_url": "https://council.nyc.gov/districts/"
+        }
+      ],
+      "note": "Party per the New York City Council's Council Members & Districts list."
+    },
+    {
+      "name": "Jumaane Williams",
+      "title": "NYC Public Advocate",
+      "state": "NY",
+      "city": "New York City",
+      "party": "Dem",
+      "response_date": "2026-12-04",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Said he was 'heartbroken' by the death, 'tragic in its senselessness', and that hearts and resources must support Asian New Yorkers to encourage healing and protect against future harm.",
+      "source_name": "NYC Public Advocate: statement on the death of Jie Cai Liang (Dec 4, 2026)",
+      "source_url": "https://www.advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang",
+      "additional_sources": []
     },
     {
       "name": "Grace Meng",
@@ -2476,6 +2586,19 @@
           "source_url": "https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3262"
         }
       ]
+    },
+    {
+      "name": "Alexandria Ocasio-Cortez",
+      "title": "U.S. Representative",
+      "state": "NY",
+      "city": "",
+      "party": "Dem",
+      "response_date": "2026-12-08",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Said she was 'horrified' by the 'brutal killing'.",
+      "source_name": "Fox News — Newsom draws criticism addressing NYC chef's murder",
+      "source_url": "https://www.foxnews.com/politics/newsom-draws-criticism-addressing-nyc-chefs-murder-13-days-after-brutal-subway-beating",
+      "additional_sources": []
     },
     {
       "name": "Shelley Mayer",
@@ -2585,12 +2708,7 @@
       "action_summary": "Spoke at the Los Angeles rally, urging people to stand with Asian Americans.",
       "source_name": "NBC Los Angeles (Dec 12, 2026)",
       "source_url": "https://www.nbclosangeles.com/news/local/jacky-liang-los-angeles-rally/3982231/",
-      "additional_sources": [
-        {
-          "source_name": "Wikipedia: María Elena Durazo",
-          "source_url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Elena_Durazo"
-        }
-      ]
+      "additional_sources": []
     },
     {
       "name": "Michelle Wu",
@@ -2962,6 +3080,18 @@
     ],
     "milestones": [
       {
+        "date": "2026-12-05",
+        "value": 2000000,
+        "unit": "USD",
+        "label": ">$2M from 37,000+ donors",
+        "sources": [
+          {
+            "source_name": "New York Express (Dec 5, 2026) — Brooklyn rally honors victim of subway attack",
+            "source_url": "https://newyork-express.com/local-news/brooklyn-rally-honors-victim-of-subway-attack"
+          }
+        ]
+      },
+      {
         "date": "2026-12-07",
         "value": 5000000,
         "unit": "USD",
@@ -3069,7 +3199,8 @@
         },
         {
           "source_name": "amNewYork",
-          "source_url": "https://www.amny.com/news/mamdani-trump-nyc-doesnt-federal-troops-subways/"
+          "source_url": "",
+          "plain_unlinked": true
         }
       ]
     }
@@ -3097,14 +3228,14 @@
     {
       "date": "2026-12-07",
       "body": "PRC Ministry of Foreign Affairs (spokesperson Mao Ning)",
-      "summary": "Mourned Liang, urged fair handling and severe punishment, said the consulate had raised the case with the U.S., urged the U.S. to prevent discriminatory violence.",
+      "summary": "Mourned Liang, urged fair handling and severe punishment, and said the New York consulate 'has lodged a protest with the U.S. side' and is ready to provide necessary assistance to the family.",
       "sources": [
         {
           "source_name": "PRC Ministry of Foreign Affairs: Regular press conference, Dec 7, 2026",
           "source_url": "https://www.mfa.gov.cn/mfa_eng/xw/fyrbt/202612/t20261207_12074629.html"
         }
       ],
-      "note": "Wikipedia dates an MFA confirmation to Dec 6; the official transcript is dated Dec 7."
+      "note": "Official transcript of the Dec 7, 2026 regular press conference."
     },
     {
       "date": "2026-12-08",
@@ -3739,7 +3870,8 @@
             "false claim (unsupported allegation)"
           ],
           "factCheck": "No source supports trafficking allegations about Liang or the case; amNY: claims made 'without evidence'.",
-          "factCheckSourceUrl": "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+          "factCheckSourceUrl": "",
+          "factCheckSourcePlain": "amNY"
         },
         {
           "postedAt": "2026-12-09T12:27:02.000Z",
@@ -3960,13 +4092,15 @@
           "summary": "Council Member Carl Wilson led a letter to Sony Hall operator Blue Note Entertainment Group and Sony Corp. urging cancellation of the Dec 14 concert. amNY: 29 signatories (Wilson, 23 Council colleagues, Rep. Jerrold Nadler, Manhattan BP Brad Hoylman-Sigal and others), with 31 officials overall including Speaker Julie Menin calling for cancellation; Deadline reported 25 signers. Counts differ by outlet.",
           "date": "2026-12-11",
           "sourceName": "amNewYork",
-          "sourceUrl": "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+          "sourceUrl": "",
+          "plain_unlinked": true
         },
         {
           "summary": "Letter PDF published by amNY.",
           "date": "2026-12-11",
           "sourceName": "amNewYork (letter PDF)",
-          "sourceUrl": "https://www.amny.com/wp-content/uploads/2026/12/lettertosonyhall.docx.pdf"
+          "sourceUrl": "",
+          "plain_unlinked": true
         },
         {
           "summary": "NYC Council spokesperson said the Council had received no official statement on postponement or cancellation.",
@@ -3987,7 +4121,8 @@
       "sources": [
         {
           "name": "amNewYork (Dec 11–12, 2026)",
-          "url": "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+          "url": "",
+          "plain_unlinked": true
         },
         {
           "name": "Deadline (Dec 12, 2026)",
@@ -4226,8 +4361,9 @@
         },
         {
           "source_name": "amNewYork (Dec 8, 2026)",
-          "source_url": "https://www.amny.com/news/lower-east-side-nail-salon-worker-attack-jacky-liang/",
-          "type": "news"
+          "source_url": "",
+          "type": "news",
+          "plain_unlinked": true
         },
         {
           "source_name": "New York Post (Dec 7, 2026)",
@@ -4943,7 +5079,8 @@
         },
         {
           "source_name": "amNewYork — lawmakers seek cancellation of Azealia Banks concert",
-          "source_url": "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+          "source_url": "",
+          "plain_unlinked": true
         }
       ],
       "thumb_ref": "icon:statement",
@@ -5448,10 +5585,6 @@
         {
           "source_name": "CNN (Dec 14, 2026)",
           "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
-        },
-        {
-          "source_name": "Wikipedia: 182nd–183rd Streets station (Bronx)",
-          "source_url": "https://en.wikipedia.org/wiki/182nd%E2%80%93183rd_Streets_station"
         }
       ],
       "thumb_ref": "icon:statement",
@@ -6430,8 +6563,8 @@
           }
         ],
         "party_source": {
-          "source_name": "Wikipedia: Alexa Avilés",
-          "source_url": "https://en.wikipedia.org/wiki/Alexa_Avil%C3%A9s"
+          "source_name": "New York City Council: Council Members & Districts",
+          "source_url": "https://council.nyc.gov/districts/"
         },
         "watch": {
           "feeds": [
@@ -6460,8 +6593,8 @@
           }
         ],
         "party_source": {
-          "source_name": "Wikipedia: Simcha Felder",
-          "source_url": "https://en.wikipedia.org/wiki/Simcha_Felder"
+          "source_name": "New York City Council: Council Members & Districts",
+          "source_url": "https://council.nyc.gov/districts/"
         },
         "watch": {
           "feeds": [

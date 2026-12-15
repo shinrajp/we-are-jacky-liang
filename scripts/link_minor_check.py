@@ -34,8 +34,48 @@ tp = open(os.path.join(root, 'template.html'), encoding='utf-8').read()
 for u in flagged:
     if u in tp:
         bad.append(('template.html stored url', u))
+def visible_state_check():
+    """Fail if the 15-year-old accused's home state appears in visible text on any of the 8 language pages,
+    or if any rendered link points at amNY (amNY must never be linked)."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print('visible-state check skipped: playwright not installed (run with /workspace/pwenv/bin/python)')
+        return 0
+    import pathlib
+    terms = ['Connecticut', '康涅狄格', '康乃狄克', 'コネチカット', '네티컷', '코네티컷', 'कनेक्टिकट']
+    url = pathlib.Path(root, 'index.html').as_uri()
+    bad = 0
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+        for lang in ['en', 'zh-Hant', 'zh-Hans', 'ko', 'ja', 'vi', 'tl', 'hi']:
+            pg = b.new_page(viewport={'width': 1280, 'height': 900})
+            pg.goto(url)
+            pg.evaluate("l=>{try{localStorage.setItem('jl-lang',l)}catch(e){}}", lang)
+            pg.reload(); pg.wait_for_timeout(1500)
+            tabs = pg.evaluate("Array.from(document.querySelectorAll('[data-ptab]')).map(a=>a.dataset.ptab)")
+            hits = 0; amny = 0
+            for t in tabs:
+                pg.click(f'[data-ptab="{t}"]'); pg.wait_for_timeout(300)
+                pg.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true);document.querySelectorAll('[aria-expanded=false]').forEach(x=>{try{x.click()}catch(e){}})")
+                pg.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); pg.wait_for_timeout(200)
+                hits += pg.evaluate("""(terms)=>{let c=0;const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+                  while(n=w.nextNode()){const e=n.parentElement;if(!e||e.tagName==='SCRIPT'||e.tagName==='STYLE')continue;
+                  if(terms.some(t=>n.nodeValue.includes(t))&&e.checkVisibility({checkOpacity:true,checkVisibilityCSS:true}))c++}return c}""", terms)
+                amny += pg.evaluate("Array.from(document.querySelectorAll('a[href]')).filter(a=>/amny\\.com/i.test(a.href)).length")
+            print(f'visible-state {lang}: state hits {hits}, amNY links {amny}')
+            bad += hits + amny
+            pg.close()
+        b.close()
+    return bad
+
+
 print(f'flagged set: {len(flagged)} URLs; hrefs checked: {len(hrefs)}')
 for b in bad:
     print('FLAGGED', b[0], b[1])
+if not os.environ.get('SKIP_VISIBLE_STATE_CHECK'):
+    _v = visible_state_check()
+    if _v:
+        bad.append(('visible Connecticut text or amNY link', _v))
 print('OK' if not bad else f'FAIL: {len(bad)} problem(s)')
 sys.exit(1 if bad else 0)
