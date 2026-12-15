@@ -35,3 +35,7 @@
 **/minor_name_blocklist.txt
 
 !/thumbs/
+
+!/assets/
+/assets/*
+!/assets/timeline-nov25.jpg
