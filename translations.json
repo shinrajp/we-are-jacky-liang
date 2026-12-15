@@ -732,7 +732,8 @@
     "s3.gfmAsOf": "GoFundMe as of {when}",
     "s3.gfmClosed": "(fundraiser closed)",
     "vh.title": "Video: Jacky Liang was seated when the teens confronted him",
-    "vh.sub": "Brooklyn DA: 'no doubt in my mind' the suspects were the aggressors."
+    "vh.sub": "Brooklyn DA: 'no doubt in my mind' the suspects were the aggressors.",
+    "vh.story": "The case in 60 seconds"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1456,7 +1457,8 @@
     "s3.gfmAsOf": "GoFundMe 截至 {when}",
     "s3.gfmClosed": "（募捐已结束）",
     "vh.title": "视频：梁杰财在少年们上前挑衅时坐在座位上",
-    "vh.sub": "布鲁克林地区检察官：“我心里毫无疑问”，嫌疑人是挑衅的一方。"
+    "vh.sub": "布鲁克林地区检察官：“我心里毫无疑问”，嫌疑人是挑衅的一方。",
+    "vh.story": "60秒看懂案情"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2180,7 +2182,8 @@
     "s3.gfmAsOf": "GoFundMe 截至 {when}",
     "s3.gfmClosed": "（募款已結束）",
     "vh.title": "影片：梁傑財在少年們上前挑釁時坐在座位上",
-    "vh.sub": "布魯克林地區檢察官：「我心裡毫無疑問」，嫌疑人是挑釁的一方。"
+    "vh.sub": "布魯克林地區檢察官：「我心裡毫無疑問」，嫌疑人是挑釁的一方。",
+    "vh.story": "60秒看懂案情"
   },
   "ko": {
     "lang.label": "언어",
@@ -2904,7 +2907,8 @@
     "s3.gfmAsOf": "GoFundMe 기준 {when}",
     "s3.gfmClosed": "(모금 종료)",
     "vh.title": "영상: 십대들이 시비를 걸었을 때 재키 량은 자리에 앉아 있었다",
-    "vh.sub": "브루클린 지방검사: '내 마음에는 의심의 여지가 없다', 피의자들이 가해자였다."
+    "vh.sub": "브루클린 지방검사: '내 마음에는 의심의 여지가 없다', 피의자들이 가해자였다.",
+    "vh.story": "60초 사건 요약"
   },
   "ja": {
     "lang.label": "言語",
@@ -3628,7 +3632,8 @@
     "s3.gfmAsOf": "GoFundMe {when} 時点",
     "s3.gfmClosed": "（募金終了）",
     "vh.title": "動画：少年らが絡んできたとき、ジャッキー・リャンさんは座っていた",
-    "vh.sub": "ブルックリン地区検事：「私の心に疑いの余地はない」、容疑者らが加害者だった。"
+    "vh.sub": "ブルックリン地区検事：「私の心に疑いの余地はない」、容疑者らが加害者だった。",
+    "vh.story": "60秒でわかる事件"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4351,7 +4356,8 @@
     "s3.gfmAsOf": "GoFundMe tính đến {when}",
     "s3.gfmClosed": "(đã đóng quyên góp)",
     "vh.title": "Video: Jacky Liang đang ngồi khi các thiếu niên gây sự với ông",
-    "vh.sub": "Biện lý Brooklyn: 'không còn nghi ngờ gì trong tâm trí tôi', các nghi phạm là bên gây hấn."
+    "vh.sub": "Biện lý Brooklyn: 'không còn nghi ngờ gì trong tâm trí tôi', các nghi phạm là bên gây hấn.",
+    "vh.story": "Vụ án trong 60 giây"
   },
   "tl": {
     "lang.label": "Wika",
@@ -5074,7 +5080,8 @@
     "s3.gfmAsOf": "GoFundMe hanggang {when}",
     "s3.gfmClosed": "(sarado na ang fundraiser)",
     "vh.title": "Video: Nakaupo si Jacky Liang nang harapin siya ng mga tinedyer",
-    "vh.sub": "Brooklyn DA: 'walang duda sa isip ko' na ang mga suspek ang nagsimula ng pananakit."
+    "vh.sub": "Brooklyn DA: 'walang duda sa isip ko' na ang mga suspek ang nagsimula ng pananakit.",
+    "vh.story": "Ang kaso sa 60 segundo"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5797,7 +5804,8 @@
     "s3.gfmAsOf": "GoFundMe {when} तक",
     "s3.gfmClosed": "(फंडरेज़र बंद)",
     "vh.title": "वीडियो: जब किशोरों ने उन्हें घेरा तब जैकी लियांग बैठे हुए थे",
-    "vh.sub": "ब्रुकलिन जिला अभियोजक: 'मेरे मन में कोई संदेह नहीं' कि संदिग्ध ही हमलावर थे।"
+    "vh.sub": "ब्रुकलिन जिला अभियोजक: 'मेरे मन में कोई संदेह नहीं' कि संदिग्ध ही हमलावर थे।",
+    "vh.story": "60 सेकंड में पूरा मामला"
   },
   "dt": {
     "zh-Hans": {
