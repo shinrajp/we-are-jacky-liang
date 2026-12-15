@@ -8266,12 +8266,8 @@
             "label": "Next court date",
             "text": "Thu Dec 17",
             "date": "2026-12-17",
-            "sources": [
-              {
-                "source_name": "ABC7 New York — newly released subway video",
-                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
-              }
-            ]
+            "sources": [],
+            "source_note": "per Fox News and Good Morning America reports (sources name minors; not linked)"
           },
           {
             "label": "Judge",
@@ -8340,12 +8336,8 @@
             "label": "Next court date",
             "text": "Thu Dec 17",
             "date": "2026-12-17",
-            "sources": [
-              {
-                "source_name": "ABC7 New York — newly released subway video",
-                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
-              }
-            ]
+            "sources": [],
+            "source_note": "per Fox News and Good Morning America reports (sources name minors; not linked)"
           },
           {
             "label": "Judge",
