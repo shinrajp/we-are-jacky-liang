@@ -736,7 +736,9 @@
     "vh.story": "The case in 60 seconds",
     "v3.alert.then": "Then:",
     "al.fc": "Family Court: the 13-year-old accused (12 at the time) and the 15-year-old accused",
-    "al.gd": "Naizaya Gaddist (17): Kings County Supreme Court, held without bail"
+    "al.gd": "Naizaya Gaddist (17): Kings County Supreme Court, held without bail",
+    "gph.alt": "NYPD surveillance still of Naizaya Gaddist (not a mug shot)",
+    "gph.credit": "Photo: NYPD surveillance still, via The National News Desk / ABC45"
   },
   "zh-Hans": {
     "lang.label": "语言",
@@ -1464,7 +1466,9 @@
     "vh.story": "60秒看懂案情",
     "v3.alert.then": "之后：",
     "al.fc": "家事法庭：13岁被告（案发时12岁）及15岁被告",
-    "al.gd": "Naizaya Gaddist（17岁）：金斯县最高法院，不得保释"
+    "al.gd": "Naizaya Gaddist（17岁）：金斯县最高法院，不得保释",
+    "gph.alt": "Naizaya Gaddist 的纽约市警局监控画面（非嫌犯大头照）",
+    "gph.credit": "照片：纽约市警局监控画面，来源：The National News Desk / ABC45"
   },
   "zh-Hant": {
     "lang.label": "語言",
@@ -2192,7 +2196,9 @@
     "vh.story": "60秒看懂案情",
     "v3.alert.then": "之後：",
     "al.fc": "家事法庭：13歲被告（案發時12歲）及15歲被告",
-    "al.gd": "Naizaya Gaddist（17歲）：金斯縣最高法院，不得保釋"
+    "al.gd": "Naizaya Gaddist（17歲）：金斯縣最高法院，不得保釋",
+    "gph.alt": "Naizaya Gaddist 的紐約市警局監視器畫面（非嫌犯大頭照）",
+    "gph.credit": "照片：紐約市警局監視器畫面，來源：The National News Desk / ABC45"
   },
   "ko": {
     "lang.label": "언어",
@@ -2920,7 +2926,9 @@
     "vh.story": "60초 사건 요약",
     "v3.alert.then": "다음:",
     "al.fc": "가정법원: 13세 피고인(사건 당시 12세)과 15세 피고인",
-    "al.gd": "Naizaya Gaddist(17세): 킹스 카운티 대법원, 보석 없이 구금"
+    "al.gd": "Naizaya Gaddist(17세): 킹스 카운티 대법원, 보석 없이 구금",
+    "gph.alt": "Naizaya Gaddist의 NYPD 감시 카메라 영상 캡처(머그샷 아님)",
+    "gph.credit": "사진: NYPD 감시 카메라 영상, 출처: The National News Desk / ABC45"
   },
   "ja": {
     "lang.label": "言語",
@@ -3648,7 +3656,9 @@
     "vh.story": "60秒でわかる事件",
     "v3.alert.then": "その後：",
     "al.fc": "家庭裁判所：13歳の被告（事件当時12歳）と15歳の被告",
-    "al.gd": "Naizaya Gaddist（17歳）：キングス郡最高裁判所、保釈なしで勾留"
+    "al.gd": "Naizaya Gaddist（17歳）：キングス郡最高裁判所、保釈なしで勾留",
+    "gph.alt": "Naizaya GaddistのNYPD監視カメラ映像（マグショットではない）",
+    "gph.credit": "写真：NYPD監視カメラ映像、出典：The National News Desk / ABC45"
   },
   "vi": {
     "lang.label": "Ngôn ngữ",
@@ -4375,7 +4385,9 @@
     "vh.story": "Vụ án trong 60 giây",
     "v3.alert.then": "Tiếp theo:",
     "al.fc": "Tòa án Gia đình: bị cáo 13 tuổi (12 tuổi vào thời điểm đó) và bị cáo 15 tuổi",
-    "al.gd": "Naizaya Gaddist (17 tuổi): Tòa án Tối cao Quận Kings, bị giam không được bảo lãnh"
+    "al.gd": "Naizaya Gaddist (17 tuổi): Tòa án Tối cao Quận Kings, bị giam không được bảo lãnh",
+    "gph.alt": "Ảnh từ camera giám sát của NYPD về Naizaya Gaddist (không phải ảnh lưu hồ sơ)",
+    "gph.credit": "Ảnh: camera giám sát của NYPD, qua The National News Desk / ABC45"
   },
   "tl": {
     "lang.label": "Wika",
@@ -5102,7 +5114,9 @@
     "vh.story": "Ang kaso sa 60 segundo",
     "v3.alert.then": "Kasunod:",
     "al.fc": "Family Court: ang 13-taong-gulang na akusado (12 noong panahong iyon) at ang 15-taong-gulang na akusado",
-    "al.gd": "Naizaya Gaddist (17): Kings County Supreme Court, nakakulong nang walang piyansa"
+    "al.gd": "Naizaya Gaddist (17): Kings County Supreme Court, nakakulong nang walang piyansa",
+    "gph.alt": "Larawan mula sa surveillance ng NYPD kay Naizaya Gaddist (hindi mug shot)",
+    "gph.credit": "Larawan: surveillance ng NYPD, mula sa The National News Desk / ABC45"
   },
   "hi": {
     "lang.label": "भाषा",
@@ -5829,7 +5843,9 @@
     "vh.story": "60 सेकंड में पूरा मामला",
     "v3.alert.then": "इसके बाद:",
     "al.fc": "फैमिली कोर्ट: 13 वर्षीय आरोपी (उस समय 12 वर्ष) और 15 वर्षीय आरोपी",
-    "al.gd": "Naizaya Gaddist (17): किंग्स काउंटी सुप्रीम कोर्ट, बिना ज़मानत हिरासत में"
+    "al.gd": "Naizaya Gaddist (17): किंग्स काउंटी सुप्रीम कोर्ट, बिना ज़मानत हिरासत में",
+    "gph.alt": "Naizaya Gaddist की NYPD निगरानी कैमरा तस्वीर (मगशॉट नहीं)",
+    "gph.credit": "तस्वीर: NYPD निगरानी कैमरा, स्रोत: The National News Desk / ABC45"
   },
   "dt": {
     "zh-Hans": {
