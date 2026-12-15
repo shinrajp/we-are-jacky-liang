@@ -7947,7 +7947,7 @@
         "icon": "court",
         "kicker": "The accused and the courts",
         "title": "One in adult court; two in Family Court",
-        "text": "Naizaya Gaddist, 17, is being prosecuted in adult court on murder charges, held without bail, and due back Feb 8, 2027. The two younger accused, aged 13 and 15, have cases in Family Court and are not named. On Dec 14 a Family Court judge kept the 15-year-old in custody; both younger cases return Thursday, Dec 17.",
+        "text": "Naizaya Gaddist, 17, is being prosecuted in adult court on murder charges, held without bail, and due back Feb 8, 2027. The 13-year-old accused and the 15-year-old accused have cases in Family Court and are not named. On Dec 14 a Family Court judge kept the 15-year-old accused in custody; the cases of the 13-year-old accused and the 15-year-old accused return Thursday, Dec 17.",
         "sources": [
           {
             "source_name": "Brooklyn DA press release (Dec 14, 2026)",
@@ -8018,6 +8018,366 @@
           }
         ],
         "explore": true
+      }
+    ]
+  },
+  "silence_debate": [
+    {
+      "id": "obama",
+      "anchor": "obama",
+      "name": "Barack Obama",
+      "title": "Obama's silence: the debate",
+      "date": "2026-12-11",
+      "intro": "A debate over a double standard, not over Obama's policies. Critics faulted former President Barack Obama for issuing no public statement on Jacky Liang's death; others pushed back. Both sides are summarized below with sources. This site does not take a side.",
+      "criticism": {
+        "label": "The criticism",
+        "points": [
+          {
+            "id": "c1",
+            "text": "The South China Morning Post (Dec 11) reported that Chinese social media users criticized Obama for not publicly commenting on Liang's killing, with some accusing him of applying double standards to racial injustice.",
+            "sources": [
+              {
+                "source_name": "South China Morning Post (Dec 11, 2026)",
+                "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing"
+              }
+            ]
+          },
+          {
+            "id": "c2",
+            "text": "The backlash intensified after Obama shared his annual list of favorite films, books and music on social media, the SCMP reported; the New York Post said critics pounced after he posted his favorite movies of 2026 on X, and quoted one commenter:",
+            "quote": "Obama didn't denounce the death of Jacky Jie Cai Liang yet. Instead, he's more worried about [giving] us something to watch",
+            "sources": [
+              {
+                "source_name": "South China Morning Post (Dec 11, 2026)",
+                "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing"
+              },
+              {
+                "source_name": "New York Post (Dec 11, 2026)",
+                "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+              }
+            ]
+          },
+          {
+            "id": "c3",
+            "text": "Critics contrasted his silence with his statements after the 2020 death of George Floyd. The SCMP tallied that Obama posted more than 10 times about racial justice in the weeks after Floyd's death, and said posts comparing the two responses drew more than 50 million views. In a June 1, 2020 essay, Obama wrote that the protests were a response to \"the killing of George Floyd and the ongoing problem of unequal justice.\"",
+            "sources": [
+              {
+                "source_name": "South China Morning Post (Dec 11, 2026)",
+                "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing"
+              },
+              {
+                "source_name": "Fox News (Dec 11, 2026)",
+                "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+              },
+              {
+                "source_name": "Barack Obama, Medium essay (June 1, 2020)",
+                "source_url": "https://barackobama.medium.com/how-to-make-this-moment-the-turning-point-for-real-change-9fa209806067"
+              }
+            ]
+          }
+        ]
+      },
+      "defense": {
+        "label": "The defense and pushback",
+        "points": [
+          {
+            "id": "d1",
+            "text": "The New York Post reported that some Chinese commenters rejected the parallels drawn between Liang's case and Floyd's, and quoted one:",
+            "quote": "I'm fed up with this endless moral coercion. The most important thing is to ensure the perpetrators are severely punished. Not every public figure around the world has to make a statement.",
+            "sources": [
+              {
+                "source_name": "New York Post (Dec 11, 2026)",
+                "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+              }
+            ]
+          },
+          {
+            "id": "d2",
+            "text": "The New York Post and Fox News reported that former Presidents Joe Biden, George W. Bush and Bill Clinton have also remained silent on the attack; the Post noted all three had issued statements condemning Floyd's death.",
+            "sources": [
+              {
+                "source_name": "New York Post (Dec 11, 2026)",
+                "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+              },
+              {
+                "source_name": "Fox News (Dec 11, 2026)",
+                "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+              }
+            ]
+          },
+          {
+            "id": "d4",
+            "text": "The New York Post and Fox News said they had reached out to Obama or his office for comment.",
+            "sources": [
+              {
+                "source_name": "New York Post (Dec 11, 2026)",
+                "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+              },
+              {
+                "source_name": "Fox News (Dec 11, 2026)",
+                "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_name": "South China Morning Post (Dec 11, 2026)",
+          "source_url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing"
+        },
+        {
+          "source_name": "New York Post (Dec 11, 2026)",
+          "source_url": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/"
+        },
+        {
+          "source_name": "Fox News (Dec 11, 2026)",
+          "source_url": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+        },
+        {
+          "source_name": "Barack Obama, Medium essay (June 1, 2020)",
+          "source_url": "https://barackobama.medium.com/how-to-make-this-moment-the-turning-point-for-real-change-9fa209806067"
+        }
+      ],
+      "policy_note": "Policy criticism tied to the case has mainly targeted New York State and city laws on juveniles and subway safety, not the Obama administration.",
+      "editorial_note": "Claims are attributed to the outlets and people who made them. Critics' and defenders' views are presented as their views."
+    }
+  ],
+  "accused_tab": {
+    "top": "All three are accused, not convicted, and presumed innocent.",
+    "summary": "All prior cases are sealed or open; none is a conviction.",
+    "cards": [
+      {
+        "id": "gaddist",
+        "name": "Naizaya Gaddist, 17",
+        "minor": false,
+        "court": "Adult court (Brooklyn Supreme Court, Youth Part)",
+        "facts": [
+          {
+            "label": "Charges",
+            "text": "Charged with murder, manslaughter and assault, per the Brooklyn DA.",
+            "sources": [
+              {
+                "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+                "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+              }
+            ]
+          },
+          {
+            "label": "Custody",
+            "text": "Held without bail.",
+            "sources": [
+              {
+                "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+                "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+              }
+            ]
+          },
+          {
+            "label": "Next court date",
+            "text": "Feb 8, 2027",
+            "date": "2027-02-08",
+            "sources": [
+              {
+                "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+                "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+              }
+            ]
+          },
+          {
+            "label": "Judge",
+            "text": "Justice Craig Walker",
+            "sources": [
+              {
+                "source_name": "World Journal (Dec 14, 2026)",
+                "source_url": "https://www.worldjournal.com/wj/story/121470/9940227"
+              }
+            ]
+          },
+          {
+            "label": "Defense lawyer",
+            "text": "Andrew Friedman",
+            "sources": [
+              {
+                "source_name": "World Journal (Dec 14, 2026)",
+                "source_url": "https://www.worldjournal.com/wj/story/121470/9940227"
+              }
+            ]
+          }
+        ],
+        "priors": {
+          "intro": "Per sealed records reviewed by CBS News:",
+          "items": [
+            {
+              "when": "Sept 2024",
+              "text": "Alleged assault on a senior (Upper East Side)"
+            },
+            {
+              "when": "Jan 2025",
+              "text": "Arrest over an earlier robbery"
+            },
+            {
+              "when": "Apr 2025",
+              "text": "Grand larceny (Central Park)"
+            },
+            {
+              "when": "Aug 2025",
+              "text": "Robbery (Central Park)"
+            },
+            {
+              "when": "Jan 2026",
+              "text": "Turnstile jumping"
+            },
+            {
+              "when": "Apr 2026",
+              "text": "Robbery"
+            },
+            {
+              "when": "Aug 2026",
+              "text": "Alleged gun possession"
+            }
+          ],
+          "note": "CBS says records don't show whether cases were dropped, active or ended in conviction.",
+          "sources": [
+            {
+              "source_name": "CBS News (Dec 9, 2026)",
+              "source_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "accused-13",
+        "name": "The 13-year-old accused",
+        "minor": true,
+        "court": "Family Court",
+        "facts": [
+          {
+            "label": "Charges",
+            "text": "Charged with second-degree murder, first-degree manslaughter and related counts.",
+            "sources": [
+              {
+                "source_name": "NBC News (Dec 7, 2026)",
+                "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+              }
+            ]
+          },
+          {
+            "label": "Next court date",
+            "text": "Thu Dec 17",
+            "date": "2026-12-17",
+            "sources": [
+              {
+                "source_name": "ABC7 New York — newly released subway video",
+                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              }
+            ]
+          },
+          {
+            "label": "Judge",
+            "text": "Judge Raymi Ramseur-Usher",
+            "sources": [
+              {
+                "source_name": "NBC News (Dec 10, 2026)",
+                "source_url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
+              }
+            ]
+          },
+          {
+            "label": "Defense lawyer",
+            "text": "Adam Starritt (Legal Aid Society)",
+            "sources": [
+              {
+                "source_name": "NBC News (Dec 7, 2026)",
+                "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+              }
+            ]
+          }
+        ],
+        "priors": {
+          "intro": "ABC7 reports six arrests or police interactions since April; records are sealed.",
+          "items": [
+            {
+              "when": "May 2026",
+              "text": "Accused of assaulting a classmate (ABC7)",
+              "tag": "open case, not a conviction"
+            },
+            {
+              "when": "Sept 2026",
+              "text": "Accused of joining a group assault on a sleeping homeless man on the Coney Island boardwalk (ABC7; prosecutors described it at the Dec 7 hearing, per FOX 5)",
+              "tag": "open case, not a conviction"
+            }
+          ],
+          "sources": [
+            {
+              "source_name": "NBC News (Dec 7, 2026)",
+              "source_url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+            },
+            {
+              "source_name": "FOX 5 New York",
+              "source_url": "https://www.fox5ny.com/news/what-we-know-about-3-teens-charged-jie-cai-liang-subway-death"
+            }
+          ]
+        }
+      },
+      {
+        "id": "accused-15",
+        "name": "The 15-year-old accused",
+        "minor": true,
+        "court": "Family Court",
+        "facts": [
+          {
+            "label": "Charges",
+            "text": "Charged with theft of services, attempted assault in the third degree and menacing in the third degree (misdemeanors).",
+            "sources": [
+              {
+                "source_name": "NBC News (Dec 10, 2026)",
+                "source_url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
+              }
+            ]
+          },
+          {
+            "label": "Next court date",
+            "text": "Thu Dec 17",
+            "date": "2026-12-17",
+            "sources": [
+              {
+                "source_name": "ABC7 New York — newly released subway video",
+                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              }
+            ]
+          },
+          {
+            "label": "Judge",
+            "text": "Judge Raymi Ramseur-Usher",
+            "sources": [
+              {
+                "source_name": "NBC News (Dec 10, 2026)",
+                "source_url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
+              }
+            ]
+          },
+          {
+            "label": "Defense lawyer",
+            "text": "Robert Marinelli",
+            "sources": [
+              {
+                "source_name": "NBC News (Dec 10, 2026)",
+                "source_url": "https://www.nbcnews.com/news/us-news/trial-delayed-teen-accused-provoking-chefs-fatal-nyc-subway-attack-rcna613781"
+              }
+            ]
+          }
+        ],
+        "priors": {
+          "intro": "No prior arrests reported by credible outlets.",
+          "items": [],
+          "sources": [
+            {
+              "source_name": "CBS News (Dec 9, 2026)",
+              "source_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
+            }
+          ]
+        }
       }
     ]
   }
