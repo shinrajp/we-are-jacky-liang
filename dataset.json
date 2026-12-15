@@ -906,29 +906,142 @@
     {
       "date": "2026-12-14",
       "category": "Case & Legal",
-      "title": "Prosecutors release subway-car video showing the teens allegedly instigating the confrontation",
-      "short": "The Brooklyn DA released subway-car surveillance video, played in court Monday; prosecutors say it shows the teenagers instigated the confrontation.",
-      "detail": "The Brooklyn District Attorney's Office released subway-car surveillance video, which prosecutors played in open court on Monday, Dec 14 (ABC7, FOX 5). Per ABC7, the video shows Liang sitting alone after an 11-hour shift. Gaddist allegedly approached him and hit him in the stomach while his arms were raised; Liang sat down and the teens left him alone. A few minutes later the teens approached again: Gaddist allegedly did a backflip in front of him, and the 13-year-old (12 at the time) allegedly shook his hand as if making peace and knocked off his hat. Liang grabbed his hat and took a defensive stance, then pushed past them and ran off the train when it stopped at Fort Hamilton Parkway. The video cuts before the platform, where the cell-phone video already in circulation shows the beating. Brooklyn DA Eric Gonzalez said: \"You saw that the 17-year-old was really the agitator of this crime.\" The video is not embedded or shown here.",
+      "title": "Newly released DA footage: Jacky Liang was accosted unprovoked, then fled, prosecutors say",
+      "short": "",
+      "detail": "",
       "sources": [
         {
           "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
           "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
         },
         {
+          "source_name": "Raw DA footage (ABC7)",
+          "source_url": "https://abc7ny.com/videoClip/20162552/"
+        },
+        {
           "source_name": "FOX 5 New York (Dec 14, 2026) — DA releases surveillance video",
           "source_url": "https://www.fox5ny.com/news/jacky-liang-murder-suspect-17-year-old-in-court"
         },
         {
-          "source_name": "ABC7 New York raw clip (Dec 14, 2026)",
-          "source_url": "https://abc7ny.com/videoClip/20162552/"
+          "source_name": "FOX 5 video (Dec 14, 2026)",
+          "source_url": "https://www.fox5ny.com/video/fmc-nkt2gyfhkb740qje"
         },
         {
-          "source_name": "CBS New York on YouTube (Dec 14, 2026): New video played in court in deadly subway attack on Jacky Liang",
+          "source_name": "Watch on YouTube (CBS New York)",
           "source_url": "https://www.youtube.com/watch?v=EKIFEp9vSgA"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
         }
       ],
       "thumb_ref": "icon:video",
-      "anchor": "tl-subway-video-2026-12-14"
+      "anchor": "tl-subway-video-2026-12-14",
+      "video_card": {
+        "poster": "thumbs/da-subway-cctv-2026-12-14.jpg",
+        "youtube_id": "EKIFEp9vSgA",
+        "badge": "NEW · DA subway CCTV footage",
+        "credit": "Footage: Brooklyn DA's Office, via CBS New York; faces blurred by the DA",
+        "warning": "Contains footage of the confrontation",
+        "steps_title": "What the footage shows",
+        "steps": [
+          {
+            "text": "Liang sits alone after an 11-hour shift and stretches, arms raised (ABC7).",
+            "sources": [
+              {
+                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              }
+            ]
+          },
+          {
+            "text": "Gaddist allegedly approaches and hits him in the stomach while his arms are up; Liang sits down (ABC7).",
+            "sources": [
+              {
+                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              }
+            ]
+          },
+          {
+            "text": "Minutes later the teens come back: Gaddist allegedly does a backflip in front of him and crouches (DA, ABC7).",
+            "sources": [
+              {
+                "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+                "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+              },
+              {
+                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              }
+            ]
+          },
+          {
+            "text": "The youngest teen allegedly shakes his hand \"as if to make peace\" and knocks his hat off (ABC7, DA).",
+            "sources": [
+              {
+                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              },
+              {
+                "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+                "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+              }
+            ]
+          },
+          {
+            "text": "Liang gets up, grabs his hat and takes a defensive stance; the three surround him (ABC7, DA).",
+            "sources": [
+              {
+                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              },
+              {
+                "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+                "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+              }
+            ]
+          },
+          {
+            "text": "At Fort Hamilton he pushes past them and runs off the train; the DA says Gaddist was allegedly the first to chase him (DA).",
+            "sources": [
+              {
+                "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+                "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+              }
+            ]
+          }
+        ],
+        "more": [
+          {
+            "text": "The Brooklyn DA says video surveillance allegedly shows the defendant and another individual \"accost the victim unprovoked\".",
+            "sources": [
+              {
+                "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+                "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+              }
+            ]
+          },
+          {
+            "text": "Brooklyn DA Eric Gonzalez: \"Mr. Liang had to get up to defend himself. And then he fled, and they should have been over at that point. This should have never happened.\" He also said: \"You saw how this incident started. You saw that the 17-year-old was really the agitator of this crime.\"",
+            "sources": [
+              {
+                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              }
+            ]
+          },
+          {
+            "text": "The video cuts before the platform, where the cell-phone video already in circulation shows the beating (ABC7).",
+            "sources": [
+              {
+                "source_name": "ABC7 New York (Dec 14, 2026) — newly released subway video",
+                "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-18",
@@ -3459,6 +3572,15 @@
   "latest_news_feed": [
     {
       "date": "2026-12-14",
+      "outlet": "ABC7 New York",
+      "headline": "Newly released subway video shows moments leading up to Jacky Liang's death",
+      "summary": "Prosecutors say the footage shows the teenagers instigated the confrontation; the video was played in court on Monday.",
+      "topic": "Legal",
+      "url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/",
+      "thumb_ref": "icon:video"
+    },
+    {
+      "date": "2026-12-14",
       "outlet": "NBC News",
       "headline": "Tears flow in court as judge rules teen will be tried as adult in Jacky Liang killing",
       "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
@@ -5190,6 +5312,10 @@
         {
           "source_name": "NBC New York (Dec 11, 2026) — bystander and MTA video account of how the attack unfolded",
           "source_url": "https://www.nbcnewyork.com/brooklyn/jacky-liang-video-subway-cousin-beating-death/6583871/"
+        },
+        {
+          "source_name": "ABC7 New York (Dec 14, 2026) — newly released DA subway-car footage",
+          "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
         }
       ],
       "thumb_ref": "icon:video",
@@ -5343,6 +5469,10 @@
         {
           "source_name": "Fox News on X (Dec 11, 2026 ET) — post saying 'the judge ... saying Liang punched her first'",
           "source_url": "https://x.com/FoxNews/status/2131564011946709319"
+        },
+        {
+          "source_name": "ABC7 New York (Dec 14, 2026) — newly released DA subway-car footage",
+          "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
         }
       ],
       "thumb_ref": "icon:court",
@@ -5686,6 +5816,10 @@
         {
           "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT: reply",
           "source_url": "https://x.com/iiwasinthee212/status/2132183675739508847"
+        },
+        {
+          "source_name": "ABC7 New York (Dec 14, 2026) — newly released DA subway-car footage",
+          "source_url": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
         }
       ],
       "thumb_ref": "icon:statement",
