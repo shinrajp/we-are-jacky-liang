@@ -102,7 +102,15 @@ def load_adult_file(root=None):
 
 
 def _split_names(raw):
-    return [x.strip() for x in re.split(r"[\n,;]", raw or "") if x.strip() and not x.strip().startswith("#")]
+    """Split a blocklist (file text or MINOR_NAME_BLOCKLIST secret) into names.
+    Comment lines (first non-space character '#') are dropped BEFORE splitting on ',', ';',
+    so a ';' inside a comment can never turn the comment's tail into a 'name'."""
+    out = []
+    for line in (raw or "").splitlines():
+        if line.strip().startswith("#"):
+            continue
+        out += [x.strip() for x in re.split(r"[,;]", line) if x.strip()]
+    return out
 
 
 def load_name_lists(root=None):
@@ -112,7 +120,7 @@ def load_name_lists(root=None):
     p = os.path.join(root, "scripts", "minor_name_blocklist.txt")
     if os.path.exists(p):
         with open(p, encoding="utf-8") as f:
-            block += [l.strip() for l in f if l.strip() and not l.startswith("#")]
+            block += _split_names(f.read())
     block += _split_names(os.environ.get("MINOR_NAME_BLOCKLIST", ""))
     adult = load_adult_file(root) + _split_names(os.environ.get("ADULT_COURT_DEFENDANT_NAMES", ""))
     seen, uniq = set(), []

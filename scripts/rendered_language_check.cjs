@@ -7,8 +7,9 @@ const chrome=spawn('google-chrome',['--headless=new','--no-sandbox','--disable-g
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const LANGS=['en','zh-Hant','zh-Hans','ko','ja','vi','tl','hi'];
 const SLUR=["ch"+"ink","g"+"ook","sp"+"ic","k"+"ike","f"+"aggot","n"+"igger","n"+"igga","w"+"etback","c"+"oon","ch"+"ing ch"+"ong","r"+"etard","tr"+"anny"];
-(async()=>{let v;for(let i=0;i<50;i++){try{v=await(await fetch('http://127.0.0.1:'+port+'/json/list')).json();break}catch(e){await sleep(200)}}
-const ws=new WebSocket(v.find(t=>t.type==='page').webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);let id=0;const p={};
+(async()=>{let v,page;for(let i=0;i<150;i++){try{const j=await(await fetch('http://127.0.0.1:'+port+'/json/list')).json();if(Array.isArray(j)){v=j;page=j.find(t=>t&&t.type==='page'&&t.webSocketDebuggerUrl);if(page)break}}catch(e){}await sleep(200)}
+if(!page){try{chrome.kill()}catch(e){}console.log('rendered_language_check: ERROR - headless Chrome debugging endpoint not ready (no page target after 30 s)');process.exit(2)}
+const ws=new WebSocket(page.webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);let id=0;const p={};
 ws.onmessage=m=>{const d=JSON.parse(m.data);if(d.id&&p[d.id]){p[d.id](d);delete p[d.id]}};
 const send=(method,params={})=>new Promise(r=>{const i=++id;p[i]=r;ws.send(JSON.stringify({id:i,method,params}))});
 const ev=async(e)=>{const r=await send('Runtime.evaluate',{expression:e,returnByValue:true});return r.result.exceptionDetails?'EXC '+JSON.stringify(r.result.exceptionDetails).slice(0,200):r.result.result.value};

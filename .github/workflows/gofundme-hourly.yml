@@ -1,4 +1,4 @@
-# Hourly, no-AI GoFundMe figures update (stdlib Python only, no translation step).
+# Hourly, no-AI GoFundMe figures update (stdlib Python only, no translation step). Schedule re-registered 2026-12-15.
 # No-op when the campaign is closed or paused (deactivated, or donations disabled).
 name: GoFundMe hourly update
 
