@@ -7551,5 +7551,215 @@
   },
   "media_check": {
     "explainer": "Media Check flags specific, verifiable framing problems in coverage of this case, using the same standard for every outlet."
+  },
+  "system_failure": {
+    "title": "Warning signs? What the record shows and why critics say the system failed",
+    "summary": "Sealed records reported by CBS News show Naizaya Gaddist, the 17-year-old accused, was arrested seven times between September 2024 and August 2026, with no outcomes made public; critics say the system failed to intervene, while defenders say the law's limits, not recent reforms, shaped what happened.",
+    "summary_sources": [
+      {
+        "source_name": "CBS News (Dec 9, 2026) — sealed records: the 17-year-old was arrested seven times",
+        "source_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
+      },
+      {
+        "source_name": "CBS New York (Dec 12, 2026) — Senate Majority Leader Shelley Mayer: judges need more discretion",
+        "source_url": "https://www.cbsnews.com/newyork/news/shelley-mayer-jacky-liang-attack/"
+      }
+    ],
+    "timeline_title": "What the record shows",
+    "timeline": [
+      {
+        "when": "Sept 2024",
+        "text": "Gaddist was arrested for allegedly assaulting a senior citizen. Outcome not public (sealed).",
+        "sources": [
+          {
+            "source_name": "CBS News (Dec 9, 2026) — sealed records: the 17-year-old was arrested seven times",
+            "source_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
+          }
+        ]
+      },
+      {
+        "when": "2025",
+        "text": "Gaddist was arrested in January for an alleged robbery the month before, and twice in Central Park: alleged grand larceny in April and alleged robbery in August. Outcomes not public (sealed).",
+        "sources": [
+          {
+            "source_name": "CBS News (Dec 9, 2026) — sealed records: the 17-year-old was arrested seven times",
+            "source_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
+          }
+        ]
+      },
+      {
+        "when": "2026",
+        "text": "Gaddist was arrested for hopping a turnstile in January, for alleged robbery in April, and for allegedly possessing a gun in August. Outcomes not public (sealed).",
+        "sources": [
+          {
+            "source_name": "CBS News (Dec 9, 2026) — sealed records: the 17-year-old was arrested seven times",
+            "source_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
+          }
+        ]
+      },
+      {
+        "when": "2026",
+        "text": "The 13-year-old accused: ABC7 reports six arrests or police interactions since April. Two alleged incidents, in May and September, were still pending on Nov 25.",
+        "sources": [
+          {
+            "source_name": "ABC7 New York (Dec 9, 2026) — teen suspects have a history of NYC arrests",
+            "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+          },
+          {
+            "source_name": "R Street Institute (Dec 9, 2026) — Murder on the Subway: What do we do with the children accused of killing Jacky Liang?",
+            "source_url": "https://www.rstreet.org/commentary/murder-on-the-subway-what-do-we-do-with-the-children-accused-of-killing-jacky-liang/"
+          }
+        ]
+      },
+      {
+        "when": "Dec 7 & Dec 10",
+        "text": "A Family Court judge denied prosecutors' requests to move the 13-year-old accused to secure detention.",
+        "sources": [
+          {
+            "source_name": "Gothamist (Dec 7, 2026) — Family Court judge denies secure detention; two other pending assault cases cited",
+            "source_url": "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating"
+          },
+          {
+            "source_name": "FOX 5 New York (Dec 10, 2026) — judge denies request for locked detention of the 13-year-old accused",
+            "source_url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
+          }
+        ]
+      },
+      {
+        "when": "Dec 14",
+        "text": "A judge ruled Gaddist will be tried as an adult for murder and kept him held without bail.",
+        "sources": [
+          {
+            "source_name": "Brooklyn DA press release (Dec 14, 2026) — 17-year-old to be prosecuted as an adult",
+            "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+          }
+        ]
+      }
+    ],
+    "gap_note": "The earlier cases are sealed. Whether they ended in release, dismissal, a plea or probation has not been reported. An arrest is not a conviction.",
+    "critics_title": "Why critics say the system failed",
+    "critics": [
+      {
+        "text": "Jesse Watters (Fox News, Dec 9) called for restoring three-strikes laws, saying Liang would still be alive if they were in place.",
+        "sources": [
+          {
+            "source_name": "Fox News Video — Jesse Watters Primetime (Dec 9, 2026)",
+            "source_url": "https://www.foxnews.com/video/6409494775112"
+          }
+        ]
+      },
+      {
+        "text": "NYPD Commissioner Jessica Tisch (Dec 9), speaking generally about repeat offenders: of 815 people arrested this year for a major felony, 70% had been arrested three or more times.",
+        "sources": [
+          {
+            "source_name": "ABC7 New York (Dec 9, 2026) — teen suspects have a history of NYC arrests",
+            "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+          }
+        ]
+      },
+      {
+        "text": "State Sen. Stephen Chan called bail reform and Raise the Age \"a failed policy\" and urged repeal of parts of both; Rep. Nicole Malliotakis said \"the laws are too lax\" and urged Albany to revisit them.",
+        "sources": [
+          {
+            "source_name": "Fox News (Dec 5, 2026) — State Sen. Stephen Chan calls bail reform a 'failed policy'",
+            "source_url": "https://www.foxnews.com/us/michael-ruiz-state-senator-says-new-yorkers-must-protect-themselves-after-deadly-thanksgiving-chef-attack"
+          },
+          {
+            "source_name": "Fox News (Dec 9, 2026) — Rep. Nicole Malliotakis calls state laws 'too lax'",
+            "source_url": "https://www.foxnews.com/us/michael-ruiz-congresswoman-demands-federal-probe-chef-subway-death-family-seeks-change-system"
+          }
+        ]
+      },
+      {
+        "text": "Brooklyn DA Eric Gonzalez said that had the 13-year-old accused been a few days older, he would face \"nine years minimum, up to life,\" and asked legislators to review the law.",
+        "sources": [
+          {
+            "source_name": "Gothamist (Dec 11, 2026) — Brooklyn subway killing reignites debate over how NY treats young offenders",
+            "source_url": "https://gothamist.com/news/brooklyn-subway-killing-reignites-debate-over-how-ny-treats-young-offenders"
+          }
+        ]
+      },
+      {
+        "text": "John Miller, former NYPD deputy commissioner, said the state system has been \"redesigned over the last few years to avoid putting teenagers in custodial situations,\" which could mean a \"lack of perceived consequences.\"",
+        "sources": [
+          {
+            "source_name": "ABC7 New York (Dec 9, 2026) — teen suspects have a history of NYC arrests",
+            "source_url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/"
+          }
+        ]
+      }
+    ],
+    "defenders_title": "What defenders of current law say",
+    "defenders": [
+      {
+        "text": "Senate Majority Leader Shelley Mayer (Dec 12): \"This is not really related to bail reform or to Raise the Age,\" adding that the system \"was not equipped\" for a case like this.",
+        "sources": [
+          {
+            "source_name": "CBS New York (Dec 12, 2026) — Senate Majority Leader Shelley Mayer: judges need more discretion",
+            "source_url": "https://www.cbsnews.com/newyork/news/shelley-mayer-jacky-liang-attack/"
+          }
+        ]
+      },
+      {
+        "text": "R Street Institute: Raise the Age \"does not apply to anyone under 16,\" so repealing it \"would not have changed how this case was handled.\"",
+        "sources": [
+          {
+            "source_name": "R Street Institute (Dec 9, 2026) — Murder on the Subway: What do we do with the children accused of killing Jacky Liang?",
+            "source_url": "https://www.rstreet.org/commentary/murder-on-the-subway-what-do-we-do-with-the-children-accused-of-killing-jacky-liang/"
+          }
+        ]
+      },
+      {
+        "text": "A Legal Action Center advocate (Jan 2026, before this case): \"Raise the Age is not the problem\"; the problem is that promised funding \"is not reaching these young people.\"",
+        "sources": [
+          {
+            "source_name": "Gothamist (Jan 25, 2026) — Legal Action Center: 'Raise the Age is not the problem'",
+            "source_url": "https://gothamist.com/news/hochul-punts-on-reform-of-youth-criminal-justice-law-dodging-fight-with-fellow-democrats"
+          }
+        ]
+      },
+      {
+        "text": "Mayor's response: Mayor Zohran Mamdani (Dec 13) said the 18-month limit \"is a state law\" and \"my job is to ensure that we are pursuing justice to the fullest availability that the law provides.\"",
+        "sources": [
+          {
+            "source_name": "NBC News (Dec 13, 2026) — Mayor Mamdani on Meet the Press",
+            "source_url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241"
+          }
+        ]
+      }
+    ],
+    "proposals_title": "What's being proposed",
+    "proposals": [
+      {
+        "text": "S9938 / A11222 (Sen. Chan): raises penalties for certain offenses on public transit. Introduced April 16, 2026, before this case; in the Senate Codes Committee.",
+        "status": "In committee",
+        "sources": [
+          {
+            "source_name": "NY State Assembly — bill S9938 (same as A11222), Sen. Chan",
+            "source_url": "https://nyassembly.gov/leg/?bn=s9938"
+          }
+        ]
+      },
+      {
+        "text": "\"Jacky's Law\": Chan announced plans to rename S9938 and extend it to minors. As of Dec 9, no renamed or amended bill had been filed.",
+        "status": "Not filed as of Dec 9 (single source)",
+        "sources": [
+          {
+            "source_name": "GSM Global (Dec 9, 2026) — Sen. Chan plans to rename transit-crime bill 'Jacky's Law' (single source)",
+            "source_url": "https://gsmglobalnews.com/article/d20261209-liangjackyslaw1.html"
+          }
+        ]
+      },
+      {
+        "text": "Senate judicial-discretion measure (Mayer): the Senate is reviewing language to give judges more discretion. No bill number or text yet; the Legislature returns in January.",
+        "status": "Under review, no bill filed",
+        "sources": [
+          {
+            "source_name": "CBS New York (Dec 12, 2026) — Senate Majority Leader Shelley Mayer: judges need more discretion",
+            "source_url": "https://www.cbsnews.com/newyork/news/shelley-mayer-jacky-liang-attack/"
+          }
+        ]
+      }
+    ]
   }
 }
