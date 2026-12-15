@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-14T09:47:04-08:00",
+  "last_updated": "2026-12-15T08:15:59-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-14T09:47:04-08:00",
-    "last_updated_display": "Dec 14, 2026, 9:47 AM PT",
+    "last_updated": "2026-12-15T08:15:59-08:00",
+    "last_updated_display": "Dec 15, 2026, 8:15 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -698,6 +698,20 @@
       "thumb_ref": "icon:art"
     },
     {
+      "date": "2026-12-12",
+      "category": "Rallies & Vigils",
+      "title": "Family visits Fort Hamilton Parkway platform during candlelight vigil",
+      "detail": "On Saturday night, Dec 12, relatives of Jacky Liang walked onto the Fort Hamilton Parkway subway platform where he was beaten, while a crowd that ABC7 New York described as thousands held a candlelight vigil at the station. A cousin thanked supporters around the world, and relatives burned offerings on the platform (Latin Times, citing ABC7 New York and CNN).",
+      "sources": [
+        {
+          "source_name": "Latin Times (Dec 13, 2026)",
+          "source_url": "https://www.latintimes.com/jacky-liang-gofundme-brooklyn-vigils-court-cases-602673"
+        }
+      ],
+      "short": "Relatives visited the platform where Liang was beaten as a crowd described as thousands held a candlelight vigil at the station.",
+      "thumb_ref": "place:fortham"
+    },
+    {
       "date": "2026-12-13",
       "category": "Officials",
       "title": "Mayor Mamdani: 'no evidence' of hate animus so far; Sony Hall cancels Azealia Banks show",
@@ -1247,12 +1261,21 @@
             {
               "source_name": "CBS News New York — new video played in court",
               "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
+            },
+            {
+              "source_name": "Gothamist (Dec 14, 2026)",
+              "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
+            },
+            {
+              "source_name": "BBC News (Dec 14, 2026)",
+              "source_url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o"
             }
           ]
         },
         "rulings": [
           "Dec 11: non-secure placement continued; secure detention request rejected.",
-          "Dec 14: cases of the 13-year-old accused and the 15-year-old accused return to Family Court Thursday, Dec 17 (ABC7)."
+          "Dec 14: cases of the 13-year-old accused and the 15-year-old accused return to Family Court Thursday, Dec 17 (ABC7).",
+          "Dec 14: next hearing set for Thursday, Dec 17, at noon, on his missing adjustment report and the continued waiver of the deadline for a speedy fact-finding hearing (Fox News)."
         ],
         "sources": [
           {
@@ -1362,13 +1385,22 @@
             {
               "source_name": "CBS News New York — new video played in court",
               "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
+            },
+            {
+              "source_name": "Gothamist (Dec 14, 2026)",
+              "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
+            },
+            {
+              "source_name": "BBC News (Dec 14, 2026)",
+              "source_url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o"
             }
           ]
         },
         "rulings": [
           "Dec 7: charges downgraded to misdemeanors.",
           "Dec 11: immediate release denied; instigation claim rejected.",
-          "Dec 14: kept in custody; cases of the 13-year-old accused and the 15-year-old accused return Thursday, Dec 17 (ABC7)."
+          "Dec 14: kept in custody; cases of the 13-year-old accused and the 15-year-old accused return Thursday, Dec 17 (ABC7).",
+          "Dec 14: Judge Raymi Ramseur-Usher denied release to her mother while family services completes its review; she will consider release again Thursday, Dec 17, at noon (BBC, Fox News)."
         ],
         "sources": [
           {
@@ -1661,6 +1693,10 @@
           {
             "date": "2026-12-14",
             "event": "Family Court cases of the 13-year-old accused and the 15-year-old accused set to return Thursday, Dec 17 (ABC7)"
+          },
+          {
+            "date": "2026-12-17",
+            "event": "UPCOMING: Thursday noon — missing adjustment report and continued waiver of the speedy fact-finding deadline (Fox News)"
           }
         ],
         "defense_arguments": [
@@ -1710,7 +1746,11 @@
           },
           {
             "date": "2026-12-14",
-            "event": "UPCOMING: Monday 2:30 p.m. — review of release to her mother's supervision"
+            "event": "Release to her mother's supervision denied; kept in custody while family services completes its review (BBC, Gothamist)"
+          },
+          {
+            "date": "2026-12-17",
+            "event": "UPCOMING: Thursday noon — judge to consider again whether she can be released from detention (Fox News, BBC)"
           }
         ],
         "defense_arguments": [
@@ -1719,7 +1759,8 @@
           "Marinelli: the 'only crime' she committed was jumping the turnstile; 'the truth is that (she) did nothing wrong that day'; she has been 'vilified by everybody in the country, including the President' (AP via NBC NY).",
           "Defense said it has video evidence and will present it; said it had not received all discovery, including grand jury transcripts, and requested the autopsy report (Fox News, Dec 11).",
           "Defense sought her release to her mother's supervision, saying her mother could supervise her and counseling was arranged (Gothamist, Dec 7).",
-          "Outside court, the 15-year-old accused's mother claimed Liang pushed her daughter first and called it 'self-defense' (Mothership, Dec 5)."
+          "Outside court, the 15-year-old accused's mother claimed Liang pushed her daughter first and called it 'self-defense' (Mothership, Dec 5).",
+          "Dec 14: Marinelli told the Family Court, \"I'm not saying Mr. Liang deserves what happened to him,\" but said \"Mr. Liang escalated the situation time and time again\" and that she had no physical contact with Liang other than when he pushed her onto a subway seat. He asked to play the video in court; the judge denied the request after a city attorney objected (Gothamist, BBC)."
         ],
         "prosecution_nypd_record": [
           "City attorney Patricia Holian: the 15-year-old accused was 'the person first to approach Jacky Liang and was joined by' the 17-year-old and the 13-year-old accused; 'But for her actions, the resulting assault on the platform would not have occurred' (NBC News, Dec 10).",
@@ -2013,6 +2054,18 @@
           {
             "source_name": "NPR (Dec 12, 2026)",
             "source_url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
+          }
+        ]
+      },
+      {
+        "city": "Portland, OR",
+        "value": null,
+        "unit": "people",
+        "label": "'A large group' at Salmon Street Springs (no numeric estimate found)",
+        "sources": [
+          {
+            "source_name": "KATU (Dec 14, 2026)",
+            "source_url": "https://katu.com/news/local/group-gathers-in-portland-to-honor-jacky-liang-life-call-for-justice-salmon-springs-new-york-city-subway-killing"
           }
         ]
       },
@@ -2920,6 +2973,81 @@
         }
       ],
       "verified_at": "2026-12-13"
+    },
+    {
+      "name": "Scott Peters",
+      "title": "U.S. Representative (CA-50)",
+      "state": "CA",
+      "city": "San Diego",
+      "party": "Dem",
+      "response_date": "2026-12-12",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Dec 12: posted on X: \"Jacky Liang should be alive today. This brutal attack by teenagers is yet another example of what happens when hateful, xenophobic rhetoric is far too common. We've seen a disturbing rise in attacks on our Asian American community.\"",
+      "source_name": "@RepScottPeters on X (Dec 12, 2026)",
+      "source_url": "https://x.com/RepScottPeters/status/2131867539403845985",
+      "additional_sources": [],
+      "note": "Party not stated in the cited post.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "name": "Al Green",
+      "title": "U.S. Representative (TX-09)",
+      "state": "TX",
+      "city": "Houston",
+      "party": "Dem",
+      "response_date": "2026-12-12",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Spoke to the crowd at the Dec 12 Houston rally for Jacky Liang (TheGrio, citing Fox 26 Houston).",
+      "source_name": "TheGrio (Dec 13, 2026)",
+      "source_url": "https://thegrio.com/2026/12/13/mamdani-jacky-liang-hate-crime-protests-houston/",
+      "additional_sources": [],
+      "note": "Party not stated in cited source.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "name": "Gene Wu",
+      "title": "Texas State Representative (HD 137)",
+      "state": "TX",
+      "city": "Houston",
+      "party": "Dem",
+      "response_date": "2026-12-12",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Hosted a national virtual town hall on Liang's death the week of Dec 7 and spoke at the Dec 12 Houston rally, saying the moment was about every Asian person \"attacked, assaulted and killed\" over the past decade (TheGrio, citing China Daily).",
+      "source_name": "TheGrio (Dec 13, 2026)",
+      "source_url": "https://thegrio.com/2026/12/13/mamdani-jacky-liang-hate-crime-protests-houston/",
+      "additional_sources": [],
+      "note": "Party not stated in cited source.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "name": "Nathan Vasquez",
+      "title": "Multnomah County District Attorney (Oregon)",
+      "state": "OR",
+      "city": "Portland",
+      "party": "Nonpartisan office",
+      "response_date": "2026-12-12",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Attended the Dec 12 Portland gathering honoring Jacky Liang at Salmon Street Springs (KATU).",
+      "source_name": "KATU (Dec 14, 2026)",
+      "source_url": "https://katu.com/news/local/group-gathers-in-portland-to-honor-jacky-liang-life-call-for-justice-salmon-springs-new-york-city-subway-killing",
+      "additional_sources": [],
+      "note": "Oregon district attorney elections are nonpartisan; party not stated in cited source.",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "name": "Julia Brim-Edwards",
+      "title": "Multnomah County Commissioner (Oregon)",
+      "state": "OR",
+      "city": "Portland",
+      "party": "Nonpartisan office",
+      "response_date": "2026-12-12",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Attended the Dec 12 Portland gathering honoring Jacky Liang at Salmon Street Springs (KATU).",
+      "source_name": "KATU (Dec 14, 2026)",
+      "source_url": "https://katu.com/news/local/group-gathers-in-portland-to-honor-jacky-liang-life-call-for-justice-salmon-springs-new-york-city-subway-killing",
+      "additional_sources": [],
+      "note": "Multnomah County Commission seats are nonpartisan; party not stated in cited source.",
+      "verified_at": "2026-12-15"
     }
   ],
   "party_action_breakdown": {
@@ -2959,11 +3087,16 @@
           "Daniel Lurie (Dem)",
           "Bilal Mahmood (Not verified)",
           "María Elena Durazo (Dem)",
-          "Michelle Wu (Dem)"
+          "Michelle Wu (Dem)",
+          "Scott Peters (Dem)",
+          "Al Green (Dem)",
+          "Gene Wu (Dem)",
+          "Nathan Vasquez (Nonpartisan office)",
+          "Julia Brim-Edwards (Nonpartisan office)"
         ],
-        "dem": 11,
+        "dem": 14,
         "gop": 0,
-        "other": 1
+        "other": 3
       },
       {
         "action_tier": "Legislation / Under Review (no bill)",
@@ -3269,6 +3402,14 @@
   "latest_news_feed": [
     {
       "date": "2026-12-14",
+      "outlet": "KATU",
+      "headline": "Group gathers in Portland to honor Jacky Liang's life, call for justice",
+      "summary": "A large group gathered at Portland's Salmon Street Springs on Dec 12; organizers called for juvenile justice reform.",
+      "topic": "Rallies",
+      "url": "https://katu.com/news/local/group-gathers-in-portland-to-honor-jacky-liang-life-call-for-justice-salmon-springs-new-york-city-subway-killing"
+    },
+    {
+      "date": "2026-12-14",
       "outlet": "CBS News New York",
       "headline": "Newly released subway video shows moments leading up to Jacky Liang's death",
       "summary": "Prosecutors say the footage shows the teenagers instigated the confrontation; the video was played in court on Monday.",
@@ -3341,6 +3482,22 @@
       "auto_added": true,
       "review_status": "auto_published",
       "auto_added_at": "2026-12-14T09:45:33-08:00"
+    },
+    {
+      "date": "2026-12-13",
+      "outlet": "TheGrio",
+      "headline": "Mamdani finds no hate crime evidence in Jacky Liang killing as rallies stretch from Brooklyn to Houston",
+      "summary": "Covers Mamdani's Meet the Press remarks, the Houston rally, and a letter by Black New York leaders condemning anti-Black rhetoric.",
+      "topic": "Officials",
+      "url": "https://thegrio.com/2026/12/13/mamdani-jacky-liang-hate-crime-protests-houston/"
+    },
+    {
+      "date": "2026-12-13",
+      "outlet": "Latin Times",
+      "headline": "Jacky Liang's Family Visits Brooklyn Subway Platform as GoFundMe Tops $12.3 Million",
+      "summary": "Relatives visited the station platform during the Dec 12 vigil; the article recaps the fundraiser and the three court tracks.",
+      "topic": "Community",
+      "url": "https://www.latintimes.com/jacky-liang-gofundme-brooklyn-vigils-court-cases-602673"
     },
     {
       "date": "2026-12-13",
@@ -3824,7 +3981,7 @@
       "name": "Azealia Banks",
       "handle": "@iiwasinthee212",
       "role": "Recording artist (public figure)",
-      "dates": "2026-12-07 to 2026-12-14 (PT)",
+      "dates": "2026-12-07 to 2026-12-15 (PT)",
       "statements": [
         {
           "postedAt": "2026-12-08T03:26:50.000Z",
@@ -4046,6 +4203,80 @@
           ],
           "factCheck": null,
           "factCheckSourceUrl": null
+        },
+        {
+          "postedAt": "2026-12-14T19:43:46.000Z",
+          "quote": "'We're back to first world things that matter. Sloppy Chinese Imperialist culture psyop is Paused dear.' (excerpt)",
+          "url": "https://x.com/iiwasinthee212/status/2132562207686996283",
+          "engagement": {
+            "likes": 123,
+            "reposts": 15,
+            "views": 17046,
+            "retrieved_at": "2026-12-15T08:09:00-08:00"
+          },
+          "majorNewsPickup": false,
+          "response": "Quote-post of NYC Council Member Carl Wilson's statement on Sony Hall's cancellation of her show; the post also promotes a new single. No specific news pickup of this post found.",
+          "flaggedAs": [
+            "dismissive of victim / case"
+          ],
+          "factCheck": null,
+          "factCheckSourceUrl": null
+        },
+        {
+          "postedAt": "2026-12-15T03:50:34.000Z",
+          "quote": "'Its completely Un-American for someone to be working 11 hour shifts, let alone working under the conditions of debt bondage. That is a felony.' … 'Theyre attempting to publicize this as a hate-crime to push for protected status, to cover up their tracks.' (excerpt)",
+          "url": "https://x.com/iiwasinthee212/status/2132684716910203178",
+          "engagement": {
+            "likes": 96,
+            "reposts": 12,
+            "views": 14588,
+            "retrieved_at": "2026-12-15T08:09:00-08:00"
+          },
+          "majorNewsPickup": false,
+          "response": "Quote-post of a post asking whether the officials who sought her concert's cancellation would condemn racist remarks directed at her. No specific news pickup of this post found.",
+          "flaggedAs": [
+            "false claim (unsupported allegation)"
+          ],
+          "factCheck": "No source reports that Liang worked under debt bondage or was held captive; the Brooklyn DA's release describes an unprovoked attack on a man riding home from work.",
+          "factCheckSourceUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "postedAt": "2026-12-15T04:32:20.000Z",
+          "quote": "'I was literally spot on. I saiddddddd... the chinese migrant was being a fucking pervert and those kids flipped out. See.'",
+          "url": "https://x.com/iiwasinthee212/status/2132695226707808525",
+          "engagement": {
+            "likes": 1090,
+            "reposts": 129,
+            "views": 76131,
+            "retrieved_at": "2026-12-15T08:09:00-08:00"
+          },
+          "majorNewsPickup": false,
+          "response": "Attaches a 22-second video reposted from another account (not reproduced here). No specific news pickup of this post found.",
+          "flaggedAs": [
+            "false claim",
+            "victim-blaming"
+          ],
+          "factCheck": "No police statement, court filing or credible outlet reports any such conduct by Liang. The Brooklyn DA says surveillance video allegedly shows the teens accosting him unprovoked while he sat alone.",
+          "factCheckSourceUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "postedAt": "2026-12-15T14:49:30.000Z",
+          "quote": "'Why are we changing the laws for an illegal noodle chef?? … He thought he was bruce lee, found out the kids were kimbo slice... Hes dead and the kids are in jail...' (excerpt)",
+          "url": "https://x.com/iiwasinthee212/status/2132850543559066078",
+          "engagement": {
+            "likes": 68,
+            "reposts": 2,
+            "views": 3861,
+            "retrieved_at": "2026-12-15T08:09:00-08:00"
+          },
+          "majorNewsPickup": false,
+          "response": "No specific news pickup of this post found.",
+          "flaggedAs": [
+            "false claim",
+            "mocks the victim"
+          ],
+          "factCheck": "Reporting describes Liang as a U.S. permanent resident, not undocumented; per the Brooklyn DA, he ran off the train and was chased, punched and stomped on the platform.",
+          "factCheckSourceUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
         }
       ],
       "platformResponses": [
@@ -5055,7 +5286,8 @@
       "id": "fc-04-banks-character-attacks",
       "claim": "\"Liang was an illegal, trafficked laborer, 'high on meth', tied to Chinese organized crime / gift-card fraud.\"",
       "amplified_by": [
-        "Azealia Banks (@iiwasinthee212) — X posts Dec 7–8, 2026 PT; the main post drew ~607K views"
+        "Azealia Banks (@iiwasinthee212) — X posts Dec 7–8, 2026 PT; the main post drew ~607K views",
+        "Azealia Banks (@iiwasinthee212) — X post Dec 15, 2026 PT calling Liang 'an illegal noodle chef'; ~3.9K views"
       ],
       "verdict": "FALSE — NO EVIDENCE; COMMUNITY NOTE APPLIED",
       "rebuttal": "Reporting describes Liang as a US permanent resident from Guangdong who moved to New York in 2022 to work as a chef and supported his wife, 75-year-old mother and 11-year-old son in China; his cousin said he was studying English for citizenship. No police statement, court filing or credible outlet has reported that he was undocumented, trafficked or using drugs. An X Community Note on the post stated: 'Liang Jie Cai was a legal Chinese immigrant chef who moved to the US in 2022 to support his family... No evidence supports trafficking, drug use or claimed inconsistencies.' amNY and Deadline reported the claims as made without evidence. Nearly 30 elected officials urged cancellation of her Dec 14 Sony Hall concert; Chinese streaming platforms removed her catalog.",
@@ -5072,6 +5304,10 @@
           "source_name": "amNewYork — lawmakers seek cancellation of Azealia Banks concert",
           "source_url": "",
           "plain_unlinked": true
+        },
+        {
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 15, 2026 PT",
+          "source_url": "https://x.com/iiwasinthee212/status/2132850543559066078"
         }
       ],
       "thumb_ref": "icon:statement",
@@ -5373,7 +5609,8 @@
       "id": "fc-13-banks-drunk-high-captive",
       "claim": "Banks: Liang was \"clearly being held captive and pimped out for work, was probably drunk or high\".",
       "amplified_by": [
-        "Azealia Banks (@iiwasinthee212) — X post Dec 13, 2026 PT; ~55.8K views"
+        "Azealia Banks (@iiwasinthee212) — X post Dec 13, 2026 PT; ~55.8K views",
+        "Azealia Banks (@iiwasinthee212) — X post Dec 14, 2026 PT alleging Liang worked 'under the conditions of debt bondage'; ~14.6K views"
       ],
       "verdict": "UNSUPPORTED — NO SOURCE REPORTS THIS",
       "rebuttal": "No source reports that Liang was drunk, high, held captive or pimped out for work. The Brooklyn DA's Dec 14 release and CNN's Dec 14 explainer do not mention it; they describe an unprovoked attack on a man riding home from work. Earlier reporting calls the same kind of claims made without evidence (amNY, Deadline).",
@@ -5393,6 +5630,10 @@
         {
           "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 13, 2026 PT",
           "source_url": "https://x.com/iiwasinthee212/status/2132113770289779093"
+        },
+        {
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 14, 2026 PT",
+          "source_url": "https://x.com/iiwasinthee212/status/2132684716910203178"
         }
       ],
       "thumb_ref": "icon:statement",
@@ -5437,6 +5678,40 @@
       },
       "date": "2026-12-13",
       "added_at": "2026-12-14T09:54:47-08:00",
+      "figures": [
+        "Azealia Banks"
+      ]
+    },
+    {
+      "id": "fc-20-banks-pervert-claim",
+      "claim": "Banks: \"the chinese migrant was being a fucking pervert and those kids flipped out.\"",
+      "amplified_by": [
+        "Azealia Banks (@iiwasinthee212) — X post Dec 14, 2026 PT; ~76.1K views"
+      ],
+      "verdict": "FALSE — NO SOURCE REPORTS THIS; CONTRADICTED BY THE DA’S ACCOUNT",
+      "rebuttal": "No police statement, court filing or credible outlet reports any sexual or inappropriate conduct by Liang. Per the Brooklyn DA's release, video surveillance allegedly shows the defendant and another individual accost Liang unprovoked while he sat alone; an accomplice allegedly knocked a hat off his head, he kicked toward them to move them away, then ran off the train and was chased, punched and stomped on the platform. These are allegations until proven in court. The video attached to the post is not reproduced here.",
+      "sources": [
+        {
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 14, 2026 PT",
+          "source_url": "https://x.com/iiwasinthee212/status/2132695226707808525"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "CNN (Dec 14, 2026)",
+          "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "reach": {
+        "views": 76131,
+        "post_url": "https://x.com/iiwasinthee212/status/2132695226707808525",
+        "as_of": "2026-12-15"
+      },
+      "date": "2026-12-14",
+      "added_at": "2026-12-15T08:09:00-08:00",
       "figures": [
         "Azealia Banks"
       ]
@@ -5879,7 +6154,7 @@
   },
   "hate_crime_question": {
     "question": "Is it a hate crime? An open question",
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "official_position": [
       {
         "who": "Mayor Zohran Mamdani",
@@ -5989,6 +6264,17 @@
           {
             "source_name": "Al Jazeera (Dec 12, 2026)",
             "source_url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means"
+          }
+        ]
+      },
+      {
+        "who": "NAACP New York State Conference and more than 50 Black New York lawmakers and community leaders",
+        "date": "2026-12-13",
+        "statement": "Signed a letter condemning the anti-Black rhetoric that followed Liang's death, acknowledging the pain many Asian Americans have carried since the COVID-19 pandemic and rejecting efforts to blame Black people as a group: \"This is a moment for unity, not division.\"",
+        "sources": [
+          {
+            "source_name": "TheGrio (Dec 13, 2026)",
+            "source_url": "https://thegrio.com/2026/12/13/mamdani-jacky-liang-hate-crime-protests-houston/"
           }
         ]
       }
@@ -6517,7 +6803,7 @@
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
   },
   "expected_to_act": {
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
     "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were checked on Dec 13, 2026. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
@@ -6541,8 +6827,8 @@
         "role": "NYC Council Member (District 38)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 14, 2026",
-        "lastChecked": "2026-12-14",
+        "status": "No public statement or action found as of Dec 15, 2026",
+        "lastChecked": "2026-12-15",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-38",
@@ -6571,8 +6857,8 @@
         "role": "NYC Council Member (District 44)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 14, 2026",
-        "lastChecked": "2026-12-14",
+        "status": "No public statement or action found as of Dec 15, 2026",
+        "lastChecked": "2026-12-15",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-44",
@@ -6601,8 +6887,8 @@
         "role": "U.S. Representative (NY-10)",
         "party": "Democratic",
         "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 14, 2026",
-        "lastChecked": "2026-12-14",
+        "status": "No public statement or action found as of Dec 15, 2026",
+        "lastChecked": "2026-12-15",
         "checked": [
           {
             "source_name": "goldman.house.gov press releases",
@@ -6912,7 +7198,7 @@
   },
   "headline": {
     "title": "Judge rules Naizaya Gaddist, 17, will be tried as an adult for murder in Jacky Liang killing",
-    "short": "Brooklyn Supreme Court Justice Craig Walker ruled Monday, Dec 14, that the case against Naizaya Gaddist, 17 (named by the Brooklyn DA), stays in adult court, rejecting the defense request to move it to Family Court. He pleaded not guilty to murder through his attorney, is held without bail and is due back in court Feb 8, 2027. The 13-year-old accused's and the 15-year-old accused's Family Court hearings on custody were scheduled for Monday afternoon; no outcome reported yet.",
+    "short": "Brooklyn Supreme Court Justice Craig Walker ruled Monday, Dec 14, that the case against Naizaya Gaddist, 17 (named by the Brooklyn DA), stays in adult court, rejecting the defense request to move it to Family Court. He pleaded not guilty to murder through his attorney, is held without bail and is due back in court Feb 8, 2027. Later Monday, a Family Court judge denied release of the 15-year-old accused; her case and the 13-year-old accused's case return to Family Court on Thursday, Dec 17, at noon.",
     "date": "2026-12-14",
     "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
     "source_label": "Brooklyn DA press release (Dec 14, 2026)",
@@ -6925,6 +7211,10 @@
       {
         "source_name": "Gothamist (Dec 14, 2026)",
         "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
+      },
+      {
+        "source_name": "BBC News (Dec 14, 2026)",
+        "source_url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o"
       }
     ]
   },

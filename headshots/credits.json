@@ -338,5 +338,23 @@
     "photo_date": "2024-08-28",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "note": "Face-centered square crop, resized. The Commons public-domain image from April 2026 is a mugshot and was not used."
+  },
+  "Scott Peters": {
+    "type": "official portrait (public domain)",
+    "file": "headshots/scott-peters.jpg",
+    "source_url": "https://unitedstates.github.io/images/congress/225x275/P000608.jpg",
+    "credit_page": "https://bioguide.congress.gov/search/bio/P000608"
+  },
+  "Al Green": {
+    "type": "official portrait (public domain)",
+    "file": "headshots/al-green.jpg",
+    "source_url": "https://unitedstates.github.io/images/congress/225x275/G000553.jpg",
+    "credit_page": "https://bioguide.congress.gov/search/bio/G000553"
+  },
+  "Gene Wu": {
+    "type": "own public X profile image",
+    "file": "headshots/gene-wu.jpg",
+    "source_url": "https://pbs.twimg.com/profile_images/2041918672550191104/mVqPq3oX_400x400.jpg",
+    "credit_page": "https://x.com/GeneforTexas"
   }
 }

@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-14T09:47:05-08:00",
+  "updated_at": "2026-12-15T08:09:00-08:00",
   "items": [
     {
       "category": "misinformation_or_factcheck",
@@ -67,7 +67,7 @@
       "published": "2026-12-14T08:15:45-08:00",
       "found_in": "Google News [public_figures]",
       "detected_at": "2026-12-14T09:47:01-08:00",
-      "review_status": "pending_editorial_review"
+      "review_status": "reviewed_used: candidate is Rep. Scott Peters (CA-50); his Dec 12 X post confirmed and added to elected_officials (source: @RepScottPeters on X); Townhall is commentary and is not linked; not added to the hate-crime question because he did not say whether it is a hate crime"
     },
     {
       "category": "news_non_allowlisted",
@@ -77,7 +77,7 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU003dXg3SHlPem85TG1td1RYQy1xcnpiSFBfZWJGdWtScmtibk8zQW96QmkzcHR1eThvZUFDUEJfTVpKVzdiV1YyWVY5TllmTnB0ZlhWVEp6S0lNaVRvQV9ZN19TUVYweWNmTjZFSmQ5Umo0LXY0WE1uNmh4VXVadG1jTEtFaTZFbnRnYnpDNXlsUUdqQllUZkJPS1A0aEdRR3FkRk9DU1c4N3Y1YjV0N1oxTm94a09BYmxMSkpWZ1ZWRDJMcWxYMDFncXVxRU1IUDE2bXh0QQ?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-14T09:45:33-08:00",
-      "review_status": "pending_editorial_review"
+      "review_status": "reviewed_used: Portland gathering added to rally attendance (no numeric estimate), DA Nathan Vasquez and Commissioner Julia Brim-Edwards added to elected_officials as attendees, headline added to Latest News (KATU)"
     },
     {
       "category": "news_non_allowlisted",
@@ -87,7 +87,7 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyOWJvMkY4VFVTNFZ6Y29zNDVPVTFWeXA0T0hxSk5ZWlBhVm5KODA4X3J2MWdrMlRqUC0zMXdRc0N3VkhWSG9fS3ZtV2pkaE1VelB0YU1kdlRKa1BfSEhOTEFRckJkdXMzVDhPc3VnTzhhY3oteGo1dzVn?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-14T09:45:33-08:00",
-      "review_status": "pending_editorial_review"
+      "review_status": "reviewed_dropped: source names the Family Court minors in its text, so it is not linked; the platform-visit vigil is recorded from Latin Times instead; the Malliotakis vigil quote appears only in this source and was not added"
     },
     {
       "category": "news_non_allowlisted",
@@ -97,7 +97,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OeE9neURQVHVCMU1XWklrdGx1Vm8zY3VQX1VhdUd2YmJjMlhScVlRSlhrektCU1BMZEpPWERlNnk5eXFOVkxudk5GYzJ2OVhuclYzX3lXR3hrWFlCWklXWXdpT01Kdw?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-14T09:45:33-08:00",
-      "review_status": "pending_editorial_review"
+      "review_status": "reviewed_dropped: editorial/opinion dated Dec 7 that names the Family Court minors in its text, so it is not linked; no new sourced fact"
     },
     {
       "category": "news_non_allowlisted",
@@ -107,7 +107,7 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjdmb0owcjQzQjBxVzRwUHpKQ1V1NU5EdmZsRDlBRXh6Y2hxQ0dTdDM1dmZsbUVNTWRPQ3RHR3RLNzUtMnpxUHlzM0JMc2JTRGlRV3lyQmw5SnBGdVBiZDB4R3R1UE1KVXJCMW9wVm1SVV8xeGVCRFMzSUNQRDlaS3h4TjZIc256S2c?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-14T09:45:33-08:00",
-      "review_status": "pending_editorial_review"
+      "review_status": "reviewed_used: Dec 12 family platform visit / candlelight vigil added as a timeline entry; headline added to Latest News (Latin Times); fundraiser total already recorded"
     },
     {
       "category": "news_non_allowlisted",
@@ -117,7 +117,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUGpQU3NkYlY0a0wyT3dWYXhUU0dnSjZxcFExb25xVTF5ZUY4WGJiQWZfNlJ3T2EwdUZ2X0ppY0RqNUs1eXNmMzdKOWxlYjJFcDJham5yNktUYkZCeUZ6YXpKS2lyTTN5bzZPR3RCalFjYjhxX1NQbGhpcTZrQW5Xa3lQM29mUQ?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-14T09:45:33-08:00",
-      "review_status": "pending_editorial_review"
+      "review_status": "reviewed_used: Rep. Al Green and Texas state Rep. Gene Wu (Houston rally) added to elected_officials; NAACP NY State Conference letter added to the hate-crime question's unity voices; headline added to Latest News (TheGrio)"
     },
     {
       "category": "news_key_event",
@@ -160,7 +160,11 @@
         "https://x.com/SarahisCensored/status/2132543085242396994"
       ],
       "detected_at": "2026-12-14T11:33:00-08:00",
-      "review_status": "open_follow_up"
+      "review_status": "open_follow_up",
+      "last_checked": "2026-12-15T08:09:00-08:00",
+      "check_log": [
+        "2026-12-15: no news outlet or NY court system report on whether the supporter was arrested, charged or released; only aggregator sites (MEAWW, NJ Radar Online) and X posts. The World Journal/amNY report is already cited. Timeline entry unchanged; follow-up stays open."
+      ]
     }
   ]
 }
