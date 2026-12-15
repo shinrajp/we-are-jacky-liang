@@ -5633,8 +5633,8 @@
       "claim": "CBS News on X (Dec 14): \"A woman went after family members of the suspects in the killing of Brooklyn chef Jacky Liang\"",
       "item_url": "https://x.com/CBSNews/status/2132555149424111647",
       "verdict": "MISSING CONTEXT",
-      "wrong": "CBS's X post said a woman 'went after' the defendant's relatives; its text and clip omit the earlier obscene gesture that AP and amNY report.",
-      "more_note": "No footage found shows the gesture; reports differ on whether it happened on arrival or exit. X readers attached a Community Note to CBS's post adding that a member of the defendant's group gave the middle finger amid the tensions, per multiple videos and accounts.",
+      "wrong": "CBS's clip shows the woman shouting and restrained, but its tight framing leaves out the obscene gesture visible at 0:07 in a wider camera's footage.",
+      "more_note": "A side-by-side of CBS's clip and a wider bystander video, synced by matching camera flashes, shows the gesture just before the shouting. Whether CBS's framing was a live camera choice or a later crop isn't known.",
       "sources": [
         {
           "source_name": "CBS News (@CBSNews) on X (Dec 14, 2026, 2:15 PM ET) — \"A woman went after family members of the suspects in the killing of Brooklyn chef Jacky Liang\"",
@@ -5648,7 +5648,8 @@
       "thumb_ref": "icon:news",
       "figures": [
         "Media Check"
-      ]
+      ],
+      "compare_timeline": true
     },
     {
       "id": "fc-mc-fox5-sequence",
