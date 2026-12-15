@@ -901,7 +901,20 @@
       ],
       "short": "Video shows a Jacky Liang supporter led away by court officers in a Brooklyn courthouse hallway after an exchange with the defendant's family; a member of the defendant's group made an obscene gesture toward the cameras.",
       "thumb_ref": "icon:court",
-      "anchor": "tl-courthouse-2026-12-14"
+      "anchor": "tl-courthouse-2026-12-14",
+      "media_framing": {
+        "text": "Media framing: CBS's X post said a woman 'went after' the defendant's relatives; its text and clip omit the earlier obscene gesture that AP and amNY report.",
+        "sources": [
+          {
+            "source_name": "CBS News (@CBSNews) on X (Dec 14, 2026, 2:15 PM ET) — \"A woman went after family members of the suspects in the killing of Brooklyn chef Jacky Liang\"",
+            "source_url": "https://x.com/CBSNews/status/2132555149424111647"
+          },
+          {
+            "source_name": "World Journal (Dec 14, 2026) — report citing amNY: a member of the 17-year-old defendant's family made a middle-finger gesture outside the courtroom; a Liang supporter was then restrained and arrested",
+            "source_url": "https://www.worldjournal.com/wj/story/121470/9940273"
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-14",
@@ -6228,6 +6241,119 @@
         {
           "source_name": "CBS News (Dec 9, 2026) — sealed records: the 17-year-old was arrested seven times",
           "source_url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
+    },
+    {
+      "id": "fc-mc-cbs-courthouse",
+      "media_check": true,
+      "outlet": "CBS News",
+      "date": "2026-12-14",
+      "claim": "CBS News on X (Dec 14): \"A woman went after family members of the suspects in the killing of Brooklyn chef Jacky Liang\"",
+      "item_url": "https://x.com/CBSNews/status/2132555149424111647",
+      "verdict": "MISSING CONTEXT",
+      "wrong": "CBS's X post said a woman 'went after' the defendant's relatives; its text and clip omit the earlier obscene gesture that AP and amNY report.",
+      "more_note": "No footage found shows the gesture; reports differ on whether it happened on arrival or exit. X readers attached a Community Note to CBS's post adding that a member of the defendant's group gave the middle finger amid the tensions, per multiple videos and accounts.",
+      "sources": [
+        {
+          "source_name": "CBS News (@CBSNews) on X (Dec 14, 2026, 2:15 PM ET) — \"A woman went after family members of the suspects in the killing of Brooklyn chef Jacky Liang\"",
+          "source_url": "https://x.com/CBSNews/status/2132555149424111647"
+        },
+        {
+          "source_name": "World Journal (Dec 14, 2026) — report citing amNY: a member of the 17-year-old defendant's family made a middle-finger gesture outside the courtroom; a Liang supporter was then restrained and arrested",
+          "source_url": "https://www.worldjournal.com/wj/story/121470/9940273"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
+    },
+    {
+      "id": "fc-mc-fox5-sequence",
+      "media_check": true,
+      "outlet": "FOX 5 NY",
+      "date": "2026-12-14",
+      "claim": "FOX 5 NY (Dec 14): DA releases surveillance video of attack on Jacky Liang; new details emerge",
+      "item_url": "https://www.fox5ny.com/news/jacky-liang-murder-suspect-17-year-old-in-court",
+      "verdict": "ACCURATE",
+      "wrong": "Fox 5's account matches the DA's: prosecutors say Gaddist and another confronted Liang unprovoked; he kicked toward them, fled, and Gaddist chased first.",
+      "sources": [
+        {
+          "source_name": "FOX 5 NY (Dec 14, 2026) — DA releases surveillance video of attack on Jacky Liang; new details emerge",
+          "source_url": "https://www.fox5ny.com/news/jacky-liang-murder-suspect-17-year-old-in-court"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
+    },
+    {
+      "id": "fc-mc-cbsny-sequence",
+      "media_check": true,
+      "outlet": "CBS New York",
+      "date": "2026-12-14",
+      "claim": "CBS New York (Dec 14): 17-year-old accused of killing Jacky Liang in NYC subway attack pleads not guilty",
+      "item_url": "https://www.cbsnews.com/newyork/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
+      "verdict": "ACCURATE",
+      "wrong": "CBS New York reports the prosecution's sequence: pretend punches and taunting first, Liang kicked back and fled, and Gaddist chased him.",
+      "sources": [
+        {
+          "source_name": "CBS New York (Dec 14, 2026) — 17-year-old accused of killing Jacky Liang in NYC subway attack pleads not guilty",
+          "source_url": "https://www.cbsnews.com/newyork/news/jacky-liang-nyc-subway-attack-teen-suspects-court/"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
+    },
+    {
+      "id": "fc-mc-abcnews-hate-crime",
+      "media_check": true,
+      "outlet": "ABC News",
+      "date": "2026-12-04",
+      "claim": "ABC News (Dec 4): Chef assaulted on New York City subway platform declared dead: Brooklyn DA",
+      "item_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+      "verdict": "ACCURATE",
+      "wrong": "ABC News' Dec 4 report matches the DA: hate crime not ruled out but evidence insufficient so far; the DA called the suspects the aggressors.",
+      "sources": [
+        {
+          "source_name": "ABC News (Dec 4, 2026) — Chef assaulted on New York City subway platform declared dead: Brooklyn DA",
+          "source_url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
+    },
+    {
+      "id": "fc-mc-lamag-hallway",
+      "media_check": true,
+      "outlet": "LA Magazine",
+      "date": "2026-12-14",
+      "claim": "LA Magazine (Dec 14): 'It Can't Get More Serious Than That': Judge Keeps Jacky Liang Murder Case in Criminal Court",
+      "item_url": "https://lamag.com/crimeinla/it-cant-get-more-serious-than-that-judge-keeps-jacky-liang-murder-case-in-criminal-court/",
+      "verdict": "MISSING CONTEXT",
+      "wrong": "LA Magazine says a hallway 'fight broke out'; other reports describe a gesture from the defendant's group, then yelling, with officers restraining one woman.",
+      "sources": [
+        {
+          "source_name": "LA Magazine (Dec 14, 2026) — 'It Can't Get More Serious Than That': Judge Keeps Jacky Liang Murder Case in Criminal Court",
+          "source_url": "https://lamag.com/crimeinla/it-cant-get-more-serious-than-that-judge-keeps-jacky-liang-murder-case-in-criminal-court/"
+        },
+        {
+          "source_name": "World Journal (Dec 14, 2026) — report citing amNY: a member of the 17-year-old defendant's family made a middle-finger gesture outside the courtroom; a Liang supporter was then restrained and arrested",
+          "source_url": "https://www.worldjournal.com/wj/story/121470/9940273"
         }
       ],
       "thumb_ref": "icon:news",
