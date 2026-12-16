@@ -1007,7 +1007,7 @@ function applyStatic(){document.documentElement.lang=LANG;
  $$('[data-i18n]').forEach(function(el){el.textContent=tt(el.getAttribute('data-i18n'))});
  $$('[data-i18n-title]').forEach(function(el){el.title=tt(el.getAttribute('data-i18n-title'))});
  $$('[data-i18n-aria]').forEach(function(el){el.setAttribute('aria-label',tt(el.getAttribute('data-i18n-aria')))});
- var sel=$('#lang-sel');if(sel)sel.value=LANG}
+ var sel=$('#lang-sel');if(sel)sel.value=LANG;rfLabel()}
 function initLang(){var q=null,ls=null;try{q=normLang(new URLSearchParams(location.search).get('lang'))}catch(e){}
  try{ls=normLang(localStorage.getItem('jl-lang'))}catch(e){}
  LANG=q||ls||'en';if(q){try{localStorage.setItem('jl-lang',q)}catch(e){}}applyStatic()}
@@ -1996,8 +1996,27 @@ function setStatus(msg,kind){var s=$('#data-status');if(!s)return;s.textContent=
 function applyData(data,origin,name){JLSite.render(validateData(data));DATA_ORIGIN=origin;LOADED_NAME=name||'';TZ=(D.meta&&D.meta.timezone)||TZ;renderAll();document.documentElement.setAttribute('data-origin',origin)}
 var fileMode=false;
 function pickFile(hint){if(hint)setStatusK(hint,null,'info');var f=$('#json-file');if(f)f.click()}
+/* live refresh: the button asks a Cloudflare Worker (worker/README.md) to run the updater. Empty = reload saved data only. */
+var REFRESH_API='';
+var RFT={"en": {"btn": "↻ Get latest updates", "tip": "Checks for new headlines and the current GoFundMe total. Takes 1–3 minutes.", "start": "Checking news and GoFundMe… this takes 1–3 minutes. You can keep reading.", "done": "Updated with the latest news and GoFundMe total", "recent": "Already updated in the last few minutes. Showing the latest.", "fail": "Could not run a new update. Showing the latest saved data."}, "zh-Hans": {"btn": "↻ 获取最新内容", "tip": "查找新的新闻标题和当前 GoFundMe 总额，需要1至3分钟。", "start": "正在查找新闻和 GoFundMe 数据…需要1至3分钟，您可以继续阅读。", "done": "已更新最新新闻和 GoFundMe 总额", "recent": "几分钟前刚更新过，现显示最新内容。", "fail": "无法执行新的更新，现显示最近保存的数据。"}, "zh-Hant": {"btn": "↻ 取得最新內容", "tip": "查找新的新聞標題和目前 GoFundMe 總額，需要1至3分鐘。", "start": "正在查找新聞和 GoFundMe 資料…需要1至3分鐘，您可以繼續閱讀。", "done": "已更新最新新聞和 GoFundMe 總額", "recent": "幾分鐘前剛更新過，現顯示最新內容。", "fail": "無法執行新的更新，現顯示最近儲存的資料。"}, "ko": {"btn": "↻ 최신 내용 가져오기", "tip": "새 뉴스 제목과 현재 GoFundMe 모금액을 확인합니다. 1~3분 걸립니다.", "start": "뉴스와 GoFundMe를 확인하는 중… 1~3분 걸립니다. 계속 읽으셔도 됩니다.", "done": "최신 뉴스와 GoFundMe 모금액으로 업데이트되었습니다", "recent": "몇 분 전에 이미 업데이트되었습니다. 최신 내용을 표시합니다.", "fail": "새 업데이트를 실행할 수 없습니다. 마지막으로 저장된 데이터를 표시합니다."}, "ja": {"btn": "↻ 最新情報を取得", "tip": "新しいニュースの見出しと現在のGoFundMe総額を確認します。1〜3分かかります。", "start": "ニュースとGoFundMeを確認中…1〜3分かかります。そのまま読み続けられます。", "done": "最新のニュースとGoFundMe総額に更新しました", "recent": "数分前に更新済みです。最新の内容を表示しています。", "fail": "新しい更新を実行できませんでした。最後に保存されたデータを表示しています。"}, "vi": {"btn": "↻ Lấy thông tin mới nhất", "tip": "Kiểm tra tin mới và tổng số tiền GoFundMe hiện tại. Mất 1–3 phút.", "start": "Đang kiểm tra tin tức và GoFundMe… mất 1–3 phút. Bạn có thể tiếp tục đọc.", "done": "Đã cập nhật tin tức và tổng số tiền GoFundMe mới nhất", "recent": "Vừa được cập nhật vài phút trước. Đang hiển thị nội dung mới nhất.", "fail": "Không thể chạy bản cập nhật mới. Đang hiển thị dữ liệu đã lưu gần nhất."}, "tl": {"btn": "↻ Kunin ang pinakabago", "tip": "Tinitingnan ang mga bagong balita at kasalukuyang kabuuan ng GoFundMe. Tumatagal nang 1–3 minuto.", "start": "Tinitingnan ang balita at GoFundMe… tumatagal nang 1–3 minuto. Maaari kang magpatuloy sa pagbabasa.", "done": "Na-update na sa pinakabagong balita at kabuuan ng GoFundMe", "recent": "Na-update na ilang minuto lang ang nakalipas. Ipinapakita ang pinakabago.", "fail": "Hindi nagawa ang bagong update. Ipinapakita ang huling naka-save na data."}, "hi": {"btn": "↻ नवीनतम जानकारी लाएँ", "tip": "नई सुर्खियाँ और GoFundMe की मौजूदा राशि जाँचता है। 1–3 मिनट लगते हैं।", "start": "समाचार और GoFundMe की जाँच हो रही है… 1–3 मिनट लगेंगे। आप पढ़ना जारी रख सकते हैं।", "done": "नवीनतम समाचार और GoFundMe राशि के साथ अपडेट हुआ", "recent": "कुछ मिनट पहले ही अपडेट हुआ है। नवीनतम जानकारी दिखाई जा रही है।", "fail": "नया अपडेट नहीं चल सका। पिछला सहेजा गया डेटा दिखाया जा रहा है।"}};
+function rfT(k){return (RFT[LANG]||RFT.en)[k]}
+var RF_LAST=null;
+function rfStatus(k,kind){LASTST=null;RF_LAST=k?[k,kind]:null;setStatus(k?rfT(k):'',kind)}
+function rfLabel(){if(!REFRESH_API)return;var b=$('#btn-refresh');if(b){b.textContent=rfT('btn');b.title=rfT('tip')}if(RF_LAST)setStatus(rfT(RF_LAST[0]),RF_LAST[1])}
+async function rfCall(path,method){var r=await fetch(REFRESH_API+path,{method:method||'GET',cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+async function liveRefresh(){var btn=$('#btn-refresh');if(btn)btn.disabled=true;rfStatus('start','busy');var out='fail';
+ try{var s=await rfCall('/refresh','POST');
+  if(s.state==='recent')out=s.run.ok?'recent':'fail';
+  else{var end=Date.now()+8*60000,bad=0;
+   while(Date.now()<end){await new Promise(function(r){setTimeout(r,window.RF_POLL||10000)});var q;
+    try{q=(await rfCall('/status')).run;bad=0}catch(e){if(++bad>4)throw e;continue}
+    if(!q||!q.done||(s.state==='started'&&q.id===s.after))continue;out=q.ok?'done':'fail';break}}}
+ catch(e){console.warn(e)}
+ try{var d;try{d=await rfCall('/dataset')}catch(e){var r=await fetch('./dataset.json',{cache:'no-store'});if(!r.ok)throw e;d=await r.json()}applyData(d,'live')}catch(e){console.warn(e);out='fail'}
+ rfStatus(out,out==='fail'?'err':'ok');if(btn)btn.disabled=false}
 async function refreshData(){var btn=$('#btn-refresh');
  if(!/^https?:$/.test(location.protocol)){pickFile('st.localPick');return}
+ if(REFRESH_API)return liveRefresh();
  if(btn)btn.disabled=true;setStatusK('st.refreshing',null,'busy');
  try{var r=await fetch('./dataset.json',{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);var txt=await r.text(),j;try{j=JSON.parse(txt)}catch(pe){throw EK('err.datasetInvalid')}
   validateData(j);applyData(j,'live');setStatusK('st.updated',null,'ok')}

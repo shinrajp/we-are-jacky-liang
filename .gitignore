@@ -42,3 +42,8 @@
 !/assets/timeline-nov25.jpg
 !/assets/poster/
 !/assets/poster/*.webp
+
+!/worker/
+/worker/*
+!/worker/refresh-worker.js
+!/worker/README.md
