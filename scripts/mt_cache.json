@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "note": "Machine-translation cache keyed by sha1 of the English source text. Hand translations are never stored here.",
+  "entries": {},
+  "failed": {
+    "d869f70467bf3e51": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "807b0bffc791d4dd": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "8a1b9e1d84d0405a": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "b7162541ed12fe5e": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "818730fc8b7bbec7": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "c935589767104b56": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "982d79969f6e452a": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "51af5bce4525fe42": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    }
+  }
+}

@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-15T20:23:54-08:00",
+  "last_updated": "2026-12-15T21:24:27-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-15T20:23:54-08:00",
-    "last_updated_display": "Dec 15, 2026, 8:23 PM PT",
+    "last_updated": "2026-12-15T21:24:27-08:00",
+    "last_updated_display": "Dec 15, 2026, 9:24 PM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -29,7 +29,7 @@
       "id": "fundraiser",
       "title": "Family fundraiser",
       "display": "$12.68M",
-      "value": 12676515,
+      "value": 12679180,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -44,7 +44,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~163K",
-      "value": 163053,
+      "value": 163099,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -2355,9 +2355,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12676515,
+          "value": 12679180,
           "unit": "USD",
-          "label": "$12,676,515 GoFundMe (page, Dec 15)",
+          "label": "$12,679,180 GoFundMe (page, Dec 15)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3143,9 +3143,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12676515,
+      "value": 12679180,
       "unit": "USD",
-      "label": "$12,676,515 raised of $11.1M goal (page retrieved Dec 15, 2026)",
+      "label": "$12,679,180 raised of $11.1M goal (page retrieved Dec 15, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3165,9 +3165,9 @@
       ]
     },
     "donations": {
-      "value": 163053,
+      "value": 163099,
       "unit": "donations",
-      "label": "About 163K donations (GoFundMe page, Dec 15; exact count 163,053)",
+      "label": "About 163K donations (GoFundMe page, Dec 15; exact count 163,099)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3401,6 +3401,94 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-15",
+      "outlet": "The Guardian",
+      "headline": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Officials",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkZfQ2oySzMyTWxsUWFpNGdsSVpfU2NFYkNHLWhRX2JiaFBLOGppekxEY0lURDBMckFTVUw3NkFTcXFKR0lyclEyYlF2NkRONW1UU2FWR0FpYm1ZZC1VRW9QREpOdG9nZVVqT0JxZmJDV3BvN3hMcVk5Z0hIckJ2bWlkMzJ3UlhEMUhRdkZwcXBuUmc?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-15T21:22:59-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "New York Post",
+      "headline": "CBS News slammed for posting editor’s note after omitting footage in Jacky Liang murder trial",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT1VqUU92c0Q4ZXFkem1IMnpJUUNSUEhNN0pLSlZ4RUxlRHo2OWJWbGt1eFREZXB6RXBGOFJzcDJEcl95NVVvbFktSFNCU1dGWnJyeGRYbkdDSWotTmNqUGJGcGlGaTNXaGd6X1BIX1dTTlByeEdzcHJXUVRWRmN1MTM2RThPMV83RTVlWHloQy1uREV1ODFLbXk2QVV1RlJaRVJZSw?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-15T21:22:59-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "News12 | New Jersey",
+      "headline": "Full Coverage Of The Investigation In The Death Of Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzNBa1c4T3FnaEVMUmZ3ZjlqbjBaRGZ3dEpuVnVtejVNaHFVRl84dDJuWkRZYXVkM3lJNUt3VEtlTUZ6cnhQdDhtNExfU2Y0RnBxQjNob2JtQWlDOG5nTjltT1ZzSHdjemM3RmZ5Y1A2dXNZaU5nWDZPamh6VHJUTkFqYXdXc3BPaUtZUUlZcFVSZzdZVFcyVXNWUTVhRW5sUTl0MEZJSVlrQ0xCNEJxN0FuUDNGZ0Y5d2N0ZWtLdnNDTmM?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-15T21:22:59-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "South China Morning Post",
+      "headline": "Jacky Liang killing spurs New York to install more subway fare gates",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVlBFZThzOVp3eE5jcG5tZ0JBWWhWZ1JPQUlqVDJEQ0tGYk5qLWV1aXpUdk0wal9yNE1Dd0kxQlVIYmpCa0xhcW5Ob2dUNU5vMHE0UFk2YzFCM3NpRlBHS0l6a25JWGZfMWlRQ3RUa3pxbGdQS2lfUHRfSVF6RXVBODgxU08tclE2Y0RFY1ItTVdrcXVYZVEwUFZwLThrZXZRbXZoRFVOQjhmNGo0dkp5ckswUnRyajUyWGpRalZiS01mZVlOekc4dDhsNlVSckZLT3AxLUI2eERwWWxMN19tQTlZcjNnOVHSAecBQVVfeXFMTmotN2w0RzZqZVNtZUdiS3Y3djhFWkltN0dnbm5aN0tJZVBnekxIZGlscG5xUE45cXRWNXVvem16LXRWWjFRcHA1NUZFdTN5MDNMblV0MGwtdUdmYm85SWtVak9YVFR2RXI5b3JmdWw4NW5UVGVfM1l6YXhCQW5HQlFkWmpESHFjSE9SdmlkQlh3d1FPRjFZQncyLWtpSGZmUk5sbUdFNXBYSXdrOEh4MjRfMTZpUGwybkRCSUU3dHFvSXdnbEN0Q0x4SVJId05fSGpZaG43Q1Fza1lsQ21iLXYzWkllSWk4?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-15T21:22:59-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "Brooklyn Eagle",
+      "headline": "Bay Ridge group runs in honor of Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXdVb3h1U1pvU1RKZHI5UWNWbFMzVm1USGxPeUk5NTdEb3VDa1pMcnJwemFXUFlXOS1aYkVjRVVtRlIyTFNsNk85TFI2MW9PNnNuU3VzYmhaYXp4ODBPN2Z0SF9MaTJaSXVKWnhONDhMTDhEMVhGVFJyUG1ZWXdqQ2l5Zms?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-15T21:22:59-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "Brooklyn Eagle",
+      "headline": "Vigils for Jacky Liang spread past Brooklyn, with 100,000 marching nationwide",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Rallies",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNakJXWmFic3FzbDVWOTRLaHo3ZTZFVWgtV0ktdGN4bGk3Z00yYXBjczJseVR3d1Q0NzVKVmY3eG1aMTZLeTA1OTNwTC1KTVZCZTZReUl6WUl5S1RSa2g1cFhQSFZFZnFmaW40OC11VGcyb0J6NGM5T0E0SHVtTlZMWGFCNA?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-15T21:22:59-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "amNewYork",
+      "headline": "Jacky Liang murder: Advocates demand release of 15-year-old girl tied to deadly Brooklyn subway beating, claiming ‘she didn’t commit a crime at all’",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWThYellHWWs2eEVpLUFyWU55czBZMlpsTHRGMkU1bXhSY2xjeWZXdzEzMF90RE92U0pEZ1RwZFA0RFhhNVAtTUVQWlY0c29CLTRwajd4aHdlMjgya1RsWVdNWnFQbzlqY0FVX0ZjRFRSdFF2UU9SOXAxanl6LXJfWW52LVRxWjBHNF81eXd3?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-15T21:22:59-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "FOX 5 New York",
+      "headline": "Gov. Hochul announces $350M NYC subway gate plan after deadly Jacky Liang attack",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Officials",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kSFJ0R19zeGNSTlJLWlk1M3JZZjlDVE00S1VfNnA1Z1hFTlFCOFBtdEpVOG1jWV95bzFaZGxJSlFQOHpWSTYzVHJzTlZvYnlkYTlyaVUzX2QxTHhjdkHSAWNBVV95cUxPeU1hTG56TmJrWncxNW92SmdlZlJVTzA3dWphNkxWSjlUaWFpdU1WUHZQeFlRRDR4TUdjRkZ1cjMxdlVxY2ZHSUt5bnpQckhVRWNDRU0xZVdDeEN0dWhzU2lTY2c?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-15T21:22:59-08:00"
+    },
     {
       "date": "2026-12-14",
       "outlet": "KATU",

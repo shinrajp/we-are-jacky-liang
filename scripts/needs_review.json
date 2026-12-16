@@ -1,9 +1,218 @@
 {
-  "needs_review": false,
-  "count": 0,
-  "by_kind": {},
-  "items": [],
-  "untranslated": [],
-  "untranslated_count": 0,
-  "generated_at": "2026-12-15T08:09:32-08:00"
+  "needs_review": true,
+  "count": 12,
+  "by_kind": {
+    "name_check_hold": 3,
+    "non_allowlisted_outlet": 9
+  },
+  "items": [
+    {
+      "kind": "name_check_hold",
+      "queue_index": 16,
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "Oxygen Official Site",
+      "published": "2026-12-15T10:46:01-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWUkzRG9TZ01xekdOMThTdGdqWk5TQjA5dWxOS09NUXpmTnhKNXhKazRpTGlBOVRCNjJIckF4Y0hmMVVTZFNPTUVXRTIzUzNiY2RVNmFrRC1ZZGhCejFXcnhycmxiTGNxUzBXc0xHTmFqTE1LLXRTMVkzTV90UWpwRlo1d0lzTkJHV2F2Vm1GTjRuVE9Od0s1RjVmel96ekVXb1FQZ1Q0YkJHdw?oc=5",
+      "reason": "headline may name a minor; not published, title not stored"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 17,
+      "title": "Lil Tjay Sparks Controversy With New Video “Public Figure” Addressing Jacky Liang’s Killing In Brooklyn",
+      "outlet": "The Source Magazine",
+      "published": "2026-12-15T08:47:17-08:00",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYnZBOUkwRHZhUHB2QV82cDdHV0dQTjFaeFE0aHQtdGJ1NDNvQVJVNGN5T3Job1U5REdxcDhQQzhLT2E3XzB2bTNDWlRXT1BBXzM2MWRxSllWTGZhZGEyeU1peTBZTlpIWlZMNFRpYS1EVHN1dUJoRnRlSXpLek1XaFF0eGUyZks1Ry1GelJHQy1ENnY0Qkg1UUU1LXlhUXk0eXZRdnNFb0N2NFNQTllQYlVBY0VsanRILW56amMwWXdOR1B5V0hYUGZ6Z2RxQmc?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 18,
+      "title": "Hochul commits $350 million for subway safety following Jie Cai Liang’s death",
+      "outlet": "Washington Examiner",
+      "published": "2026-12-15T08:39:10-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWFUtSDc5TkNyeUVyUHEzb2tMVkZlSjJEU2FFOFlrVlpVQnRDTW1IOUktSWI0UW04YW13SWZZOEpuUG00YXU5YS15dC1ORHRCdGhBRHZYei1LZ2hLR1R3WmlhTEhsU2N5d1VfVWRuSm91RnVJMTZmRW5fQmdLYndrQ29jM1U1eHRRcHF6cTg4RFg5QVlUSEZqeGR1cVlIMmlMb0pGVUowVjFlN2JNS1hyZXJHWGplR0t5cHJwQmFWcFd0QWN6dVhFV1FxcmZZNlRUeDZITQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 19,
+      "title": "Black-Asian Author on Jacky Liang Tensions: “We Have Been Here Before”",
+      "outlet": "The Hollywood Reporter",
+      "published": "2026-12-15T07:08:12-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbWd6elF3ZHJBQnJXX0x3QW1CbWZmZExjS2F5ekNmLUtDUzlxOTNkNzk0UWxTM3JsQndFU1NkeXZFeXlUbjJVRkRCdjhFdk1IblJDamxYc0VqVlJkVE1zaVlkaGNPRldOMGVjWi01T2pQSkp0MENUQy1ZYTJ5WHlZWkxURHR1ODQ5Vlp6RV9tUk51bEhobmRkdmJPV2QwUXJXQ3pKTVN0YzVaOGs?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "name_check_hold",
+      "queue_index": 20,
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "NewsCord",
+      "published": "2026-12-15T06:37:18-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWXAtbDhNXzN1RER1alhzeW9OdzMyb1ZFNmdlVC1hUVQwcFJwWklERFE3V2dSNEhqdWZ0TDYtUk5oRkdKZmRDYVFxZDZZZlZiMzFXVE9PanZGaDhueGdPeTNHME1La1U1UUNIYnR1MTZmcVpiUUZqSmVHR3NWZlBsZEQ1OWt1UTMtTjFILTRSVUtkLUNXeUN2Q1ZIOHpPaVkxT01EaV9EOG5Od0hTamNSRldZUXVOdUh1aXN5cFFUSTlnODRlck5fOC1PelQ2cFVXRzUybjNhazhWNUtSOEs1cGRFN0Y2QQ?oc=5",
+      "reason": "headline may name a minor; not published, title not stored"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 21,
+      "title": "The Killing of Jacky Liang Demands Solidarity & Support, Not More Police and Division",
+      "outlet": "NYCLU",
+      "published": "2026-12-15T02:00:12-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOXZqTGoySDJ4Z0VDTHN6UG5PVWZTc214dlVnLXVQXzI5UTRhdlZCNHk0bFJtN3VvczZOcE1sb2FPNUhqNzBhbkRmVm9leEVzOUFxbGpudVM2cXd4S0w2OGtZZ0tlTXlreERGV0pXNFRXVXZOYmd4Tm5Cd2tQaUZjQldKVUI0Z1Jpd3ROSG9QZ1FiVlpnTmVWWXdtbk9qUF9qYlpMYWpobEpPV1RqdXUxX210eVRnMWozbXE0?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "name_check_hold",
+      "queue_index": 22,
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "Newsweek",
+      "published": "2026-12-15T01:36:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUpId2g5VXJKZ1U0NVg0NDdPNVdUak5xc0hDTXlKZU9zOEpIVW9pZDZtSU5hWVBGU0lHZk11Y1R5WDNoaXBlakNXR2p1M2F6am5tMlUwbTE1MXk1T0MzZ19rLXRjQlludlRLZzlVRlVjYlhsbEoyMTQwN2c5d3NCeHBwZUF5cFZzMzV1ZGF4Y1BKMkZpWXIzUTd4WC1qVnNKVFhnbA?oc=5",
+      "reason": "headline may name a minor; not published, title not stored"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 23,
+      "title": "Brooklyn DA's office releases new MTA video in Jacky Liang New York subway attack case",
+      "outlet": "KVAL",
+      "published": "2026-12-14T19:42:50-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa25WTE1iMU1reDZJZ09XM0ZnTWtycVhid3hWVkl1Q3hzSTlxcGx0TlFJeEhiR1Y3UmV5MlBWcDVYVDlpM3FlUmR3MWV4TlJqWlFDT3lvZ2ZOM0lNdTUzRzJJRnA4NTNwNVVBSTEtSklPODV4STZoNTVsNmhuZGlRZWJ0YWhYRjBlU2hvQ1lNRE9uVWQya2xvWUVaLXd1cFJMRF8tZUFPUHdqVF8waWJpbWJtUzMzMUhLdjlDd1BEUjdzSnJmNFpreXV6R0lrRTVmZTQ1dzBlTQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 24,
+      "title": "Oklahoma City to hold vigil honoring Brooklyn chef Jie Cai ‘Jacky’ Liang",
+      "outlet": "News 9",
+      "published": "2026-12-14T16:26:15-08:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWFQ2cTZLSkxHY1Zha3ZKUmdmenpPR1Y4VVBBUG9wTXdYdXRFUTg1VlVLWHdFT2FpcWxfQjZOQjhjVFd3WnZMVEQ5YTNQUXI3cHVBc1g4c1dSZmJtSlNTb0NPZ0lPTDJObEl3MEtEX2NqMG9wRVlZQkRPSkZMVDBzS2hFZVN6d0pFNWUtUk95X3dxUQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 25,
+      "title": "Teen charged in murder of Jie Cai Liang arraigned by Brooklyn judge as Mamdani addresses public safety",
+      "outlet": "SILive.com",
+      "published": "2026-12-14T14:25:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS1dGSEJ5MnI2SFNGa3diSFBTUVJkcXRsQmlkeTBteklpdVlzM00tMFVHbWFuejZiYUFRM1BsOS1RcjdIYjdHVmo0Z09YQXV4OF9ySWlNRGtOX1N1VkRkakV3WVRXeDg2dExVZGREU3NTZ2xKVWZfSTdHZmd2ekhndy1oTUdjTHRnZ0lhSDRLcWxiMWF1YzAwMnVfOXFWVXpVTGFnUUZFMjBTOTZodmxZcVpXQW1MZW5XYXY0TDFqTmxJTTlSLXVEbjFKck1ac3NUNVhLdEJoSkxsRU54dHhPSlZZcE9HQQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 26,
+      "title": "An Open Letter from Peng Zhao: Jacky Liang and I Came to America With the Same Dream",
+      "outlet": "The Asian American Foundation - TAAF",
+      "published": "2026-12-14T14:00:24-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTGFKd3FrdDRfZ2xwWm5sOHJiVXJKd204WTdpbW5nV2xaVVJTVmx4WUpsSXE1N21zQ1FDUEg1NnFXckxpSExRRXFiUU5xdmJPMXlEdFFWeFE2c1FNN2ZjbGl6OFNpbS03R2VlRjFyS3V6LUI4R3RBZHRydU5MVUZsZGFIenRGNVh4eDB2ejhXSEs3RG0yV3FHZ0FTQk1iOHBqWUphMDNlTjU?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 27,
+      "title": "Op-Ed: Lessons from Warren Buffet and Jacky Liang",
+      "outlet": "AsAmNews",
+      "published": "2026-12-14T09:41:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXJRRUxURVdtUWxoOHJrMkxWVEFoVmo5Y0hHZGxzS1VTdTQxajVBeWJ0TkRjVnN1b3BzMHZBX1g0RGZnSkwxYjRYbWpUS2VmNWM0TXRyUnZtTzA4Yk1hZk92cThDNjV2Z1doVnUteEJkSnBwWWdfU2RlbV8tUDJkSWJFWW9ZS0JoTTMxTA?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    }
+  ],
+  "untranslated": [
+    {
+      "text": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "CBS News slammed for posting editor’s note after omitting footage in Jacky Liang murder trial",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Full Coverage Of The Investigation In The Death Of Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Jacky Liang killing spurs New York to install more subway fare gates",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Bay Ridge group runs in honor of Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Vigils for Jacky Liang spread past Brooklyn, with 100,000 marching nationwide",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Jacky Liang murder: Advocates demand release of 15-year-old girl tied to deadly Brooklyn subway beating, claiming ‘she didn’t commit a crime at all’",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Gov. Hochul announces $350M NYC subway gate plan after deadly Jacky Liang attack",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    }
+  ],
+  "untranslated_count": 8,
+  "generated_at": "2026-12-15T21:24:29-08:00"
 }
