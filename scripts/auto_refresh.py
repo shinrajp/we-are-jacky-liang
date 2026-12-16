@@ -64,6 +64,7 @@ NYSENATE_API = "https://legislation.nysenate.gov/api/3/bills/2025/search?term={t
 
 MAX_TOTAL_USD = 200_000_000      # anything above is treated as a parse error
 MAX_JUMP_FRACTION = 0.50         # >50% jump in one run is suspicious -> skip
+MAX_DROP_FRACTION = 0.03     # refunds/reversals lower the real total; accept small drops, reject big ones
 MAX_DONATIONS = 20_000_000
 
 
@@ -227,8 +228,8 @@ def check_gofundme(d, timeout, hourly=False):
         warn("GoFundMe: dataset total missing/non-numeric; not updating total.")
     elif total == cur_total:
         log("GoFundMe: raised total unchanged.")
-    elif total < cur_total:
-        warn(f"GoFundMe: live total {money(total)} LOWER than stored {money(cur_total)}; not overwriting.")
+    elif total < cur_total * (1 - MAX_DROP_FRACTION):
+        warn(f"GoFundMe: live total {money(total)} far LOWER than stored {money(cur_total)}; not overwriting.")
     elif total <= 0 or total > MAX_TOTAL_USD or total > cur_total * (1 + MAX_JUMP_FRACTION):
         warn(f"GoFundMe: live total {money(total)} fails sanity bounds vs {money(cur_total)}; skipping.")
     else:
@@ -244,8 +245,8 @@ def check_gofundme(d, timeout, hourly=False):
               and "about" in str(ff["donations"].get("label", "")).lower()):
             log(f"GoFundMe: live donations {don:,} is within rounding of the stored approximate "
                 f"{cur_don:,.0f} ('about' figure); treated as unchanged.")
-        elif don < cur_don:
-            warn(f"GoFundMe: live donations {don} lower than stored {cur_don}; not overwriting.")
+        elif don < cur_don * (1 - MAX_DROP_FRACTION):
+            warn(f"GoFundMe: live donations {don} far lower than stored {cur_don}; not overwriting.")
         elif don > MAX_DONATIONS or don > cur_don * (1 + MAX_JUMP_FRACTION) + 1000:
             warn(f"GoFundMe: live donations {don} fails sanity bounds vs {cur_don}; skipping.")
         else:
