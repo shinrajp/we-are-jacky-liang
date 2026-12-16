@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-15T21:24:27-08:00",
+  "last_updated": "2026-12-16T08:03:16-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-15T21:24:27-08:00",
-    "last_updated_display": "Dec 15, 2026, 9:24 PM PT",
+    "last_updated": "2026-12-16T08:03:16-08:00",
+    "last_updated_display": "Dec 16, 2026, 8:03 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -44,7 +44,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~163K",
-      "value": 163099,
+      "value": 163329,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -3165,9 +3165,9 @@
       ]
     },
     "donations": {
-      "value": 163099,
+      "value": 163329,
       "unit": "donations",
-      "label": "About 163K donations (GoFundMe page, Dec 15; exact count 163,099)",
+      "label": "About 163K donations (GoFundMe page, Dec 16; exact count 163,329)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3264,7 +3264,7 @@
         ]
       }
     ],
-    "as_of": "2026-12-15T20:23-08:00"
+    "as_of": "2026-12-16T08:03-08:00"
   },
   "nypd_policy_changes": [
     {
