@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-15T21:24:29-08:00",
+  "updated_at": "2026-12-16T08:29:32-08:00",
   "items": [
     {
       "category": "misinformation_or_factcheck",
@@ -284,6 +284,46 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXJRRUxURVdtUWxoOHJrMkxWVEFoVmo5Y0hHZGxzS1VTdTQxajVBeWJ0TkRjVnN1b3BzMHZBX1g0RGZnSkwxYjRYbWpUS2VmNWM0TXRyUnZtTzA4Yk1hZk92cThDNjV2Z1doVnUteEJkSnBwWWdfU2RlbV8tUDJkSWJFWW9ZS0JoTTMxTA?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-15T21:22:59-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "What Hochul's Parental Accountability Push Means for the Jacky Liang Subway Case",
+      "outlet": "Latin Times",
+      "published": "2026-12-16T07:18:58-08:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVmZ0cmM2MW92SjcwN0ZnVVdidGl6WFBBSERDOWktY19PN0FwMmhaOUtyWEdMSmhiRTNXUGtwWFZydjVqNHQ0cnVwSldQYVNhTV9VdjUxaHRIeEFmRllSeE0zbWNuYXpUSWpnS0VGaDJpaHJ5UjhOOXVwN29YS0FNWS1yd28yV05GSEdhSUJsaw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-16T08:28:16-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Jacky Liang Killing Puts Spotlight on Fare Evasion",
+      "outlet": "New York Magazine",
+      "published": "2026-12-15T13:28:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNkhBbHdSb1AwcThTV2tOT3I5N2lZcktqM2pWeVhFVHdoNV9hS3pFLW9QWGlDdXRHYmtjQWlZQ2VHUUR5QTZKTDhYd3A1RWt6alpSWkVEWjh5XzVYNERPSW1mSTg2Y0owMHpXMnlfTXJKSkxPTG1sRFU1b0x2cGhtSmdBSEZMSExMNDEzQ2VJWTZHLTU4WERmRzBUaw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-16T08:28:16-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_name_check_hold",
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "Newsweek",
+      "published": "2026-12-14T09:42:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzBNaFJMbDBpakNzVWNMR1F3YUdkdWE0NHZNUFVwazItS0JLLVFmandlamZPakg5U3k5emI3eTFoTkwzY0MxUTFBMkdwWDYyU05hdUJsOWlxQ2R3ZmhfNElTd1RsWHZ1dGg3Q2ZLSjNmTFpNZVhUQjk0c1ZlaVFSdWFCTVhSUU5NNUZMYWMxUWlDclZ3RlJQaEVtVmY0WkpQbFBEUXlDOVBHUQ?oc=5",
+      "reason": "headline may name a minor; not published, title not stored",
+      "detected_at": "2026-12-16T08:28:16-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_key_event",
+      "title": "17-year-old suspect pleads not guilty in fatal subway beating of chef Jie Cai 'Jacky' Liang",
+      "outlet": "ABC7 Los Angeles",
+      "published": "2026-12-14T22:49:41-08:00",
+      "url": "https://news.google.com/rss/articles/CBMimwhBVV95cUxNb0JzMUlJcWFoZVMwREJqOXkzM3pUZGNWSTlHMWxhOWV4eEt1cjVsd3l6NkhwTjA4NnRyZHJMWGJ0ZWZSMThGZUpPR2gzb1JYMVl3Y3FjT0JCX3l0UG92cGQycE1IZlYtWHE4b3ExdEs0a1BDUWtROWpxOFJ2V04zOHctdlk5Tm1GbDBnRkF0T185a2t2Mm1oNm15cFlLRGlEZDVBUTMtcVhxUHNLMWdhYmFwejlucEN3bFBZT19BbHRINXpPR2hXVDRzT1hyWmhMRnF2aVBVeFN4eVBtR1pXZjBhLUVxQkZGR0FCSEoyejB2T082bTV5Mm04Z1F6UDdDdlY2b0oyaEJCSDQ3b2pHR3dPM3VaWGR4OGNiZFlROXhmcTFYVUF1c3NRWGlGT1dndWk4TzhNR25wSDBhdUozcW1BZEJ6aEJGU0VDaGdLTnV3b0oxdV8wOWQ1ekY5Q2RXQWxXNF9SVGJGcjBXMW1lR1JjWjVyeDNMR05oN2lLSnZaSlo4clFVdWY4cXQtM2t6MGhDSFE5RHFuNkhfUzhvbllUVFZjY1ZBRjJsODRzbHF1UnhOeVBFSUJ5UER0YUtiOWFyVk1MMFZrYUZuVnYxdlZaMTVUZ1dXbXUxN2gydkFXSm1FM0JIekhmSktNdWl6Q1NxckZTZFMtbHpPaUdFcGlnQUhiWTh2YjgxV0N4dUp3ZkZmVEpmQUxUZDFoUlpRRFc0WjBmdGJfOUM4M1BhWHVwRTd5Zk5lLUhjSkhmVmUtYi14aGVIMEtnTHBGajZxTHhvUHVWX01RVV92Rjdqa1RmYlcxbGZuVjZqRGw2SnpaQW9yb2pRTlZTcTYxdE8tQnFjMGpMUTl2Mi1oTGZkWVozbEp3Q3dJLVRCemxSUE9TUWhsTmppRkJlcUFDMXp1Ykc3SGtaMEw5bEI5bXFhSVI4WHV6V1B3dUlWSmEyN0VabkpDWlNJTDBlUW9UdUtpNk5EU0tBSFc5NUVuSnVsc1lCSWo3OF9jQzdydzhpMGUwZERRak1uNE9OQTFSdEZWYlo0WW9TVHZEejNPOEJDSFk4VDdXYUp5R2JoQ0xwMHpFeDRtWmhqTEFZTy14anFXRlhEQzBmTlZBVklWUWdxck1NUnBGejZSbWVoT3l2SXJzOWdsQ21nLUNhSGVxQTNUZmF5UFB2SEttLW82Szg4ZkxtWDlfdkpob2xmYXBiWWVucngzZDJucWk0b2RLZGhtdnBybXo5OHRXYnJMUU5iQi1pVF9KQzk1QXJBbUpRSWkyaDVwRzlNMnBqZk5LNndoTzUxYmpYYllWR3FjVFFIcjNtamFXNkZNMkdHSW9vSDFDeGlkX1FZWHJYSWpRdURhcU5CekdYV0s1Z05vajFLR19vSngwazVWcG9j?oc=5",
+      "reason": "possible timeline event",
+      "detected_at": "2026-12-16T08:28:16-08:00",
       "review_status": "pending_editorial_review"
     }
   ]

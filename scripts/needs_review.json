@@ -1,9 +1,10 @@
 {
   "needs_review": true,
-  "count": 12,
+  "count": 16,
   "by_kind": {
-    "name_check_hold": 3,
-    "non_allowlisted_outlet": 9
+    "name_check_hold": 4,
+    "non_allowlisted_outlet": 11,
+    "top_story_or_timeline_candidate": 1
   },
   "items": [
     {
@@ -113,9 +114,141 @@
       "published": "2026-12-14T09:41:20-08:00",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSXJRRUxURVdtUWxoOHJrMkxWVEFoVmo5Y0hHZGxzS1VTdTQxajVBeWJ0TkRjVnN1b3BzMHZBX1g0RGZnSkwxYjRYbWpUS2VmNWM0TXRyUnZtTzA4Yk1hZk92cThDNjV2Z1doVnUteEJkSnBwWWdfU2RlbV8tUDJkSWJFWW9ZS0JoTTMxTA?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 28,
+      "title": "What Hochul's Parental Accountability Push Means for the Jacky Liang Subway Case",
+      "outlet": "Latin Times",
+      "published": "2026-12-16T07:18:58-08:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVmZ0cmM2MW92SjcwN0ZnVVdidGl6WFBBSERDOWktY19PN0FwMmhaOUtyWEdMSmhiRTNXUGtwWFZydjVqNHQ0cnVwSldQYVNhTV9VdjUxaHRIeEFmRllSeE0zbWNuYXpUSWpnS0VGaDJpaHJ5UjhOOXVwN29YS0FNWS1yd28yV05GSEdhSUJsaw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 29,
+      "title": "Jacky Liang Killing Puts Spotlight on Fare Evasion",
+      "outlet": "New York Magazine",
+      "published": "2026-12-15T13:28:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNkhBbHdSb1AwcThTV2tOT3I5N2lZcktqM2pWeVhFVHdoNV9hS3pFLW9QWGlDdXRHYmtjQWlZQ2VHUUR5QTZKTDhYd3A1RWt6alpSWkVEWjh5XzVYNERPSW1mSTg2Y0owMHpXMnlfTXJKSkxPTG1sRFU1b0x2cGhtSmdBSEZMSExMNDEzQ2VJWTZHLTU4WERmRzBUaw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "name_check_hold",
+      "queue_index": 30,
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "Newsweek",
+      "published": "2026-12-14T09:42:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzBNaFJMbDBpakNzVWNMR1F3YUdkdWE0NHZNUFVwazItS0JLLVFmandlamZPakg5U3k5emI3eTFoTkwzY0MxUTFBMkdwWDYyU05hdUJsOWlxQ2R3ZmhfNElTd1RsWHZ1dGg3Q2ZLSjNmTFpNZVhUQjk0c1ZlaVFSdWFCTVhSUU5NNUZMYWMxUWlDclZ3RlJQaEVtVmY0WkpQbFBEUXlDOVBHUQ?oc=5",
+      "reason": "headline may name a minor; not published, title not stored"
+    },
+    {
+      "kind": "top_story_or_timeline_candidate",
+      "queue_index": 31,
+      "title": "17-year-old suspect pleads not guilty in fatal subway beating of chef Jie Cai 'Jacky' Liang",
+      "outlet": "ABC7 Los Angeles",
+      "published": "2026-12-14T22:49:41-08:00",
+      "url": "https://news.google.com/rss/articles/CBMimwhBVV95cUxNb0JzMUlJcWFoZVMwREJqOXkzM3pUZGNWSTlHMWxhOWV4eEt1cjVsd3l6NkhwTjA4NnRyZHJMWGJ0ZWZSMThGZUpPR2gzb1JYMVl3Y3FjT0JCX3l0UG92cGQycE1IZlYtWHE4b3ExdEs0a1BDUWtROWpxOFJ2V04zOHctdlk5Tm1GbDBnRkF0T185a2t2Mm1oNm15cFlLRGlEZDVBUTMtcVhxUHNLMWdhYmFwejlucEN3bFBZT19BbHRINXpPR2hXVDRzT1hyWmhMRnF2aVBVeFN4eVBtR1pXZjBhLUVxQkZGR0FCSEoyejB2T082bTV5Mm04Z1F6UDdDdlY2b0oyaEJCSDQ3b2pHR3dPM3VaWGR4OGNiZFlROXhmcTFYVUF1c3NRWGlGT1dndWk4TzhNR25wSDBhdUozcW1BZEJ6aEJGU0VDaGdLTnV3b0oxdV8wOWQ1ekY5Q2RXQWxXNF9SVGJGcjBXMW1lR1JjWjVyeDNMR05oN2lLSnZaSlo4clFVdWY4cXQtM2t6MGhDSFE5RHFuNkhfUzhvbllUVFZjY1ZBRjJsODRzbHF1UnhOeVBFSUJ5UER0YUtiOWFyVk1MMFZrYUZuVnYxdlZaMTVUZ1dXbXUxN2gydkFXSm1FM0JIekhmSktNdWl6Q1NxckZTZFMtbHpPaUdFcGlnQUhiWTh2YjgxV0N4dUp3ZkZmVEpmQUxUZDFoUlpRRFc0WjBmdGJfOUM4M1BhWHVwRTd5Zk5lLUhjSkhmVmUtYi14aGVIMEtnTHBGajZxTHhvUHVWX01RVV92Rjdqa1RmYlcxbGZuVjZqRGw2SnpaQW9yb2pRTlZTcTYxdE8tQnFjMGpMUTl2Mi1oTGZkWVozbEp3Q3dJLVRCemxSUE9TUWhsTmppRkJlcUFDMXp1Ykc3SGtaMEw5bEI5bXFhSVI4WHV6V1B3dUlWSmEyN0VabkpDWlNJTDBlUW9UdUtpNk5EU0tBSFc5NUVuSnVsc1lCSWo3OF9jQzdydzhpMGUwZERRak1uNE9OQTFSdEZWYlo0WW9TVHZEejNPOEJDSFk4VDdXYUp5R2JoQ0xwMHpFeDRtWmhqTEFZTy14anFXRlhEQzBmTlZBVklWUWdxck1NUnBGejZSbWVoT3l2SXJzOWdsQ21nLUNhSGVxQTNUZmF5UFB2SEttLW82Szg4ZkxtWDlfdkpob2xmYXBiWWVucngzZDJucWk0b2RLZGhtdnBybXo5OHRXYnJMUU5iQi1pVF9KQzk1QXJBbUpRSWkyaDVwRzlNMnBqZk5LNndoTzUxYmpYYllWR3FjVFFIcjNtamFXNkZNMkdHSW9vSDFDeGlkX1FZWHJYSWpRdURhcU5CekdYV0s1Z05vajFLR19vSngwazVWcG9j?oc=5",
+      "reason": "possible timeline event"
     }
   ],
   "untranslated": [
+    {
+      "text": "Here’s what prosecutors allege the 3 suspects did in the fatal beating of Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Gov. Kathy Hochul on NYC subway crime, Jacky Liang case, tax hikes, and more | FULL INTERVIEW",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Lawyer for 15-year-old suspect claims Jacky Liang escalated deadly subway clash before beating death",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Hochul adds fare gates, seeks more police after Jacky Liang death",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "New NYC subway safety investments announced in wake of Jacky Liang murder",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Opinion | Justice for Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "17-year-old suspect pleads not guilty in fatal subway beating of chef Jie Cai 'Jacky' Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
       "missing_in": [
@@ -213,6 +346,6 @@
       ]
     }
   ],
-  "untranslated_count": 8,
-  "generated_at": "2026-12-15T21:24:29-08:00"
+  "untranslated_count": 16,
+  "generated_at": "2026-12-16T08:29:32-08:00"
 }

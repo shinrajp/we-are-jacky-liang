@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-16T08:03:16-08:00",
+  "last_updated": "2026-12-16T08:29:31-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-16T08:03:16-08:00",
-    "last_updated_display": "Dec 16, 2026, 8:03 AM PT",
+    "last_updated": "2026-12-16T08:29:31-08:00",
+    "last_updated_display": "Dec 16, 2026, 8:29 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -44,7 +44,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~163K",
-      "value": 163329,
+      "value": 163340,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -3165,9 +3165,9 @@
       ]
     },
     "donations": {
-      "value": 163329,
+      "value": 163340,
       "unit": "donations",
-      "label": "About 163K donations (GoFundMe page, Dec 16; exact count 163,329)",
+      "label": "About 163K donations (GoFundMe page, Dec 16; exact count 163,340)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3401,6 +3401,94 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-16",
+      "outlet": "CNN",
+      "headline": "Here’s what prosecutors allege the 3 suspects did in the fatal beating of Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JZHhUdEFJV0drSU1Ra08xNFhXS1VMTnA5WVUta3hfNWptUkViN1lXdlE3WmhjemtrSFQzcnY2LTljUXRic1BZYkFCVzk3dldDMkR2S09UMXJyQzk4enFFNG9CRm93VVVIeFpZY1FqeGdRSEFXQVVZbTI3Nno?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T08:28:16-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "FOX 5 New York",
+      "headline": "Gov. Kathy Hochul on NYC subway crime, Jacky Liang case, tax hikes, and more | FULL INTERVIEW",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Officials",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xeTZ2THZvVmxzVTUtUjZ2STJvTWIyT29rTHRUT01vZkNNOGtabHBUWldsN2VIVWVxR1Y4d1dBNV9XWTRaMHU5U2FRYnVmVWZoM012YUpZSG1SMDhFVWfSAWNBVV95cUxNaGd0c3BjcThXTUpKVW4wSERZNThudFpCaXdoSlc2VjE4NEljVEVyZVczT1hZbzZYN3ZmemoyeVRtNWs0NWgwR1Q4eEJHUlB1d0VKSDVubUlXXzNKOUZneEExNk0?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T08:28:16-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "Fox News",
+      "headline": "Lawyer for 15-year-old suspect claims Jacky Liang escalated deadly subway clash before beating death",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaFh0dUR6T01jSjc0RjRFenE5N0c5YjFMZHQzb3JPWDhvYVF3dXJ3RHdPZEFBWUxRVFVfcmRCSlZyNk1MQm9PS2Y0RkpXUEgzVHVOT3NoQ0NaTHdMR1k4WEM1ZkFGd1gyV3o5RnNvRFk4b3dlLVpYdGNEWFJMUnp1SGFOTGFfZzdXNkFVVENsRy0wRUdxYThzZTZYV29SRDFnTG9Na3RobExqWENwOWxqWTRxaERFa1ZoeTRhTWctT1bSAcYBQVVfeXFMTURGekRVVnYyaEVGc3JSY2ZQdzlhWWQ3c3RYLTN6SGxJYmhBeGdKeHUzdnBZSmozZ1JTS1dGY1I4VE5VNGVpdmVRWXZ4VXYzNzFBN2JPS0J2aXlINWpBNWRNcWY2bUFGdzhzUTU1bDItQ2xPSjQyM2tkTXlaeU9wcFYxOTdYbEhiZmF1MUlVbk16U0xJUk9OVjAwTjRZNENSNnE2ak5zVHA5MV9YTTVxY05OdVU2WGdvdnhoUU9iaE92emxiMWh3?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T08:28:16-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "ABC7 New York",
+      "headline": "Hochul adds fare gates, seeks more police after Jacky Liang death",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcjI2TWlGc09nbVROeGtGWUNodlBkeHQ3cGxOZDljOVRyUXRRY0wzSzAxZVZONFdEMnlsYlh5UW5yTTJmYlpsNU0yUnRFdF9qdlVTUEFXbmRyN2JfU3dvdW1MdDEwajRtbGxzR2YydXc1VE9CN2c0UUk2V1FWWHJGQWNEYjJ5NmRGWDB0UC0yYl9kVUcwcURpMHdqNmFkbXY1aVV5MGJNWUhWWFHSAbABQVVfeXFMTmc0M2NNZUVpUnZobHF6U0IzdmJ0T01DWWZZaVJtT0Q3MzBIMk1ORHdjMTBvRVVYR2l2d2ZvUlI0ZEFUWHdjNEpwaEQtMVg0cWgxQTRsYjFncGRXOXFvVm1Ob2xONEZ1VTFqenI4bFFNNlo5bnZtcVZxMW1MMV9GNFV2X2pNM2hLbnhxalIweWt6UTh0OTdNYTE5dktmUy1FZlFhcjA0M3d2Sy0xNURCQmU?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T08:28:16-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "CBS News",
+      "headline": "New NYC subway safety investments announced in wake of Jacky Liang murder",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzQ0R3Q1dVUtTTJEY19IVHpuUUdSLVFyMURyYnN3QXJWbk5hZFdwTFdYOW51aWJyeUgxWkstVHpoUEtNUUZHUmRlR2czRzNHcVo3b0M5RXNOcTBoQ1hSUER4SXBmRVZtZXdDRHNxTEhHVmJBdGdYZVVWSE1ScFlDbHY0cFBkYVZ4YWlIby1NV01kZUpnb0dj?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T08:28:16-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "WSJ",
+      "headline": "Opinion | Justice for Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOTlMU1p5M05vNEFPcXZ6M1RCUnZnb0dKbGtMT0pBRHpVM2l2VzN6eUh1YkZuM0RsVjR5UGtwMUMxTVZEbjZ6eGpCaXVTTXpET1JkQmVoSlhaQ05BSTVNcjExaGJHMW1LS3Z6NkNadWtTcmhpaF9vUVBIbmdnSVVnaEJR?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T08:28:16-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "ABC7 Los Angeles",
+      "headline": "17-year-old suspect pleads not guilty in fatal subway beating of chef Jie Cai 'Jacky' Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMimwhBVV95cUxNb0JzMUlJcWFoZVMwREJqOXkzM3pUZGNWSTlHMWxhOWV4eEt1cjVsd3l6NkhwTjA4NnRyZHJMWGJ0ZWZSMThGZUpPR2gzb1JYMVl3Y3FjT0JCX3l0UG92cGQycE1IZlYtWHE4b3ExdEs0a1BDUWtROWpxOFJ2V04zOHctdlk5Tm1GbDBnRkF0T185a2t2Mm1oNm15cFlLRGlEZDVBUTMtcVhxUHNLMWdhYmFwejlucEN3bFBZT19BbHRINXpPR2hXVDRzT1hyWmhMRnF2aVBVeFN4eVBtR1pXZjBhLUVxQkZGR0FCSEoyejB2T082bTV5Mm04Z1F6UDdDdlY2b0oyaEJCSDQ3b2pHR3dPM3VaWGR4OGNiZFlROXhmcTFYVUF1c3NRWGlGT1dndWk4TzhNR25wSDBhdUozcW1BZEJ6aEJGU0VDaGdLTnV3b0oxdV8wOWQ1ekY5Q2RXQWxXNF9SVGJGcjBXMW1lR1JjWjVyeDNMR05oN2lLSnZaSlo4clFVdWY4cXQtM2t6MGhDSFE5RHFuNkhfUzhvbllUVFZjY1ZBRjJsODRzbHF1UnhOeVBFSUJ5UER0YUtiOWFyVk1MMFZrYUZuVnYxdlZaMTVUZ1dXbXUxN2gydkFXSm1FM0JIekhmSktNdWl6Q1NxckZTZFMtbHpPaUdFcGlnQUhiWTh2YjgxV0N4dUp3ZkZmVEpmQUxUZDFoUlpRRFc0WjBmdGJfOUM4M1BhWHVwRTd5Zk5lLUhjSkhmVmUtYi14aGVIMEtnTHBGajZxTHhvUHVWX01RVV92Rjdqa1RmYlcxbGZuVjZqRGw2SnpaQW9yb2pRTlZTcTYxdE8tQnFjMGpMUTl2Mi1oTGZkWVozbEp3Q3dJLVRCemxSUE9TUWhsTmppRkJlcUFDMXp1Ykc3SGtaMEw5bEI5bXFhSVI4WHV6V1B3dUlWSmEyN0VabkpDWlNJTDBlUW9UdUtpNk5EU0tBSFc5NUVuSnVsc1lCSWo3OF9jQzdydzhpMGUwZERRak1uNE9OQTFSdEZWYlo0WW9TVHZEejNPOEJDSFk4VDdXYUp5R2JoQ0xwMHpFeDRtWmhqTEFZTy14anFXRlhEQzBmTlZBVklWUWdxck1NUnBGejZSbWVoT3l2SXJzOWdsQ21nLUNhSGVxQTNUZmF5UFB2SEttLW82Szg4ZkxtWDlfdkpob2xmYXBiWWVucngzZDJucWk0b2RLZGhtdnBybXo5OHRXYnJMUU5iQi1pVF9KQzk1QXJBbUpRSWkyaDVwRzlNMnBqZk5LNndoTzUxYmpYYllWR3FjVFFIcjNtamFXNkZNMkdHSW9vSDFDeGlkX1FZWHJYSWpRdURhcU5CekdYV0s1Z05vajFLR19vSngwazVWcG9j?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T08:28:16-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "The New York Times",
+      "headline": "Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVNOaThYUmpBd2Zyc2ZKdVd6Z09XeGUzcGo3bkZ5WUhzNjEwX0F6LVNtVU96TjVYclVxWi1OT3RGLU5MZ3gtT2lDaEVaRk1USmJPa2tXTGtIUFNPQUtTOWV4UUFMNGxSaHZZbFZ0Rmg4RWdhY3hTRHR4bTJjZTlxUExuamhQaE5ZdjRzRnFuaw?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T08:28:16-08:00"
+    },
     {
       "date": "2026-12-15",
       "outlet": "The Guardian",
