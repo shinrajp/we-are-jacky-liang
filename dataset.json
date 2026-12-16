@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-16T15:06:13-08:00",
+  "last_updated": "2026-12-16T15:39:42-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-16T15:06:13-08:00",
-    "last_updated_display": "Dec 16, 2026, 3:06 PM PT",
+    "last_updated": "2026-12-16T15:39:42-08:00",
+    "last_updated_display": "Dec 16, 2026, 3:39 PM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -29,7 +29,7 @@
       "id": "fundraiser",
       "title": "Family fundraiser",
       "display": "$12.71M",
-      "value": 12713561,
+      "value": 12714542,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -44,7 +44,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~164K",
-      "value": 163534,
+      "value": 163552,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -2355,9 +2355,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12713561,
+          "value": 12714542,
           "unit": "USD",
-          "label": "$12,713,561 GoFundMe (page, Dec 16)",
+          "label": "$12,714,542 GoFundMe (page, Dec 16)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3143,9 +3143,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12713561,
+      "value": 12714542,
       "unit": "USD",
-      "label": "$12,713,561 raised of $11.1M goal (page retrieved Dec 16, 2026)",
+      "label": "$12,714,542 raised of $11.1M goal (page retrieved Dec 16, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3165,9 +3165,9 @@
       ]
     },
     "donations": {
-      "value": 163534,
+      "value": 163552,
       "unit": "donations",
-      "label": "About 164K donations (GoFundMe page, Dec 16; exact count 163,534)",
+      "label": "About 164K donations (GoFundMe page, Dec 16; exact count 163,552)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3401,6 +3401,94 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-16",
+      "outlet": "FOX 5 New York",
+      "headline": "NYPD fast-tracks 200 officers into subways after fatal Brooklyn beating of Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNa05QWFMtcXRKZWZYY3l5XzNyTkkxYzJPQ3ZBS1BQVDJib1QyWjBfY1kzQmxWMWdNdkRuQ3RNYV9sMnRyYTNfY1ZzZFdxRWNtaGZINHBNR3FnUW1ZVEHSAWNBVV95cUxPbFFCUEVqNzF5U1NhVEZ4QW9lUGw4MUc4MUgzTTFLSERiRk5PMjFITVprTnFNdEQ5OGRrRDNQS3JhNDlMWWRJQVM5MWZPNDRaRkxQeUFhM25rQ0ZwbXU5em9HN0U?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "outlet": "Time Magazine",
+      "headline": "Jacky Liang and the Value of Life in America",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLTlLVnlCOFAxR09HcTVsYVBVVXR3V2MzaGNPeGhFNVEwd3Vmdm52U1JmT19JLU5GSmxlRG5Iby0yTDVyX1c1UGRhZXVJNmo1Vm1ZU1FxOTcxRG1EbG1JUnl4SDRYb0JGS21pdWlOcm56QW5CNHBYUXBUREY5bzBEdmxUcEFqQ2ht?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "outlet": "New York Post",
+      "headline": "NYPD to deploy 200 more cops on subways in wake of Jacky Liang death",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTg4Tm5Bd29hRXZ6aUxULVN0ajExRTZlWWNSamoyOUhuN1R5SHdyeXRQbmlwSWI1NFl5S2JBbVZpUEw5T21vb0VxaFBsM0dXcUVWN3p3Vm1WV0s3MWdNNkpfNDlEeGFmNk1rUkJVQTBSQ2NMOWRUZUhYN1JWOXZMclBDSk5hQ1ZaRGdEbnlsZ095N3UyVi02YlM0SzlQVHh6Mk0yUUg2Uy1HdGc?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "BBC",
+      "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiUkZiU3BYZjRoRVM4TFlQTVVHN3J6Z1p2ZWxVRDlNakRhUkVabzBOVzdIMktBNTBmVEVvSTdDWUJ5S0hfMmR2dzVjNWtPZXBKUENxMkYxUDE1VGc?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "New York Post",
+      "headline": "New video of chef Jacky Liang shows how brutal NYC subway stomping attack began",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZy1FTU9xY2RIUElrZGlkNGlYeFdfbW9ybGw3WEExXzV0NG5wemp1YUVPdkpkZG9OalVHMW5xc0JaTHFHcm5adnQyRkdUUGhHaG0xR3ZNS3dBb2dXektwYTc1TlBPSXR4cE9Nc0dEZE9HMkE2MnV5ZnpidXdvY1JfOTFEVGNzcXBWYzhhenZpMXBzOUZmenU0d0g1RjlBaXp3ZE0tUVBlTl8xVXJRR1lLelpDT1dlQmVYc1E?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "ABC11 News",
+      "headline": "Jacky Liang | Brooklyn chef's death sparks rallies in NC, renewed push for stronger hate crime laws",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Rallies",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeThDS25UNW1kMmVYWkVZT1A1ajZjTFFmbW9GdFU3ZlV5QkVnZTNkcldaejlwVzUzT2JIWF9LRVNtdkJ2X0ItbUhEWUs0am40MS1ZMGpQXzdfWFVBd01BV3p2a2dVZGdDNU55aVhtNWJwN1RzelNZazJBS2MwWlpWR1dScGM4RjhhUS12MkkwcXBJX21WRHl4TG9BT3AyTVV0TW5RMkEyQS1INmZiVWd2ak5NX1pDOW5ibS1wUmd30gHDAUFVX3lxTE5wQ2ZCSlpIT0VJaDEyeG1CWE1Sd1JjS19JMFB3cUJUQ1Zzb0ZHc2YxN2FCaWJYTkwyRmd0cnFpd1AtOW93MW5sdi16NDFGZ05LWWJ6RWIxUjJsUlZHLTFDeHpfd3IzZHpPZkdWdTBYZnFsZWdZQ2x6VGkzMG53cDlsNVd1ZGlaRG5nVWF3ZmJKdDNvMzFaWVVacEJWTzFhcHNwQkZSMi16UWJGYzJMdGRBUnkwMFVRYzJSSkVsWXN6R3BCdw?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "WSJ",
+      "headline": "Opinion | Jacky Liang, Failing Families and Killer Kids",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVB0aGs1bjlGQTRFWmszTkRmSV9uSkM3dFBCa21qMERibF9HUm5qY2c4UWtGdFFTZDRXYUdrelZlYnBBYV96U0djR2dFNDQzd3hLVEIycUpSaWNQZk9hMDEzV3g3Y3NBZGktakJPaGxXdUxKR0RBaDdQdjd1UHpXdDNLUWJVZ0Nw?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "New York Post",
+      "headline": "Lawyer for teen girl charged in Jacky Liang subway killing blames beloved chef for his own murder",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYi1kS2NqcmRzWUI4RldVMHNBbG8zNzdacHd3bUxoUEtNejhCNGgyMGk3R2o3NE5PNENEQ0JMdk9VdzROSF9RaWMzaUh6aWRjRURoT25nOFo0TDRjVXhmOTZsUVBQZkE3NGNvellwUlFIY2pGTWFhc3ZlX2JtdlFzYldIaHJwTkp1MDJQMEh5YnBvbGRoMWtfTGpaRmlYVmdxUFpMRE05ZHl0YnN5VVlJdnh0OGdLd3hncnpPU2RMd1lLRFBHcXJxTDVHcUREQktSRVE?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
     {
       "date": "2026-12-16",
       "outlet": "CNN",
