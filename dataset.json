@@ -889,8 +889,8 @@
           "source_url": "https://www.fox5ny.com/video/fmc-nkt2gyfhkb740qje"
         },
         {
-          "source_name": "Watch on YouTube (CBS New York)",
-          "source_url": "https://www.youtube.com/watch?v=EKIFEp9vSgA"
+          "source_name": "Watch on YouTube (CBS News)",
+          "source_url": "https://www.youtube.com/watch?v=_c47tWj3wUk"
         },
         {
           "source_name": "Brooklyn DA press release (Dec 14, 2026)",
@@ -901,9 +901,9 @@
       "anchor": "tl-subway-video-2026-12-14",
       "video_card": {
         "poster": "thumbs/da-subway-cctv-2026-12-14.jpg",
-        "youtube_id": "EKIFEp9vSgA",
+        "youtube_id": "_c47tWj3wUk",
         "badge": "NEW · DA subway CCTV footage",
-        "credit": "Footage: Brooklyn DA's Office, via CBS New York; faces blurred by the DA",
+        "credit": "Footage: Brooklyn DA's Office, via CBS News; faces blurred by the DA",
         "warning": "Contains footage of the confrontation",
         "steps_title": "What the footage shows",
         "steps": [
