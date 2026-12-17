@@ -217,6 +217,18 @@
   ],
   "untranslated": [
     {
+      "text": "Is it enough? NYPD floods subways with 300 extra cops amid Jacky Liang death fallout",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
       "text": "Jacky Liang’s brutal injuries – including fractured skull – revealed after fatal NYC subway beating",
       "missing_in": [
         "zh-Hant",
@@ -589,6 +601,6 @@
       ]
     }
   ],
-  "untranslated_count": 31,
-  "generated_at": "2026-12-16T19:01:42-08:00"
+  "untranslated_count": 32,
+  "generated_at": "2026-12-16T19:52:06-08:00"
 }
