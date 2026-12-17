@@ -1,10 +1,10 @@
 {
   "needs_review": true,
-  "count": 20,
+  "count": 23,
   "by_kind": {
     "name_check_hold": 4,
-    "non_allowlisted_outlet": 14,
-    "top_story_or_timeline_candidate": 2
+    "non_allowlisted_outlet": 16,
+    "top_story_or_timeline_candidate": 3
   },
   "items": [
     {
@@ -186,9 +186,120 @@
       "published": "2026-12-14T15:29:20-08:00",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeThDS25UNW1kMmVYWkVZT1A1ajZjTFFmbW9GdFU3ZlV5QkVnZTNkcldaejlwVzUzT2JIWF9LRVNtdkJ2X0ItbUhEWUs0am40MS1ZMGpQXzdfWFVBd01BV3p2a2dVZGdDNU55aVhtNWJwN1RzelNZazJBS2MwWlpWR1dScGM4RjhhUS12MkkwcXBJX21WRHl4TG9BT3AyTVV0TW5RMkEyQS1INmZiVWd2ak5NX1pDOW5ibS1wUmd30gHDAUFVX3lxTE5wQ2ZCSlpIT0VJaDEyeG1CWE1Sd1JjS19JMFB3cUJUQ1Zzb0ZHc2YxN2FCaWJYTkwyRmd0cnFpd1AtOW93MW5sdi16NDFGZ05LWWJ6RWIxUjJsUlZHLTFDeHpfd3IzZHpPZkdWdTBYZnFsZWdZQ2x6VGkzMG53cDlsNVd1ZGlaRG5nVWF3ZmJKdDNvMzFaWVVacEJWTzFhcHNwQkZSMi16UWJGYzJMdGRBUnkwMFVRYzJSSkVsWXN6R3BCdw?oc=5",
       "reason": "possible timeline event"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 36,
+      "title": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing",
+      "outlet": "Washington Examiner",
+      "published": "2026-12-16T14:32:40-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVFnRm52UXIyYnkyRVk5bWJ3T2wzeGRTRWVBdjF1NWNDVXF3M3RZY1VTeTBxc0t6OFhDbzJTMDYxMFBpVHRrbHZuSm1Mb2RYWVFmb2VIaGhoRG5rdHlDRVUxUF9wZnpnTFNBT2N1YzJ2MlFWVklSTzByLUxUUHRsZVJOZ3FhRWZtQ1lqNXpMcmtjaDREX0NHbFptYURvU1R2MHc?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 37,
+      "title": "Hundreds rally in Oakland for National Jacky Liang Day",
+      "outlet": "The Oaklandside",
+      "published": "2026-12-14T11:45:28-08:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXlYclU5T3JGYmhUSk5LdnlyS3FuZmtaVEJZR3R2RmViM3E4NkFBTGhkMTg5TjZYUkVSNlcxV1ozdnY3dl9yb3VzTXQxbjRib0tjMGV6MVpWZzYyWTd2U3c1WGhxMG5zT1dwNTZFR1VrUXlOSl9pWkpwQXp0cXk1OVlZR05CWHRVX1dhOEVzcUhzTEtK?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "top_story_or_timeline_candidate",
+      "queue_index": 38,
+      "title": "17-year-old suspect in Jacky Liang subway murder to be tried as adult, Brooklyn judge rules",
+      "outlet": "New York Daily News",
+      "published": "2026-12-14T09:09:50-08:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnY2ODkzczI2VHZmTlZLV2YxbUdmVnZMck1MdTcxOHJCd0Y3NU9nMWdvcTlvTEVqbWJYdzlZUnhsM2F1Z2tIT3lEdi14Xy1GUld4a1FhYmE4TXlyYzRmeXZMSUJ5LWVHdG9lX0xwcEJEOEdXcWFzWk5xa0JNOUNrR0NHeDNUQ2QwZ1lQSnQzcFJxdVZYTHV0U0JlbDFuMkpZN0lhVFV6dU12WXVuSURCTUVsRl9wck0?oc=5",
+      "reason": "possible top story / timeline event (top-tier outlet)"
     }
   ],
   "untranslated": [
+    {
+      "text": "Jacky Liang’s brutal injuries – including fractured skull – revealed after fatal NYC subway beating",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "FULL: Brooklyn DA reveals new information in Jacky Jie Cai Liang case",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "New video shows Jacky Liang beating suspects slip through subway door as lawyers say murder ‘started as a fare beat’",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Brooklyn DA gives update on Jacky Liang murder case | FULL NEWS CONFERENCE",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "17-year-old suspect in Jacky Liang subway murder to be tried as adult, Brooklyn judge rules",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Teen charged as an adult in Jacky Liang’s killing could face life in prison, DA says",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Asian communities grapple with fears of hate following killing of Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "NYPD fast-tracks 200 officers into subways after fatal Brooklyn beating of Jacky Liang",
       "missing_in": [
@@ -478,6 +589,6 @@
       ]
     }
   ],
-  "untranslated_count": 24,
-  "generated_at": "2026-12-16T15:39:43-08:00"
+  "untranslated_count": 31,
+  "generated_at": "2026-12-16T19:01:42-08:00"
 }
