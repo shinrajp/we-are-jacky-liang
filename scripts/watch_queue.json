@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-17T04:04:09-08:00",
+  "updated_at": "2026-12-17T13:38:28-08:00",
   "items": [
     {
       "category": "misinformation_or_factcheck",
@@ -404,6 +404,35 @@
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTHRTbHVOR2szaXNta0JHZC05WEFrdWRyNUpNaGloUXNvaWxPNFp2RjlRd2dnY2xuU2JxVlZDZG1xM1lBZ3R3TExUUGh4YUh2eVprNjhibm5tQmUzREpLQ2NmTk5xUy03bW5yeDVNSlFvSjNFSE1QX2xZQ3dVNnVWZVdaSjJsckhrZXkwdURSLUJyczhVWVBGOW9hYXk4NG5tN2FCRmc2ZVhGM0V3dUNyeXRTNm5TLU9seEtLYThReGpfdEJadXZRZlV4TWNMUDM4SGxFMWhHdl81RG5yQk93T1pTVHJmZl9ZV0JJYV81NlJDN2JFZGNPWmQ1cGdEZnda0gGGAkFVX3lxTFBNVlBJNTlZNnhEVHZoRlFMd2t6UDE4V0VBRjF1UUNOVFhpN3dGT3pIM2ZsNTdOVDNVSnhnWFJBNGpVXzV6QWJzOXViTUtiYzFSVWVud0hRSmNWS1VhdmVDNGsyamh0enREcEdKZXJiS1VHTk10WC1ZZkZSYVV3eENUdVAwamszQW42Y1BIVzZuNTBfem9BbXFLcmhjeklETnJFOXVSaXFqclZteW0tOWxXZ19qbHFwN2dLR205bVc3R2ZfbFI2VTJxZExBRTFmRGkxTWRnTklURHNkc1IwQkhPeVBneHJiaGFQVXNOdlgwekxFcm1pNkhBdlhZZFZ5YTFjckRNaEE?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-17T04:03:10-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "misinformation_or_factcheck",
+      "title": "Azealia Banks Calls Jacky Liang Beating 'So Bad' Despite Past Rant About The Slain Chef",
+      "outlet": "Complex",
+      "published": "2026-12-17T13:12:52-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0RmVXIzdnFySU1HbnlGdTUwc1l4T1dBclVKTVJ6YXNZZXdrZzFKdUJDYUk4TnpMdjJMajJMT2JMMWR5XzZZa0NiOEx6b3drNjhSZWlaOVJ3dmstSi1kT01kY0x4YzlTMDVXdE1jN19yRXVIT1gzZ0NrQzhZOUZqYl9OQXRfZjF4?oc=5",
+      "detected_at": "2026-12-17T13:38:25-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_name_check_hold",
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "NewsCord",
+      "published": "2026-12-17T11:37:51-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeUlESVJhSzBVRGpYVkZRNjVOemRCc2IxSFhGTjdsOEVBR3RMU3dVVFZEZ3JQWjExRTBFMzQ3N0tidmxHWUJIbzI0djJ0XzF0Nl9lZ0JEaHIyM1FFT044TklXSXBDeUk1RzNRVFVhRHZ0QlhkcUZIczZscC1TbmZWT3FISFhYNDlteGstRG9rMmY3TGtiVTJVVmVLRTZkcEk5ek1VSmYwMnF4eGxDcXlQbnJIMVNMeUJLOVpKbmpKeFNoUm1lb1pGQ3pBd3dfaV9zbHFXRGxhWnQ?oc=5",
+      "reason": "headline may name a minor; not published, title not stored",
+      "detected_at": "2026-12-17T13:37:20-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_key_event",
+      "title": "Anger grows as young suspects in Jacky Liang case head to Brooklyn Family Court",
+      "outlet": "FOX 5 New York",
+      "published": "2026-12-17T03:43:40-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yNUFOVDZmV0N5d1hPaWVPNHVBRjVaUHRzTHBtUC1YelNndXpIcGxSQ2pmNFFjcUhUV19OWlVpM2QwQW5YT0NYbHN0akFwVVY5X216dnR2UVFpckc3ZmfSAWNBVV95cUxOU1c4WldBTXp5UUZhOXJWQkF1NF9QQnI5aGh3akpxNnhyd1pCMl90alZoMlB5SC1iWVBwc0l6bDFLcjFyYmpkYUxSN3VZdW1XUG04TkdxRUxYZ21rRTM5NVZwUUU?oc=5",
+      "reason": "possible timeline event",
+      "detected_at": "2026-12-17T13:37:20-08:00",
       "review_status": "pending_editorial_review"
     }
   ]

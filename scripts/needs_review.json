@@ -1,10 +1,11 @@
 {
   "needs_review": true,
-  "count": 24,
+  "count": 27,
   "by_kind": {
-    "name_check_hold": 4,
+    "name_check_hold": 5,
     "non_allowlisted_outlet": 17,
-    "top_story_or_timeline_candidate": 3
+    "top_story_or_timeline_candidate": 4,
+    "fact_check_candidate": 1
   },
   "items": [
     {
@@ -222,9 +223,119 @@
       "published": "2026-12-17T01:39:13-08:00",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTHRTbHVOR2szaXNta0JHZC05WEFrdWRyNUpNaGloUXNvaWxPNFp2RjlRd2dnY2xuU2JxVlZDZG1xM1lBZ3R3TExUUGh4YUh2eVprNjhibm5tQmUzREpLQ2NmTk5xUy03bW5yeDVNSlFvSjNFSE1QX2xZQ3dVNnVWZVdaSjJsckhrZXkwdURSLUJyczhVWVBGOW9hYXk4NG5tN2FCRmc2ZVhGM0V3dUNyeXRTNm5TLU9seEtLYThReGpfdEJadXZRZlV4TWNMUDM4SGxFMWhHdl81RG5yQk93T1pTVHJmZl9ZV0JJYV81NlJDN2JFZGNPWmQ1cGdEZnda0gGGAkFVX3lxTFBNVlBJNTlZNnhEVHZoRlFMd2t6UDE4V0VBRjF1UUNOVFhpN3dGT3pIM2ZsNTdOVDNVSnhnWFJBNGpVXzV6QWJzOXViTUtiYzFSVWVud0hRSmNWS1VhdmVDNGsyamh0enREcEdKZXJiS1VHTk10WC1ZZkZSYVV3eENUdVAwamszQW42Y1BIVzZuNTBfem9BbXFLcmhjeklETnJFOXVSaXFqclZteW0tOWxXZ19qbHFwN2dLR205bVc3R2ZfbFI2VTJxZExBRTFmRGkxTWRnTklURHNkc1IwQkhPeVBneHJiaGFQVXNOdlgwekxFcm1pNkhBdlhZZFZ5YTFjckRNaEE?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "fact_check_candidate",
+      "queue_index": 40,
+      "title": "Azealia Banks Calls Jacky Liang Beating 'So Bad' Despite Past Rant About The Slain Chef",
+      "outlet": "Complex",
+      "published": "2026-12-17T13:12:52-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0RmVXIzdnFySU1HbnlGdTUwc1l4T1dBclVKTVJ6YXNZZXdrZzFKdUJDYUk4TnpMdjJMajJMT2JMMWR5XzZZa0NiOEx6b3drNjhSZWlaOVJ3dmstSi1kT01kY0x4YzlTMDVXdE1jN19yRXVIT1gzZ0NrQzhZOUZqYl9OQXRfZjF4?oc=5"
+    },
+    {
+      "kind": "name_check_hold",
+      "queue_index": 41,
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "NewsCord",
+      "published": "2026-12-17T11:37:51-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeUlESVJhSzBVRGpYVkZRNjVOemRCc2IxSFhGTjdsOEVBR3RMU3dVVFZEZ3JQWjExRTBFMzQ3N0tidmxHWUJIbzI0djJ0XzF0Nl9lZ0JEaHIyM1FFT044TklXSXBDeUk1RzNRVFVhRHZ0QlhkcUZIczZscC1TbmZWT3FISFhYNDlteGstRG9rMmY3TGtiVTJVVmVLRTZkcEk5ek1VSmYwMnF4eGxDcXlQbnJIMVNMeUJLOVpKbmpKeFNoUm1lb1pGQ3pBd3dfaV9zbHFXRGxhWnQ?oc=5",
+      "reason": "headline may name a minor; not published, title not stored"
+    },
+    {
+      "kind": "top_story_or_timeline_candidate",
+      "queue_index": 42,
+      "title": "Anger grows as young suspects in Jacky Liang case head to Brooklyn Family Court",
+      "outlet": "FOX 5 New York",
+      "published": "2026-12-17T03:43:40-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yNUFOVDZmV0N5d1hPaWVPNHVBRjVaUHRzTHBtUC1YelNndXpIcGxSQ2pmNFFjcUhUV19OWlVpM2QwQW5YT0NYbHN0akFwVVY5X216dnR2UVFpckc3ZmfSAWNBVV95cUxOU1c4WldBTXp5UUZhOXJWQkF1NF9QQnI5aGh3akpxNnhyd1pCMl90alZoMlB5SC1iWVBwc0l6bDFLcjFyYmpkYUxSN3VZdW1XUG04TkdxRUxYZ21rRTM5NVZwUUU?oc=5",
+      "reason": "possible timeline event"
     }
   ],
   "untranslated": [
+    {
+      "text": "Brooklyn couple hands out sandwiches to Jacky Liang protesters outside courthouse",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Judge to decide if 15-year-old suspect in Jacky Liang beating can be released from custody",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Eileen Gu, the death of Jacky Liang, and a social media backlash in China",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Anger grows as young suspects in Jacky Liang case head to Brooklyn Family Court",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Judge weighs release of 15-year-old girl charged in Jacky Liang subway beating",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "FBI NYC Director Barnacle says feds are looking into Jacky Liang killing amid subway violence",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Jacky Liang looks like me. I know why he was targeted | Opinion",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "Jacky Liang subway beating: 15-year-old suspect returns to Brooklyn court Thursday",
       "missing_in": [
@@ -622,6 +733,6 @@
       ]
     }
   ],
-  "untranslated_count": 33,
-  "generated_at": "2026-12-17T04:04:09-08:00"
+  "untranslated_count": 40,
+  "generated_at": "2026-12-17T13:38:28-08:00"
 }
