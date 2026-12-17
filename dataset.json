@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-16T08:29:31-08:00",
+  "last_updated": "2026-12-16T19:15:29-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-16T08:29:31-08:00",
-    "last_updated_display": "Dec 16, 2026, 8:29 AM PT",
+    "last_updated": "2026-12-16T19:15:29-08:00",
+    "last_updated_display": "Dec 16, 2026, 7:15 PM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -22,14 +22,14 @@
       "Boston Dec 12 confrontation (@choeshow): social video only; not reported by Boston Globe/CBS/NBC Boston or police as of Dec 13 12:30 AM PT.",
       "Caltrain Dec 10 incident (@Olivershao): victim-reported; no police agency or local-news confirmation found as of Dec 13 12:30 AM PT."
     ],
-    "news_rss_cutoff": "2026-12-13T14:01:50-08:00"
+    "news_rss_cutoff": "2026-12-16T07:00:43-08:00"
   },
   "key_metrics": [
     {
       "id": "fundraiser",
       "title": "Family fundraiser",
-      "display": "$12.68M",
-      "value": 12679180,
+      "display": "$12.72M",
+      "value": 12719723,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -43,8 +43,8 @@
     {
       "id": "donations",
       "title": "Donations",
-      "display": "~163K",
-      "value": 163340,
+      "display": "~164K",
+      "value": 163656,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -889,8 +889,8 @@
           "source_url": "https://www.fox5ny.com/video/fmc-nkt2gyfhkb740qje"
         },
         {
-          "source_name": "Watch on YouTube (CBS New York)",
-          "source_url": "https://www.youtube.com/watch?v=EKIFEp9vSgA"
+          "source_name": "Watch on YouTube (CBS News)",
+          "source_url": "https://www.youtube.com/watch?v=_c47tWj3wUk"
         },
         {
           "source_name": "Brooklyn DA press release (Dec 14, 2026)",
@@ -901,9 +901,9 @@
       "anchor": "tl-subway-video-2026-12-14",
       "video_card": {
         "poster": "thumbs/da-subway-cctv-2026-12-14.jpg",
-        "youtube_id": "EKIFEp9vSgA",
+        "youtube_id": "_c47tWj3wUk",
         "badge": "NEW · DA subway CCTV footage",
-        "credit": "Footage: Brooklyn DA's Office, via CBS New York; faces blurred by the DA",
+        "credit": "Footage: Brooklyn DA's Office, via CBS News; faces blurred by the DA",
         "warning": "Contains footage of the confrontation",
         "steps_title": "What the footage shows",
         "steps": [
@@ -2355,9 +2355,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12679180,
+          "value": 12719723,
           "unit": "USD",
-          "label": "$12,679,180 GoFundMe (page, Dec 15)",
+          "label": "$12,719,723 GoFundMe (page, Dec 16)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3143,9 +3143,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12679180,
+      "value": 12719723,
       "unit": "USD",
-      "label": "$12,679,180 raised of $11.1M goal (page retrieved Dec 15, 2026)",
+      "label": "$12,719,723 raised of $11.1M goal (page retrieved Dec 16, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3165,9 +3165,9 @@
       ]
     },
     "donations": {
-      "value": 163340,
+      "value": 163656,
       "unit": "donations",
-      "label": "About 163K donations (GoFundMe page, Dec 16; exact count 163,340)",
+      "label": "About 164K donations (GoFundMe page, Dec 16; exact count 163,656)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3264,7 +3264,7 @@
         ]
       }
     ],
-    "as_of": "2026-12-16T08:03-08:00"
+    "as_of": "2026-12-16T19:15-08:00"
   },
   "nypd_policy_changes": [
     {
@@ -3401,6 +3401,171 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-14",
+      "outlet": "New York Post",
+      "headline": "Jacky Liang’s brutal injuries – including fractured skull – revealed after fatal NYC subway beating",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVUFZRVZBb1Y1Y2pDNUROTnBya2RvN05GYkJaeFU0TTVSTUZoeUlBbTQ0S2ZJMThfR2w3TU13UUpZZHNoN29jVUVWRV9xcjBFYlozeWhFNUhXbzFnRElRTkF0SlFXb0NORzFyM01XUThucUpNWWQ2Tk5nMzVydDlsSnNXZm05ZHNwU0tWeHNPelgweVl6NjliY0VLRWxMeXZsX2YxS1QwNGlFY1lrUXNZTEk5YU5STEZFLUhWekZlbnlLOWlfUzR0RGxGSHZrdw?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T19:00:43-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "The Hill",
+      "headline": "FULL: Brooklyn DA reveals new information in Jacky Jie Cai Liang case",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFBLZ0lDdG0zTXpqNTdJemI1R1BUMUhBSHF5c0pnakptZnQ1NW5ObTM5OUc0V01pZ2U3LWJ0eWJEVU9LYndQbkRmcEh0VU0zUWk2bG9DSEwwZWdZVXhvWHlQSWJNNkppbTJHLVYtX1UwV3NsbHVtNkVjMElFem1QZU1vLXFERlRZdFpuRXMwSmZvSXZZSmVvenVJejhoZW5ZVmVUa0ZOVUtSVm13N25NdUFmTdIBuAFBVV95cUxNRmJmeTNVV3Jsa3BTSGpuSkEtSEZuNVRLYXlMcjRmYjFwYmRGWS1PeEhlZjF6TDRVdi1memlXQlRPMjBDOWI4SENqUFdTQmtoTWdnanFnY1ZuRjc0dzU2MzZ2ajMydERrTDZNMzUySV9DWmhMLXRycmU0bTlReG8xd0JvbkQ2U1l4SmxQSkN0SE5QRS1DT2dWNkc2VEhJbGd3Wkl3TF9GV2RWWm5kdWI0R3ZKaGJEeVZK?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T19:00:43-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "New York Post",
+      "headline": "New video shows Jacky Liang beating suspects slip through subway door as lawyers say murder ‘started as a fare beat’",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZjJicDlvRjVXRVZPZERDcTJNQXZoZXFHdzY4aGR5THNzUmI5NS1sdkdnckU0ZXdsSEptNGM5ZVVNcHB6eGpwNFFoQ1dIcm81RHpheV9IbDd3NUQ2ako4U0VFU0ktSUFoUWNBcngzWVFXR29jcmV5TnlLckJkYzdWZnF1ZXpZR2VkTXJWRC1KMElFLUtWZHJfcTg2dDY1TTB0VDE0VlNibXlTTGZ6Y1BtZk5OaHltdnVLMXBiUDVfcUsyY3VKR003dndSc1VSakZ1c21BTkxUY0hZZmktY2JxRHVsbDR0blU?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T19:00:43-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "FOX 5 New York",
+      "headline": "Brooklyn DA gives update on Jacky Liang murder case | FULL NEWS CONFERENCE",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjMW8zeWtieDFoSTRuYTJ1YXVFT3o4Q25OdnJETjNSU3VfcUxhdU1kTE4yU0h0bkVEUEZnYTRvRERXSmNVZ01uMXowQ0Z1SlhJZEsxZ29iSDRUNWZtMWfSAWNBVV95cUxPYUk3LTEtR1BZRjRnTGVQWmFsRDNxbGZSMmJlSElvYk94dzMyRFRsd1hRWDBicF9ZdEVoN2lEd1pTTXpiMWFyZWM3aTdaUjlMbmxORTl4c3JwX050X3J1TVVyeFU?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T19:00:43-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "New York Daily News",
+      "headline": "17-year-old suspect in Jacky Liang subway murder to be tried as adult, Brooklyn judge rules",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnY2ODkzczI2VHZmTlZLV2YxbUdmVnZMck1MdTcxOHJCd0Y3NU9nMWdvcTlvTEVqbWJYdzlZUnhsM2F1Z2tIT3lEdi14Xy1GUld4a1FhYmE4TXlyYzRmeXZMSUJ5LWVHdG9lX0xwcEJEOEdXcWFzWk5xa0JNOUNrR0NHeDNUQ2QwZ1lQSnQzcFJxdVZYTHV0U0JlbDFuMkpZN0lhVFV6dU12WXVuSURCTUVsRl9wck0?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T19:00:43-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "CNN",
+      "headline": "Teen charged as an adult in Jacky Liang’s killing could face life in prison, DA says",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4VTRUYV9hNFlBQ0p6Q1JVcUxVQkY0bWJSYzR5T3h3MnQwTVNQcjRKYmR1TTVCS20ydWVYU2xQc3dsSFkyZHd3cEZXSDJuZGRVd2dvY3ZWQWxrb1A4dGJNMktsTEVhaUlkbW4xQ1Zn?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T19:00:43-08:00"
+    },
+    {
+      "date": "2026-12-13",
+      "outlet": "NPR",
+      "headline": "Asian communities grapple with fears of hate following killing of Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnpUeHB4V05QQ2tUQnFfckQ1ZTUtYnpIbi1FSUVJdmM3WHB0bXZTNGJOamZCUkttTGN2a3F0ZnlVb1ZOS2hQQ1dmUDdZV0Y1NkFMU0Zodk1zb0ZJU3lGQlhzTkxMbXp6SGhnbnRoZG5OWE5rb2NGZ2pNS0ktaERESzVZVzNWaGNfS1RHdnZvSW5UMlBsMEtGcTl6dFZoUzBXQ3JMUV9hbVpBal9jRlpzR3BwdUplc2tMRWdwS3p2dw?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T19:00:43-08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "outlet": "FOX 5 New York",
+      "headline": "NYPD fast-tracks 200 officers into subways after fatal Brooklyn beating of Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNa05QWFMtcXRKZWZYY3l5XzNyTkkxYzJPQ3ZBS1BQVDJib1QyWjBfY1kzQmxWMWdNdkRuQ3RNYV9sMnRyYTNfY1ZzZFdxRWNtaGZINHBNR3FnUW1ZVEHSAWNBVV95cUxPbFFCUEVqNzF5U1NhVEZ4QW9lUGw4MUc4MUgzTTFLSERiRk5PMjFITVprTnFNdEQ5OGRrRDNQS3JhNDlMWWRJQVM5MWZPNDRaRkxQeUFhM25rQ0ZwbXU5em9HN0U?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "outlet": "Time Magazine",
+      "headline": "Jacky Liang and the Value of Life in America",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLTlLVnlCOFAxR09HcTVsYVBVVXR3V2MzaGNPeGhFNVEwd3Vmdm52U1JmT19JLU5GSmxlRG5Iby0yTDVyX1c1UGRhZXVJNmo1Vm1ZU1FxOTcxRG1EbG1JUnl4SDRYb0JGS21pdWlOcm56QW5CNHBYUXBUREY5bzBEdmxUcEFqQ2ht?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-16",
+      "outlet": "New York Post",
+      "headline": "NYPD to deploy 200 more cops on subways in wake of Jacky Liang death",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTg4Tm5Bd29hRXZ6aUxULVN0ajExRTZlWWNSamoyOUhuN1R5SHdyeXRQbmlwSWI1NFl5S2JBbVZpUEw5T21vb0VxaFBsM0dXcUVWN3p3Vm1WV0s3MWdNNkpfNDlEeGFmNk1rUkJVQTBSQ2NMOWRUZUhYN1JWOXZMclBDSk5hQ1ZaRGdEbnlsZ095N3UyVi02YlM0SzlQVHh6Mk0yUUg2Uy1HdGc?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "BBC",
+      "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiUkZiU3BYZjRoRVM4TFlQTVVHN3J6Z1p2ZWxVRDlNakRhUkVabzBOVzdIMktBNTBmVEVvSTdDWUJ5S0hfMmR2dzVjNWtPZXBKUENxMkYxUDE1VGc?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "New York Post",
+      "headline": "New video of chef Jacky Liang shows how brutal NYC subway stomping attack began",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZy1FTU9xY2RIUElrZGlkNGlYeFdfbW9ybGw3WEExXzV0NG5wemp1YUVPdkpkZG9OalVHMW5xc0JaTHFHcm5adnQyRkdUUGhHaG0xR3ZNS3dBb2dXektwYTc1TlBPSXR4cE9Nc0dEZE9HMkE2MnV5ZnpidXdvY1JfOTFEVGNzcXBWYzhhenZpMXBzOUZmenU0d0g1RjlBaXp3ZE0tUVBlTl8xVXJRR1lLelpDT1dlQmVYc1E?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "ABC11 News",
+      "headline": "Jacky Liang | Brooklyn chef's death sparks rallies in NC, renewed push for stronger hate crime laws",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Rallies",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeThDS25UNW1kMmVYWkVZT1A1ajZjTFFmbW9GdFU3ZlV5QkVnZTNkcldaejlwVzUzT2JIWF9LRVNtdkJ2X0ItbUhEWUs0am40MS1ZMGpQXzdfWFVBd01BV3p2a2dVZGdDNU55aVhtNWJwN1RzelNZazJBS2MwWlpWR1dScGM4RjhhUS12MkkwcXBJX21WRHl4TG9BT3AyTVV0TW5RMkEyQS1INmZiVWd2ak5NX1pDOW5ibS1wUmd30gHDAUFVX3lxTE5wQ2ZCSlpIT0VJaDEyeG1CWE1Sd1JjS19JMFB3cUJUQ1Zzb0ZHc2YxN2FCaWJYTkwyRmd0cnFpd1AtOW93MW5sdi16NDFGZ05LWWJ6RWIxUjJsUlZHLTFDeHpfd3IzZHpPZkdWdTBYZnFsZWdZQ2x6VGkzMG53cDlsNVd1ZGlaRG5nVWF3ZmJKdDNvMzFaWVVacEJWTzFhcHNwQkZSMi16UWJGYzJMdGRBUnkwMFVRYzJSSkVsWXN6R3BCdw?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "WSJ",
+      "headline": "Opinion | Jacky Liang, Failing Families and Killer Kids",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVB0aGs1bjlGQTRFWmszTkRmSV9uSkM3dFBCa21qMERibF9HUm5qY2c4UWtGdFFTZDRXYUdrelZlYnBBYV96U0djR2dFNDQzd3hLVEIycUpSaWNQZk9hMDEzV3g3Y3NBZGktakJPaGxXdUxKR0RBaDdQdjd1UHpXdDNLUWJVZ0Nw?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "New York Post",
+      "headline": "Lawyer for teen girl charged in Jacky Liang subway killing blames beloved chef for his own murder",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Legal",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYi1kS2NqcmRzWUI4RldVMHNBbG8zNzdacHd3bUxoUEtNejhCNGgyMGk3R2o3NE5PNENEQ0JMdk9VdzROSF9RaWMzaUh6aWRjRURoT25nOFo0TDRjVXhmOTZsUVBQZkE3NGNvellwUlFIY2pGTWFhc3ZlX2JtdlFzYldIaHJwTkp1MDJQMEh5YnBvbGRoMWtfTGpaRmlYVmdxUFpMRE05ZHl0YnN5VVlJdnh0OGdLd3hncnpPU2RMd1lLRFBHcXJxTDVHcUREQktSRVE?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-16T15:38:14-08:00"
+    },
     {
       "date": "2026-12-16",
       "outlet": "CNN",

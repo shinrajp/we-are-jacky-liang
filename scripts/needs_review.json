@@ -1,10 +1,10 @@
 {
   "needs_review": true,
-  "count": 16,
+  "count": 23,
   "by_kind": {
     "name_check_hold": 4,
-    "non_allowlisted_outlet": 11,
-    "top_story_or_timeline_candidate": 1
+    "non_allowlisted_outlet": 16,
+    "top_story_or_timeline_candidate": 3
   },
   "items": [
     {
@@ -150,9 +150,252 @@
       "published": "2026-12-14T22:49:41-08:00",
       "url": "https://news.google.com/rss/articles/CBMimwhBVV95cUxNb0JzMUlJcWFoZVMwREJqOXkzM3pUZGNWSTlHMWxhOWV4eEt1cjVsd3l6NkhwTjA4NnRyZHJMWGJ0ZWZSMThGZUpPR2gzb1JYMVl3Y3FjT0JCX3l0UG92cGQycE1IZlYtWHE4b3ExdEs0a1BDUWtROWpxOFJ2V04zOHctdlk5Tm1GbDBnRkF0T185a2t2Mm1oNm15cFlLRGlEZDVBUTMtcVhxUHNLMWdhYmFwejlucEN3bFBZT19BbHRINXpPR2hXVDRzT1hyWmhMRnF2aVBVeFN4eVBtR1pXZjBhLUVxQkZGR0FCSEoyejB2T082bTV5Mm04Z1F6UDdDdlY2b0oyaEJCSDQ3b2pHR3dPM3VaWGR4OGNiZFlROXhmcTFYVUF1c3NRWGlGT1dndWk4TzhNR25wSDBhdUozcW1BZEJ6aEJGU0VDaGdLTnV3b0oxdV8wOWQ1ekY5Q2RXQWxXNF9SVGJGcjBXMW1lR1JjWjVyeDNMR05oN2lLSnZaSlo4clFVdWY4cXQtM2t6MGhDSFE5RHFuNkhfUzhvbllUVFZjY1ZBRjJsODRzbHF1UnhOeVBFSUJ5UER0YUtiOWFyVk1MMFZrYUZuVnYxdlZaMTVUZ1dXbXUxN2gydkFXSm1FM0JIekhmSktNdWl6Q1NxckZTZFMtbHpPaUdFcGlnQUhiWTh2YjgxV0N4dUp3ZkZmVEpmQUxUZDFoUlpRRFc0WjBmdGJfOUM4M1BhWHVwRTd5Zk5lLUhjSkhmVmUtYi14aGVIMEtnTHBGajZxTHhvUHVWX01RVV92Rjdqa1RmYlcxbGZuVjZqRGw2SnpaQW9yb2pRTlZTcTYxdE8tQnFjMGpMUTl2Mi1oTGZkWVozbEp3Q3dJLVRCemxSUE9TUWhsTmppRkJlcUFDMXp1Ykc3SGtaMEw5bEI5bXFhSVI4WHV6V1B3dUlWSmEyN0VabkpDWlNJTDBlUW9UdUtpNk5EU0tBSFc5NUVuSnVsc1lCSWo3OF9jQzdydzhpMGUwZERRak1uNE9OQTFSdEZWYlo0WW9TVHZEejNPOEJDSFk4VDdXYUp5R2JoQ0xwMHpFeDRtWmhqTEFZTy14anFXRlhEQzBmTlZBVklWUWdxck1NUnBGejZSbWVoT3l2SXJzOWdsQ21nLUNhSGVxQTNUZmF5UFB2SEttLW82Szg4ZkxtWDlfdkpob2xmYXBiWWVucngzZDJucWk0b2RLZGhtdnBybXo5OHRXYnJMUU5iQi1pVF9KQzk1QXJBbUpRSWkyaDVwRzlNMnBqZk5LNndoTzUxYmpYYllWR3FjVFFIcjNtamFXNkZNMkdHSW9vSDFDeGlkX1FZWHJYSWpRdURhcU5CekdYV0s1Z05vajFLR19vSngwazVWcG9j?oc=5",
       "reason": "possible timeline event"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 32,
+      "title": "Why Jacky Liang’s Murder Cuts So Deep",
+      "outlet": "Columbia University",
+      "published": "2026-12-16T11:06:47-08:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pS3pVdDh2NGNaNHJIUjhBNE1WQ1NaYmpTRExORUgtQW5ndEVnTXAwUkl2ZUstQkVFMS1vdDFRUmJJN3Z2Rkx6b3FmelZJRGFlaE1EUVNiS2dURnFadlVzVUxyZmdMY3Q1M1M4MmZmbnhYTHpydmc?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 33,
+      "title": "Why the Jacky Liang Case Is Raising Questions About How NYC Schools Report Violence",
+      "outlet": "Latin Times",
+      "published": "2026-12-16T08:23:50-08:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0JXZnFEZVBDbERsQ1pzenpsZlYyUHZuRi03RndFbXVOWW53N2FkeFpWVnJZOGJ1RWpzQkhCcW5aZHUwUUVzX2UwcFRnWlp3NmhzVzNKRU0tTHNpN3VwZ1FNM1U3dTU3cjgwUHBvRDBndklHcldCSWxsR0hRRThOSnlpX3UxN3g1SVh5UVlBZXlfUQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 34,
+      "title": "Subway video reveals moments before chef Jacky Liang’s fatal beating: What the new footage shows",
+      "outlet": "Clarin.com",
+      "published": "2026-12-15T07:20:39-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeC0yQUpMZmg5eHRXd003Z052djNaYXpjM1JYUE8xV1dwNlRGMzBVb3JSMENiNnpGUUdIVUdDVWFkZk12bmc3U2JjN0g5a0sxSmxZWDZsRUt0SnpRVDU1TVJ0OEdMZWxCRWpubTk0WTM4VXRhUWlzWVVDczBJdDZRX1d6a0M1MDREWGlOcUlWWEpkVHNLbTlhN1BnVV84bG9IU2NLX2I2UFVvWVMtUHFBWWJTRXJZbDV1d2E0VEdkRnJFa3k2cE9EWFRSLXRTWkdsTXZlbTB6dllzOWfSAeABQVVfeXFMTjNuXzVycE1SZnhYR2oyMEdWbU5NamxCeEpVU2g2d3NRUVMzc3ZFMGVOZG9HcHBjdzdnZV91Y0QtSUR2d3VHWHo4cm9nWm1XSHktbklaYk1ZcXFJTjFweVZQM2tYdWtBT2dxSkhkcWFDdXYtamViY2pyanhPY2RzTkRSWmdjdVBlZm1qVDVvS2RCM1pHSm4yRGExbEtpeUc0VUxTRXZqSk8yd3N3aTFHZ3pBVnYzMWhuMk9zaGNjMUN3VFJ2NDdRTFF1YlppNUEyV0pKYU1lY1hTbGVFbUljZ3M?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "top_story_or_timeline_candidate",
+      "queue_index": 35,
+      "title": "Jacky Liang | Brooklyn chef's death sparks rallies in NC, renewed push for stronger hate crime laws",
+      "outlet": "ABC11 News",
+      "published": "2026-12-14T15:29:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeThDS25UNW1kMmVYWkVZT1A1ajZjTFFmbW9GdFU3ZlV5QkVnZTNkcldaejlwVzUzT2JIWF9LRVNtdkJ2X0ItbUhEWUs0am40MS1ZMGpQXzdfWFVBd01BV3p2a2dVZGdDNU55aVhtNWJwN1RzelNZazJBS2MwWlpWR1dScGM4RjhhUS12MkkwcXBJX21WRHl4TG9BT3AyTVV0TW5RMkEyQS1INmZiVWd2ak5NX1pDOW5ibS1wUmd30gHDAUFVX3lxTE5wQ2ZCSlpIT0VJaDEyeG1CWE1Sd1JjS19JMFB3cUJUQ1Zzb0ZHc2YxN2FCaWJYTkwyRmd0cnFpd1AtOW93MW5sdi16NDFGZ05LWWJ6RWIxUjJsUlZHLTFDeHpfd3IzZHpPZkdWdTBYZnFsZWdZQ2x6VGkzMG53cDlsNVd1ZGlaRG5nVWF3ZmJKdDNvMzFaWVVacEJWTzFhcHNwQkZSMi16UWJGYzJMdGRBUnkwMFVRYzJSSkVsWXN6R3BCdw?oc=5",
+      "reason": "possible timeline event"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 36,
+      "title": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing",
+      "outlet": "Washington Examiner",
+      "published": "2026-12-16T14:32:40-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVFnRm52UXIyYnkyRVk5bWJ3T2wzeGRTRWVBdjF1NWNDVXF3M3RZY1VTeTBxc0t6OFhDbzJTMDYxMFBpVHRrbHZuSm1Mb2RYWVFmb2VIaGhoRG5rdHlDRVUxUF9wZnpnTFNBT2N1YzJ2MlFWVklSTzByLUxUUHRsZVJOZ3FhRWZtQ1lqNXpMcmtjaDREX0NHbFptYURvU1R2MHc?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 37,
+      "title": "Hundreds rally in Oakland for National Jacky Liang Day",
+      "outlet": "The Oaklandside",
+      "published": "2026-12-14T11:45:28-08:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXlYclU5T3JGYmhUSk5LdnlyS3FuZmtaVEJZR3R2RmViM3E4NkFBTGhkMTg5TjZYUkVSNlcxV1ozdnY3dl9yb3VzTXQxbjRib0tjMGV6MVpWZzYyWTd2U3c1WGhxMG5zT1dwNTZFR1VrUXlOSl9pWkpwQXp0cXk1OVlZR05CWHRVX1dhOEVzcUhzTEtK?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "top_story_or_timeline_candidate",
+      "queue_index": 38,
+      "title": "17-year-old suspect in Jacky Liang subway murder to be tried as adult, Brooklyn judge rules",
+      "outlet": "New York Daily News",
+      "published": "2026-12-14T09:09:50-08:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnY2ODkzczI2VHZmTlZLV2YxbUdmVnZMck1MdTcxOHJCd0Y3NU9nMWdvcTlvTEVqbWJYdzlZUnhsM2F1Z2tIT3lEdi14Xy1GUld4a1FhYmE4TXlyYzRmeXZMSUJ5LWVHdG9lX0xwcEJEOEdXcWFzWk5xa0JNOUNrR0NHeDNUQ2QwZ1lQSnQzcFJxdVZYTHV0U0JlbDFuMkpZN0lhVFV6dU12WXVuSURCTUVsRl9wck0?oc=5",
+      "reason": "possible top story / timeline event (top-tier outlet)"
     }
   ],
   "untranslated": [
+    {
+      "text": "Jacky Liang’s brutal injuries – including fractured skull – revealed after fatal NYC subway beating",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "FULL: Brooklyn DA reveals new information in Jacky Jie Cai Liang case",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "New video shows Jacky Liang beating suspects slip through subway door as lawyers say murder ‘started as a fare beat’",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Brooklyn DA gives update on Jacky Liang murder case | FULL NEWS CONFERENCE",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "17-year-old suspect in Jacky Liang subway murder to be tried as adult, Brooklyn judge rules",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Teen charged as an adult in Jacky Liang’s killing could face life in prison, DA says",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Asian communities grapple with fears of hate following killing of Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "NYPD fast-tracks 200 officers into subways after fatal Brooklyn beating of Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Jacky Liang and the Value of Life in America",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "NYPD to deploy 200 more cops on subways in wake of Jacky Liang death",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "What we know about New York subway killing of chef Liang Jie Cai",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "New video of chef Jacky Liang shows how brutal NYC subway stomping attack began",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Jacky Liang | Brooklyn chef's death sparks rallies in NC, renewed push for stronger hate crime laws",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Opinion | Jacky Liang, Failing Families and Killer Kids",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Lawyer for teen girl charged in Jacky Liang subway killing blames beloved chef for his own murder",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "Here’s what prosecutors allege the 3 suspects did in the fatal beating of Jacky Liang",
       "missing_in": [
@@ -346,6 +589,6 @@
       ]
     }
   ],
-  "untranslated_count": 16,
-  "generated_at": "2026-12-16T08:29:32-08:00"
+  "untranslated_count": 31,
+  "generated_at": "2026-12-16T19:01:42-08:00"
 }
