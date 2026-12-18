@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-18T09:54:51-08:00",
+  "last_updated": "2026-12-18T13:26:37-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-18T09:54:51-08:00",
-    "last_updated_display": "Dec 18, 2026, 9:54 AM PT",
+    "last_updated": "2026-12-18T13:26:37-08:00",
+    "last_updated_display": "Dec 18, 2026, 1:26 PM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -22,14 +22,14 @@
       "Boston Dec 12 confrontation (@choeshow): social video only; not reported by Boston Globe/CBS/NBC Boston or police as of Dec 13 12:30 AM PT.",
       "Caltrain Dec 10 incident (@Olivershao): victim-reported; no police agency or local-news confirmation found as of Dec 13 12:30 AM PT."
     ],
-    "news_rss_cutoff": "2026-12-17T21:03:53-08:00"
+    "news_rss_cutoff": "2026-12-18T01:25:45-08:00"
   },
   "key_metrics": [
     {
       "id": "fundraiser",
       "title": "Family fundraiser",
-      "display": "$12.82M",
-      "value": 12818354,
+      "display": "$12.83M",
+      "value": 12831151,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -43,8 +43,8 @@
     {
       "id": "donations",
       "title": "Donations",
-      "display": "~164K",
-      "value": 164456,
+      "display": "~165K",
+      "value": 164584,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -2355,9 +2355,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12818354,
+          "value": 12831151,
           "unit": "USD",
-          "label": "$12,818,354 GoFundMe (page, Dec 18)",
+          "label": "$12,831,151 GoFundMe (page, Dec 18)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3143,9 +3143,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12818354,
+      "value": 12831151,
       "unit": "USD",
-      "label": "$12,818,354 raised of $11.1M goal (page retrieved Dec 18, 2026)",
+      "label": "$12,831,151 raised of $11.1M goal (page retrieved Dec 18, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3165,9 +3165,9 @@
       ]
     },
     "donations": {
-      "value": 164456,
+      "value": 164584,
       "unit": "donations",
-      "label": "About 164K donations (GoFundMe page, Dec 18; exact count 164,456)",
+      "label": "About 165K donations (GoFundMe page, Dec 18; exact count 164,584)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3401,6 +3401,94 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-18",
+      "outlet": "New York Post",
+      "headline": "Jacky Liang remembered as devoted, hardworking family man during tearful goodbye: ‘You can rest now’",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVW5tT25tSjluRGpGWkNpSEh2QmJZcHphU2F4cTF2WDhpdks5VGZuaGw3WjRlWGQyS290RUx2OVFGVFVOdTJ1a0JxNzVIUFR4ZlY5QlA0SnJqQUFBa2d5VmtjWmxBOU90OUwyRWFoTjlsbWNUTy13VEI4dVhIQ2hNTUdYSE5rcE1NOGhIYVM5dmRhYlY2aHlNWW45Z05IOS10R21HUlJDOWd2VTJwdG5wZEZNbVZoaTZjclE?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-18T13:25:45-08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "outlet": "New York Post",
+      "headline": "Funeral service for Jacky Liang in Brooklyn (Video)",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wazZUcnFRUjRrNWlBY0hVVDlWMmVLSk9pcW1KaW45MTM3OUxfQko1ekdQQldwcE1IbXZZLVMyTnRYdUotQWRDbW5JSUZ6eUpFck14Nm91WUFWOUFOTUg4RlRuSGZtbFh6ZEFya0JJRjBuVm54SnpfTQ?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-18T13:25:45-08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "outlet": "South China Morning Post",
+      "headline": "As it happened: Hundreds mourn as ‘modest cook’ Jacky Liang is laid to rest",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Rallies",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVUxqS1pUV0kxbDR0WC1JZldUS203VnozVHRRZ19qZFQyYnNvYlloeEkzcjJTd2lfdUpBSFlLV0U3RHpaYlplaUdtSlBKUk5nMlpsNDhhQnpKZmstVTNIQ2dNb000UFJDVEh6a0Q2VDl3Y2h5bnR5TjdoZGdqUkZQOENjNG15NGt5UUtud013STQydV9NV2c5QVBmTmNuOFY4SU8wMGhiT25YUDRTdi1GRg?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-18T13:25:45-08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "outlet": "amNewYork",
+      "headline": "‘We are Jacky’: Family and friends of murdered chef Jacky Liang pay final respects in Brooklyn as hundreds show up in support",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IbVlkTXhkOElxVWN4eTRIeGRpUk5GSUx3OUJyOWNhU3J2ZVZkX3lPZFNRZHQ2cl9qNVgtV2llN3lmNzdIRHFUWG54YzFDYUVBd3VWeWh0Ty13QUxPOFhvQ2wxZVVCM3NnSjRQVWdLWlgtUnNIQVVNLQ?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-18T13:25:45-08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "outlet": "New York Daily News",
+      "headline": "Funeral for Jie Cai “Jacky” Liang, Victim Killed In Brooklyn Subway Attack",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVRvWmJCcHFQUzVOdy00VTliV3Mwb05ONENUNVcxdVgwSW5ER09FUXhXT3lUSHVESGl6ZWZrZGtNdWpPSS1JSGRQV2ZRNldVQm42TlVoSDB0a2IyajRFNlVjSFN0Uk1nVmV1NkhzcTdSVmRMNVdnYnJaYVhyZy1aVXByM3ZTQlFhdnhUVFBVNjFabUdW?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-18T13:25:45-08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "outlet": "Global News",
+      "headline": "“Jacky” Liang funeral, immigrant Brooklyn chef killed in subway attack",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWVmWXhjNDBRUzhLTDRUdGZ3SDdzTUJhcUxXZXJWcG5DeTE5enZkc3hvWktqQ3JzTDBCV2VaOEl1eEwwbmNjb3lnMVcxeWxwc0gtLUxrWDJhV2I5cDNCMDdzdGNFU3pQaTNYLXhZdS1kOWk3bGhLdFhhd3ZsNTVDUy1YamtXQWdqcU96dGZMYzU1ZHRsUFRUM1lxbmlwNXZvUFhuRG5iRWE?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-18T13:25:45-08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "outlet": "Brooklyn Eagle",
+      "headline": "Leaders from tri-state area speak at Jacky Liang’s funeral",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkZpWW9oRXZ2aURjdk9zSE1nclpYczlPUkV0VVdiNnZOSUFCVzc3bTRMVVBfM2hfZ2FJT0pzR1BzVWJTUHc2Sy1pRDVucEY5Z0lUWktoVEtVV3d2eGE5Qy1DY3l1WW51Y00xeFg2TlN2ajJrTEpEaVNYQy1WZzAtVkY3VmRWSGU5WWxobEtMQUtuUER2ZEE?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-18T13:25:45-08:00"
+    },
+    {
+      "date": "2026-12-18",
+      "outlet": "Newsweek",
+      "headline": "Jacky Liang Funeral: Zohran Mamdani and Letitia James Demand Justice",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2owR0R5eDl2QndGT2VrU2x0SnZsNks0Y1NpZWtaSGxvZjVxODBqU1poNXNUTmhjRENKa1ZsWU41NlpuTW9OWW1WS1BERVcwbXNkYjJubDZOWHNtZG5aUGltOTRpYi1lX083eHVPck1TRV9TRTBDZENlNDhFZW9wQzRvUDFkZlZE?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-18T13:25:45-08:00"
+    },
     {
       "date": "2026-12-18",
       "outlet": "USA Today",

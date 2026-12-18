@@ -436,42 +436,51 @@
       "hi": 3
     },
     "88af83e0dca0b83a": {
-      "zh-Hant": 2,
-      "zh-Hans": 2,
-      "ko": 2,
-      "ja": 2,
-      "vi": 2,
-      "tl": 2,
-      "hi": 2
+      "zh-Hant": 3,
+      "zh-Hans": 3,
+      "ko": 3,
+      "ja": 3,
+      "vi": 3,
+      "tl": 3,
+      "hi": 3
     },
     "c8acbba27d86611a": {
-      "zh-Hant": 2,
-      "zh-Hans": 2,
-      "ko": 2,
-      "ja": 2,
-      "vi": 2,
-      "tl": 2,
-      "hi": 2
+      "zh-Hant": 3,
+      "zh-Hans": 3,
+      "ko": 3,
+      "ja": 3,
+      "vi": 3,
+      "tl": 3,
+      "hi": 3
     },
     "aa07d0990b1e7d56": {
-      "zh-Hant": 2,
-      "zh-Hans": 2,
-      "ko": 2,
-      "ja": 2,
-      "vi": 2,
-      "tl": 2,
-      "hi": 2
+      "zh-Hant": 3,
+      "zh-Hans": 3,
+      "ko": 3,
+      "ja": 3,
+      "vi": 3,
+      "tl": 3,
+      "hi": 3
     },
     "719ffc3b6f883827": {
-      "zh-Hant": 2,
-      "zh-Hans": 2,
-      "ko": 2,
-      "ja": 2,
-      "vi": 2,
-      "tl": 2,
-      "hi": 2
+      "zh-Hant": 3,
+      "zh-Hans": 3,
+      "ko": 3,
+      "ja": 3,
+      "vi": 3,
+      "tl": 3,
+      "hi": 3
     },
     "809f91203fd093d9": {
+      "zh-Hant": 3,
+      "zh-Hans": 3,
+      "ko": 3,
+      "ja": 3,
+      "vi": 3,
+      "tl": 3,
+      "hi": 3
+    },
+    "e2ffb186a23ffd92": {
       "zh-Hant": 2,
       "zh-Hans": 2,
       "ko": 2,
@@ -480,25 +489,34 @@
       "tl": 2,
       "hi": 2
     },
-    "e2ffb186a23ffd92": {
-      "zh-Hant": 1,
-      "zh-Hans": 1,
-      "ko": 1,
-      "ja": 1,
-      "vi": 1,
-      "tl": 1,
-      "hi": 1
-    },
     "8d0f72b7b4c2bdd0": {
-      "zh-Hant": 1,
-      "zh-Hans": 1,
-      "ko": 1,
-      "ja": 1,
-      "vi": 1,
-      "tl": 1,
-      "hi": 1
+      "zh-Hant": 2,
+      "zh-Hans": 2,
+      "ko": 2,
+      "ja": 2,
+      "vi": 2,
+      "tl": 2,
+      "hi": 2
     },
     "3b8bbbf4510174e9": {
+      "zh-Hant": 2,
+      "zh-Hans": 2,
+      "ko": 2,
+      "ja": 2,
+      "vi": 2,
+      "tl": 2,
+      "hi": 2
+    },
+    "09c60b6ecc45c4c4": {
+      "zh-Hant": 2,
+      "zh-Hans": 2,
+      "ko": 2,
+      "ja": 2,
+      "vi": 2,
+      "tl": 2,
+      "hi": 2
+    },
+    "de7105b310a8036d": {
       "zh-Hant": 1,
       "zh-Hans": 1,
       "ko": 1,
@@ -507,7 +525,61 @@
       "tl": 1,
       "hi": 1
     },
-    "09c60b6ecc45c4c4": {
+    "56af81c47a83652a": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "b3c41503a1ececdd": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "e559b12060a18966": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "41ad5924a30f3977": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "e099902209b0cc0a": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "a7214bc0c8c45ccb": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
+    },
+    "b43f3f1daa5f8919": {
       "zh-Hant": 1,
       "zh-Hans": 1,
       "ko": 1,
