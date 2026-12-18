@@ -1,9 +1,9 @@
 {
   "needs_review": true,
-  "count": 30,
+  "count": 33,
   "by_kind": {
-    "name_check_hold": 5,
-    "non_allowlisted_outlet": 18,
+    "name_check_hold": 7,
+    "non_allowlisted_outlet": 19,
     "top_story_or_timeline_candidate": 6,
     "fact_check_candidate": 1
   },
@@ -276,9 +276,48 @@
       "published": "2026-12-17T14:04:30-08:00",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnhpaE5OUUhDRDBieGt6bFFtR0FHVC0zazJlanpYMERlS3ZXbFBFMWlQYXBkdmlYQk11dDVzSE5naGExMVRnTEMxcmxJODBic2psTmtLcnZ0cU1VU014VDRmcUg0OTZrYkVyeGJVZHdVQVBFLTMzc2Z2SFI4S1RsMEtJMG5kbXIwbUE?oc=5",
       "reason": "possible timeline event"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 46,
+      "title": "‘We are Jacky’: Staten Islanders gather for candlelight vigil honoring slain Brooklyn chef",
+      "outlet": "SILive.com",
+      "published": "2026-12-17T17:49:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcGxtY0tIbUNQR0pfNmtJZ3g3WmpCbDBOVWF0aTFTakRmVU5weDY2S2s3Y1FPX3EtTmhBVi1hUlJwQWs5NWRBX0w0VjZZa3pSVEh1QzRYUmN3N0NEVHNRMU9kSk4xeFgxVHdyV0pqbWM4Q3A2SUphZDdVdUhhenJXQmhDZ2tObENaWnNzQVJrUmVUUEZZZENWMzlNTUxyMGo0cUQ5OU5SU24zYVZtR1FFRWdRV09hNVJqMVBnSGlqQ3R5U1M5c282aFBJdmFtX1E?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "name_check_hold",
+      "queue_index": 47,
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "NewsCord",
+      "published": "2026-12-17T17:48:54-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSXp6WEpnaWFEVXNmZHlVcTVyR2tnYkJISTN6YjR1OUJsLURZeGhURVEyNzBKdnlUZDk5RGpXNHRrcUFtV1djZC16SnBUaW5sbGpDemJrVEdRY0ZGcktQd29jMF9ZQlpKTUwydzJkaUNFV0JZNnh5Q01wNW5WWWw2UFpESnpYUnVVaFVWUHNUUzNvVEotbjE4YjhhN0U1bW9TQW1xOEQyS1duSVc5V1lVd2lFT1FHcmlKTnpjR2MxNnBGbnZVMHMyQjBOU1dlRzdhNzNIOTlQNWJ3LXZW?oc=5",
+      "reason": "headline may name a minor; not published, title not stored"
+    },
+    {
+      "kind": "name_check_hold",
+      "queue_index": 48,
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "Newsweek",
+      "published": "2026-12-17T08:33:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjdjZmlRRUotNzdtZDVObHdpTXpwQ0JmTVQwM2ZJckFDcnVCUFROSFg5ZmQzYVIxSzhwVXNQYjJSVkxJV2djcjBqMUxvN0dCOUh4ZFB4MjJHSmZCNm5LMUduWTNQUjJQWjhqYXQ2ZFJlWnpTTlhucHNVNUF4QUxkSU1RdE1reVJsd3YwTmhnaG8yaUg3Xy1TaVVKbTc4V1I3Vm5J?oc=5",
+      "reason": "headline may name a minor; not published, title not stored"
     }
   ],
   "untranslated": [
+    {
+      "text": "Tensions high in Downtown Brooklyn on eve of Jacky Liang's funeral",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "Public invited to honor slain Chef Jacky Liang at Brooklyn funeral",
       "missing_in": [
@@ -844,6 +883,6 @@
       ]
     }
   ],
-  "untranslated_count": 47,
-  "generated_at": "2026-12-17T19:07:50-08:00"
+  "untranslated_count": 48,
+  "generated_at": "2026-12-17T23:48:07-08:00"
 }
