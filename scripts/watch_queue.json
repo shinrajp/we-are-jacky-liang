@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-17T23:48:07-08:00",
+  "updated_at": "2026-12-18T03:46:31-08:00",
   "items": [
     {
       "category": "misinformation_or_factcheck",
@@ -493,6 +493,45 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjdjZmlRRUotNzdtZDVObHdpTXpwQ0JmTVQwM2ZJckFDcnVCUFROSFg5ZmQzYVIxSzhwVXNQYjJSVkxJV2djcjBqMUxvN0dCOUh4ZFB4MjJHSmZCNm5LMUduWTNQUjJQWjhqYXQ2ZFJlWnpTTlhucHNVNUF4QUxkSU1RdE1reVJsd3YwTmhnaG8yaUg3Xy1TaVVKbTc4V1I3Vm5J?oc=5",
       "reason": "headline may name a minor; not published, title not stored",
       "detected_at": "2026-12-17T23:47:14-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "misinformation_or_factcheck",
+      "title": "Fact Check: Did Hakeem Jeffries walk away when asked about attending Jacky Liang’s funeral?",
+      "outlet": "MEAWW News",
+      "published": "2026-12-17T23:49:19-08:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeC1McjBSTExGOC1VSmhfTzRHT1YtakdyWFA2Yk1jdElqS3pqZEVNVG1lYUZXdUdCNEJHODBuUDRzV083UW5kVDhiOWhvbDlER291YUxELTRHNjRYUHM5Z0J1TFNILWtuMkVDVUVDRHJIRzd5ZEpxVkctZ2FVdTdBWDlDNk5TbzlNaUZlall5NFdSRVRsMzdqUFhQbWExMjJOVExqdlZLTWJ6aDdSX2l6dQ?oc=5",
+      "detected_at": "2026-12-18T03:46:27-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_name_check_hold",
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "NewsCord",
+      "published": "2026-12-18T02:25:56-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSHdaTmFVNnRMcVZWNzFNeUVXRnlRbGhHWkRXU3FsR3cxNEVhZF9ua1JKdTgwQ1ZTQ3ppTVNtTFdfUHdCS3p5TzFIOU9rUGt0aUF2ZWVjMHd4MHQ4ZmlmcGR4VUhXeGJQSHhOUGNHMjlBeU9GX3VXZ2xGRW50OVRhaTBDdGVMdDBGM1c3aUV4cE1GNHN1U0NrN25obzBrbHFUTlkwZTZhenpnMU9Jc19pMWlNN3N1dGZobHRmQWowREo0RDhvMFJISmp5VHZFYWhtemJsN3NXV3RmQQ?oc=5",
+      "reason": "headline may name a minor; not published, title not stored",
+      "detected_at": "2026-12-18T03:45:20-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Jacky Liang fundraiser reopens ahead of funeral",
+      "outlet": "AOL.com",
+      "published": "2026-12-18T00:51:45-08:00",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWWpkN0hOWVBHLVl6V1g4dy1PdHdrN19tZWoxX2RXcmFKRV9nWDhSa1hQU1QzVTVkWk50ZlRfREREOGNYMzRwN1dzQ1RsNEpKNkxjUUZLcmRwcGg0NjhfX01ZZ254SEZMVlk4VXQ4TTFmM19vNjM3dERsb1BNT2NkR0cySWpRbDQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-18T03:45:20-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_key_event",
+      "title": "Mourners hold funeral for Jacky Liang to remember dedicated father and hardworking Brooklyn chef who died after subway attack",
+      "outlet": "CNN",
+      "published": "2026-12-18T01:00:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kNGZ0SmlySWZ6TFpnaTkyVFRyTTFtc2NDZzMtT2xvbzBVS2hia09fX2l3U2t2VmctMFZnRXllbXR6cjRVZmZVTXk0c1VBeHNUSko4NUNoUjB3dDNwX05JZm1Hb2pFYjFrVVBlR0FoQQ?oc=5",
+      "reason": "possible top story / timeline event (top-tier outlet)",
+      "detected_at": "2026-12-18T03:45:20-08:00",
       "review_status": "pending_editorial_review"
     }
   ]
