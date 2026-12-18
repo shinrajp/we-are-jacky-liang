@@ -1,9 +1,9 @@
 {
   "needs_review": true,
-  "count": 37,
+  "count": 46,
   "by_kind": {
     "name_check_hold": 8,
-    "non_allowlisted_outlet": 20,
+    "non_allowlisted_outlet": 29,
     "top_story_or_timeline_candidate": 7,
     "fact_check_candidate": 2
   },
@@ -338,9 +338,138 @@
       "published": "2026-12-18T01:00:20-08:00",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kNGZ0SmlySWZ6TFpnaTkyVFRyTTFtc2NDZzMtT2xvbzBVS2hia09fX2l3U2t2VmctMFZnRXllbXR6cjRVZmZVTXk0c1VBeHNUSko4NUNoUjB3dDNwX05JZm1Hb2pFYjFrVVBlR0FoQQ?oc=5",
       "reason": "possible top story / timeline event (top-tier outlet)"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 53,
+      "title": "Gov. Hochul arrives at funeral for Jacky Liang in Brooklyn",
+      "outlet": "Audacy",
+      "published": "2026-12-18T08:10:53-08:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2F0SV9EQTJnX0g2bFFFUTNmUUtBSkNqNm43UmZGNVQ1OUVnQl96ZHVyVmpfdzlEUlFLTEtHZVEwa3RqVGcxUFQ5dGZSdW5mMmhfbmZ0cmVZNjE1c3htaG43NVhna2FYcWdiVUVLUWZhVF94d0phODhobFdxSXBjVnczYTd2c3lkMl9hTkVZUEFFLV80a3BaOTNpOTU1YzlLTUs0d25n?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 54,
+      "title": "Hochul and Mamdani join public memorial for Jacky Liang in Brooklyn",
+      "outlet": "MS NOW",
+      "published": "2026-12-18T07:46:33-08:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qNW5va3AwWHhRTUszdjQyRE1ILXM3eEdRWUlfM1pwcjUwUlByZWt0UE1fQ1lva3VMRVhDY2l1Zm5XamVvT1BidWt1ZW50dXQ3WDlVdVBLamZhYjlveFM5MUhLX1BWRUprU2ROYkhmX1dyVWZDZnc?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 55,
+      "title": "Jacky Liang's Funeral Underway, Family From China Attend, Watch Live",
+      "outlet": "TMZ",
+      "published": "2026-12-18T07:35:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lOWJIRFV0dWZ6SWphUDFyNFVyeHlVeEE0aTJacVRCVUd4WVBxOWFYeC1JU3BQYXlJNzV0clRSc0pKeHNJYVZkb19yU0xQeTduSkRRWjlSdXpOekF3eDQweA?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 56,
+      "title": "15-year-old released to her mother in Jacky Liang subway case despite prosecutors' objections",
+      "outlet": "Latin Times",
+      "published": "2026-12-18T07:29:53-08:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2UxbjhmSW1GdUtfMFJyclF5dW1Mbmh6VDF3bnE3SUtGMDNCSEJ5VUhWR2VuR2lSRTVKOFFmZTBZZ2hXR29vSmdHQTg0NVoxY2JqNVhXYkRPNFpKOHhua3Z1NlJYeEExaGhYOVlLTFFxUHo1NE92aUd3enE2NE51NGZfbTU0LU9Ha2VwWThGMA?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 57,
+      "title": "PHOTOS: Community mourns chef Jacky Liang at Brooklyn memorial",
+      "outlet": "KMTR",
+      "published": "2026-12-18T06:05:58-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPV2xtUjF2aWo5VHR1aGUtVnZmUmtYRk96cnRfVEk3MlRkandKR25mYjE4S2haN192T3ExZDZicXRWYUNraXoxajJKZWdLaEFqT1p2WFlFZVJKaDBjZ2RHbnk2S2FONklHNEotdlh2Y1dKV0p6T2V2SmZSUnloVElDcWZEcy1iMDNack9teXpvVEhVU3g2N1VJb0c3b2RacDBRMlRYQmNrSlVkblRpblJkLXNWY2UtYms2OWo1c2c0RXFIX3lGaHN5VXU1Z3llaXFaVlY4dHlfY0JkRlZfeFNQOXVSYXotY00yVDMzcG82cjY4Sm1uRGZjSkdfR0FBdjJ5dXRITDVoTDlIQQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 58,
+      "title": "Mourners gather at funeral to remember Jacky Liang, chef fatally beaten at subway station",
+      "outlet": "Audacy",
+      "published": "2026-12-18T05:50:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVk1jcUJmUW9CbV81ZDlrMUkta0hxbnRlNnEzSzJtamhuSGNkdkNRUlNKUjl4Z3FZRktQclhSRWNRUWM4djNtNUkxRlZCclNlWHlHMjAtRWV6VEhMeXpwN2VmRnhXUzJBbUtkeHduNGVpcXJhLTVPVUJvMjJYb2EzQ0htaFhqV1dtckYwM0xLdDcyNTJjQkF2Q25MVUdlMEY3eE1UaEJCUHhTN1kxQ3o4OXozUWx2amZWb0tEdlBodW0tOGxSdERWWDZSSQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 59,
+      "title": "Family gathers to say goodbye to Chinese chef Jacky Liang after deadly NYC subway beating",
+      "outlet": "WPDE",
+      "published": "2026-12-18T05:07:02-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOd0l5MGJZZVY3dzNIQ2ZDYWlRenpDMVZhWUNWU3VNQkRtbmo4RUphRC1vdzdYY1J0c2NjdXFzTVBPbGpoZk9JSEZ5TTBSQUxWWW94Tml0aWRlRHdLcEl6TXU2VnYtMXZsTGNJdkFSNVVybVdDWkhmMUowOWF5Uk0yVTE2Si1LWkx2c0dRb0VzYjI4WnZZTER3b3JSN25RTl92ZFdUYmE4b0E5VDNDYnZLcDFweU9nZFpQQldpYUZjN0x1elhjNFhFd2xTLVJjX1dzM2F4bk9Xc3N1dDlKYU1Ca3ltdHY0cjJtb0hVZXJZV2t5dXM4NmNtWW4yX1oyVjdyYzdyT1JQSm54TU9YZEl5WWNWTG9xeFlXQW15MHR4N3VtTVlfcS1Nb1ZpWDQ3U3lVcVZxckJUQWh0R1BtdmdtbUVreWZUNW9GT0Z2ZjVOOUxvT1NPVDRj?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 60,
+      "title": "Brooklyn Case Over Jacky Liang’s Death Continues as Eileen Gu Faces Criticism in China",
+      "outlet": "Hoodline",
+      "published": "2026-12-18T04:16:34-08:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVHR0b3h4ZzdJMXpSWi1IV1B6M3c0UGZqRkYtODFVLVZMR0haV25scEJBc25DTzZwTU5YbUpnbXd4d0lCc1drbGp3cTV2Nl9XNFZLVnFla2E0aXBOajN5ajZ5MmdpSUtWZjNhZlByWHZPN1YzZE5maVBFLXl1MGVpSmVxUXRub2lLX3FOazEzU2htSDBSS21NT2R6TkJSMXJnLWEtaThGYlg4LUMzdHpyRjVvSWUzWDQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 61,
+      "title": "Attorney General Tong to speak at funeral for Jacky Liang, chef beaten to death in Brooklyn",
+      "outlet": "WTNH.com",
+      "published": "2026-12-18T01:47:21-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFl5QzFfd0NmamV6aE9qcGFHQTk0RDRZLVdLd3FqeVFQRy1rUS1TdXB5TDRTZ1dCVklxc0d5YXl0Zl9zTkJqdTN3WGpyM2VtZlB5SnJfa3oxTk54V2V6cXpwN3l1RHd3NHdLWHd3eFZ5T21SbVllbDNjQmFOMFpnT0tTY2lPUHE4YmxxZ0xLbkxrZlRBOWNTYXpNbjNlbHFMeml4eGQxMUg0bDNjMXZoUGNQeXVRQ2NTNWJkQ190WWRiYXV1TXdDZ9IBzgFBVV95cUxNVmwzRlVZNWlseTlGSndmcjVkeGZTS1NHc0VSNlFtZWxJS1o3WTRZQ3pmbU9RaGFWSWt3XzgtUnZtSGMwZVM2Nk92YU5ta0lXVDE1WGFwbzZnQnZfTWlBTVVjSl9IN2tXUndHQWxNMmtaZTFrZ3dFWlFMRDJ2ZTNTMERhWHlZb21kQXlXYkd0Tk1mRHZMYUN2czc0bWZjSUlUT0xMTk5FcWpObFktZDdjdkJSRnlLekdIRThEWWVJa2VFZDNFU0Jua011SVhhdw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "untranslated": [
+    {
+      "text": "Jacky Liang funeral —See mourners, politicians, more",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "NYC mourns subway murder victim Jacky Liang at Brooklyn funeral: Live updates",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "'Profound sadness': Funeral set for Jie Cai 'Jacky' Liang amid national outrage over fatal subway beating",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "Funeral Today For Brooklyn Chef Jacky Liang Following Deadly Subway Attack",
       "missing_in": [
@@ -978,6 +1107,6 @@
       ]
     }
   ],
-  "untranslated_count": 53,
-  "generated_at": "2026-12-18T03:46:31-08:00"
+  "untranslated_count": 57,
+  "generated_at": "2026-12-18T09:04:56-08:00"
 }
