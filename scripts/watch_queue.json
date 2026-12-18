@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-17T13:38:28-08:00",
+  "updated_at": "2026-12-17T19:07:50-08:00",
   "items": [
     {
       "category": "misinformation_or_factcheck",
@@ -433,6 +433,36 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yNUFOVDZmV0N5d1hPaWVPNHVBRjVaUHRzTHBtUC1YelNndXpIcGxSQ2pmNFFjcUhUV19OWlVpM2QwQW5YT0NYbHN0akFwVVY5X216dnR2UVFpckc3ZmfSAWNBVV95cUxOU1c4WldBTXp5UUZhOXJWQkF1NF9QQnI5aGh3akpxNnhyd1pCMl90alZoMlB5SC1iWVBwc0l6bDFLcjFyYmpkYUxSN3VZdW1XUG04TkdxRUxYZ21rRTM5NVZwUUU?oc=5",
       "reason": "possible timeline event",
       "detected_at": "2026-12-17T13:37:20-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Funeral to be held for Chinese chef Jacky Liang murdered on New York subway",
+      "outlet": "The Straits Times",
+      "published": "2026-12-17T15:00:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYTZ6Yk91Rm1uTjg3bGdGNDRYaFVVX250c25PdV9EUWNpbFQwc3dYSVl6T1NxSDVBQjNJWnR5bU8xNFVmNFBUaE5neE45QTdjbUJwYTkxZTJ6TE15TXBXUnZETjdsdFR5dlowbkhfdjlfcjBuNUVTOVB3UjdhbHNzN3R4cnpYLV82eXhOSmRZa0FtSkhuVlNBSktKRGFZR1BPWnFhVEZheW1XZEJlV1lEUXhyWWctVHkzclp3bTJKd19IZw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-17T19:06:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_key_event",
+      "title": "New York judge orders release of teen girl arrested after killing of Jacky Liang",
+      "outlet": "The Guardian",
+      "published": "2026-12-17T14:51:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONG94M1l1alNIVUJCTG53QjBCWjdKejRoVjdaVTR2QlZxbTdmLTRLYnc4aTBzM3NUUVNZbVBNZDVNSV8tVWlodDdyMjIyQWtwM1A0NlJ3SU9FY3JVczFTeFBvel9hRm40THBkdm5sVjVmcmFfQkkyTUc3V3RlR25QbnRJcGRXNmhUbmszMVFNMWM?oc=5",
+      "reason": "possible top story / timeline event (top-tier outlet)",
+      "detected_at": "2026-12-17T19:06:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_key_event",
+      "title": "Girl charged in Jacky Liang murder case released from Brooklyn court into mother’s custody after judge’s ruling",
+      "outlet": "amNewYork",
+      "published": "2026-12-17T14:04:30-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnhpaE5OUUhDRDBieGt6bFFtR0FHVC0zazJlanpYMERlS3ZXbFBFMWlQYXBkdmlYQk11dDVzSE5naGExMVRnTEMxcmxJODBic2psTmtLcnZ0cU1VU014VDRmcUg0OTZrYkVyeGJVZHdVQVBFLTMzc2Z2SFI4S1RsMEtJMG5kbXIwbUE?oc=5",
+      "reason": "possible timeline event",
+      "detected_at": "2026-12-17T19:06:43-08:00",
       "review_status": "pending_editorial_review"
     }
   ]

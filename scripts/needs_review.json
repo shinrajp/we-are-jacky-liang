@@ -1,10 +1,10 @@
 {
   "needs_review": true,
-  "count": 27,
+  "count": 30,
   "by_kind": {
     "name_check_hold": 5,
-    "non_allowlisted_outlet": 17,
-    "top_story_or_timeline_candidate": 4,
+    "non_allowlisted_outlet": 18,
+    "top_story_or_timeline_candidate": 6,
     "fact_check_candidate": 1
   },
   "items": [
@@ -249,9 +249,120 @@
       "published": "2026-12-17T03:43:40-08:00",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yNUFOVDZmV0N5d1hPaWVPNHVBRjVaUHRzTHBtUC1YelNndXpIcGxSQ2pmNFFjcUhUV19OWlVpM2QwQW5YT0NYbHN0akFwVVY5X216dnR2UVFpckc3ZmfSAWNBVV95cUxOU1c4WldBTXp5UUZhOXJWQkF1NF9QQnI5aGh3akpxNnhyd1pCMl90alZoMlB5SC1iWVBwc0l6bDFLcjFyYmpkYUxSN3VZdW1XUG04TkdxRUxYZ21rRTM5NVZwUUU?oc=5",
       "reason": "possible timeline event"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 43,
+      "title": "Funeral to be held for Chinese chef Jacky Liang murdered on New York subway",
+      "outlet": "The Straits Times",
+      "published": "2026-12-17T15:00:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYTZ6Yk91Rm1uTjg3bGdGNDRYaFVVX250c25PdV9EUWNpbFQwc3dYSVl6T1NxSDVBQjNJWnR5bU8xNFVmNFBUaE5neE45QTdjbUJwYTkxZTJ6TE15TXBXUnZETjdsdFR5dlowbkhfdjlfcjBuNUVTOVB3UjdhbHNzN3R4cnpYLV82eXhOSmRZa0FtSkhuVlNBSktKRGFZR1BPWnFhVEZheW1XZEJlV1lEUXhyWWctVHkzclp3bTJKd19IZw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "top_story_or_timeline_candidate",
+      "queue_index": 44,
+      "title": "New York judge orders release of teen girl arrested after killing of Jacky Liang",
+      "outlet": "The Guardian",
+      "published": "2026-12-17T14:51:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONG94M1l1alNIVUJCTG53QjBCWjdKejRoVjdaVTR2QlZxbTdmLTRLYnc4aTBzM3NUUVNZbVBNZDVNSV8tVWlodDdyMjIyQWtwM1A0NlJ3SU9FY3JVczFTeFBvel9hRm40THBkdm5sVjVmcmFfQkkyTUc3V3RlR25QbnRJcGRXNmhUbmszMVFNMWM?oc=5",
+      "reason": "possible top story / timeline event (top-tier outlet)"
+    },
+    {
+      "kind": "top_story_or_timeline_candidate",
+      "queue_index": 45,
+      "title": "Girl charged in Jacky Liang murder case released from Brooklyn court into mother’s custody after judge’s ruling",
+      "outlet": "amNewYork",
+      "published": "2026-12-17T14:04:30-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnhpaE5OUUhDRDBieGt6bFFtR0FHVC0zazJlanpYMERlS3ZXbFBFMWlQYXBkdmlYQk11dDVzSE5naGExMVRnTEMxcmxJODBic2psTmtLcnZ0cU1VU014VDRmcUg0OTZrYkVyeGJVZHdVQVBFLTMzc2Z2SFI4S1RsMEtJMG5kbXIwbUE?oc=5",
+      "reason": "possible timeline event"
     }
   ],
   "untranslated": [
+    {
+      "text": "Public invited to honor slain Chef Jacky Liang at Brooklyn funeral",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Former CIA officer shares NYC subway safety playbook after fatal attack on Brooklyn chef Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Ahead of Jacky Liang’s funeral, sadness and unease weigh on his Brooklyn community",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "New York judge orders release of teen girl arrested after killing of Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Opinion | Jacky Liang’s Murder Was About Crime, Not Race",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Girl charged in Jacky Liang murder case released from Brooklyn court into mother’s custody after judge’s ruling",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "Brooklyn couple hands out sandwiches to Jacky Liang protesters outside courthouse",
       "missing_in": [
@@ -733,6 +844,6 @@
       ]
     }
   ],
-  "untranslated_count": 40,
-  "generated_at": "2026-12-17T13:38:28-08:00"
+  "untranslated_count": 47,
+  "generated_at": "2026-12-17T19:07:50-08:00"
 }
