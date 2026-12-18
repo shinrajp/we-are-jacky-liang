@@ -17,7 +17,7 @@ Timeline, fact-checks and court details are still edited by hand.
    - In its settings, add a **Cron Trigger** with the expression `*/30 * * * *`. This is the timer.
    - Open the Worker's address. It should show `"worker":"running","key":"saved"`.
 3. **Connect the page.** In `template.html`, set `REFRESH_API` to the Worker's address, for example
-   `https://jl-refresh.YOURNAME.workers.dev` (no slash at the end), then run `python3 scripts/build_index.py` and push.
+   `https://jl-refresh.YOURNAME.workers.dev` (already set to https://jl-refresh.shinra-cae.workers.dev) (no slash at the end), then run `python3 scripts/build_index.py` and push.
 
 The timer works after step 2. The button works after step 3; until then it only reloads the last saved data.
 The schedules in `.github/workflows` stay on as a backup.
