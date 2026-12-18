@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-16T19:01:42-08:00",
+  "updated_at": "2026-12-17T19:07:50-08:00",
   "items": [
     {
       "category": "misinformation_or_factcheck",
@@ -394,6 +394,75 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnY2ODkzczI2VHZmTlZLV2YxbUdmVnZMck1MdTcxOHJCd0Y3NU9nMWdvcTlvTEVqbWJYdzlZUnhsM2F1Z2tIT3lEdi14Xy1GUld4a1FhYmE4TXlyYzRmeXZMSUJ5LWVHdG9lX0xwcEJEOEdXcWFzWk5xa0JNOUNrR0NHeDNUQ2QwZ1lQSnQzcFJxdVZYTHV0U0JlbDFuMkpZN0lhVFV6dU12WXVuSURCTUVsRl9wck0?oc=5",
       "reason": "possible top story / timeline event (top-tier outlet)",
       "detected_at": "2026-12-16T19:00:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Jacky Liang's funeral on December 18, slain Brooklyn chef to be laid to rest at Staten Island cemetery | Hindustan Times",
+      "outlet": "Hindustan Times",
+      "published": "2026-12-17T01:39:13-08:00",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTHRTbHVOR2szaXNta0JHZC05WEFrdWRyNUpNaGloUXNvaWxPNFp2RjlRd2dnY2xuU2JxVlZDZG1xM1lBZ3R3TExUUGh4YUh2eVprNjhibm5tQmUzREpLQ2NmTk5xUy03bW5yeDVNSlFvSjNFSE1QX2xZQ3dVNnVWZVdaSjJsckhrZXkwdURSLUJyczhVWVBGOW9hYXk4NG5tN2FCRmc2ZVhGM0V3dUNyeXRTNm5TLU9seEtLYThReGpfdEJadXZRZlV4TWNMUDM4SGxFMWhHdl81RG5yQk93T1pTVHJmZl9ZV0JJYV81NlJDN2JFZGNPWmQ1cGdEZnda0gGGAkFVX3lxTFBNVlBJNTlZNnhEVHZoRlFMd2t6UDE4V0VBRjF1UUNOVFhpN3dGT3pIM2ZsNTdOVDNVSnhnWFJBNGpVXzV6QWJzOXViTUtiYzFSVWVud0hRSmNWS1VhdmVDNGsyamh0enREcEdKZXJiS1VHTk10WC1ZZkZSYVV3eENUdVAwamszQW42Y1BIVzZuNTBfem9BbXFLcmhjeklETnJFOXVSaXFqclZteW0tOWxXZ19qbHFwN2dLR205bVc3R2ZfbFI2VTJxZExBRTFmRGkxTWRnTklURHNkc1IwQkhPeVBneHJiaGFQVXNOdlgwekxFcm1pNkhBdlhZZFZ5YTFjckRNaEE?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-17T04:03:10-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "misinformation_or_factcheck",
+      "title": "Azealia Banks Calls Jacky Liang Beating 'So Bad' Despite Past Rant About The Slain Chef",
+      "outlet": "Complex",
+      "published": "2026-12-17T13:12:52-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0RmVXIzdnFySU1HbnlGdTUwc1l4T1dBclVKTVJ6YXNZZXdrZzFKdUJDYUk4TnpMdjJMajJMT2JMMWR5XzZZa0NiOEx6b3drNjhSZWlaOVJ3dmstSi1kT01kY0x4YzlTMDVXdE1jN19yRXVIT1gzZ0NrQzhZOUZqYl9OQXRfZjF4?oc=5",
+      "detected_at": "2026-12-17T13:38:25-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_name_check_hold",
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "NewsCord",
+      "published": "2026-12-17T11:37:51-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeUlESVJhSzBVRGpYVkZRNjVOemRCc2IxSFhGTjdsOEVBR3RMU3dVVFZEZ3JQWjExRTBFMzQ3N0tidmxHWUJIbzI0djJ0XzF0Nl9lZ0JEaHIyM1FFT044TklXSXBDeUk1RzNRVFVhRHZ0QlhkcUZIczZscC1TbmZWT3FISFhYNDlteGstRG9rMmY3TGtiVTJVVmVLRTZkcEk5ek1VSmYwMnF4eGxDcXlQbnJIMVNMeUJLOVpKbmpKeFNoUm1lb1pGQ3pBd3dfaV9zbHFXRGxhWnQ?oc=5",
+      "reason": "headline may name a minor; not published, title not stored",
+      "detected_at": "2026-12-17T13:37:20-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_key_event",
+      "title": "Anger grows as young suspects in Jacky Liang case head to Brooklyn Family Court",
+      "outlet": "FOX 5 New York",
+      "published": "2026-12-17T03:43:40-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yNUFOVDZmV0N5d1hPaWVPNHVBRjVaUHRzTHBtUC1YelNndXpIcGxSQ2pmNFFjcUhUV19OWlVpM2QwQW5YT0NYbHN0akFwVVY5X216dnR2UVFpckc3ZmfSAWNBVV95cUxOU1c4WldBTXp5UUZhOXJWQkF1NF9QQnI5aGh3akpxNnhyd1pCMl90alZoMlB5SC1iWVBwc0l6bDFLcjFyYmpkYUxSN3VZdW1XUG04TkdxRUxYZ21rRTM5NVZwUUU?oc=5",
+      "reason": "possible timeline event",
+      "detected_at": "2026-12-17T13:37:20-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Funeral to be held for Chinese chef Jacky Liang murdered on New York subway",
+      "outlet": "The Straits Times",
+      "published": "2026-12-17T15:00:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYTZ6Yk91Rm1uTjg3bGdGNDRYaFVVX250c25PdV9EUWNpbFQwc3dYSVl6T1NxSDVBQjNJWnR5bU8xNFVmNFBUaE5neE45QTdjbUJwYTkxZTJ6TE15TXBXUnZETjdsdFR5dlowbkhfdjlfcjBuNUVTOVB3UjdhbHNzN3R4cnpYLV82eXhOSmRZa0FtSkhuVlNBSktKRGFZR1BPWnFhVEZheW1XZEJlV1lEUXhyWWctVHkzclp3bTJKd19IZw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-17T19:06:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_key_event",
+      "title": "New York judge orders release of teen girl arrested after killing of Jacky Liang",
+      "outlet": "The Guardian",
+      "published": "2026-12-17T14:51:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONG94M1l1alNIVUJCTG53QjBCWjdKejRoVjdaVTR2QlZxbTdmLTRLYnc4aTBzM3NUUVNZbVBNZDVNSV8tVWlodDdyMjIyQWtwM1A0NlJ3SU9FY3JVczFTeFBvel9hRm40THBkdm5sVjVmcmFfQkkyTUc3V3RlR25QbnRJcGRXNmhUbmszMVFNMWM?oc=5",
+      "reason": "possible top story / timeline event (top-tier outlet)",
+      "detected_at": "2026-12-17T19:06:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_key_event",
+      "title": "Girl charged in Jacky Liang murder case released from Brooklyn court into mother’s custody after judge’s ruling",
+      "outlet": "amNewYork",
+      "published": "2026-12-17T14:04:30-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnhpaE5OUUhDRDBieGt6bFFtR0FHVC0zazJlanpYMERlS3ZXbFBFMWlQYXBkdmlYQk11dDVzSE5naGExMVRnTEMxcmxJODBic2psTmtLcnZ0cU1VU014VDRmcUg0OTZrYkVyeGJVZHdVQVBFLTMzc2Z2SFI4S1RsMEtJMG5kbXIwbUE?oc=5",
+      "reason": "possible timeline event",
+      "detected_at": "2026-12-17T19:06:43-08:00",
       "review_status": "pending_editorial_review"
     }
   ]
