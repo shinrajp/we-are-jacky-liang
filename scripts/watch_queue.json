@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-18T19:01:35-08:00",
+  "updated_at": "2026-12-19T03:14:18-08:00",
   "items": [
     {
       "category": "misinformation_or_factcheck",
@@ -792,6 +792,25 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWTRTdkRTcExwV3NtZk1GMjY0US1BeTh3S0kwQUtpT2d4R21wdEo1M0RDc25kMU1nSldxeHV5TFR6QXFnb1FzU2stekpZS0NJbmYwUUZHZEg5aVRHY0I2SVU4UVZsZEc4b3RobFZsaEplZV9LRnF2eDE4RlFDM1Z3NF85RHJVTFRJSXZmcUxyVl9ldTh1X1pqM3FTTG1obUpGVy0zU3BTdVluaGYwMTZnYmljQlZWdWxfalNGcmVQNW51V3ctZUZ3RlZ3ckJxaUlVRHV1MkdqRWxpN05BOWZURDUtS29ic3RL?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-18T19:00:22-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "misinformation_or_factcheck",
+      "title": "Fact Check: Did Trump confirm that families of Jacky Liang’s killers are removed from US?",
+      "outlet": "MEAWW News",
+      "published": "2026-12-18T23:09:37-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2tLcUtmRTJrMExlbkpFLWZyOWZmSnliODBsV0NvYUFjbWRZZ3Brbk95WmpwU3g0MlkyT1FJdVktUkZWTjZMd1ZvN2liU0JFRUNMbjcwVHE4bjJWN3NMRGR0X0k1S2tHcVJ4Z0R0WnZDTm5hQThpV2Y1bDNlMnVQSmhfYnZObEtWRWRPWTVtT0ExbmpjampQRl85MktIUEI4Umwta0JhN2IydnVyRHFGd2JpZw?oc=5",
+      "detected_at": "2026-12-19T03:14:13-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_name_check_hold",
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "NewsOne",
+      "published": "2026-12-18T08:29:30-08:00",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lYm0xdnhSYjVuTlRjbngtU3hNbndkajNtSmwwU3hQeGFzLW5tYTlWZVJMQ1JRR0d3Z3lxT2xud2VuRG1WVGdkQUpPTDBiS1dhZ3puV29tZ00yNkx0ZTFqeTVrVWcteGZELUFndGJsV0hFSzBvWXdGUk9SYw?oc=5",
+      "reason": "headline may name a minor; not published, title not stored",
+      "detected_at": "2026-12-19T03:12:56-08:00",
       "review_status": "pending_editorial_review"
     }
   ]
