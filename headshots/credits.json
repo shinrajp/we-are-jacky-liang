@@ -356,5 +356,11 @@
     "file": "headshots/gene-wu.jpg",
     "source_url": "https://pbs.twimg.com/profile_images/2041918672550191104/mVqPq3oX_400x400.jpg",
     "credit_page": "https://x.com/GeneforTexas"
+  },
+  "William Tong": {
+    "type": "own public X profile image",
+    "file": "headshots/william-tong.jpg",
+    "source_url": "https://pbs.twimg.com/profile_images/1675906170458976259/VvKAEi_I_400x400.jpg",
+    "credit_page": "https://x.com/AGWilliamTong"
   }
 }

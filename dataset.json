@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-19T05:14:36-08:00",
+  "last_updated": "2026-12-19T08:05:00-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
     "last_updated": "2026-12-19T05:14:36-08:00",
-    "last_updated_display": "Dec 19, 2026, 5:14 AM PT",
+    "last_updated_display": "Dec 19, 2026, 8:05 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -1006,22 +1006,44 @@
       }
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-17",
       "category": "Case & Legal",
-      "title": "UPCOMING: Funeral at Wan Shou Funeral Home, Brooklyn",
-      "detail": "The family scheduled the funeral for Friday, Dec 18 at Wan Shou Funeral Home in Brooklyn; the service time has not been announced.",
+      "title": "Family Court judge releases 15-year-old accused to mother's custody; 13-year-old remains in non-secure facility",
+      "short": "Over city prosecutors' objection, Brooklyn Family Court Judge Raymi Ramseur-Usher paroled the 15-year-old accused to home confinement with her mother in Stamford, CT, with virtual monitoring; the 13-year-old accused remains in a non-secure facility ahead of a Jan 11, 2027 hearing.",
+      "detail": "On Thursday, Dec 17, Brooklyn Family Court Judge Raymi Ramseur-Usher ordered the 15-year-old girl charged with misdemeanors released into her mother's custody in Stamford, Connecticut, over city prosecutors' objection. Conditions include home confinement (unless accompanied by a parent or guardian), virtual monitoring by Good Shepherd Services, and virtual schooling; the judge denied a city request for an order of protection barring contact with cousin Jimmy Wu. The 13-year-old boy charged with murder did not appear in person; his attorneys said he remains in a non-secure facility with no reported issues. Both cases are scheduled to return Jan 11, 2027.",
+      "thumb_ref": "icon:court",
       "sources": [
         {
-          "source_name": "The Brooklyn Current",
-          "source_url": "https://thebrooklyncurrent.com/jacky-liang-funeral-december-18-brooklyn/"
+          "source_name": "ABC7 New York (Dec 18, 2026)",
+          "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
         },
         {
-          "source_name": "Al Jazeera / AFP / AP (Dec 13, 2026)",
-          "source_url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang"
+          "source_name": "NBC News (Dec 17, 2026)",
+          "source_url": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
         }
-      ],
-      "short": "The family scheduled the funeral for Friday, Dec 18; the service time has not been announced.",
-      "thumb_ref": "icon:vigil"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "category": "Community",
+      "title": "Hundreds mourn Jacky Liang at Brooklyn funeral before Staten Island burial",
+      "short": "Family from China, Gov. Kathy Hochul, Mayor Zohran Mamdani, NY AG Letitia James and CT AG William Tong joined hundreds of mourners at Wan Shou Funeral Home in Brooklyn before Liang's burial at Moravian Cemetery on Staten Island.",
+      "detail": "Public visitation began at 8 a.m. Friday, Dec 18, at Wan Shou Funeral Home in Brooklyn, followed by an 11 a.m. outdoor speaking program, a noon private family service, and burial at Moravian Cemetery on Staten Island. Relatives who traveled from China—including Liang's 75-year-old mother and his 11-year-old son—attended alongside cousin Jimmy Wu and family attorney Elizabeth Lee Mo. Gov. Kathy Hochul, Mayor Zohran Mamdani, NY Attorney General Letitia James and CT Attorney General William Tong (who addressed the family in Cantonese) delivered remarks.",
+      "thumb_ref": "icon:vigil",
+      "sources": [
+        {
+          "source_name": "CBS New York (Dec 18, 2026)",
+          "source_url": "https://www.cbsnews.com/newyork/news/jacky-liang-funeral-nyc-subway-attack/"
+        },
+        {
+          "source_name": "Gov. Kathy Hochul's Office (Dec 18, 2026)",
+          "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-attends-and-delivers-remarks-funeral"
+        },
+        {
+          "source_name": "Connecticut Public (Dec 18, 2026)",
+          "source_url": "https://www.ctpublic.org/news/2026-12-18/ct-attorney-general-tong-memorializes-jacky-liang-this-loss-is-deep-and-personal"
+        }
+      ]
     }
   ],
   "legal_accountability": [
@@ -2510,7 +2532,7 @@
       "party": "Dem",
       "response_date": "2026-12-02",
       "action_tier": "Policy / Executive Directive",
-      "action_summary": "Dec 2: called the assault 'horrific and despicable'. Dec 4: visited family; bilingual statement. Dec 8: NYPD added 100 officers a day to the subway. Dec 9: met 30+ Asian American groups, apologized for slow response, committed to quarterly meetings; told Trump NYC does not need federal troops. Asked for visas for the family. Did not attend Dec 12 rallies (no public explanation reported). Dec 13 (Meet the Press): said there was 'no evidence' of specific hate animus in the attack, as reflected in the charges, while acknowledging a 'reckoning' for Asian and Chinese Americans; thanked Trump for help bringing the family over.",
+      "action_summary": "Dec 2: called the assault 'horrific and despicable'. Dec 4: visited family; bilingual statement. Dec 8: NYPD added 100 officers a day to the subway. Dec 9: met 30+ Asian American groups, apologized for slow response, committed to quarterly meetings; told Trump NYC does not need federal troops. Asked for visas for the family. Did not attend Dec 12 rallies (no public explanation reported). Dec 13 (Meet the Press): said there was 'no evidence' of specific hate animus in the attack, as reflected in the charges, while acknowledging a 'reckoning' for Asian and Chinese Americans; thanked Trump for help bringing the family over. Dec 18: attended and delivered remarks at Liang's funeral in Brooklyn.",
       "source_name": "World Journal",
       "source_url": "https://www.worldjournal.com/wj/story/121470/9922690",
       "additional_sources": [
@@ -2534,6 +2556,10 @@
         {
           "source_name": "NBC News (Dec 13, 2026)",
           "source_url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241"
+        },
+        {
+          "source_name": "CBS New York (Dec 18, 2026)",
+          "source_url": "https://www.cbsnews.com/newyork/news/jacky-liang-funeral-nyc-subway-attack/"
         }
       ]
     },
@@ -2545,13 +2571,21 @@
       "party": "Dem",
       "response_date": "2026-12-05",
       "action_tier": "Policy / Executive Directive",
-      "action_summary": "Dec 5 statement. Dec 8: expanded National Guard to 35 more subway stations (200+ total) and directed 300 more members to be trained if needed.",
+      "action_summary": "Dec 5 statement. Dec 8: expanded National Guard to 35 more subway stations (200+ total) and directed 300 more members to be trained if needed. Week of Dec 15: announced an additional $350M investment to expand modern NYC subway fare gates. Dec 18: attended and spoke at Liang's funeral in Brooklyn.",
       "source_name": "Gov. Hochul on Threads (Dec 5, 2026)",
       "source_url": "https://www.threads.com/@govkathyhochul/post/DglWIoZFPQD/my-heart-is-with-jacky-liangs-family-and-all-new-yorkers-who-marched-in-his/",
       "additional_sources": [
         {
           "source_name": "NY1 (Dec 11, 2026)",
           "source_url": "https://ny1.com/nyc/all-boroughs/news/2026/12/11/asian-community-members-raise-concerns-about-safety-after-jacky-liang-killing-and-other-recent-crimes"
+        },
+        {
+          "source_name": "ABC7 New York (Dec 18, 2026)",
+          "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
+        },
+        {
+          "source_name": "Gov. Kathy Hochul's Office (Dec 18, 2026)",
+          "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-attends-and-delivers-remarks-funeral"
         }
       ]
     },
@@ -2955,7 +2989,7 @@
       "party": "Dem",
       "response_date": "2026-12-04",
       "action_tier": "Statement / Visit Only",
-      "action_summary": "Dec 4 and Dec 7: posted condolence statements; marched in the Dec 5 march for justice; Dec 12: thanked organizers of a joint AAPI and Black community event honoring Liang.",
+      "action_summary": "Dec 4 and Dec 7: posted condolence statements; marched in the Dec 5 march for justice; Dec 12: thanked organizers of a joint AAPI and Black community event honoring Liang. Dec 18: attended and spoke at Liang's funeral in Brooklyn.",
       "source_name": "@NewYorkStateAG on X (Dec 4, 2026)",
       "source_url": "https://x.com/NewYorkStateAG/status/2129025151333204349",
       "additional_sources": [
@@ -2970,6 +3004,10 @@
         {
           "source_name": "@NewYorkStateAG on X (Dec 12, 2026)",
           "source_url": "https://x.com/NewYorkStateAG/status/2131809190486102035"
+        },
+        {
+          "source_name": "Connecticut Public (Dec 18, 2026)",
+          "source_url": "https://www.ctpublic.org/news/2026-12-18/ct-attorney-general-tong-memorializes-jacky-liang-this-loss-is-deep-and-personal"
         }
       ],
       "verified_at": "2026-12-13"
@@ -3048,6 +3086,18 @@
       "additional_sources": [],
       "note": "Multnomah County Commission seats are nonpartisan; party not stated in cited source.",
       "verified_at": "2026-12-15"
+    },
+    {
+      "name": "William Tong",
+      "title": "Connecticut Attorney General",
+      "state": "CT",
+      "city": "Hartford",
+      "party": "Dem",
+      "response_date": "2026-12-18",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Dec 18: traveled to Brooklyn and spoke in Cantonese and English at Jacky Liang's funeral, calling the loss 'deep and personal' and noting his own father was a Cantonese restaurant worker.",
+      "source_name": "Connecticut Public (Dec 18, 2026)",
+      "source_url": "https://www.ctpublic.org/news/2026-12-18/ct-attorney-general-tong-memorializes-jacky-liang-this-loss-is-deep-and-personal"
     }
   ],
   "party_action_breakdown": {
@@ -3179,7 +3229,7 @@
         }
       ]
     },
-    "status_note": "Newsweek (Dec 13) reports the campaign page has not been accepting donations since the evening of Dec 12; the total stood at $12,330,472 (160K donations) when re-checked Dec 13. No GoFundMe or organizer statement on the reason found. The ~$13.2M figure could NOT be verified. GoFundMe told the Washington Post it is among its 10 largest ever. CNN (Dec 14) reports the GoFundMe is no longer accepting donations and is the largest fundraiser on the platform this year.",
+    "status_note": "After pausing on the evening of Dec 12 at $12,330,472 (Newsweek; CNN), the GoFundMe campaign reopened ahead of Jacky Liang's Dec 18 funeral and reached $12,861,041 across 164,987 donations as of Dec 19, 2026. GoFundMe previously told the Washington Post it is among its 10 largest campaigns ever and the largest of 2026.",
     "status_sources": [
       {
         "source_name": "Newsweek (Dec 13, 2026)",
@@ -3326,6 +3376,20 @@
           "source_name": "amNewYork",
           "source_url": "",
           "plain_unlinked": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "actor": "Gov. Hochul",
+      "measure": "Additional $350M for modern NYC subway fare gates",
+      "value": 350,
+      "unit": "million USD",
+      "label": "$350M investment to expand installation of modern subway fare gates across NYC transit",
+      "sources": [
+        {
+          "source_name": "ABC7 New York (Dec 18, 2026)",
+          "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
         }
       ]
     }
@@ -4796,7 +4860,7 @@
       "name": "Azealia Banks",
       "handle": "@iiwasinthee212",
       "role": "Recording artist (public figure)",
-      "dates": "2026-12-07 to 2026-12-15 (PT)",
+      "dates": "2026-12-07 to 2026-12-18 (PT)",
       "statements": [
         {
           "postedAt": "2026-12-08T03:26:50.000Z",
@@ -5091,6 +5155,64 @@
             "mocks the victim"
           ],
           "factCheck": "Reporting describes Liang as a U.S. permanent resident, not undocumented; per the Brooklyn DA, he ran off the train and was chased, punched and stomped on the platform.",
+          "factCheckSourceUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "postedAt": "2026-12-15T19:36:49.000Z",
+          "quote": "'EXACTLY THE CCP IS HERE HUNTING THE CHINESE AMERICANS AND THE MAINLANDERS ARE BRAINWASHED ..' (excerpt)",
+          "url": "https://x.com/iiwasinthee212/status/2132922847399997818",
+          "engagement": {
+            "likes": 73,
+            "reposts": 11,
+            "views": 10120,
+            "retrieved_at": "2026-12-19T08:05:00-08:00"
+          },
+          "majorNewsPickup": false,
+          "added_at": "2026-12-19T08:05:00-08:00",
+          "response": "No major news pickup found.",
+          "flaggedAs": [
+            "unsupported conspiracy claim"
+          ],
+          "factCheck": "No evidence links the Chinese government to the subway attack or the community response in New York.",
+          "factCheckSourceUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "postedAt": "2026-12-16T07:09:01.000Z",
+          "quote": "'Thank you for saying this. And im also sorry for saying mean things on the defense and being insensitive. RIP Jacky Liang'",
+          "url": "https://x.com/iiwasinthee212/status/2133097044583551185",
+          "engagement": {
+            "likes": 662,
+            "reposts": 30,
+            "views": 66663,
+            "retrieved_at": "2026-12-19T08:05:00-08:00"
+          },
+          "majorNewsPickup": false,
+          "added_at": "2026-12-19T08:05:00-08:00",
+          "response": "Brief apology and condolence post following widespread backlash over her earlier posts.",
+          "flaggedAs": [
+            "apology / shift in tone"
+          ],
+          "factCheck": "Recorded for completeness alongside her earlier and later posts on the case.",
+          "factCheckSourceUrl": "https://x.com/iiwasinthee212/status/2133097044583551185"
+        },
+        {
+          "postedAt": "2026-12-18T06:02:14.000Z",
+          "quote": "'Ok now in this video is mustache is gone...... am I the only one catching how this footage keeps changing and literally seeing jacky shapeshift each round....'",
+          "url": "https://x.com/iiwasinthee212/status/2133805015454138677",
+          "engagement": {
+            "likes": 35,
+            "reposts": 0,
+            "views": 15547,
+            "retrieved_at": "2026-12-19T08:05:00-08:00"
+          },
+          "majorNewsPickup": false,
+          "added_at": "2026-12-19T08:05:00-08:00",
+          "response": "Post suggesting subway surveillance footage is changing or altered; no major news pickup found.",
+          "flaggedAs": [
+            "false claim",
+            "conspiracy claim"
+          ],
+          "factCheck": "The Brooklyn DA released official MTA surveillance footage showing the attack sequence; no evidence supports claims that the footage was altered or depicts different people.",
           "factCheckSourceUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
         }
       ],
@@ -6952,6 +7074,61 @@
       "figures": [
         "Media Check"
       ]
+    },
+    {
+      "id": "fc-21-banks-footage-shapeshift",
+      "claim": "Banks: \"am I the only one catching how this footage keeps changing and literally seeing jacky shapeshift each round....\"",
+      "amplified_by": [
+        "Azealia Banks (@iiwasinthee212) — X post Dec 17, 2026 PT; ~15.5K views"
+      ],
+      "verdict": "FALSE — OFFICIAL MTA FOOTAGE RELEASED BY THE BROOKLYN DA",
+      "rebuttal": "No evidence supports claims that the subway surveillance footage was altered or shows different people. The Brooklyn District Attorney's Office released official MTA surveillance video showing the confrontation inside the train and on the Fort Hamilton Parkway platform, as reported by ABC7 New York and CBS New York. Visual differences across clips reflect camera angles, lighting and low-resolution transit cameras.",
+      "sources": [
+        {
+          "source_name": "Azealia Banks (@iiwasinthee212) on X, Dec 17, 2026 PT",
+          "source_url": "https://x.com/iiwasinthee212/status/2133805015454138677"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "ABC7 New York (Dec 18, 2026)",
+          "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
+        }
+      ],
+      "thumb_ref": "icon:video",
+      "reach": {
+        "views": 15547,
+        "post_url": "https://x.com/iiwasinthee212/status/2133805015454138677",
+        "as_of": "2026-12-19"
+      },
+      "date": "2026-12-17",
+      "added_at": "2026-12-19T08:05:00-08:00",
+      "figures": [
+        "Azealia Banks"
+      ]
+    },
+    {
+      "id": "fc-22-jeffries-funeral-clip",
+      "claim": "Viral X clip claims Rep. Hakeem Jeffries walked away when asked if he would attend Jacky Liang's funeral",
+      "amplified_by": [
+        "Viral X posts (Dec 17, 2026)"
+      ],
+      "verdict": "MISSING CONTEXT",
+      "rebuttal": "While the short clip shows Jeffries leaving the podium as a reporter called out the question, MEAWW News reports he had already told reporters earlier that he was scheduled to attend and had helped Liang's relatives with visas from China. He did not attend the Dec 18 funeral service in person.",
+      "sources": [
+        {
+          "source_name": "MEAWW News fact check (Dec 18, 2026)",
+          "source_url": "https://news.meaww.com/fact-check-did-hakeem-jeffries-walk-away-when-asked-about-attending-jacky-liangs-funeral"
+        }
+      ],
+      "thumb_ref": "icon:statement",
+      "date": "2026-12-18",
+      "added_at": "2026-12-19T08:05:00-08:00",
+      "figures": [
+        "Hakeem Jeffries"
+      ]
     }
   ],
   "transit_safety_callout": {
@@ -7414,6 +7591,19 @@
           "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ucThrcWJBZ05VNzhURjUzUWJvNklodXhyd2VnX0xIQTRIYWNWSU5fV0w4T3NwTHVkdGJnaVhkVldQS1c5bG5ER1V3MGVTTHZhTG1jNnFB?oc=5"
         }
       ]
+    },
+    {
+      "id": "peng-zhao",
+      "name": "Peng Zhao",
+      "role": "The Asian American Foundation (TAAF) contributor / open-letter author",
+      "platform": "TAAF Blog",
+      "date": "2026-12-14",
+      "kind": "condolence_and_advocacy",
+      "quote": "I never met Jacky. But like him, I came to America from China with enormous aspirations for the life I might build in this country.",
+      "summary": "Published an open letter on TAAF's blog reflecting on Liang's life as a Chinese immigrant chef and citing a 2026 TAAF NYC study finding over 40% of AAPI respondents changed behavior over race, appearance or immigration-status concerns.",
+      "source_name": "The Asian American Foundation (Dec 14, 2026)",
+      "source_url": "https://www.taaf.org/blog/an-open-letter-from-peng-zhao-jacky-liang-and-i-came-to-america-with-the-same-dream",
+      "verified_at": "2026-12-19"
     }
   ],
   "obama_silence_debate": {
@@ -7618,7 +7808,7 @@
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
   },
   "expected_to_act": {
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-19",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
     "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were checked on Dec 13, 2026. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
@@ -7642,8 +7832,8 @@
         "role": "NYC Council Member (District 38)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 15, 2026",
-        "lastChecked": "2026-12-15",
+        "status": "No public statement or action found as of Dec 19, 2026",
+        "lastChecked": "2026-12-19",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-38",
@@ -7672,8 +7862,8 @@
         "role": "NYC Council Member (District 44)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 15, 2026",
-        "lastChecked": "2026-12-15",
+        "status": "No public statement or action found as of Dec 19, 2026",
+        "lastChecked": "2026-12-19",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-44",
@@ -7702,8 +7892,8 @@
         "role": "U.S. Representative (NY-10)",
         "party": "Democratic",
         "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 15, 2026",
-        "lastChecked": "2026-12-15",
+        "status": "No public statement or action found as of Dec 19, 2026",
+        "lastChecked": "2026-12-19",
         "checked": [
           {
             "source_name": "goldman.house.gov press releases",
@@ -8012,24 +8202,24 @@
     }
   },
   "headline": {
-    "title": "Judge rules Naizaya Gaddist, 17, will be tried as an adult for murder in Jacky Liang killing",
-    "short": "Brooklyn Supreme Court Justice Craig Walker ruled Monday, Dec 14, that the case against Naizaya Gaddist, 17 (named by the Brooklyn DA), stays in adult court, rejecting the defense request to move it to Family Court. He pleaded not guilty to murder through his attorney, is held without bail and is due back in court Feb 8, 2027. Later Monday, a Family Court judge denied release of the 15-year-old accused; her case and the 13-year-old accused's case return to Family Court on Thursday, Dec 17, at noon.",
-    "date": "2026-12-14",
-    "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
-    "source_label": "Brooklyn DA press release (Dec 14, 2026)",
-    "thumb_ref": "icon:court",
+    "title": "Hundreds mourn Jacky Liang at Brooklyn funeral; judge releases 15-year-old accused to mother's custody",
+    "short": "Family from China, Gov. Kathy Hochul, Mayor Zohran Mamdani, NY AG Letitia James and CT AG William Tong joined hundreds of mourners Friday, Dec 18, at Wan Shou Funeral Home in Brooklyn before Liang's burial on Staten Island (CBS New York; Gov. Hochul's office). One day earlier, Brooklyn Family Court Judge Raymi Ramseur-Usher paroled the 15-year-old accused to home confinement with her mother in Stamford, CT, with virtual monitoring, over city prosecutors' objection; the 13-year-old accused remains in a non-secure facility ahead of a Jan 11, 2027 hearing (ABC7 New York; NBC News).",
+    "date": "2026-12-18",
+    "source_url": "https://www.cbsnews.com/newyork/news/jacky-liang-funeral-nyc-subway-attack/",
+    "source_label": "CBS New York (Dec 18, 2026)",
+    "thumb_ref": "icon:vigil",
     "sources": [
       {
-        "source_name": "Brooklyn DA press release (Dec 14, 2026)",
-        "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        "source_name": "CBS New York (Dec 18, 2026)",
+        "source_url": "https://www.cbsnews.com/newyork/news/jacky-liang-funeral-nyc-subway-attack/"
       },
       {
-        "source_name": "Gothamist (Dec 14, 2026)",
-        "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
+        "source_name": "ABC7 New York (Dec 18, 2026)",
+        "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
       },
       {
-        "source_name": "BBC News (Dec 14, 2026)",
-        "source_url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o"
+        "source_name": "NBC News (Dec 17, 2026)",
+        "source_url": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
       }
     ]
   },
@@ -8842,11 +9032,25 @@
             ]
           },
           {
+            "label": "Custody",
+            "text": "Remains in a non-secure juvenile facility; did not appear in person Dec 17, 2026, and attorneys reported no issues at the facility.",
+            "sources": [
+              {
+                "source_name": "ABC7 New York (Dec 18, 2026)",
+                "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
+              }
+            ]
+          },
+          {
             "label": "Next court date",
-            "text": "Thu Dec 17",
-            "date": "2026-12-17",
-            "sources": [],
-            "source_note": "per Fox News and Good Morning America reports (sources name minors; not linked)"
+            "text": "Jan 11, 2027 at 10:30 a.m. (in person)",
+            "date": "2027-01-11",
+            "sources": [
+              {
+                "source_name": "ABC7 New York (Dec 18, 2026)",
+                "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
+              }
+            ]
           },
           {
             "label": "Judge",
@@ -8909,11 +9113,33 @@
             ]
           },
           {
+            "label": "Custody",
+            "text": "Released (paroled) Dec 17, 2026 into her mother's custody in Stamford, CT, over city prosecutors' objection; ordered to home confinement with virtual monitoring by Good Shepherd Services and virtual schooling.",
+            "sources": [
+              {
+                "source_name": "ABC7 New York (Dec 18, 2026)",
+                "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
+              },
+              {
+                "source_name": "NBC News (Dec 17, 2026)",
+                "source_url": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
+              }
+            ]
+          },
+          {
             "label": "Next court date",
-            "text": "Thu Dec 17",
-            "date": "2026-12-17",
-            "sources": [],
-            "source_note": "per Fox News and Good Morning America reports (sources name minors; not linked)"
+            "text": "Jan 11, 2027 (defense asked to excuse her in-person appearance; judge to decide after compliance updates)",
+            "date": "2027-01-11",
+            "sources": [
+              {
+                "source_name": "NBC News (Dec 17, 2026)",
+                "source_url": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
+              },
+              {
+                "source_name": "ABC7 New York (Dec 18, 2026)",
+                "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
+              }
+            ]
           },
           {
             "label": "Judge",
