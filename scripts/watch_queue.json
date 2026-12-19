@@ -1,5 +1,56 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-19T08:05:00-08:00",
-  "items": []
+  "updated_at": "2026-12-19T08:15:04-08:00",
+  "items": [
+    {
+      "category": "news_non_allowlisted",
+      "title": "BTS's Seven Members Join Public Mourning for Jacky Liang After Subway Attack",
+      "outlet": "Latin Times",
+      "published": "2026-12-19T08:01:04-08:00",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUkJIWEFtSUpjdURNYTI4RTVmS2xTcXFBaUw4Tm0xZDlhb21PaGVJeEVRYXdneUZZQkhON2ExckdTWU1NZUNsVHUxa1dpRjZtRkxVb2xHV09CVGh0RVNDOWNLZnAxeFJLUUY3MklsSFVIVWF3M01pZjVhbzRRdHpRa1FOdkNmS3gxaHlTcTJtY1BCeFNNY0UzNW5qbEV6RVJfTUs3bkdwdXNPY3I2Q280MWpBU3poTEs0UEFhRVRvUQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-19T08:14:06-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Funeral attendees say Brooklyn subway murder victim Jacky Liang ‘deserved so much better’",
+      "outlet": "Yahoo",
+      "published": "2026-12-18T19:54:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWUVCd1hvMWpSeWRfbmFwMm42cmFsNWRWLUt3MC1ub25Jdk5nMFJ5U2pkVGtITFZ1OGEzdFZ0Z3ktUXFUN0RubnZ1WjJFdHJIZEdyY2VoajIzSC1jVXQycnhqUHlITU12alN3aGxvSEd1bGtjbktCWmRYLUZOQmljUlNHNGtxMWFnZ2d3SUQwbUl1VWhmQ0QwOGpR?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-19T08:14:06-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "'Justice for Jacky': Brooklyn mourners honor chef as officials pledge more subway security",
+      "outlet": "Latin Times",
+      "published": "2026-12-18T17:16:55-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbHZ5YmpjTjJSRVJlR0J0QWtydUNfUHFHNWloM2J1R3o0R25xMlJocmZoQklKbkFtd05VQ3Nrb3JjWTdDYUQ4a1M4UXVxaUktWlVleU9VWU9kM193RU9mdXRYUVR0ejJHSnhLOXZ1eVpUWlM4YTliUGMzQ1dFWlZlaVZ3?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-19T08:14:06-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Family and friends gather in Brooklyn for Jacky Liang’s funeral",
+      "outlet": "ABC10",
+      "published": "2026-12-18T16:44:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbGNfREp3ZFBROVRzWlYzSDZ3RXVBb3prNG9QSE1USHZlejU2VVpyVHVTRkJ6LXZrWW42NlhtbnViQlFLdWQ5aFM0d3U3ZTBJbzlVRVpVb2lRUzZoTWsxTlBma2lsTFBZRmZ6YjNvemlvczJHNlZkZWdveGh6bDlXSWRYNnEyR2pnbWtoNkgyODFaVmphNG5obnB6eFRueHgyc3FkUDhoejhsS3E0MFI0OUJjZHZwWTJMV05pQzludnJrQS1pdnZXMHoxRzFwTHl6WHlOb2tiNDU4SFlzaFE?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-19T08:14:06-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_name_check_hold",
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "NBC Palm Springs",
+      "published": "2026-12-18T15:25:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd240dzFTRkhaWVBTOVJFSFpRT2pJYzJ3Qld2QU1sTzFUcFkzWi1hOXR5NV9CSkFHeWl2T0tGcnVNUEwyeEN0dUZhcmw5ajRoNjlOS3JISmhhQ256bG5Kd2Nta0VsYkFXaVlHQ1BXRVZqTjN5T3hIUkFIMGhISDhWOVJCbkRBYVh1VG9KUnJ6OGFUblZhUGktNVVpcGRLN3lmNE5VazgzSGdOaTJiY0lyVHBTWG9PVlRRRlZ5djlGMlZyak1BeTBr?oc=5",
+      "reason": "headline may name a minor; not published, title not stored",
+      "detected_at": "2026-12-19T08:14:06-08:00",
+      "review_status": "pending_editorial_review"
+    }
+  ]
 }
