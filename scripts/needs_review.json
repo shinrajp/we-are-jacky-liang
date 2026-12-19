@@ -1,8 +1,8 @@
 {
   "needs_review": true,
-  "count": 5,
+  "count": 6,
   "by_kind": {
-    "non_allowlisted_outlet": 4,
+    "non_allowlisted_outlet": 5,
     "name_check_hold": 1
   },
   "items": [
@@ -50,9 +50,42 @@
       "published": "2026-12-18T15:25:00-08:00",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd240dzFTRkhaWVBTOVJFSFpRT2pJYzJ3Qld2QU1sTzFUcFkzWi1hOXR5NV9CSkFHeWl2T0tGcnVNUEwyeEN0dUZhcmw5ajRoNjlOS3JISmhhQ256bG5Kd2Nta0VsYkFXaVlHQ1BXRVZqTjN5T3hIUkFIMGhISDhWOVJCbkRBYVh1VG9KUnJ6OGFUblZhUGktNVVpcGRLN3lmNE5VazgzSGdOaTJiY0lyVHBTWG9PVlRRRlZ5djlGMlZyak1BeTBr?oc=5",
       "reason": "headline may name a minor; not published, title not stored"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 5,
+      "title": "K-Pop Superstars BTS Mourn Slain Chef Jacky Liang After Hundreds Turn Out For His Brooklyn Funeral",
+      "outlet": "Mediaite",
+      "published": "2026-12-19T09:58:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbU9HYzBHbzhObEJjRVpDeG9ZMEoxcThzLXlCV3BPSlJWS3l1Qm1wUUMzZkxjOTR1b2p1TGtGTVlGUXBzVHpDOEFiNHE4d0hsbFh4TDdPRkR0V0FwekZRem96Tnd4UzdBX1FiUmVRb2pXOEsyaTR0d09LUmhfcVllUkNrZlZVMUNndllsVkpvaUlNbk5rZld4RmJwV3JieDZPbHQ1NjFDdVROSS1WR2h0dGR3V3VFM0sxV3o1S3N6RF8?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "untranslated": [
+    {
+      "text": "17-year-old Jacky Liang murder suspect’s violent criminal history dates back to when he was 9",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "‘We are Jacky’: Family and city leaders fill Brooklyn funeral home to honor Jacky Liang",
       "missing_in": [
@@ -78,6 +111,6 @@
       ]
     }
   ],
-  "untranslated_count": 2,
-  "generated_at": "2026-12-19T08:15:04-08:00"
+  "untranslated_count": 4,
+  "generated_at": "2026-12-19T12:42:48-08:00"
 }
