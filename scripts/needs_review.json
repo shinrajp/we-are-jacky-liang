@@ -1,9 +1,9 @@
 {
   "needs_review": true,
-  "count": 61,
+  "count": 63,
   "by_kind": {
-    "name_check_hold": 9,
-    "non_allowlisted_outlet": 43,
+    "name_check_hold": 10,
+    "non_allowlisted_outlet": 44,
     "top_story_or_timeline_candidate": 7,
     "fact_check_candidate": 2
   },
@@ -554,9 +554,39 @@
       "published": "2026-12-18T14:23:20-08:00",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamJib3pnWkMxNDBTMzFPZlN4dVg3WjZQQjlCTjRtaHNiR0J5akN3SmsyYkliOFdLdmV0UTNSbnZHWDhudDdDWjRzeTZHS1VyQXlULXQ0cWJCNGQ3aWEwd2hvLXI5UkVFYmRoRTR0dDd0MXMxZFU3TS16eFRVa2tsMlFxVWlLRGJzZEdlWlBxeGJCVjJ3N2FjNTZn?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "name_check_hold",
+      "queue_index": 77,
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "NBC Palm Springs",
+      "published": "2026-12-18T15:25:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHJxejZQOWhpWFNicjNZN2E0bkxFaHZ0QVd4TnRFS2FvQWZUSWNfelJGNldFX1dZTXNYQmh6MGFRdFhFeDBHdjdxWEtJd2t1Si1vSEhYbGYxM29SR0doY2NXNnBjM2t6ZTNpR0dFOWZxTEcySEdoVTJSYnBva2FOQ0J4OVBGYXRQSDBpemZzSENkSjFsUUxlODRXam9hWi1RMFc3bDVVQkxoVmVabUMxaHZCQXNaZ1lzc2N2VGhrUXpHZw?oc=5",
+      "reason": "headline may name a minor; not published, title not stored"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 78,
+      "title": "A solemn procession across the Verrazzano as slain NYC chef Jie Cai ‘Jacky’ Liang is laid to rest on Staten Island",
+      "outlet": "SILive.com",
+      "published": "2026-12-18T11:03:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWTRTdkRTcExwV3NtZk1GMjY0US1BeTh3S0kwQUtpT2d4R21wdEo1M0RDc25kMU1nSldxeHV5TFR6QXFnb1FzU2stekpZS0NJbmYwUUZHZEg5aVRHY0I2SVU4UVZsZEc4b3RobFZsaEplZV9LRnF2eDE4RlFDM1Z3NF85RHJVTFRJSXZmcUxyVl9ldTh1X1pqM3FTTG1obUpGVy0zU3BTdVluaGYwMTZnYmljQlZWdWxfalNGcmVQNW51V3ctZUZ3RlZ3ckJxaUlVRHV1MkdqRWxpN05BOWZURDUtS29ic3RL?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "untranslated": [
+    {
+      "text": "Teen girl charged in Jacky Liang subway murder spotted for first time just one day after judge released her from custody",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "Brooklyn DA talks about Jacky Liang’s case",
       "missing_in": [
@@ -1422,6 +1452,6 @@
       ]
     }
   ],
-  "untranslated_count": 72,
-  "generated_at": "2026-12-18T18:03:28-08:00"
+  "untranslated_count": 73,
+  "generated_at": "2026-12-18T19:01:35-08:00"
 }
