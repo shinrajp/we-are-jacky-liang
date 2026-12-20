@@ -1,5 +1,5 @@
 {
-  "needs_review": false,
+  "needs_review": true,
   "count": 0,
   "by_kind": {
     "non_allowlisted_outlet": 1
@@ -16,7 +16,32 @@
     }
   ],
   "fyi_only": true,
-  "untranslated": [],
-  "untranslated_count": 0,
-  "generated_at": "2026-12-20T12:38:14-08:00"
+  "untranslated": [
+    {
+      "text": "Up Close: Brooklyn DA discusses Jacky Liang case",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "BTS mourn chef Jacky Liang’s NYC subway death: ‘No life should ever be taken by senseless violence’",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    }
+  ],
+  "untranslated_count": 2,
+  "generated_at": "2026-12-20T13:44:50-08:00"
 }
