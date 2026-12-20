@@ -1,6 +1,6 @@
 {
   "needs_review": true,
-  "count": 1,
+  "count": 0,
   "by_kind": {
     "non_allowlisted_outlet": 1
   },
@@ -15,6 +15,7 @@
       "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
+  "fyi_only": true,
   "untranslated": [
     {
       "text": "Up Close: Brooklyn DA discusses Jacky Liang case",
@@ -42,5 +43,5 @@
     }
   ],
   "untranslated_count": 2,
-  "generated_at": "2026-12-20T12:55:42-08:00"
+  "generated_at": "2026-12-20T13:44:50-08:00"
 }
