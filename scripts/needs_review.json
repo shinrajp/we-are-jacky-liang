@@ -1,6 +1,6 @@
 {
-  "needs_review": true,
-  "count": 1,
+  "needs_review": false,
+  "count": 0,
   "by_kind": {
     "non_allowlisted_outlet": 1
   },
@@ -15,7 +15,8 @@
       "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
+  "fyi_only": true,
   "untranslated": [],
   "untranslated_count": 0,
-  "generated_at": "2026-12-20T08:30:56-08:00"
+  "generated_at": "2026-12-20T12:38:14-08:00"
 }

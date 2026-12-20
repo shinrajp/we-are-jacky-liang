@@ -1166,6 +1166,9 @@ _KIND = {
 }
 
 
+FYI_KINDS = {"non_allowlisted_outlet"}
+
+
 def build_needs_review(queue_items):
     """Only items that need judgment: pending entries of watch_queue.json, grouped by kind."""
     out = []
@@ -1193,7 +1196,12 @@ def build_needs_review(queue_items):
     kinds = {}
     for e in out:
         kinds[e["kind"]] = kinds.get(e["kind"], 0) + 1
-    return {"needs_review": bool(out), "count": len(out), "by_kind": kinds, "items": out}
+    # Stories from outlets not on the allowlist are never published automatically, and most repeat stories
+    # the site already has. On their own they don't wake the (token-costing) daily routine; they are listed
+    # so the routine sees them on days it runs for something else.
+    act = [e for e in out if e["kind"] not in FYI_KINDS]
+    return {"needs_review": bool(act), "count": len(act), "by_kind": kinds, "items": out,
+            "fyi_only": bool(out) and not act}
 
 
 def untranslated_strings(root):
