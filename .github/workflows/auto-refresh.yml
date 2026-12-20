@@ -71,9 +71,9 @@ jobs:
 
       - name: Commit and push if anything changed
         run: |
-          FILES="dataset.json index.html translations.json template.html scripts/watch_queue.json scripts/needs_review.json scripts/mt_cache.json"
+          FILES="dataset.json index.html translations.json template.html scripts/watch_queue.json scripts/needs_review.json scripts/mt_cache.json scripts/bill_watch.json"
           if git diff --quiet -- $FILES && \
-             [ -z "$(git ls-files --others --exclude-standard -- scripts/watch_queue.json scripts/needs_review.json scripts/mt_cache.json)" ]; then
+             [ -z "$(git ls-files --others --exclude-standard -- scripts/watch_queue.json scripts/needs_review.json scripts/mt_cache.json scripts/bill_watch.json)" ]; then
             echo "No changes to commit."
             exit 0
           fi

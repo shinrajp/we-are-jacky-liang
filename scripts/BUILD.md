@@ -6,6 +6,13 @@ The site is one static file, `index.html`, generated from three sources:
 - `dataset.json` - case data (also updated mechanically by `scripts/auto_refresh.py`).
 - `translations.json` - UI strings for 8 languages plus the `dt` dictionary (exact English display string -> translation) and `dtPrefix`.
 
+## Jacky's Law and bill tracking (Dec 20, 2026)
+
+- `juvenile_law_reform.jackys_law` drives the "Jacky's Law: two different bills" card at the top of the law-reform section (Case & Law tab). Each bill has `stage`, an index into `stages` (0 Announced, 1 Introduced, 2 In committee, 3 Floor vote, 4 Passed both houses, 5 Signed). Its strings are translated by keys `jlr.jl.*` in translations.json; when an English string changes, update the `en` key and the 7 translations together, or the page falls back to English.
+- `bills_introduced.count.value` is the Overview stat: count only bills confirmed in an official record (nysenate.gov / nyassembly.gov), not bills announced in the news.
+- `auto_refresh.py` checks each bill in `bills_introduced.bills` on the public Assembly bill pages (free, no AI). It stores the last-seen print number and dated actions in `scripts/bill_watch.json` (rewritten only when the official record changes) and queues `bill_status_change` (new action or amendment) and `new_bill_candidate` (a newly numbered bill or Open Legislation match that mentions the case) in `watch_queue.json`, which sets `needs_review`. The first run only records a baseline.
+- Bills that do not pass by the end of 2026 die with the 2025-26 session and must be reintroduced with new numbers in 2027: then add the new numbers to `bills_introduced.bills` and the card.
+
 ## Daily rebuild command
 
 ```
