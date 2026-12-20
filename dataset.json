@@ -6309,6 +6309,7 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-07",
+      "posted_at": "2026-12-07T19:26-08:00",
       "figures": [
         "Azealia Banks"
       ]
@@ -6338,7 +6339,8 @@
         "post_url": "https://x.com/FoxNews/status/2131564011946709319",
         "as_of": "2026-12-14"
       },
-      "date": "2026-12-11"
+      "date": "2026-12-11",
+      "posted_at": "2026-12-11T17:37-08:00"
     },
     {
       "id": "fc-06-jackie-chan",
@@ -6398,7 +6400,8 @@
         "post_url": "https://x.com/jimmieX07/status/2129942630737793238",
         "as_of": "2026-12-14"
       },
-      "date": "2026-12-07"
+      "date": "2026-12-07",
+      "posted_at": "2026-12-07T06:14-08:00"
     },
     {
       "id": "fc-08-gofundme-scam",
@@ -6480,6 +6483,7 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-11",
+      "posted_at": "2026-12-11T05:06-08:00",
       "added_at": "2026-12-13T22:49:12-08:00"
     },
     {
@@ -6504,6 +6508,7 @@
       "claimed_by": {
         "handle": "@SarahisCensored",
         "date": "2026-12-13",
+        "posted_at": "2026-12-13T16:55-08:00",
         "views": "~320K",
         "url": "https://x.com/SarahisCensored/status/2132278328241652074"
       },
@@ -6545,6 +6550,7 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13",
+      "posted_at": "2026-12-13T10:38-08:00",
       "added_at": "2026-12-14T09:54:47-08:00",
       "figures": [
         "Azealia Banks"
@@ -6587,6 +6593,7 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13",
+      "posted_at": "2026-12-13T10:38-08:00",
       "added_at": "2026-12-14T09:54:47-08:00",
       "figures": [
         "Azealia Banks"
@@ -6635,6 +6642,7 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13",
+      "posted_at": "2026-12-13T10:38-08:00",
       "added_at": "2026-12-14T09:54:47-08:00",
       "figures": [
         "Azealia Banks"
@@ -6669,6 +6677,7 @@
         "as_of": "2026-12-14"
       },
       "date": "2026-12-13",
+      "posted_at": "2026-12-13T10:38-08:00",
       "added_at": "2026-12-14T09:54:47-08:00",
       "figures": [
         "Azealia Banks"
@@ -6703,6 +6712,7 @@
         "as_of": "2026-12-15"
       },
       "date": "2026-12-14",
+      "posted_at": "2026-12-14T20:32-08:00",
       "added_at": "2026-12-15T08:09:00-08:00",
       "figures": [
         "Azealia Banks"
@@ -7021,6 +7031,7 @@
       "media_check": true,
       "outlet": "CBS News",
       "date": "2026-12-14",
+      "posted_at": "2026-12-14T11:15-08:00",
       "claim": "CBS News on X (Dec 14): \"A woman went after family members of the suspects in the killing of Brooklyn chef Jacky Liang\"",
       "item_url": "https://x.com/CBSNews/status/2132555149424111647",
       "verdict": "MISSING CONTEXT",
@@ -7159,6 +7170,7 @@
         "as_of": "2026-12-19"
       },
       "date": "2026-12-17",
+      "posted_at": "2026-12-17T22:02-08:00",
       "added_at": "2026-12-19T08:05:00-08:00",
       "figures": [
         "Azealia Banks"
