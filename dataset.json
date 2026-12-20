@@ -1006,6 +1006,24 @@
       }
     },
     {
+      "date": "2026-12-16",
+      "category": "Officials & Policy",
+      "title": "Two 'Jacky's Law' bills: Sen. Chan files S9938A; Sen. Lanza announces an adult-court bill for ages 12+",
+      "short": "Sen. Stephen Chan amended his transit-crime bill and renamed it 'Jacky's Law' (S9938A). Sen. Andrew Lanza announced a separate 'Jacky's Law' that would let children 12 and older be tried as adults; it has no bill number yet.",
+      "detail": "On Dec 16, Sen. Stephen Chan's S9938 was amended and recommitted to the Senate Codes Committee as S9938A, titled 'Jacky's Law'. It raises penalties for crimes on public transit, creates a felony for deliberately pushing someone onto the tracks and bars Youthful Offender treatment for serious transit felonies; it does not change the age for adult prosecution. The same day, Sen. Andrew Lanza announced a separate 'Jacky's Law' to let children 12 and older accused of homicide or certain violent crimes be prosecuted in adult court; no bill number appears in official records yet. Bills not passed by the end of 2026 must be reintroduced in 2027.",
+      "thumb_ref": "icon:law",
+      "sources": [
+        {
+          "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
+          "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
+        },
+        {
+          "source_name": "IBTimes (Dec 2026) — Sen. Andrew Lanza proposes 'Jacky's Law' for children 12 and older",
+          "source_url": "https://www.ibtimes.co.uk/new-york-bill-adult-prosecution-children-violent-crimes-1839760"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "category": "Case & Legal",
       "title": "Family Court judge releases 15-year-old accused to mother's custody; 13-year-old remains in non-secure facility",
@@ -1803,49 +1821,45 @@
     ]
   },
   "bills_introduced": {
-    "summary": "As of Dec 12, 2026, no new bill tied specifically to this case had been formally introduced in the NY Legislature or U.S. Congress in retrieved sources. One existing NY Senate bill (S9938) is slated for amendment/renaming as 'Jacky's Law'; an Assembly companion (A11222) is reported renamed.",
+    "summary": "As of Dec 20, 2026, one bill in official records is tied to the case: S9938A, Sen. Stephen Chan's transit-crime bill, amended and renamed 'Jacky's Law' on Dec 16 and back in the Senate Codes Committee. Sen. Andrew Lanza announced a separate 'Jacky's Law' on Dec 16 (adult court from age 12), but no bill number appears in official records yet. Bills not passed by the end of 2026 must be reintroduced in the 2027 session.",
     "count": {
-      "value": 0,
-      "unit": "new bills formally introduced",
-      "label": "New case-specific bills formally introduced (none found)",
+      "value": 1,
+      "unit": "bill formally tied to the case",
+      "label": "Bills formally tied to the case in official records (as of Dec 20, 2026)",
       "sources": [
         {
-          "source_name": "GSM Global (Dec 9, 2026)",
-          "source_url": "https://gsmglobalnews.com/article/d20261209-liangjackyslaw1.html"
-        },
-        {
-          "source_name": "CBS New York",
-          "source_url": "https://www.cbsnews.com/newyork/news/shelley-mayer-jacky-liang-attack/"
+          "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
+          "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
         }
       ]
     },
     "bills": [
       {
-        "bill": "S9938",
+        "bill": "S9938A",
         "chamber": "NY State Senate",
         "sponsor": "Sen. Stephen T. Chan",
         "party": "GOP",
         "introduced": "2026-04-16",
-        "status": "Pre-existing transit-crime penalty bill; Dec 9 announcement of amendment/rename to 'Jacky's Law' extending enhanced penalties to minors — amendment not yet formally filed per GSM Global.",
+        "status": "Amended and renamed 'Jacky's Law' on Dec 16, 2026 (print number S9938A); recommitted to the Senate Codes Committee.",
         "sources": [
           {
-            "source_name": "NY State Senate: Bill S9938 (2025–26 session)",
+            "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
             "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
-          },
-          {
-            "source_name": "GSM Global (Dec 9, 2026)",
-            "source_url": "https://gsmglobalnews.com/article/d20261209-liangjackyslaw1.html"
           }
         ]
       },
       {
         "bill": "A11222",
         "chamber": "NY State Assembly",
-        "sponsor": "Reported by World Journal as Assembly companion (sponsor 鄭永佳; English name/party not verified here)",
+        "sponsor": "Asm. Chang (Assembly bill record)",
         "party": "Not verified",
         "introduced": null,
-        "status": "Reported renamed 'Jacky Liang Public Safety Law'; before Assembly Codes Committee.",
+        "status": "Assembly companion of the original S9938; not amended as of Dec 20, 2026 (Assembly bill record).",
         "sources": [
+          {
+            "source_name": "NY Assembly bill record: A11222 (2025–26), Asm. Chang",
+            "source_url": "https://assembly.ny.gov/leg/?bn=A11222"
+          },
           {
             "source_name": "World Journal",
             "source_url": "https://www.worldjournal.com/wj/story/121172/9937137"
@@ -5685,29 +5699,21 @@
   },
   "juvenile_law_reform": {
     "section_title": "Juvenile Violent Crime Law & Legislative Reform Tracker",
-    "as_of": "2026-12-13",
-    "last_checked": "2026-12-13T02:15:00-08:00",
+    "as_of": "2026-12-20",
+    "last_checked": "2026-12-20T13:30:00-08:00",
     "summary": "New York law turns on age at the time of the offense. A child who was 12 cannot be prosecuted as an adult for any crime, including murder, so the 13-year-old accused's case stays in Family Court, where the initial placement for a felony is capped at 18 months and can be extended one year at a time. As of Dec 13, 2026, 0 new bills written specifically for the Jacky Liang case have been formally introduced. The State Senate says it is reviewing language to give judges more discretion, and existing transit-crime bills (S9938 / A11222) are slated to be amended and renamed in Jacky's memory, but those amendments have not yet appeared in the legislative record.",
     "bill_status": {
-      "value": 0,
-      "label": "New Jacky Liang-specific bills formally introduced (as of Dec 13, 2026)",
-      "detail": "Checked NY Assembly bill records for Assembly bills A11220–A11360 and Senate bills S9800–S10060, plus news reports through Dec 13, 2026: no newly introduced bill names Jacky Liang, and no filed amendment of S9938 / A11222 was found. The Legislature's next session begins in January 2027.",
+      "value": 1,
+      "label": "Bills formally tied to the case in official records (as of Dec 20, 2026)",
+      "detail": "S9938A (Sen. Stephen Chan) was amended and renamed 'Jacky's Law' on Dec 16, 2026, per the NY Senate bill record. Sen. Andrew Lanza's separately announced 'Jacky's Law' has no bill number in official records yet. The 2025–26 session ends in December; bills not passed must be reintroduced in 2027.",
       "sources": [
         {
-          "source_name": "GSM Global (Dec 9, 2026) — Sen. Stephen Chan plans to rename transit-crime bill 'Jacky's Law'",
-          "source_url": "https://gsmglobalnews.com/article/d20261209-liangjackyslaw1.html"
+          "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
+          "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
         },
         {
-          "source_name": "CBS New York (Dec 12, 2026) — Senate Majority Leader Shelley Mayer: judges need more discretion",
-          "source_url": "https://www.cbsnews.com/newyork/news/shelley-mayer-jacky-liang-attack/"
-        },
-        {
-          "source_name": "NY Assembly bill lookup: A11222 (2025–26), Asm. Chang — referred to Codes May 1, 2026",
-          "source_url": "https://nyassembly.gov/leg/?default_fld=&bn=A11222&term=2025&Summary=Y&Actions=Y"
-        },
-        {
-          "source_name": "NY Assembly bill lookup: S9938 (2025–26), Sen. Chan — referred to Codes Apr 16, 2026",
-          "source_url": "https://nyassembly.gov/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Actions=Y"
+          "source_name": "IBTimes (Dec 2026) — Sen. Andrew Lanza proposes 'Jacky's Law' for children 12 and older",
+          "source_url": "https://www.ibtimes.co.uk/new-york-bill-adult-prosecution-children-violent-crimes-1839760"
         }
       ]
     },
@@ -5811,6 +5817,24 @@
     ],
     "active_bills_and_calls": [
       {
+        "id": "call-lanza",
+        "date": "2026-12-16",
+        "actor": "NY Sen. Andrew Lanza (GOP)",
+        "kind": "Bill announced; no bill number yet",
+        "proposal": "Announced a separate 'Jacky's Law' that would let children 12 and older accused of homicide and certain violent crimes be prosecuted in adult court, and would bar Youthful Offender treatment for those convicted. He says he will push it in the 2027 session.",
+        "status": "No bill number in official records as of Dec 20, 2026",
+        "sources": [
+          {
+            "source_name": "IBTimes (Dec 2026) — Sen. Andrew Lanza proposes 'Jacky's Law' for children 12 and older",
+            "source_url": "https://www.ibtimes.co.uk/new-york-bill-adult-prosecution-children-violent-crimes-1839760"
+          },
+          {
+            "source_name": "Al Jazeera (Dec 18, 2026) — how New York's juvenile justice laws apply to the case",
+            "source_url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang"
+          }
+        ]
+      },
+      {
         "id": "call-mayer",
         "date": "2026-12-12",
         "actor": "NY Senate Majority Leader Shelley Mayer (Dem)",
@@ -5832,18 +5856,14 @@
         "id": "bill-s9938",
         "date": "2026-04-16",
         "actor": "NY Sen. Stephen T. Chan (GOP)",
-        "kind": "Existing bill; amendment announced, not yet filed",
-        "bill": "S9938",
-        "proposal": "Pre-existing bill (introduced Apr 16, 2026) raising penalties for specified offenses committed on public transportation. On Dec 6–9 Chan announced plans to amend it, extend enhanced penalties to offenses by minors, and rename it 'Jacky's Law.'",
-        "status": "In Senate Codes Committee; renaming/amendment not yet formally filed per GSM Global (Dec 9)",
+        "kind": "Existing bill amended and renamed 'Jacky's Law'",
+        "bill": "S9938A",
+        "proposal": "Introduced Apr 16, 2026; amended Dec 16, 2026 as S9938A and renamed 'Jacky's Law'. Raises penalties for crimes on public transit by one class, creates a felony for deliberately pushing or striking someone onto the tracks, bars Youthful Offender treatment for serious transit felonies, and lets a killing on transit property support a first-degree murder charge. It does not change the age at which children can be tried as adults.",
+        "status": "In Senate Codes Committee (amended and recommitted Dec 16, 2026)",
         "sources": [
           {
-            "source_name": "NY Assembly bill lookup: S9938 (2025–26), Sen. Chan — referred to Codes Apr 16, 2026",
-            "source_url": "https://nyassembly.gov/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Actions=Y"
-          },
-          {
-            "source_name": "GSM Global (Dec 9, 2026) — Sen. Stephen Chan plans to rename transit-crime bill 'Jacky's Law'",
-            "source_url": "https://gsmglobalnews.com/article/d20261209-liangjackyslaw1.html"
+            "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
+            "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
           }
         ]
       },
@@ -6139,7 +6159,54 @@
         ]
       }
     ],
-    "editorial_policy": "Statutes, bills, statuses and quotes are attributed to linked sources. Reform options are proposals under discussion, not enacted law. Defendants are minors and are identified by age only; private individuals are not named."
+    "editorial_policy": "Statutes, bills, statuses and quotes are attributed to linked sources. Reform options are proposals under discussion, not enacted law. Defendants are minors and are identified by age only; private individuals are not named.",
+    "jackys_law": {
+      "title": "Jacky's Law: two different bills",
+      "intro": "Two proposals are called 'Jacky's Law'. Only one is in official bill records so far.",
+      "stages": [
+        "Announced",
+        "Introduced",
+        "In committee",
+        "Floor vote",
+        "Passed both houses",
+        "Signed"
+      ],
+      "session_note": "The Legislature's 2025–26 session ends in December 2026. Bills not passed must be reintroduced, with new numbers, in the 2027 session starting in January.",
+      "bills": [
+        {
+          "id": "s9938a",
+          "name": "S9938A — Sen. Stephen Chan",
+          "stage": 2,
+          "record": "In the official NY Senate bill record; amended Dec 16, 2026",
+          "what": "Tougher penalties for crimes on public transit, a new felony for pushing someone onto the tracks, and no Youthful Offender treatment for serious transit felonies.",
+          "age_rule": "Does not change the age at which children can be tried as adults.",
+          "sources": [
+            {
+              "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
+              "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
+            }
+          ]
+        },
+        {
+          "id": "lanza",
+          "name": "Sen. Andrew Lanza's bill",
+          "stage": 0,
+          "record": "Announced Dec 16, 2026; no bill number in official records yet",
+          "what": "Children 12 and older accused of homicide or certain violent crimes could be tried in adult court, with no Youthful Offender treatment for those convicted.",
+          "age_rule": "Would lower the age for adult prosecution to 12. It is not known whether it could apply to cases from before it takes effect.",
+          "sources": [
+            {
+              "source_name": "IBTimes (Dec 2026) — Sen. Andrew Lanza proposes 'Jacky's Law' for children 12 and older",
+              "source_url": "https://www.ibtimes.co.uk/new-york-bill-adult-prosecution-children-violent-crimes-1839760"
+            },
+            {
+              "source_name": "Al Jazeera (Dec 18, 2026) — how New York's juvenile justice laws apply to the case",
+              "source_url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang"
+            }
+          ]
+        }
+      ]
+    }
   },
   "son_arrival": {
     "son_arrival_status": "CONFIRMED by multiple credible outlets. Jacky Liang's 11-year-old son and other relatives arrived in New York from China on Friday, Dec 11, 2026, after President Trump approved expedited visas requested by Mayor Zohran Mamdani, with China's cooperation (Trump thanked President Xi Jinping). They are expected at the funeral on Friday, Dec 18, 2026.",
