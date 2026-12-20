@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-20T03:22:47-08:00",
+  "last_updated": "2026-12-20T07:50:00-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-20T03:22:47-08:00",
-    "last_updated_display": "Dec 20, 2026, 3:22 AM PT",
+    "last_updated": "2026-12-20T07:50:00-08:00",
+    "last_updated_display": "Dec 20, 2026, 7:50 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -1275,22 +1275,18 @@
         ],
         "arrested": "2026-11-27",
         "judge": "Judge Raymi Ramseur-Usher (Family Court)",
-        "status": "Cannot be tried as an adult because he was 12 at the time; faces up to 18 months' placement, extendable a year at a time until age 18. On Dec 11 the judge excused his appearance and kept him in a non-secure group home, rejecting prosecutors' request for secure detention; prosecutors were granted a one-week delay. Dec 14: ABC7 reports the cases of the 13-year-old accused and the 15-year-old accused return to Family Court on Thursday, Dec 17.",
+        "status": "Cannot be tried as an adult because he was 12 at the time; faces up to 18 months' placement, extendable a year at a time until age 18. On Dec 17, 2026, Brooklyn Family Court Judge Raymi Ramseur-Usher kept him in a non-secure juvenile facility; he did not appear in person and attorneys reported no issues at the facility. Next hearing is Jan 11, 2027 at 10:30 a.m. in person (ABC7 New York; NBC News).",
         "next_hearing": {
-          "date": "2026-12-17",
-          "event": "Family Court: the 13-year-old accused's and the 15-year-old accused's cases return Thursday, Dec 17 (ABC7)",
+          "date": "2027-01-11",
+          "event": "Family Court: the 13-year-old accused remains in a non-secure facility; next in-person hearing Jan 11, 2027 at 10:30 a.m. (ABC7 New York; NBC News)",
           "sources": [
             {
-              "source_name": "CBS News New York — new video played in court",
-              "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
+              "source_name": "ABC7 New York (Dec 18, 2026)",
+              "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
             },
             {
-              "source_name": "Gothamist (Dec 14, 2026)",
-              "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
-            },
-            {
-              "source_name": "BBC News (Dec 14, 2026)",
-              "source_url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o"
+              "source_name": "NBC News (Dec 17, 2026)",
+              "source_url": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
             }
           ]
         },
@@ -1399,22 +1395,18 @@
         ],
         "arrested": "2026-12-02",
         "judge": "Judge Raymi Ramseur-Usher (Family Court)",
-        "status": "Dec 11: judge declined immediate release but said she could reconsider with adequate supervision by her mother; rejected the city's claim the 15-year-old accused instigated the confrontation; fact-finding hearing delayed at least a week. Gothamist (Dec 11): the judge agreed to delay the fact-finding hearing for at least a week, and the 15-year-old accused was to remain in juvenile detention until at least Monday, when the judge said she would decide on release after the court looked at at-home supervision. Dec 14: a Family Court judge decided to keep the 15-year-old accused in custody; her case and the 13-year-old accused's case return to court on Thursday, Dec 17 (ABC7).",
+        "status": "On Dec 17, 2026, Brooklyn Family Court Judge Raymi Ramseur-Usher paroled the 15-year-old accused to home confinement with her mother in Stamford, CT, with virtual monitoring by Good Shepherd Services and virtual schooling, over city prosecutors' objection. Next hearing is Jan 11, 2027 (ABC7 New York; NBC News).",
         "next_hearing": {
-          "date": "2026-12-17",
-          "event": "Family Court: kept in custody Dec 14; her case and the 13-year-old accused's case return Thursday, Dec 17 (ABC7)",
+          "date": "2027-01-11",
+          "event": "Family Court: paroled Dec 17 to home confinement with her mother in Stamford, CT; next hearing Jan 11, 2027 (ABC7 New York; NBC News)",
           "sources": [
             {
-              "source_name": "CBS News New York — new video played in court",
-              "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
+              "source_name": "ABC7 New York (Dec 18, 2026)",
+              "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
             },
             {
-              "source_name": "Gothamist (Dec 14, 2026)",
-              "source_url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court"
-            },
-            {
-              "source_name": "BBC News (Dec 14, 2026)",
-              "source_url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o"
+              "source_name": "NBC News (Dec 17, 2026)",
+              "source_url": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
             }
           ]
         },
@@ -3475,6 +3467,14 @@
       "auto_added": true,
       "review_status": "auto_published",
       "auto_added_at": "2026-12-20T03:21:49-08:00"
+    },
+    {
+      "date": "2026-12-19",
+      "outlet": "AFP",
+      "headline": "BTS offers condolences over killing of Chinese chef in New York",
+      "summary": "All seven BTS members shared a bilingual Korean and English condolence statement on Instagram hours after Jacky Liang's funeral; leader RM added \"Rest In Peace Jacky\" in a comment.",
+      "topic": "Community",
+      "url": "https://www.afp.com/en/bts-offers-condolences-over-killing-chinese-chef-new-york"
     },
     {
       "date": "2026-12-19",
@@ -7659,6 +7659,25 @@
       "source_name": "The Asian American Foundation (Dec 14, 2026)",
       "source_url": "https://www.taaf.org/blog/an-open-letter-from-peng-zhao-jacky-liang-and-i-came-to-america-with-the-same-dream",
       "verified_at": "2026-12-19"
+    },
+    {
+      "id": "bts",
+      "name": "BTS",
+      "role": "South Korean pop group (all seven members; leader RM)",
+      "platform": "Instagram",
+      "date": "2026-12-19",
+      "kind": "statement",
+      "quote": "We extend our heartfelt condolences to all those who have lost a loved one. No life should ever be taken by senseless violence. We stand with all those who are grieving.",
+      "summary": "All seven BTS members shared a bilingual Korean and English statement on Instagram on Dec 19, hours after Jacky Liang's Brooklyn funeral; leader RM added \"Rest In Peace Jacky\" in a comment.",
+      "source_name": "AFP (Dec 19, 2026)",
+      "source_url": "https://www.afp.com/en/bts-offers-condolences-over-killing-chinese-chef-new-york",
+      "verified_at": "2026-12-20",
+      "additional_sources": [
+        {
+          "source_name": "Channel NewsAsia (Dec 19, 2026)",
+          "source_url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-rm-jacky-liang-tribute-instagram-singapore-6726876"
+        }
+      ]
     }
   ],
   "obama_silence_debate": {
@@ -7863,7 +7882,7 @@
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
   },
   "expected_to_act": {
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
     "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were checked on Dec 13, 2026. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
@@ -7887,8 +7906,8 @@
         "role": "NYC Council Member (District 38)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 19, 2026",
-        "lastChecked": "2026-12-19",
+        "status": "No public statement or action found as of Dec 20, 2026",
+        "lastChecked": "2026-12-20",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-38",
@@ -7917,8 +7936,8 @@
         "role": "NYC Council Member (District 44)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 19, 2026",
-        "lastChecked": "2026-12-19",
+        "status": "No public statement or action found as of Dec 20, 2026",
+        "lastChecked": "2026-12-20",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-44",
@@ -7947,8 +7966,8 @@
         "role": "U.S. Representative (NY-10)",
         "party": "Democratic",
         "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 19, 2026",
-        "lastChecked": "2026-12-19",
+        "status": "No public statement or action found as of Dec 20, 2026",
+        "lastChecked": "2026-12-20",
         "checked": [
           {
             "source_name": "goldman.house.gov press releases",
