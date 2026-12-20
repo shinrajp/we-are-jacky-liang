@@ -18,7 +18,7 @@ The GitHub Actions (`auto-refresh.yml`, `gofundme-hourly.yml`) and the Cloudflar
 | `dataset.json` | 0.5 MB | Never read whole. Load it in Python and print only the section or entry you need (e.g. the last 5 `case_timeline` entries). |
 | `scripts/needs_review.json` | ~1 KB | Read first. If `"needs_review": false`, stop: there is nothing to do. |
 
-- `needs_review` is false when only stories from non-allowlisted outlets are waiting (`"fyi_only": true`). They are never published automatically and usually repeat stories the site already has.
+- `needs_review` is false when only stories from non-allowlisted outlets are waiting (`"fyi_only": true`). They are never published automatically and usually repeat stories the site already has. If no one reviews them within 7 days, the updater marks them `expired_unreviewed` (kept in `watch_queue.json`, never published), so they don't pile up.
 - Make edits with small scripts that change only what is needed, and check with `python3 scripts/build_index.py --check` instead of opening the output.
 - Don't open screenshots or render the page unless the change is visual.
 

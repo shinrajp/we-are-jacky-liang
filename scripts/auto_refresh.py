@@ -1194,6 +1194,46 @@ def scrub_queue_item(it):
     return it
 
 
+FYI_EXPIRE_DAYS = 7
+
+
+def expire_stale_fyi(write=True, now=None):
+    """Mark stories from non-allowlisted outlets that waited FYI_EXPIRE_DAYS unreviewed as expired, so they stop
+    piling up. They were never published; they stay in watch_queue.json with review_status 'expired_unreviewed'."""
+    if not os.path.exists(WATCH_QUEUE):
+        return 0
+    try:
+        with open(WATCH_QUEUE, encoding="utf-8") as f:
+            q = json.load(f)
+    except Exception:
+        return 0
+    items = q.get("items") if isinstance(q, dict) else q
+    if not isinstance(items, list):
+        return 0
+    now = now or now_pt()
+    n = 0
+    for it in items:
+        if not isinstance(it, dict) or not str(it.get("review_status", "")).startswith("pending"):
+            continue
+        if _KIND.get(it.get("category") or it.get("type") or "") not in FYI_KINDS:
+            continue
+        ts = it.get("detected_at") or it.get("published") or ""
+        try:
+            t = dt.datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+            if t.tzinfo is None:
+                t = t.replace(tzinfo=now.tzinfo)
+        except Exception:
+            continue
+        if (now - t).total_seconds() >= FYI_EXPIRE_DAYS * 86400:
+            it["review_status"] = "expired_unreviewed"
+            it["expired_at"] = now.isoformat()
+            n += 1
+    if n and write:
+        atomic_write(WATCH_QUEUE, json.dumps(q, ensure_ascii=False, indent=2) + "\n")
+        log(f"Queue: {n} non-allowlisted story(ies) unreviewed for {FYI_EXPIRE_DAYS}+ days marked expired (never published).")
+    return n
+
+
 def write_watch_queue(watch_res, extra_items=()):
     before = watch_res.get("queue_before")
     if before is None:
@@ -1850,6 +1890,7 @@ def main():
     NEEDS_REVIEW = os.path.join(root, "scripts", "needs_review.json")
     ROOT_OVERRIDE[0] = root
     if a.needs_review_only:
+        expire_stale_fyi(write=True)
         write_needs_review(load_queue(), write=True, untranslated=untranslated_strings(root))
         return 0
     p_data, p_tmpl, p_index = (os.path.join(root, n) for n in ("dataset.json", "template.html", "index.html"))
@@ -1924,7 +1965,8 @@ def main():
         pending_new = [scrub_queue_item(dict(x)) for x in (list(watch_res.get("new_items") or [])
                        + list(watch_res.get("figure_candidates") or []) + list(watch_res.get("voice_candidates") or [])
                        + news_queue)]
-        write_needs_review(load_queue() if (write and queue_new) else list(base) + pending_new, write=write,
+        expired = expire_stale_fyi(write=write) if write else 0
+        write_needs_review(load_queue() if (write and (queue_new or expired)) else list(base) + pending_new, write=write,
                            untranslated=untranslated_strings(root) if write else [])
     if not changed and not cutoff_changed:
         log("No real data changes. dataset.json / index.html left untouched.")
