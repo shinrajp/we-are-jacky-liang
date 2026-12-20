@@ -673,8 +673,47 @@ def bill_num(s):
     return (m.group(1), int(m.group(2))) if m else None
 
 
+BILL_WATCH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bill_watch.json")
+_ACTION_RE = re.compile(r"(\d{2}/\d{2}/\d{4})\s+([A-Z][A-Z0-9 ,.'&/()-]{2,90}?)(?=\s+\d{2}/\d{2}/\d{4}|\s+[A-Z][a-z]|\s*$)")
+
+
+def bill_actions(text):
+    """Dated action lines from an Assembly bill page, e.g. '12/16/2026 AMEND AND RECOMMIT TO CODES'."""
+    out = []
+    for dt_, act in _ACTION_RE.findall(text or ""):
+        a_ = f"{dt_} {act.strip(' ,.')}"
+        if a_ not in out:
+            out.append(a_)
+    return out
+
+
+def bill_print_no(text, ch, n):
+    """Latest amendment letter seen for a bill (S9938 -> 'S9938A'), from the page text."""
+    letters = re.findall(rf"\b{ch}0*{n}([A-Z])\b", text or "") + re.findall(rf"PRINT NUMBER 0*{n}([A-Z])\b", text or "")
+    return f"{ch}{n}" + (max(letters) if letters else "")
+
+
+def load_bill_watch():
+    try:
+        with open(BILL_WATCH, encoding="utf-8") as f:
+            w = json.load(f)
+        return w if isinstance(w, dict) else {}
+    except Exception:
+        return {}
+
+
 def check_bills(d, timeout, scan_ahead=40):
-    res = {"changed": False, "notices": []}   # notice-only: never sets changed
+    res = {"changed": False, "notices": [], "queue_items": []}   # never edits dataset.json; queues changes for review
+    state = load_bill_watch()
+    bills_state = state.setdefault("bills", {})
+    notified = set(state.setdefault("notified", []))
+
+    def queue(category, key, title, url, reason):
+        if key in notified:
+            return
+        notified.add(key)
+        res["queue_items"].append({"category": category, "title": title, "url": url, "reason": reason,
+                                   "detected_at": now_pt().isoformat(), "review_status": "pending_editorial_review"})
     bills = (d.get("bills_introduced") or {}).get("bills") or []
     tracked = [bn for bn in (bill_num(b.get("bill")) for b in bills if isinstance(b, dict)) if bn]
     count = ((d.get("bills_introduced") or {}).get("count") or {}).get("value")
@@ -692,9 +731,18 @@ def check_bills(d, timeout, scan_ahead=40):
         if not info["found"]:
             log(f"Bills: {bn} not found on Assembly site.")
             continue
-        log(f"Bills: {bn} found; mentions Jacky/Liang: {info['mentions_jacky']}; {info['text'][:200]!r}")
-        if info["mentions_jacky"]:
-            res["notices"].append(f"Tracked bill {bn} now mentions Jacky/Liang - editorial review.")
+        acts, pn = bill_actions(info["text"]), bill_print_no(info["text"], ch, n)
+        prev = bills_state.get(bn)
+        log(f"Bills: {bn} found as {pn}; {len(acts)} action(s); mentions Jacky/Liang: {info['mentions_jacky']}")
+        if prev is not None:
+            new_acts = [x for x in acts if x not in (prev.get("actions") or [])]
+            if new_acts or pn != prev.get("print_no"):
+                what = "; ".join(new_acts[-3:]) or f"print number now {pn}"
+                queue("bill_status_change", f"{bn}|{pn}|{'|'.join(new_acts)}", f"{pn}: {what}",
+                      ASSEMBLY_BILL.format(bn=bn), "Tracked bill changed in the official record - update the bill tracker, "
+                      "the Jacky's Law card and the timeline if it matters.")
+        if (acts and (prev is None or acts != prev.get("actions") or pn != prev.get("print_no"))):
+            bills_state[bn] = {"print_no": pn, "actions": acts}   # only written when the record changes
 
     # Scan newly numbered bills beyond the highest tracked bill in each chamber.
     for chamber in ("A", "S"):
@@ -721,6 +769,8 @@ def check_bills(d, timeout, scan_ahead=40):
             if info["mentions_jacky"]:
                 res["notices"].append(f"New bill {bn} mentions Jacky/Liang: {info['text'][:200]!r} - "
                                       "verify bill ID before changing bill count.")
+                queue("new_bill_candidate", bn, f"New bill {chamber}{int(bn[1:])} mentions Jacky Liang", ASSEMBLY_BILL.format(bn=bn),
+                      "Verify in the official record, then add it to bills_introduced and the Jacky's Law card.")
             time.sleep(0.3)
         log(f"Bills: scanned {scanned} {chamber}-numbered bills starting at {chamber}{start:05d}.")
 
@@ -738,6 +788,9 @@ def check_bills(d, timeout, scan_ahead=40):
                     for i in ids:
                         if i and bill_num(i) not in tracked:
                             res["notices"].append(f"Open Legislation match {i} for {term} - verify before changing count.")
+                            queue("new_bill_candidate", i, f"Open Legislation match {i} for {term}",
+                                  f"https://www.nysenate.gov/legislation/bills/2025/{i}",
+                                  "Verify in the official record, then add it to bills_introduced and the Jacky's Law card.")
                 except Exception as e:
                     warn(f"Bills: Open Legislation parse error {e}")
             else:
@@ -750,8 +803,10 @@ def check_bills(d, timeout, scan_ahead=40):
         warn("Bills NOTICE: " + n_)
     if not res["notices"]:
         log("Bills: no new Jacky/Liang bill mentions found; bill count left unchanged.")
-    res["status"] = (f"checked {checked} bill pages, {unavailable} unavailable, "
-                     f"{len(res['notices'])} notice(s); bill count NOT modified")
+    state["notified"] = sorted(notified)
+    res["state"] = state
+    res["status"] = (f"checked {checked} bill pages, {unavailable} unavailable, {len(res['notices'])} notice(s), "
+                     f"{len(res['queue_items'])} queued for review; bill count NOT modified")
     return res
 
 
@@ -1163,6 +1218,8 @@ _KIND = {
     "news_name_check_hold": "name_check_hold",
     "public_figure_candidate": "who_acted_candidate",
     "public_voice_candidate": "public_voice_candidate",
+    "bill_status_change": "bill_status_change",
+    "new_bill_candidate": "new_bill_candidate",
 }
 
 
@@ -1838,7 +1895,11 @@ def main():
 
     fig_new = len(watch_res.get("figure_candidates") or [])
     voice_new = len(watch_res.get("voice_candidates") or [])
-    news_queue = list(news_res.get("queue_items") or [])
+    news_queue = list(news_res.get("queue_items") or []) + list((results.get("bills") or {}).get("queue_items") or [])
+    bill_state = (results.get("bills") or {}).get("state")
+    if bill_state is not None and write and bill_state != load_bill_watch():
+        atomic_write(BILL_WATCH, json.dumps(bill_state, ensure_ascii=False, indent=2) + "\n")
+        log("WRITE: scripts/bill_watch.json updated (official bill record changed).")
     queue_new = bool(watch_res.get("new_items")) or bool(fig_new) or bool(voice_new) or bool(news_queue)
     qdesc = (f"{len(watch_res.get('new_items') or [])} watch item(s) + {fig_new} public-figure candidate(s) + "
              f"{voice_new} public-voice candidate(s) + {len(news_queue)} news item(s) held for review")
