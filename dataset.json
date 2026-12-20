@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-20T02:49:12-08:00",
+  "last_updated": "2026-12-20T03:22:47-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-20T02:49:12-08:00",
-    "last_updated_display": "Dec 20, 2026, 2:49 AM PT",
+    "last_updated": "2026-12-20T03:22:47-08:00",
+    "last_updated_display": "Dec 20, 2026, 3:22 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -22,14 +22,14 @@
       "Boston Dec 12 confrontation (@choeshow): social video only; not reported by Boston Globe/CBS/NBC Boston or police as of Dec 13 12:30 AM PT.",
       "Caltrain Dec 10 incident (@Olivershao): victim-reported; no police agency or local-news confirmation found as of Dec 13 12:30 AM PT."
     ],
-    "news_rss_cutoff": "2026-12-19T00:41:52-08:00"
+    "news_rss_cutoff": "2026-12-19T15:21:49-08:00"
   },
   "key_metrics": [
     {
       "id": "fundraiser",
       "title": "Family fundraiser",
       "display": "$12.89M",
-      "value": 12893803,
+      "value": 12893859,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -44,7 +44,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~165K",
-      "value": 165419,
+      "value": 165421,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -2377,9 +2377,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12893803,
+          "value": 12893859,
           "unit": "USD",
-          "label": "$12,893,803 GoFundMe (page, Dec 20)",
+          "label": "$12,893,859 GoFundMe (page, Dec 20)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3193,9 +3193,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12893803,
+      "value": 12893859,
       "unit": "USD",
-      "label": "$12,893,803 raised of $11.1M goal (page retrieved Dec 20, 2026)",
+      "label": "$12,893,859 raised of $11.1M goal (page retrieved Dec 20, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3215,9 +3215,9 @@
       ]
     },
     "donations": {
-      "value": 165419,
+      "value": 165421,
       "unit": "donations",
-      "label": "About 165K donations (GoFundMe page, Dec 20; exact count 165,419)",
+      "label": "About 165K donations (GoFundMe page, Dec 20; exact count 165,421)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3465,6 +3465,17 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-20",
+      "outlet": "WSJ",
+      "headline": "Opinion | Jacky Liang, Again and Again and Again",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYl8yeXNaRTU2QlJneTdZU1B4cFU4blBncndIX0xHRlNTTHZUcVNjOWJSaG1uTjVjOTJuNEd0ZGw0cU5vbGlDbEY1OEpwZUE5cGtaTXBMOUNCUk9ESWpQbzlBVnVhUVl6VS1faEpsRXNVWnF5bndHSko1WmUzeVZlT0ZhLTAtZw?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-20T03:21:49-08:00"
+    },
     {
       "date": "2026-12-19",
       "outlet": "New York Post",

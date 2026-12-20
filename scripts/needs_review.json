@@ -81,6 +81,18 @@
   ],
   "untranslated": [
     {
+      "text": "Opinion | Jacky Liang, Again and Again and Again",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
       "text": "17-year-old Jacky Liang murder suspect’s violent criminal history dates back to when he was 9",
       "missing_in": [
         "zh-Hant",
@@ -129,6 +141,6 @@
       ]
     }
   ],
-  "untranslated_count": 4,
-  "generated_at": "2026-12-19T18:47:00-08:00"
+  "untranslated_count": 5,
+  "generated_at": "2026-12-20T03:22:49-08:00"
 }

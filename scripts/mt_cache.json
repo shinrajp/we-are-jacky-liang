@@ -688,22 +688,31 @@
       "hi": 3
     },
     "99904af1ac17438a": {
-      "zh-Hant": 2,
-      "zh-Hans": 2,
-      "ko": 2,
-      "ja": 2,
-      "vi": 2,
-      "tl": 2,
-      "hi": 2
+      "zh-Hant": 3,
+      "zh-Hans": 3,
+      "ko": 3,
+      "ja": 3,
+      "vi": 3,
+      "tl": 3,
+      "hi": 3
     },
     "a67f09f001b5beec": {
-      "zh-Hant": 2,
-      "zh-Hans": 2,
-      "ko": 2,
-      "ja": 2,
-      "vi": 2,
-      "tl": 2,
-      "hi": 2
+      "zh-Hant": 3,
+      "zh-Hans": 3,
+      "ko": 3,
+      "ja": 3,
+      "vi": 3,
+      "tl": 3,
+      "hi": 3
+    },
+    "8861b3c116d6e885": {
+      "zh-Hant": 1,
+      "zh-Hans": 1,
+      "ko": 1,
+      "ja": 1,
+      "vi": 1,
+      "tl": 1,
+      "hi": 1
     }
   }
 }
