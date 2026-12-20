@@ -1561,7 +1561,12 @@ function renderIgScore(){var S=igScoreData();if(!S.act.length&&!S.stm.length&&!S
  var h='<div class="ig ig-score" id="ig-score-card">'+igHd('ig.score.kicker',th('ig.score.title'),'score')+'<p class="ig-intro">'+th('ig.score.sub')+'</p><div class="sc-cols">';
  [['act','ig.score.act'],['stm','ig.score.stm'],['none','ig.score.none']].forEach(function(g){h+='<div class="sc-col sc-'+g[0]+'"><div class="sc-h">'+th(g[1])+' <span class="c">'+S[g[0]].length+'</span></div>'+S[g[0]].map(function(p){return '<div class="sc-p">'+hsAv(p.name,p.role)+'<div class="sc-t"><div class="sc-n">'+esc(p.name)+'</div><div class="sc-r">'+esc(p.role)+'</div></div>'+pBadge(p.party)+'</div>'}).join('')+'</div>'});
  return h+'</div><p class="small muted ig-note">'+th('ig.score.note')+'</p></div>'}
-function igTlItems(){var K=arr((D.infographics||{}).timeline_keys),T=arr(D.case_timeline);return K.map(function(k){return T.filter(function(e){return e.date===k[0]&&e.title===k[1]})[0]}).filter(Boolean)}
+function igTlItems(){var K=arr((D.infographics||{}).timeline_keys),T=arr(D.case_timeline);
+ /* exact date+title first; if a title was edited later, fall back to the closest title on that date (or the only entry that day) so the card never silently drops an event */
+ var w=function(s){return String(s||'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).filter(function(x){return x.length>2})};
+ return K.map(function(k){var day=T.filter(function(e){return e&&e.date===k[0]});var hit=day.filter(function(e){return e.title===k[1]})[0];if(hit)return hit;if(day.length===1)return day[0];
+  var kw=w(k[1]),best=null,bs=0;day.forEach(function(e){var ew=w(e.title),n=kw.filter(function(x){return ew.indexOf(x)>=0}).length,sc=n/Math.max(1,Math.max(kw.length,ew.length));if(sc>bs){bs=sc;best=e}});
+  if(best&&bs>=0.5)return best;try{console.warn('Case timeline card: no entry for',k[0],k[1])}catch(x){}return null}).filter(Boolean)}
 function igUp(e){try{return daysUntil(e.date)>=0}catch(x){return false}}
 function renderIgTl(){var I=igTlItems();if(!I.length)return '';
  var h='<div class="ig ig-tl" id="ig-tl-card">'+igHd('ig.tl.kicker',th('ig.tl.title'),'timeline')+'<ol class="tl2">';
@@ -1609,7 +1614,7 @@ function igDrawScore(c,P){var S=igScoreData(),srcs=[];['act','stm','none'].forEa
 function igDrawTl(c,P){var I=igTlItems(),srcs=[];I.forEach(function(e){srcs=srcs.concat(arr(e.sources).slice(0,1))});var y=igFrame(c,P,tt('ig.tl.kicker'),tt('ig.tl.title'),srcs);
  var n=I.length,x0=72,ly=y+(606-y)/2,step0=(1152-72)/(n+1),x1=1152-Math.max(2*step0-16,150)+6;c.strokeStyle=P.hair;c.lineWidth=3;c.beginPath();c.moveTo(x0-20,ly);c.lineTo(x1+20,ly);c.stroke();var step=(x1-x0)/Math.max(n-1,1);
  I.forEach(function(e,i){var x=x0+i*step,up=igUp(e),top=i%2===0;c.fillStyle=up?P.acc:P.txt2;c.beginPath();c.arc(x,ly,up?10:7,0,7);c.fill();c.strokeStyle=up?P.acc:P.hair;c.lineWidth=1;c.beginPath();c.moveTo(x,ly);c.lineTo(x,top?ly-26:ly+26);c.stroke();
-  var w=Math.max(2*step-16,140),tx=Math.min(x-6,1152-w);igFont(c,'800',15);c.fillStyle=up?P.acc:P.txt;var d=String(fmtDate(e.date,{noYear:1})).replace(/&[a-z#0-9]+;/g,'')+(up?' · '+tt('ig.tl.upcoming'):'');igFont(c,'400',13);var L=igWrap(c,dtx(e.title),w).slice(0,5);var bh=22+L.length*17;var by=top?ly-30-bh:ly+30;
+  var w=Math.max(2*step-16,140),tx=Math.min(x-6,1152-w);igFont(c,'800',15);c.fillStyle=up?P.acc:P.txt;var d=String(fmtDate(e.date,{noYear:1})).replace(/&[a-z#0-9]+;/g,'')+(up?' · '+tt('ig.tl.upcoming'):'');igFont(c,'400',13);var LA=igWrap(c,dtx(e.title),w),L=LA.slice(0,7);if(LA.length>7)L[6]=L[6].replace(/\s*\S*$/,'')+'\u2026';var bh=22+L.length*17;var by=top?ly-30-bh:ly+30;
   c.fillStyle=up?P.acc:P.txt;igFont(c,'800',14);c.fillText(d,tx,by);c.fillStyle=up?P.txt:P.txt2;igFont(c,up?'700':'400',13);L.forEach(function(l,k){c.fillText(l,tx,by+20+k*17)})});return Promise.resolve()}
 function igDrawClaims(c,P){var I=igClaimItems(),srcs=[];I.forEach(function(x){srcs=srcs.concat(arr(x.f.sources).slice(0,2))});var y=igFrame(c,P,tt('ig.claims.kicker'),tt('ig.claims.title'),srcs);
  var n=I.length,gap=20,cw=(1104-gap*(n-1))/n;I.forEach(function(x,i){var cx=48+i*(cw+gap),yy=y;c.fillStyle=P.card;igRR(c,cx,yy,cw,606-yy,12);c.fill();
