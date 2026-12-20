@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-19T12:42:48-08:00",
+  "updated_at": "2026-12-19T18:47:00-08:00",
   "items": [
     {
       "category": "news_non_allowlisted",
@@ -60,6 +60,26 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbU9HYzBHbzhObEJjRVpDeG9ZMEoxcThzLXlCV3BPSlJWS3l1Qm1wUUMzZkxjOTR1b2p1TGtGTVlGUXBzVHpDOEFiNHE4d0hsbFh4TDdPRkR0V0FwekZRem96Tnd4UzdBX1FiUmVRb2pXOEsyaTR0d09LUmhfcVllUkNrZlZVMUNndllsVkpvaUlNbk5rZld4RmJwV3JieDZPbHQ1NjFDdVROSS1WR2h0dGR3V3VFM0sxV3o1S3N6RF8?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-19T12:41:52-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mourners gather in Brooklyn to say goodbye to NYC chef Jacky Liang",
+      "outlet": "KHOU",
+      "published": "2026-12-19T16:26:07-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYUVjbmJHS2U2d1F6QjhESHZ4blNzdnRmZnZhMUFCVXllc3ZndmtBSFJfYUVwLUJiQ2ZsVE9BVkJVQkt1Q3NORDhwamI1TTlhMTFURXZMcXppMDZJTUVYMi11azMwa0pSbDd0ZTRvMkZlZ0oxamExa1RHY1A5dXNQRWlhMEEwYW9zOWRPbXVJX21iU3QyNnFxeDcwOEpPYnJYRERkVjNOT0xXZHpSZ0tSdHNjbTVuQ0RPMF82bjZFZndlaTIxT09pU3NfaWR3aDIxaHg5MklYNm1rLVQ5bkFDaURR?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-19T18:45:58-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "BTS Members Share Message of Condolence for Jacky Liang",
+      "outlet": "Yahoo News UK",
+      "published": "2026-12-19T13:16:37-08:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeThzSmw4NlF6VFJtVXZPdU9xVnljcTVPaklMMlhPdE1pWWllWXF2VHZzTXRpdUFCQ1lwU0VnOEFvRHdVWjk5UUtaSFhEZndtdzJHZkRBenlNMVNRUEgyODNmZnVrRkhqWGJUNGRFbWJKc2JQMjNXRjBxcHdjYlpVNWNIQQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-19T18:45:58-08:00",
       "review_status": "pending_editorial_review"
     }
   ]
