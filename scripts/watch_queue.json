@@ -1,5 +1,36 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-21T07:56:19-08:00",
-  "items": []
+  "updated_at": "2026-12-21T15:55:04-08:00",
+  "items": [
+    {
+      "category": "news_non_allowlisted",
+      "title": "At the Funeral of Jacky Liang",
+      "outlet": "The Atlantic",
+      "published": "2026-12-21T11:17:05-08:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUpBN3d6YWNiM3B6UHFENjRyNHBYV3F6dmliVWdMMWR6Q014TWFxUThDWmlZZ2pRWHR4RDV6ZTRaLVN0QTdIZEVXdGxZMGo2cnJmalgwS05CR3ZWdC1iXzJXcFlna0p0Z0ExWXBDaFVkSzFOLWRrYk1RbDRGcndXTjFFemw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-21T15:53:58-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Jacky Liang Was 42. Runners Turned His Age Into a Distance.",
+      "outlet": "Outside Magazine",
+      "published": "2026-12-21T07:52:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN0stZlFkY291VlA5cFRjQW1GYTVfYTZNVFI5X1o4Mk5ySFRyM2tZUzhJMTA2WmFFZ3BuY0xJQTk1RFBRX18tSy00UkdxYTlEakNBM3k5eFh5bGhFQllKZG5FVDVIVFhEcFdWSmp5MWxJZ1dxaEV4V3NscjZjY1U2NkxQWUw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-21T15:53:58-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Jacky Liang’s death: Compassion should know no color lines",
+      "outlet": "NJ.com",
+      "published": "2026-12-21T06:06:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWpBTnpGZEh1QV8tZzA1OFc2Qi12akJvMkJ6aDNSMHExVFExRlhRWkdScEpsQkRxWXRkY2lSc1ZuUlAwT045ZjdwVmVOOWs4OTZ3NGNPZlhSTXhJVWxFeVJlRU9LMFNsUThhTFNhNldyUTBJdmhIeWRwaktWRFNVa3FnZ01QVE1zX2xXT1ZKNXU2UXBxYVBleE83cw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-21T15:53:58-08:00",
+      "review_status": "pending_editorial_review"
+    }
+  ]
 }
