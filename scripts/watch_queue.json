@@ -1,26 +1,5 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-20T19:02:55-08:00",
-  "items": [
-    {
-      "category": "news_non_allowlisted",
-      "title": "Mourners gather in Brooklyn to say goodbye to NYC chef Jacky Liang",
-      "outlet": "KHOU",
-      "published": "2026-12-19T16:26:07-08:00",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYUVjbmJHS2U2d1F6QjhESHZ4blNzdnRmZnZhMUFCVXllc3ZndmtBSFJfYUVwLUJiQ2ZsVE9BVkJVQkt1Q3NORDhwamI1TTlhMTFURXZMcXppMDZJTUVYMi11azMwa0pSbDd0ZTRvMkZlZ0oxamExa1RHY1A5dXNQRWlhMEEwYW9zOWRPbXVJX21iU3QyNnFxeDcwOEpPYnJYRERkVjNOT0xXZHpSZ0tSdHNjbTVuQ0RPMF82bjZFZndlaTIxT09pU3NfaWR3aDIxaHg5MklYNm1rLVQ5bkFDaURR?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json",
-      "detected_at": "2026-12-20T08:29:50-08:00",
-      "review_status": "pending_editorial_review"
-    },
-    {
-      "category": "news_non_allowlisted",
-      "title": "Gov. Hochul arrives at funeral for Jacky Liang in Brooklyn",
-      "outlet": "Audacy",
-      "published": "2026-12-20T06:44:48-08:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2F0SV9EQTJnX0g2bFFFUTNmUUtBSkNqNm43UmZGNVQ1OUVnQl96ZHVyVmpfdzlEUlFLTEtHZVEwa3RqVGcxUFQ5dGZSdW5mMmhfbmZ0cmVZNjE1c3htaG43NVhna2FYcWdiVUVLUWZhVF94d0phODhobFdxSXBjVnczYTd2c3lkMl9hTkVZUEFFLV80a3BaOTNpOTU1YzlLTUs0d25n?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json",
-      "detected_at": "2026-12-20T19:01:37-08:00",
-      "review_status": "pending_editorial_review"
-    }
-  ]
+  "updated_at": "2026-12-21T07:56:19-08:00",
+  "items": []
 }

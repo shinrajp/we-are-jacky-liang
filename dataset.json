@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-21T05:47:20-08:00",
+  "last_updated": "2026-12-21T07:56:19-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-21T05:47:20-08:00",
-    "last_updated_display": "Dec 21, 2026, 5:47 AM PT",
+    "last_updated": "2026-12-21T07:56:19-08:00",
+    "last_updated_display": "Dec 21, 2026, 7:56 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -8005,7 +8005,7 @@
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
   },
   "expected_to_act": {
-    "last_checked": "2026-12-20",
+    "last_checked": "2026-12-21",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
     "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were checked on Dec 13, 2026. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
@@ -8029,8 +8029,8 @@
         "role": "NYC Council Member (District 38)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 20, 2026",
-        "lastChecked": "2026-12-20",
+        "status": "No public statement or action found as of Dec 21, 2026",
+        "lastChecked": "2026-12-21",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-38",
@@ -8059,8 +8059,8 @@
         "role": "NYC Council Member (District 44)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 20, 2026",
-        "lastChecked": "2026-12-20",
+        "status": "No public statement or action found as of Dec 21, 2026",
+        "lastChecked": "2026-12-21",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-44",
@@ -8089,8 +8089,8 @@
         "role": "U.S. Representative (NY-10)",
         "party": "Democratic",
         "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 20, 2026",
-        "lastChecked": "2026-12-20",
+        "status": "No public statement or action found as of Dec 21, 2026",
+        "lastChecked": "2026-12-21",
         "checked": [
           {
             "source_name": "goldman.house.gov press releases",
