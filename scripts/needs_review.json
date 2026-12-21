@@ -27,6 +27,18 @@
   "fyi_only": true,
   "untranslated": [
     {
+      "text": "Billionaire Behind Biggest Jacky Liang Donation Says He’s Written to Family",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
       "text": "Healing summit set in Brooklyn after Jacky Liang's killing",
       "missing_in": [
         "zh-Hant",
@@ -63,6 +75,6 @@
       ]
     }
   ],
-  "untranslated_count": 3,
-  "generated_at": "2026-12-20T19:02:55-08:00"
+  "untranslated_count": 4,
+  "generated_at": "2026-12-21T05:47:22-08:00"
 }
