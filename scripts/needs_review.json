@@ -2,7 +2,7 @@
   "needs_review": true,
   "count": 0,
   "by_kind": {
-    "non_allowlisted_outlet": 1
+    "non_allowlisted_outlet": 2
   },
   "items": [
     {
@@ -13,10 +13,31 @@
       "published": "2026-12-19T16:26:07-08:00",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYUVjbmJHS2U2d1F6QjhESHZ4blNzdnRmZnZhMUFCVXllc3ZndmtBSFJfYUVwLUJiQ2ZsVE9BVkJVQkt1Q3NORDhwamI1TTlhMTFURXZMcXppMDZJTUVYMi11azMwa0pSbDd0ZTRvMkZlZ0oxamExa1RHY1A5dXNQRWlhMEEwYW9zOWRPbXVJX21iU3QyNnFxeDcwOEpPYnJYRERkVjNOT0xXZHpSZ0tSdHNjbTVuQ0RPMF82bjZFZndlaTIxT09pU3NfaWR3aDIxaHg5MklYNm1rLVQ5bkFDaURR?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 1,
+      "title": "Gov. Hochul arrives at funeral for Jacky Liang in Brooklyn",
+      "outlet": "Audacy",
+      "published": "2026-12-20T06:44:48-08:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd2F0SV9EQTJnX0g2bFFFUTNmUUtBSkNqNm43UmZGNVQ1OUVnQl96ZHVyVmpfdzlEUlFLTEtHZVEwa3RqVGcxUFQ5dGZSdW5mMmhfbmZ0cmVZNjE1c3htaG43NVhna2FYcWdiVUVLUWZhVF94d0phODhobFdxSXBjVnczYTd2c3lkMl9hTkVZUEFFLV80a3BaOTNpOTU1YzlLTUs0d25n?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "fyi_only": true,
   "untranslated": [
+    {
+      "text": "Healing summit set in Brooklyn after Jacky Liang's killing",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "Up Close: Brooklyn DA discusses Jacky Liang case",
       "missing_in": [
@@ -42,6 +63,6 @@
       ]
     }
   ],
-  "untranslated_count": 2,
-  "generated_at": "2026-12-20T13:44:50-08:00"
+  "untranslated_count": 3,
+  "generated_at": "2026-12-20T19:02:55-08:00"
 }
