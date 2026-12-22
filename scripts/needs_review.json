@@ -2,7 +2,7 @@
   "needs_review": true,
   "count": 0,
   "by_kind": {
-    "non_allowlisted_outlet": 3
+    "non_allowlisted_outlet": 4
   },
   "items": [
     {
@@ -31,10 +31,31 @@
       "published": "2026-12-21T06:06:00-08:00",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWpBTnpGZEh1QV8tZzA1OFc2Qi12akJvMkJ6aDNSMHExVFExRlhRWkdScEpsQkRxWXRkY2lSc1ZuUlAwT045ZjdwVmVOOWs4OTZ3NGNPZlhSTXhJVWxFeVJlRU9LMFNsUThhTFNhNldyUTBJdmhIeWRwaktWRFNVa3FnZ01QVE1zX2xXT1ZKNXU2UXBxYVBleE83cw?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 3,
+      "title": "NYC mayor offends minority groups with Jacky Liang killing response",
+      "outlet": "Daily Mail",
+      "published": "2026-12-21T06:21:37-08:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR3hDTXYzLU8xTHVaSnZEaEQ4bExuMlJnNDVqUlB5WHBBOVBReERhb3R3UTlkZUdrak05Yjg2MkotLVRVQUVVcF9oQkFoSDlXdW9zY2ltUllrTjhhcERodzBjZkx0SHFoTGprejRfd0R1SUNYcWJNaDhnUG9vN1ZmTlJ5aTBTRl9CdnM4UkhSWnVIdTg3Qzdqd3BaODZMQQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "fyi_only": true,
   "untranslated": [
+    {
+      "text": "Mamdani’s ‘sorrow’ rings hollow — until he stands up for victims like Jacky Liang",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "Night workers on taking the subway after Jacky Jie Cai Liang killing: ‘That could be anybody’",
       "missing_in": [
@@ -60,6 +81,6 @@
       ]
     }
   ],
-  "untranslated_count": 2,
-  "generated_at": "2026-12-21T15:55:04-08:00"
+  "untranslated_count": 3,
+  "generated_at": "2026-12-21T20:48:15-08:00"
 }
