@@ -1,86 +1,10 @@
 {
-  "needs_review": true,
+  "needs_review": false,
   "count": 0,
-  "by_kind": {
-    "non_allowlisted_outlet": 4
-  },
-  "items": [
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 0,
-      "title": "At the Funeral of Jacky Liang",
-      "outlet": "The Atlantic",
-      "published": "2026-12-21T11:17:05-08:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUpBN3d6YWNiM3B6UHFENjRyNHBYV3F6dmliVWdMMWR6Q014TWFxUThDWmlZZ2pRWHR4RDV6ZTRaLVN0QTdIZEVXdGxZMGo2cnJmalgwS05CR3ZWdC1iXzJXcFlna0p0Z0ExWXBDaFVkSzFOLWRrYk1RbDRGcndXTjFFemw?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    },
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 1,
-      "title": "Jacky Liang Was 42. Runners Turned His Age Into a Distance.",
-      "outlet": "Outside Magazine",
-      "published": "2026-12-21T07:52:20-08:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN0stZlFkY291VlA5cFRjQW1GYTVfYTZNVFI5X1o4Mk5ySFRyM2tZUzhJMTA2WmFFZ3BuY0xJQTk1RFBRX18tSy00UkdxYTlEakNBM3k5eFh5bGhFQllKZG5FVDVIVFhEcFdWSmp5MWxJZ1dxaEV4V3NscjZjY1U2NkxQWUw?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    },
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 2,
-      "title": "Jacky Liang’s death: Compassion should know no color lines",
-      "outlet": "NJ.com",
-      "published": "2026-12-21T06:06:00-08:00",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWpBTnpGZEh1QV8tZzA1OFc2Qi12akJvMkJ6aDNSMHExVFExRlhRWkdScEpsQkRxWXRkY2lSc1ZuUlAwT045ZjdwVmVOOWs4OTZ3NGNPZlhSTXhJVWxFeVJlRU9LMFNsUThhTFNhNldyUTBJdmhIeWRwaktWRFNVa3FnZ01QVE1zX2xXT1ZKNXU2UXBxYVBleE83cw?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    },
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 3,
-      "title": "NYC mayor offends minority groups with Jacky Liang killing response",
-      "outlet": "Daily Mail",
-      "published": "2026-12-21T06:21:37-08:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR3hDTXYzLU8xTHVaSnZEaEQ4bExuMlJnNDVqUlB5WHBBOVBReERhb3R3UTlkZUdrak05Yjg2MkotLVRVQUVVcF9oQkFoSDlXdW9zY2ltUllrTjhhcERodzBjZkx0SHFoTGprejRfd0R1SUNYcWJNaDhnUG9vN1ZmTlJ5aTBTRl9CdnM4UkhSWnVIdTg3Qzdqd3BaODZMQQ?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    }
-  ],
-  "fyi_only": true,
-  "untranslated": [
-    {
-      "text": "Mamdani’s ‘sorrow’ rings hollow — until he stands up for victims like Jacky Liang",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    },
-    {
-      "text": "Night workers on taking the subway after Jacky Jie Cai Liang killing: ‘That could be anybody’",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    },
-    {
-      "text": "Mourners say goodbye to devoted father and chef Jacky Liang, who was killed in Fort Hamilton subway attack",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    }
-  ],
-  "untranslated_count": 3,
-  "generated_at": "2026-12-21T20:48:15-08:00"
+  "by_kind": {},
+  "items": [],
+  "fyi_only": false,
+  "untranslated": [],
+  "untranslated_count": 0,
+  "generated_at": "2026-12-22T07:54:29-08:00"
 }
