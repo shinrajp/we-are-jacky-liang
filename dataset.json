@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-22T00:52:51-08:00",
+  "last_updated": "2026-12-22T05:11:13-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-22T00:52:51-08:00",
-    "last_updated_display": "Dec 22, 2026, 12:52 AM PT",
+    "last_updated": "2026-12-22T05:11:13-08:00",
+    "last_updated_display": "Dec 22, 2026, 5:11 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -29,7 +29,7 @@
       "id": "fundraiser",
       "title": "Family fundraiser",
       "display": "$12.93M",
-      "value": 12927357,
+      "value": 12927740,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -44,7 +44,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~166K",
-      "value": 165837,
+      "value": 165849,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -2383,9 +2383,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12927357,
+          "value": 12927740,
           "unit": "USD",
-          "label": "$12,927,357 GoFundMe (page, Dec 22)",
+          "label": "$12,927,740 GoFundMe (page, Dec 22)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3199,9 +3199,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12927357,
+      "value": 12927740,
       "unit": "USD",
-      "label": "$12,927,357 raised of $11.1M goal (page retrieved Dec 22, 2026)",
+      "label": "$12,927,740 raised of $11.1M goal (page retrieved Dec 22, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3221,9 +3221,9 @@
       ]
     },
     "donations": {
-      "value": 165837,
+      "value": 165849,
       "unit": "donations",
-      "label": "About 166K donations (GoFundMe page, Dec 22; exact count 165,837)",
+      "label": "About 166K donations (GoFundMe page, Dec 22; exact count 165,849)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
