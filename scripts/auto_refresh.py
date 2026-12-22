@@ -1311,8 +1311,24 @@ def untranslated_strings(root):
         return []
 
 
+MEDIA_CHECK_COUNTS = [None]
+
+
 def write_needs_review(queue_items, write=True, untranslated=None):
     payload = build_needs_review(queue_items)
+    # Media Check pre-filter (zero AI): counts of compact packets waiting for one editorial pass.
+    mc = MEDIA_CHECK_COUNTS[0]
+    if mc is None:
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import media_check_prefilter as _mc
+            _mc.CAND_PATH = os.path.join(os.path.dirname(NEEDS_REVIEW), "media_check_candidates.json")
+            mc = _mc.pending_counts()
+        except Exception:
+            mc = {"media_check_pending": 0, "media_check_tier1": 0, "media_check_tier2": 0}
+    payload.update({k: int(mc.get(k, 0)) for k in ("media_check_pending", "media_check_tier1", "media_check_tier2")})
+    if payload["media_check_pending"]:
+        payload["needs_review"] = True
     unt = list(untranslated or [])
     payload["untranslated"] = unt
     payload["untranslated_count"] = len(unt)
@@ -1882,6 +1898,8 @@ def main():
     ap.add_argument("--skip-figures", action="store_true",
                     help="skip public-figure candidate detection (runs inside the watch step)")
     ap.add_argument("--timeout", type=int, default=25)
+    ap.add_argument("--skip-media-check", action="store_true",
+                    help="skip the zero-AI Media Check pre-filter (scripts/media_check_prefilter.py)")
     a = ap.parse_args()
     write = bool(a.write)
     root = a.root
@@ -1941,6 +1959,17 @@ def main():
             cutoff_changed = True
             log(f"News: cursor news_rss_cutoff -> {news_res['next_cutoff']}"
                 + (" (held headlines kept eligible)" if len(news_res.get('added') or []) < news_res.get('candidates', 0) else ""))
+
+    # Media Check zero-AI pre-filter: never allowed to break the rest of the refresh.
+    if not a.gofundme_only and not getattr(a, "skip_media_check", False):
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import media_check_prefilter as _mc
+            MEDIA_CHECK_COUNTS[0] = _mc.run_in_auto_refresh(
+                root, d, news_res, watch_res,
+                list(news_res.get("queue_items") or []) + list(watch_res.get("new_items") or []), write, a.timeout)
+        except Exception as e:
+            warn(f"Media Check pre-filter skipped ({type(e).__name__}: {e}).")
 
     fig_new = len(watch_res.get("figure_candidates") or [])
     voice_new = len(watch_res.get("voice_candidates") or [])

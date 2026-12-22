@@ -1,0 +1,37 @@
+{
+ "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
+ "updated_at": "2026-12-22T11:12:05-08:00",
+ "pending": [
+  {
+   "outlet": "nypost.com",
+   "title": "Exclusive | Mamdani launches 'Anti-Hate' campaign in wake of Jacky Liang killing, surge in antisemitic incidents",
+   "url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
+   "published": "2026-12-22",
+   "tier": "tier2_new_claim",
+   "matched_rules": [
+    "new_money_figure:$26million",
+    "new_official_action"
+   ],
+   "lead_excerpt": "Mayor Zohran Mamdani is launching a $2 million \"Anti-Hate\" public awareness campaign in the wake of the horrific subway beating death of Jacky Liang - and a spike in antisemitic incidents across the five boroughs. Administration officials are soliciting interest from firms to prepare a comprehensive media plan to secure ad space on traditional, non-traditional, and social media.",
+   "claim_sentences": [
+    "The funding comes from $26 million Mamdani has dedicated to the Mayor's Offices of Community Safety/Hate Crimes Prevention.",
+    "Mayor Zohran Mamdani is launching a $2 million \"Anti-Hate\" public awareness campaign in the wake of the horrific subway beating death of Jacky Liang - and a spike in antisemitic incidents across the five boroughs."
+   ],
+   "audit_excerpt": [
+    "\"This campaign aims to bring New Yorkers together by directing them to a centralized resource hub where they can report hate crimes and bias incidents, access support, and learn how to intervene safely as bystanders,\" said the solicitation.",
+    "The hub would be hosted at a dedicated URL, such as \"nyc.gov/stophate,\" according to the proposal, which was issued by the Mayor's Office of Criminal Justice and the Office for the Prevention of Hate Crimes/Office of Community Safety.",
+    "Aside from outreach to residents who may be targeted by hate crimes or bias incidents based on their ethnicity or religion, the campaign will focus on engaging the broader populace to prevent hate and foster a \"safer, more inclusive city,\" the proposal says."
+   ],
+   "status": "pending_review",
+   "via": "bing_news"
+  }
+ ],
+ "withheld": [
+  {
+   "outlet": "nypost.com",
+   "published": "2026-12-08",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  }
+ ]
+}
