@@ -201,3 +201,23 @@ The free GitHub Action (.github/workflows/auto-refresh.yml, every 6 hours) now u
 - `bills_introduced.count.value` is the Overview stat: count only bills confirmed in an official record (nysenate.gov / nyassembly.gov), not bills announced in the news.
 - `auto_refresh.py` checks each bill in `bills_introduced.bills` on the public Assembly bill pages (free, no AI). It stores the last-seen print number and dated actions in `scripts/bill_watch.json` (rewritten only when the official record changes) and queues `bill_status_change` (new action or amendment) and `new_bill_candidate` (a newly numbered bill or Open Legislation match that mentions the case) in `watch_queue.json`, which sets `needs_review`. The first run only records a baseline.
 - Bills that do not pass by the end of 2026 die with the 2025-26 session and must be reintroduced with new numbers in 2027: then add the new numbers to `bills_introduced.bills` and the card.
+
+## Media Check: zero-AI pre-filter + single-pass review (Dec 22, 2026)
+
+Goal: spend AI tokens on Media Check only when a story plausibly needs a framing or new-claim check, and give the reviewer everything in one small packet.
+
+**Free step (GitHub Action, every 6 h).** `scripts/auto_refresh.py` calls `scripts/media_check_prefilter.py` at the end of each run (skip with `--skip-media-check`; any error is logged and never breaks the refresh). It:
+1. regenerates `scripts/ground_truth_facts.json` (~3 KB) from `dataset.json`: charged count (3), each defendant's age, court and charges, the DA's Dec 14 sequence and fatal-blow record, hate-crime status, bills, verified fund figures;
+2. collects candidates: newly auto-published news, new review-queue items, and Bing News RSS (direct publisher URLs; Google News links are matched to publisher URLs by headline through Bing, because Google News pages do not resolve for scripts);
+3. skips URLs already in `scripts/media_check_seen.json` (seeded with URLs already on the site) or already carded in `fact_check_rebuttals`;
+4. fetches each new URL (15 s timeout) and drops anything that is not HTTP 200 (paywalls, 404s, timeouts);
+5. privacy gate: a page that prints a blocklisted minor name is withheld (outlet + reason only, URL not stored); a withheld location reference tied to the 15-year-old accused is redacted from packets;
+6. applies rules with 0 AI tokens:
+   - `tier1_framing_alert`: 15-year-old called a "suspect" in the "fatal beating" while the body says misdemeanors / not accused of directly participating; unqualified "no evidence" / "not a hate crime" in headline, description or lead; "fight" / "altercation" / "brawl" / "involved in a confrontation" framing; courthouse "fight" or "heckling" without the reported gesture; wrong number charged (vs 3) or wrong prior-arrest count for the 17-year-old (vs 7); unattributed "fatal blow"; 15- or 13-year-old placed in adult court;
+   - `tier2_new_claim`: a new million-dollar figure (not a running GoFundMe total), a newly launched campaign / fund / bill, or a new court ruling in the lead;
+   - `tier3_skip`: everything else, recorded as `skipped_clean`;
+7. writes Tier 1/2 packets only to `scripts/media_check_candidates.json` (title, lead, claim sentences, up to 3 audit sentences, matching ground-truth refs) and the counts `media_check_pending`, `media_check_tier1`, `media_check_tier2` to `scripts/needs_review.json`.
+
+**Daily AI step (single pass).** Read `scripts/needs_review.json`. If `media_check_pending` is 0, do nothing for Media Check (0 tokens). Otherwise read `scripts/media_check_candidates.json` and `scripts/ground_truth_facts.json` (not `dataset.json`), decide each packet (ACCURATE / MISSING CONTEXT / MISLEADING / FACTUAL ERROR), add approved cards through the normal PR review, then run `python3 scripts/media_check_prefilter.py --mark-reviewed URL [URL ...] --write`. A separate Media Check scan is not needed for web articles; video clips whose page has no text (e.g. X posts) still need a human or clip review.
+
+**Benchmark.** `python3 scripts/media_check_prefilter.py --benchmark --offline-dir DIR` (DIR holds cached pages plus `index.json` mapping URL to tag/status) or `--check-urls URL ...`.
