@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-21T18:08:31-08:00",
+  "last_updated": "2026-12-22T08:44:41-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-21T18:08:31-08:00",
-    "last_updated_display": "Dec 21, 2026, 6:08 PM PT",
+    "last_updated": "2026-12-22T08:44:41-08:00",
+    "last_updated_display": "Dec 22, 2026, 8:44 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -22,14 +22,14 @@
       "Boston Dec 12 confrontation (@choeshow): social video only; not reported by Boston Globe/CBS/NBC Boston or police as of Dec 13 12:30 AM PT.",
       "Caltrain Dec 10 incident (@Olivershao): victim-reported; no police agency or local-news confirmation found as of Dec 13 12:30 AM PT."
     ],
-    "news_rss_cutoff": "2026-12-21T03:53:58-08:00"
+    "news_rss_cutoff": "2026-12-21T08:47:16-08:00"
   },
   "key_metrics": [
     {
       "id": "fundraiser",
       "title": "Family fundraiser",
-      "display": "$12.92M",
-      "value": 12924786,
+      "display": "$12.93M",
+      "value": 12928838,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -44,7 +44,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~166K",
-      "value": 165791,
+      "value": 165872,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -2483,9 +2483,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12924786,
+          "value": 12928838,
           "unit": "USD",
-          "label": "$12,924,786 GoFundMe (page, Dec 21)",
+          "label": "$12,928,838 GoFundMe (page, Dec 22)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3343,9 +3343,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12924786,
+      "value": 12928838,
       "unit": "USD",
-      "label": "$12,924,786 raised of $11.1M goal (page retrieved Dec 21, 2026)",
+      "label": "$12,928,838 raised of $11.1M goal (page retrieved Dec 22, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3365,9 +3365,9 @@
       ]
     },
     "donations": {
-      "value": 165791,
+      "value": 165872,
       "unit": "donations",
-      "label": "About 166K donations (GoFundMe page, Dec 21; exact count 165,791)",
+      "label": "About 166K donations (GoFundMe page, Dec 22; exact count 165,872)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3464,7 +3464,7 @@
         ]
       }
     ],
-    "as_of": "2026-12-21T18:08-08:00"
+    "as_of": "2026-12-22T08:44-08:00"
   },
   "nypd_policy_changes": [
     {
@@ -3615,6 +3615,17 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-21",
+      "outlet": "New York Post",
+      "headline": "Mamdani’s ‘sorrow’ rings hollow — until he stands up for victims like Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Officials",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFR4VkhVc2FjbC1XYmMxYVBQRC16emhUSEwtMjZOZDlmWUtCcU84T3VGRkxQbjV5aENzSU5nenVwRGVXTlppaEhRZVhrX0p2Y3BkUm5XSWtrWk5ndXI2Nng2Nk92aU5fUERBX0J6aE50alJ4LWY1RHhWbjBWaUFRUXlBWEgxaEQzajNMcQ?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-21T20:47:16-08:00"
+    },
     {
       "date": "2026-12-21",
       "outlet": "The Guardian",
@@ -8225,7 +8236,7 @@
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
   },
   "expected_to_act": {
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-22",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
     "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were checked on Dec 13, 2026. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
@@ -8249,8 +8260,8 @@
         "role": "NYC Council Member (District 38)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 21, 2026",
-        "lastChecked": "2026-12-21",
+        "status": "No public statement or action found as of Dec 22, 2026",
+        "lastChecked": "2026-12-22",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-38",
@@ -8279,8 +8290,8 @@
         "role": "NYC Council Member (District 44)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 21, 2026",
-        "lastChecked": "2026-12-21",
+        "status": "No public statement or action found as of Dec 22, 2026",
+        "lastChecked": "2026-12-22",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-44",
@@ -8309,8 +8320,8 @@
         "role": "U.S. Representative (NY-10)",
         "party": "Democratic",
         "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 21, 2026",
-        "lastChecked": "2026-12-21",
+        "status": "No public statement or action found as of Dec 22, 2026",
+        "lastChecked": "2026-12-22",
         "checked": [
           {
             "source_name": "goldman.house.gov press releases",

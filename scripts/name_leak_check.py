@@ -14,7 +14,9 @@ sys.path.insert(0, HERE)
 import news_guard  # noqa: E402
 
 FILES = ["dataset.json", "translations.json", "template.html", "index.html",
-         "scripts/watch_queue.json", "scripts/needs_review.json", "scripts/mt_cache.json"]
+         "scripts/watch_queue.json", "scripts/needs_review.json", "scripts/mt_cache.json",
+         "scripts/media_check_candidates.json", "scripts/media_check_seen.json",
+         "scripts/ground_truth_facts.json"]
 
 
 def main():

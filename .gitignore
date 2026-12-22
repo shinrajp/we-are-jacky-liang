@@ -25,6 +25,10 @@
 !/scripts/name_leak_check.py
 !/scripts/rendered_language_check.cjs
 !/scripts/adult_defendants.json
+!/scripts/media_check_prefilter.py
+!/scripts/ground_truth_facts.json
+!/scripts/media_check_seen.json
+!/scripts/media_check_candidates.json
 
 !/.github/
 /.github/*
