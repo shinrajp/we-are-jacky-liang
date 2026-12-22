@@ -1,13 +1,38 @@
 {
   "needs_review": true,
   "count": 0,
-  "by_kind": {},
-  "items": [],
-  "fyi_only": false,
-  "media_check_pending": 1,
-  "media_check_tier1": 0,
-  "media_check_tier2": 1,
-  "untranslated": [],
-  "untranslated_count": 0,
-  "generated_at": "2026-12-22T11:17:33-08:00"
+  "by_kind": {
+    "non_allowlisted_outlet": 1
+  },
+  "items": [
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 0,
+      "title": "At the Funeral of Jacky Liang",
+      "outlet": "The Atlantic",
+      "published": "2026-12-21T11:17:05-08:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUpBN3d6YWNiM3B6UHFENjRyNHBYV3F6dmliVWdMMWR6Q014TWFxUThDWmlZZ2pRWHR4RDV6ZTRaLVN0QTdIZEVXdGxZMGo2cnJmalgwS05CR3ZWdC1iXzJXcFlna0p0Z0ExWXBDaFVkSzFOLWRrYk1RbDRGcndXTjFFemw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    }
+  ],
+  "fyi_only": true,
+  "media_check_pending": 5,
+  "media_check_tier1": 2,
+  "media_check_tier2": 3,
+  "untranslated": [
+    {
+      "text": "Money pours in for Jacky Liang’s family and Asian-American safety",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    }
+  ],
+  "untranslated_count": 1,
+  "generated_at": "2026-12-22T14:39:08-08:00"
 }
