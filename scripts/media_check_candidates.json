@@ -1,173 +1,31 @@
 {
- "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
- "updated_at": "2026-12-23T04:53:08-08:00",
- "pending": [
-  {
-   "outlet": "nypost.com",
-   "title": "Exclusive | Mamdani launches 'Anti-Hate' campaign in wake of Jacky Liang killing, surge in antisemitic incidents",
-   "url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
-   "published": "2026-12-22",
-   "tier": "tier2_new_claim",
-   "matched_rules": [
-    "new_money_figure:$26million",
-    "new_official_action"
-   ],
-   "lead_excerpt": "Mayor Zohran Mamdani is launching a $2 million \"Anti-Hate\" public awareness campaign in the wake of the horrific subway beating death of Jacky Liang - and a spike in antisemitic incidents across the five boroughs. Administration officials are soliciting interest from firms to prepare a comprehensive media plan to secure ad space on traditional, non-traditional, and social media.",
-   "claim_sentences": [
-    "The funding comes from $26 million Mamdani has dedicated to the Mayor's Offices of Community Safety/Hate Crimes Prevention.",
-    "Mayor Zohran Mamdani is launching a $2 million \"Anti-Hate\" public awareness campaign in the wake of the horrific subway beating death of Jacky Liang - and a spike in antisemitic incidents across the five boroughs."
-   ],
-   "audit_excerpt": [
-    "\"This campaign aims to bring New Yorkers together by directing them to a centralized resource hub where they can report hate crimes and bias incidents, access support, and learn how to intervene safely as bystanders,\" said the solicitation.",
-    "The hub would be hosted at a dedicated URL, such as \"nyc.gov/stophate,\" according to the proposal, which was issued by the Mayor's Office of Criminal Justice and the Office for the Prevention of Hate Crimes/Office of Community Safety.",
-    "Aside from outreach to residents who may be targeted by hate crimes or bias incidents based on their ethnicity or religion, the campaign will focus on engaging the broader populace to prevent hate and foster a \"safer, more inclusive city,\" the proposal says."
-   ],
-   "status": "pending_review",
-   "via": "bing_news"
-  },
-  {
-   "outlet": "newsweek.com",
-   "title": "Billionaire behind biggest Jacky Liang donation says he's written to family",
-   "url": "https://www.newsweek.com/billionaire-behind-biggest-jacky-liang-donation-says-hes-written-to-family-12844904",
-   "published": "2026-12-21",
-   "tier": "tier1_framing_alert",
-   "matched_rules": [
-    "fight_or_confrontation_framing:body",
-    "new_money_figure:$6.2million"
-   ],
-   "lead_excerpt": "Justin Sun, the billionaire Chinese-born cryptocurrency entrepreneur, said he has written to the family of Liang Jie Cai after making the biggest single donation to a fundraiser set up in their support. Liang, a 42-year-old Chinese chef also known as Jacky, died earlier this month after being attacked on a New York City subway platform in Brooklyn in late November. His funeral took place on Friday.",
-   "claim_sentences": [
-    "Liang was attacked on November 25 following an altercation with a group of youths aboard a subway train in Brooklyn.",
-    "In November 2024, Sun received widespread publicity after paying $6.2 million for a banana taped to a wall, a work by conceptual artist Maurizio Cattelan, only to then eat it onstage."
-   ],
-   "audit_excerpt": [
-    "According to prosecutors, two adolescents chased Liang off a train at Fort Hamilton Parkway station and then punched and stomped on him."
-   ],
-   "status": "pending_review",
-   "ground_truth_refs": {
-    "da_sequence": "DA: the 17-year-old and another accosted Liang unprovoked; he kicked toward the assailant and was surrounded; he pushed past them and ran off the train at Fort Hamilton; the 17-year-old was allegedly first to chase him; both punched and stomped his head, even after he lay motionless (~15 s)."
-   },
-   "via": "bing_news",
-   "note": "state reference redacted (minor privacy rule)"
-  },
-  {
-   "outlet": "aol.com",
-   "title": "Crypto Billionaire Offers Lifelong Support to Jacky Liang's Family After $150K Donation - AOL",
-   "url": "https://www.aol.com/articles/crypto-billionaire-offers-lifelong-support-191856000.html",
-   "published": "2026-12-22",
-   "tier": "tier1_framing_alert",
-   "matched_rules": [
-    "fight_or_confrontation_framing:body"
-   ],
-   "lead_excerpt": "Cryptocurrency billionaire Justin Sun has personally reached out to the family of Jie Cai \"Jacky\" Liang , after making a $150,000 donation following his tragic death. Sun, 36, made the largest individual contribution to the GoFundMe campaign established for the family of the Chinese chef , who died on December 4 after being attacked in Brooklyn, New York.",
-   "claim_sentences": [
-    "Liang, 42, suffered severe head trauma following an altercation involving three teenagers on November 25."
-   ],
-   "audit_excerpt": [
-    "Martin Luther King Jr.'s Daughter Joins Fight for Answers in Mississippi Teen's Mysterious Death"
-   ],
-   "status": "pending_review",
-   "ground_truth_refs": {
-    "da_sequence": "DA: the 17-year-old and another accosted Liang unprovoked; he kicked toward the assailant and was surrounded; he pushed past them and ran off the train at Fort Hamilton; the 17-year-old was allegedly first to chase him; both punched and stomped his head, even after he lay motionless (~15 s)."
-   },
-   "via": "bing_news"
-  },
-  {
-   "outlet": "wonderwall.com",
-   "title": "New York City Mayor Zohran Mamdani faces questions about juvenile sentencing laws",
-   "url": "https://www.wonderwall.com/politics/penalty-harsher-new-york-city-mayor-zohran-mamdani-faces-questions-juvenile-sentencing-laws-following-fatal-subway-beating-chinese-immigrant-chef-jacky-liang/",
-   "published": "2026-12-20",
-   "tier": "tier2_new_claim",
-   "matched_rules": [
-    "new_money_figure:$150million"
-   ],
-   "lead_excerpt": "New York City Mayor Zohran Mamdani whether the maximum penalty facing the youngest suspect in the killing of chef Jacky Liang was too light. Mamdani did not directly answer, instead pointing to state law that limits the 12-year-old's initial juvenile detention to 18 months. \"My job is to ensure that we are pursuing justice to the fullest availability that the law provides us,\" Mamdani said.",
-   "claim_sentences": [
-    "A separate report described the initiative as involving more than $150 million in spending over the next few years."
-   ],
-   "audit_excerpt": [
-    "The confrontation moved from the train to the Fort Hamilton Parkway platform in Brooklyn.",
-    "Police have said there is no evidence so far that the attack was a hate crime."
-   ],
-   "status": "pending_review",
-   "via": "bing_news"
-  },
-  {
-   "outlet": "abc7ny.com",
-   "title": "Jacky Jie Cai Liang case: Asian stars mourn chef killed in Brooklyn subway attack",
-   "url": "https://abc7ny.com/post/jacky-jie-cai-liang-killing-draws-international-attention-celebrity-tributes-millions-donations/20132476/",
-   "published": "2026-12-08",
-   "tier": "tier2_new_claim",
-   "matched_rules": [
-    "new_money_figure:$7.1million"
-   ],
-   "lead_excerpt": "NEW YORK -- The fatal subway beating of Jacky Jie Cai Liang has sparked widespread condemnation from New York to Beijing, renewing debates about racial discrimination and resulting in an outpouring of sympathy and anger from Asian celebrities. By Tuesday evening, three of the top 10 most-searched topics on the Weibo social media platform were about Liang. Some said the age of the attackers should not be an excuse, insisting it was not a childish prank but a murder. Others raised concerns about racial discrimination and security problems in the ...",
-   "claim_sentences": [
-    "By Tuesday, the campaign had raised over $7.1 million."
-   ],
-   "audit_excerpt": [],
-   "status": "pending_review",
-   "via": "bing_news"
-  },
-  {
-   "outlet": "theshaderoom.com",
-   "title": "Three Juveniles Reportedly Face Charges Following Brutal New York Subway Attack On Jie Cai Liang (VIDEOS)",
-   "url": "https://theshaderoom.com/jie-cai-liang-juveniles-brutal-nyc-subway-station-attack/",
-   "published": "2026-12-06",
-   "tier": "tier2_new_claim",
-   "matched_rules": [
-    "new_money_figure:$2.6million"
-   ],
-   "lead_excerpt": "New York City is mourning the loss of a hardworking father whose routine commute home turned into a nightmare. What should have been another ride home after a long shift in the kitchen has now become a t ragedy, as support continues to grow for 42-year-old Jie Cai Liang and his family. According to city officials , Liang, a Chinese immigrant chef, has died after being brutally attacked by teenagers at a Brooklyn subway station. The 42-year-old was reportedly heading home after ending a late shift on Nov. 25 when ...",
-   "claim_sentences": [
-    "Amid the loss, an extraordinary wave of generosity has emerged, with more than $2.6 million reportedly raised for Liang's grieving family through a GoFundMe campaign ."
-   ],
-   "audit_excerpt": [],
-   "status": "pending_review",
-   "via": "bing_news"
-  },
-  {
-   "outlet": "yahoo.com",
-   "title": "Michelle Yeoh and Ke Huy Quan speak out over fatal attack on chef Jie Cai Liang",
-   "url": "https://www.yahoo.com/news/us/articles/michelle-yeoh-ke-huy-quan-083050242.html",
-   "published": "2026-12-09",
-   "tier": "tier2_new_claim",
-   "matched_rules": [
-    "new_money_figure:$8million"
-   ],
-   "lead_excerpt": "Michelle Yeoh and Ke Huy Quan speak out over fatal attack on chef Jie Cai Liang Michelle Yeoh and Ke Huy Quan have spoken out over the fatal attack on restaurant chef Jie Cai Liang on the New York City Subway. On 25 November, the Chinese citizen - known as Jacky - was allegedly attacked by three teenagers while on the train and suffered severe head injuries.",
-   "claim_sentences": [
-    "So far, more than 110,000 donations have raised $8 million (£6 million)."
-   ],
-   "audit_excerpt": [],
-   "status": "pending_review",
-   "via": "bing_news"
-  }
- ],
- "withheld": [
-  {
-   "outlet": "nypost.com",
-   "published": "2026-12-08",
-   "reason": "withheld_minor_name",
-   "note": "URL not stored (minor privacy rule)"
-  },
-  {
-   "outlet": "nypost.com",
-   "published": "2026-12-21",
-   "reason": "withheld_minor_name",
-   "note": "URL not stored (minor privacy rule)"
-  },
-  {
-   "outlet": "tmz.com",
-   "published": "2026-12-18",
-   "reason": "withheld_minor_name",
-   "note": "URL not stored (minor privacy rule)"
-  },
-  {
-   "outlet": "nypost.com",
-   "published": "2026-12-18",
-   "reason": "withheld_minor_name",
-   "note": "URL not stored (minor privacy rule)"
-  }
- ]
+  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
+  "updated_at": "2026-12-23T07:50:36-08:00",
+  "pending": [],
+  "withheld": [
+    {
+      "outlet": "nypost.com",
+      "published": "2026-12-08",
+      "reason": "withheld_minor_name",
+      "note": "URL not stored (minor privacy rule)"
+    },
+    {
+      "outlet": "nypost.com",
+      "published": "2026-12-21",
+      "reason": "withheld_minor_name",
+      "note": "URL not stored (minor privacy rule)"
+    },
+    {
+      "outlet": "tmz.com",
+      "published": "2026-12-18",
+      "reason": "withheld_minor_name",
+      "note": "URL not stored (minor privacy rule)"
+    },
+    {
+      "outlet": "nypost.com",
+      "published": "2026-12-18",
+      "reason": "withheld_minor_name",
+      "note": "URL not stored (minor privacy rule)"
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T04:53:08-08:00",
+  "last_updated": "2026-12-23T07:50:36-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
@@ -1060,6 +1060,20 @@
         {
           "source_name": "Connecticut Public (Dec 18, 2026)",
           "source_url": "https://www.ctpublic.org/news/2026-12-18/ct-attorney-general-tong-memorializes-jacky-liang-this-loss-is-deep-and-personal"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "category": "Officials & Policy",
+      "title": "Mayor Mamdani launches $2 million 'Anti-Hate' public awareness campaign",
+      "short": "A City Record legal notice solicited firms for a $2 million anti-hate media campaign and centralized reporting hub (such as nyc.gov/stophate) funded from $26 million allocated to Community Safety and Hate Crimes Prevention, days after Jacky Liang's funeral (New York Post).",
+      "detail": "Issued by the Mayor's Office of Criminal Justice and the Office for the Prevention of Hate Crimes/Office of Community Safety, the solicitation directs New Yorkers to a centralized hub to report hate crimes and bias incidents, access support, and learn bystander intervention. State Sen. John Liu (D-Queens) welcomed the campaign while urging that commitments lead to real public safety improvements; NYC Council Member Phil Wong (D-Queens) said a $2 million ad campaign would not make streets or subways safer without more police and accountability.",
+      "thumb_ref": "people:Zohran Mamdani",
+      "sources": [
+        {
+          "source_name": "New York Post (Dec 22, 2026)",
+          "source_url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/"
         }
       ]
     }
@@ -2538,7 +2552,7 @@
       "party": "Dem",
       "response_date": "2026-12-02",
       "action_tier": "Policy / Executive Directive",
-      "action_summary": "Dec 2: called the assault 'horrific and despicable'. Dec 4: visited family; bilingual statement. Dec 8: NYPD added 100 officers a day to the subway. Dec 9: met 30+ Asian American groups, apologized for slow response, committed to quarterly meetings; told Trump NYC does not need federal troops. Asked for visas for the family. Did not attend Dec 12 rallies (no public explanation reported). Dec 13 (Meet the Press): said there was 'no evidence' of specific hate animus in the attack, as reflected in the charges, while acknowledging a 'reckoning' for Asian and Chinese Americans; thanked Trump for help bringing the family over. Dec 18: attended and delivered remarks at Liang's funeral in Brooklyn.",
+      "action_summary": "Dec 2: called the assault 'horrific and despicable'. Dec 4: visited family; bilingual statement. Dec 8: NYPD added 100 officers a day to the subway. Dec 9: met 30+ Asian American groups, apologized for slow response, committed to quarterly meetings; told Trump NYC does not need federal troops. Asked for visas for the family. Did not attend Dec 12 rallies (no public explanation reported). Dec 13 (Meet the Press): said there was 'no evidence' of specific hate animus in the attack, as reflected in the charges, while acknowledging a 'reckoning' for Asian and Chinese Americans; thanked Trump for help bringing the family over. Dec 18: attended and delivered remarks at Liang's funeral in Brooklyn. Dec 22: City Record solicitation announced a $2 million 'Anti-Hate' public awareness campaign and reporting hub (from $26 million allocated to Community Safety / Hate Crimes Prevention) in the wake of Liang's killing and a rise in antisemitic incidents (New York Post).",
       "source_name": "World Journal",
       "source_url": "https://www.worldjournal.com/wj/story/121470/9922690",
       "additional_sources": [
@@ -2566,6 +2580,10 @@
         {
           "source_name": "CBS New York (Dec 18, 2026)",
           "source_url": "https://www.cbsnews.com/newyork/news/jacky-liang-funeral-nyc-subway-attack/"
+        },
+        {
+          "source_name": "New York Post (Dec 22, 2026)",
+          "source_url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/"
         }
       ]
     },
@@ -3104,6 +3122,34 @@
       "action_summary": "Dec 18: traveled to Brooklyn and spoke in Cantonese and English at Jacky Liang's funeral, calling the loss 'deep and personal' and noting his own father was a Cantonese restaurant worker.",
       "source_name": "Connecticut Public (Dec 18, 2026)",
       "source_url": "https://www.ctpublic.org/news/2026-12-18/ct-attorney-general-tong-memorializes-jacky-liang-this-loss-is-deep-and-personal"
+    },
+    {
+      "name": "John Liu",
+      "title": "NY State Senator (Queens)",
+      "state": "NY",
+      "city": "Queens",
+      "party": "Dem",
+      "response_date": "2026-12-22",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Welcomed Mayor Mamdani's $2 million anti-hate campaign, while urging that commitments not fade with the headlines and that data collected by the reporting hub be published to guide real public safety improvements.",
+      "source_name": "New York Post (Dec 22, 2026)",
+      "source_url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
+      "additional_sources": [],
+      "verified_at": "2026-12-23"
+    },
+    {
+      "name": "Phil Wong",
+      "title": "NYC Council Member (Queens)",
+      "state": "NY",
+      "city": "Queens",
+      "party": "Dem",
+      "response_date": "2026-12-22",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Said he welcomes efforts to combat anti-Asian hate and antisemitism, but criticized Mayor Mamdani's $2 million advertising campaign as insufficient to make streets and subways safer compared with hiring more police and holding offenders accountable.",
+      "source_name": "New York Post (Dec 22, 2026)",
+      "source_url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
+      "additional_sources": [],
+      "verified_at": "2026-12-23"
     }
   ],
   "party_action_breakdown": {
@@ -3471,6 +3517,14 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-22",
+      "outlet": "New York Post",
+      "headline": "Mamdani launches 'Anti-Hate' campaign in wake of Jacky Liang killing, surge in antisemitic incidents",
+      "summary": "City Record solicitation outlines a $2 million anti-hate awareness campaign and centralized reporting hub funded from $26 million in hate-crime prevention funds.",
+      "topic": "Policy",
+      "url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/"
+    },
     {
       "date": "2026-12-21",
       "outlet": "South China Morning Post",
@@ -6323,6 +6377,35 @@
   },
   "fact_check_rebuttals": [
     {
+      "id": "fc-mc-newsweek-altercation",
+      "media_check": true,
+      "outlet": "Newsweek",
+      "date": "2026-12-21",
+      "added_at": "2026-12-23",
+      "claim": "Newsweek (Dec 21): 'Liang was attacked on November 25 following an altercation with a group of youths aboard a subway train in Brooklyn.'",
+      "item_url": "https://www.newsweek.com/billionaire-behind-biggest-jacky-liang-donation-says-hes-written-to-family-12844904",
+      "verdict": "MISSING CONTEXT",
+      "wrong": "Newsweek calls the lead-up an 'altercation,' which can imply a mutual dispute. Brooklyn DA prosecutors released subway CCTV on Dec 14 saying the defendants allegedly accosted Liang unprovoked while he sat stretching after an 11-hour shift, and he stood up to defend himself before fleeing off the train.",
+      "sources": [
+        {
+          "source_name": "Newsweek (Dec 21, 2026) — Billionaire Behind Biggest Jacky Liang Donation Says He's Written to Family",
+          "source_url": "https://www.newsweek.com/billionaire-behind-biggest-jacky-liang-donation-says-hes-written-to-family-12844904"
+        },
+        {
+          "source_name": "Brooklyn DA press release (Dec 14, 2026)",
+          "source_url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "source_name": "CBS News New York (Dec 14, 2026) — new video played in court",
+          "source_url": "https://www.cbsnews.com/newyork/video/new-video-played-in-court-in-deadly-subway-attack-on-jacky-liang/"
+        }
+      ],
+      "thumb_ref": "icon:news",
+      "figures": [
+        "Media Check"
+      ]
+    },
+    {
       "id": "fc-01-swung-first",
       "claim": "\"Jacky swung at / hit the 15-year-old accused first, started the fight, and picked a fight with kids.\"",
       "amplified_by": [
@@ -8049,7 +8132,7 @@
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
   },
   "expected_to_act": {
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
     "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were checked on Dec 13, 2026. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
@@ -8073,8 +8156,8 @@
         "role": "NYC Council Member (District 38)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 22, 2026",
-        "lastChecked": "2026-12-22",
+        "status": "No public statement or action found as of Dec 23, 2026",
+        "lastChecked": "2026-12-23",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-38",
@@ -8103,8 +8186,8 @@
         "role": "NYC Council Member (District 44)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 22, 2026",
-        "lastChecked": "2026-12-22",
+        "status": "No public statement or action found as of Dec 23, 2026",
+        "lastChecked": "2026-12-23",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-44",
@@ -8133,8 +8216,8 @@
         "role": "U.S. Representative (NY-10)",
         "party": "Democratic",
         "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 22, 2026",
-        "lastChecked": "2026-12-22",
+        "status": "No public statement or action found as of Dec 23, 2026",
+        "lastChecked": "2026-12-23",
         "checked": [
           {
             "source_name": "goldman.house.gov press releases",
@@ -9420,5 +9503,6 @@
         }
       }
     ]
-  }
+  },
+  "last_updated_display": "Dec 23, 2026, 7:50 AM PT"
 }
