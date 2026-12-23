@@ -1116,6 +1116,46 @@
   "https://newjersey.news12.com/2026/12/12/nationwide-rallies-held-in-honor-of-jacky-jie-cai-liang/zbpTYgAoXqTxXommCvH58": {
    "s": "skipped_clean",
    "at": "2026-12-22"
+  },
+  "https://usatoday.com/story/news/nation/2026/12/18/watch-live-jacky-liang-funeral-services-brooklyn/93292895007": {
+   "s": "skipped_clean",
+   "at": "2026-12-22"
+  },
+  "sha1:01ece0c71ce44c2f": {
+   "s": "withheld_minor_name",
+   "at": "2026-12-22"
+  },
+  "https://brooklyn.news12.com/2026/12/18/full-coverage-of-the-investigation-in-the-death-of-jacky-liang/59RPwsFcyLl3lPKjdmR1F0": {
+   "s": "skipped_clean",
+   "at": "2026-12-22"
+  },
+  "https://msn.com/en-us/news/other/charges-could-change-in-jie-cai-liang-case-as-nyc-demands-justice-for-jacky/vi-AA2j3ntq": {
+   "s": "skipped_clean",
+   "at": "2026-12-22"
+  },
+  "https://theshaderoom.com/jie-cai-liang-juveniles-brutal-nyc-subway-station-attack": {
+   "s": "tier2_new_claim",
+   "at": "2026-12-22"
+  },
+  "https://yahoo.com/news/us/articles/michelle-yeoh-ke-huy-quan-083050242.html": {
+   "s": "tier2_new_claim",
+   "at": "2026-12-22"
+  },
+  "https://msn.com/en-in/news/news/jacky-jie-cai-liang-chinese-chef-s-gofundme-surpasses-5mn-as-thousands-march-in-nyc-after-fatal-subway-attack/ar-AA2j3kGd": {
+   "s": "skipped_clean",
+   "at": "2026-12-22"
+  },
+  "https://hindustantimes.com/world-news/us-news/dont-take-my-picture-mom-of-chinese-slain-chef-jacky-jie-cai-liangs-attacker-swings-at-photographer-outside-court-101796778292529.html": {
+   "s": "skipped_clean",
+   "at": "2026-12-22"
+  },
+  "https://nydailynews.com/2026/12/04/hard-working-immigrant-beaten-12-year-old-brooklyn-subway-attack-dies-jie-cai-liang-china": {
+   "s": "skipped_clean",
+   "at": "2026-12-22"
+  },
+  "https://nbcnewyork.com/news/local/brooklyn-da-could-upgrade-charges-in-subway-death/6580328": {
+   "s": "skipped_clean",
+   "at": "2026-12-22"
   }
  }
 }

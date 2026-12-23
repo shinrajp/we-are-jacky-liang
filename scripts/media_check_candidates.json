@@ -1,6 +1,6 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
- "updated_at": "2026-12-22T14:39:06-08:00",
+ "updated_at": "2026-12-22T19:59:06-08:00",
  "pending": [
   {
    "outlet": "nypost.com",
@@ -108,6 +108,40 @@
    "audit_excerpt": [],
    "status": "pending_review",
    "via": "bing_news"
+  },
+  {
+   "outlet": "theshaderoom.com",
+   "title": "Three Juveniles Reportedly Face Charges Following Brutal New York Subway Attack On Jie Cai Liang (VIDEOS)",
+   "url": "https://theshaderoom.com/jie-cai-liang-juveniles-brutal-nyc-subway-station-attack/",
+   "published": "2026-12-06",
+   "tier": "tier2_new_claim",
+   "matched_rules": [
+    "new_money_figure:$2.6million"
+   ],
+   "lead_excerpt": "New York City is mourning the loss of a hardworking father whose routine commute home turned into a nightmare. What should have been another ride home after a long shift in the kitchen has now become a t ragedy, as support continues to grow for 42-year-old Jie Cai Liang and his family. According to city officials , Liang, a Chinese immigrant chef, has died after being brutally attacked by teenagers at a Brooklyn subway station. The 42-year-old was reportedly heading home after ending a late shift on Nov. 25 when ...",
+   "claim_sentences": [
+    "Amid the loss, an extraordinary wave of generosity has emerged, with more than $2.6 million reportedly raised for Liang's grieving family through a GoFundMe campaign ."
+   ],
+   "audit_excerpt": [],
+   "status": "pending_review",
+   "via": "bing_news"
+  },
+  {
+   "outlet": "yahoo.com",
+   "title": "Michelle Yeoh and Ke Huy Quan speak out over fatal attack on chef Jie Cai Liang",
+   "url": "https://www.yahoo.com/news/us/articles/michelle-yeoh-ke-huy-quan-083050242.html",
+   "published": "2026-12-09",
+   "tier": "tier2_new_claim",
+   "matched_rules": [
+    "new_money_figure:$8million"
+   ],
+   "lead_excerpt": "Michelle Yeoh and Ke Huy Quan speak out over fatal attack on chef Jie Cai Liang Michelle Yeoh and Ke Huy Quan have spoken out over the fatal attack on restaurant chef Jie Cai Liang on the New York City Subway. On 25 November, the Chinese citizen - known as Jacky - was allegedly attacked by three teenagers while on the train and suffered severe head injuries.",
+   "claim_sentences": [
+    "So far, more than 110,000 donations have raised $8 million (£6 million)."
+   ],
+   "audit_excerpt": [],
+   "status": "pending_review",
+   "via": "bing_news"
   }
  ],
  "withheld": [
@@ -120,6 +154,12 @@
   {
    "outlet": "nypost.com",
    "published": "2026-12-21",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  },
+  {
+   "outlet": "tmz.com",
+   "published": "2026-12-18",
    "reason": "withheld_minor_name",
    "note": "URL not stored (minor privacy rule)"
   }

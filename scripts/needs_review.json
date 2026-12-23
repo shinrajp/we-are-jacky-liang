@@ -1,8 +1,9 @@
 {
   "needs_review": true,
-  "count": 0,
+  "count": 1,
   "by_kind": {
-    "non_allowlisted_outlet": 1
+    "non_allowlisted_outlet": 5,
+    "name_check_hold": 1
   },
   "items": [
     {
@@ -13,12 +14,57 @@
       "published": "2026-12-21T11:17:05-08:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUpBN3d6YWNiM3B6UHFENjRyNHBYV3F6dmliVWdMMWR6Q014TWFxUThDWmlZZ2pRWHR4RDV6ZTRaLVN0QTdIZEVXdGxZMGo2cnJmalgwS05CR3ZWdC1iXzJXcFlna0p0Z0ExWXBDaFVkSzFOLWRrYk1RbDRGcndXTjFFemw?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 1,
+      "title": "Three Asian American doctor groups give $73,500 to family of slain subway rider Jacky Liang",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T19:00:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSG5mQmo1QWdxZ2tpZkhIdUxLOGV5ZTBmWjkzYjNDcHhaNl9ubThWM0lLZm4yY2NlRHllS2V6TEtUOVdVbUl5cUl2a3BmSHZtLWZxYy1XV1RIOEJRczZUZ0FzSFc5MnhqRDNRRDdodHFOT1hsMzR2WGlyTWp4bXJlNjdVZFpfOVF6emlJWTRBXzUxSVJOY0RWV3NUY1BjcVdmc3JCQUdWdW1SZk1yS2w0YlB0MUMzeGxBTzFaR2pteVdQQXM?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 2,
+      "title": "Judge Keeps Naizaya Gaddist in Adult Court in Jacky Liang Subway Beating Death",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T18:04:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSlZBZVEwaDI4X3d5X09CSXVKQ29NRHFSMFpiLXZpVWdxTlFVNi1RQWxqdHFLWkZFVU5ZdHBHVTZIRndFUjhFdGRzQUJYRXN1bHVTT01rbjdpYkpvN05uUlNLbG5fc3JzTU16SGZrcy1JcFdiTk5Mb04tLUtpZGFMekN4SW9BeVNScjZlRmMzeHdDZ2R5NUJSOTZUdmVjcDhlSzA0Mm5aWGZDX1NkWmxZSVV3a0x2UllaUFh3SlpoYTBVajlZcEdNRGFvMVZxcnRYMGItOW5vQTFwTWhKaUE?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "name_check_hold",
+      "queue_index": 3,
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T16:35:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbU5NeDRJOElMby1scWxrOERObk9vZDhZV1R0X2dhX0pUWDQ2Snp3UDdINWNrOThscE1BSE02c0ZOc0xFcDEwMXhpejRxMDdpQUs1TEM0Y0YwaUgxYmF1V1hDajRjaTU2N1dRb2lwM0NxczN0bVNlemxKWEl4R1R6VV9EZGpKeWdjRVNxa2xDaUtJVFFucGIyN0g0LUVUUDFNa1Rnak5NZ0lCNlkydmRSRg?oc=5",
+      "reason": "headline may name a minor; not published, title not stored"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 4,
+      "title": "Psychologists Urge Chinese American Families Not to Blame a Whole Community for Jacky Liang's Killing",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T16:27:44-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWDdma2hoc29keVFFVVp1dFpTbGNvUkVMb3h2ei14aGlFSDlEVml6OUxZV2dSQzAwbjJISzAzTFJXNVRzb080UGprTmoyX19jbzdORVFONmx2THJ6MUdTSmp2NGR5dGVlX19jNmJpVUp3cVJZV2xLamk4cFVWU3FwN1N3TzV2TmtRcEl3UHFTMnAzS0RKUk1mbE13Q3cyMmtVVm4zOXhBbGIzc1J2ZlluZ2o2MGJLQVZZdHRUZldveEtpaXJndGstd2pnSHRBV2pTMTBvdGc5UW1nVFY3Y1pVYjFB?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 5,
+      "title": "Grandson quits job, loses faith in subway safety after grandmother's attack and Jacky Liang's death",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T04:26:21-08:00",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTTlOaXZrdFdpOWoydVlvODZKZDRWOGFSdHNkM1dCOFFvR2RYOS1sOUFHdUxVTnNqdUN2NHJOSEVNQVNpOGJWZHFJVjExTmJqM3U5eGt3Q0g3c2E4a2N6eV9KVjhfb2dKVi1YOFYwSFkzQ2VyN2t3SkZaTk11MU5USko0eU81ekhJdG13SE1JOGZnTnlLbjI5NVpKU3ZBb2liZElJeHBfMndJZ1ZTcVJuQXBFODRud25rUWluWHh4enNUMy1GS3kxcmE1S0FnN3N0VERhMWR2dHhteE13M1JHVDh0R29idFEtUDhkZGdGTHJjX0RaTGFWdTlxeW5URHZWOXRfb3VNQ1haY1BTak9iaEhSOGRiRTdKNFlYVGZ2YzRQMUdpNFFV?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
-  "fyi_only": true,
-  "media_check_pending": 5,
+  "fyi_only": false,
+  "media_check_pending": 7,
   "media_check_tier1": 2,
-  "media_check_tier2": 3,
+  "media_check_tier2": 5,
   "untranslated": [
     {
       "text": "Money pours in for Jacky Liang’s family and Asian-American safety",
@@ -34,5 +80,5 @@
     }
   ],
   "untranslated_count": 1,
-  "generated_at": "2026-12-22T14:39:08-08:00"
+  "generated_at": "2026-12-22T19:59:09-08:00"
 }
