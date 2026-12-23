@@ -1,6 +1,6 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
- "updated_at": "2026-12-22T19:59:06-08:00",
+ "updated_at": "2026-12-23T04:53:08-08:00",
  "pending": [
   {
    "outlet": "nypost.com",
@@ -159,6 +159,12 @@
   },
   {
    "outlet": "tmz.com",
+   "published": "2026-12-18",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  },
+  {
+   "outlet": "nypost.com",
    "published": "2026-12-18",
    "reason": "withheld_minor_name",
    "note": "URL not stored (minor privacy rule)"

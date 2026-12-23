@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-22T19:59:09-08:00",
+  "updated_at": "2026-12-23T04:53:10-08:00",
   "items": [
     {
       "category": "news_non_allowlisted",
@@ -60,6 +60,46 @@
       "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTTlOaXZrdFdpOWoydVlvODZKZDRWOGFSdHNkM1dCOFFvR2RYOS1sOUFHdUxVTnNqdUN2NHJOSEVNQVNpOGJWZHFJVjExTmJqM3U5eGt3Q0g3c2E4a2N6eV9KVjhfb2dKVi1YOFYwSFkzQ2VyN2t3SkZaTk11MU5USko0eU81ekhJdG13SE1JOGZnTnlLbjI5NVpKU3ZBb2liZElJeHBfMndJZ1ZTcVJuQXBFODRud25rUWluWHh4enNUMy1GS3kxcmE1S0FnN3N0VERhMWR2dHhteE13M1JHVDh0R29idFEtUDhkZGdGTHJjX0RaTGFWdTlxeW5URHZWOXRfb3VNQ1haY1BTak9iaEhSOGRiRTdKNFlYVGZ2YzRQMUdpNFFV?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-22T19:57:42-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "FBI weighs charging teens in ‘sickening’ Brooklyn subway killing of chef Jacky Liang amid federal crackdown",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T23:14:28-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZTFYbTRPQXF0VEItSEdxbl82MDgzMUFja0lCTlN2c0pLdjhvNUlWMlNRVDVpSVNZeHRCeC05cktSeURRVHhDNlR4ZDBNQ2tTV19ZbTh4Y1VidGVTUlpqcjFiWVdfemhTRHFvdF9WT2x1THFURkkwUUx2ZGQyekFfX01MbW8yZDdMZ01yVExDbmtlbUdMbmZmLV95bnRWU0JFa1loeGd5MUtvS1k5OHAxY292RVdfdkk5S21LN0Z3TUNTNEpELUlBcl80bDdJZnBVWjlF?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T04:51:34-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Boy, 13, charged with murder in chef Jacky Liang’s subway death faces 18 months if convicted: officials",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T22:48:06-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQVl1dzNHTFlJaFpJYzJ1amMyR19HRkk1X19NOFA1QVdudzVkdi1rV2tSZmNNb2pFRFB3OGVycjNhZHZycEZQY1JQZ1BDa0xqYUJrNXlmOHFQOEVSeTNTczdKSXVHZE5JX1BDcmJNR2NjUlhYWVYwc1h3REtCYzFjUEh3X1BvRmJfSGJvamRwWVFxcWJYcExiVF9hd0xzOG54S2FhcGttOG1aZFpSS0Jma0JTMUxGN0lTUlMyc1RzZkVwbV80aUhvTExXZw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T04:51:34-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_name_check_hold",
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T17:19:51-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcC1ac1ZNdC0wbG9IRkFTR0NoUWE2Q1EwaTRBcVVoYlI0ejd0dGRTVlFSRktfWExqWVp1Szd4cUtzaXdYdjR2aWI2UjBqUERubUMwNUs2Zl92VGpRUFdBZ2t2LTR6cFU5WGJQT2hsOFBlNXhKTWphLTBCZndPUXdITWVNdHhPcmNiMDcyUjNLaEVFVXZ1czc3dDNmZXZmaUYyM21IenNfSTFtWDFrQzVST0ZfdDZTeXlUZjZmNU5FbENmSG8?oc=5",
+      "reason": "headline may name a minor; not published, title not stored",
+      "detected_at": "2026-12-23T04:51:34-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Trump calls boy accused in Brooklyn chef Jacky Liang’s killing an ‘animal’ but not Milwaukee mosque gunman",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T14:39:02-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ3E3cjNCcHFPWVhxMkgxRW1fN1daUmFwM3ZMa2l2VHFnbUFkTHp1OXd0UEoxa0tHdkRJaDM3MURlMVBveUFNRlZ2R2dIUFAzWHloVWNhTDV3MHI4SDNFeEJPUEFiS25xR3EweFJMUmRDeUNYcTFRTEJJc01YNThIYVd3RFZCV2ZiSEVRdmZUZ0xMODRVaWVmVmk5aXRTX1k5UXozeVEyVGh2ZERkdGJCeV9KZy1hSWs1ak84aXNBdDBNR0tfX3IteVJUVTl6aVBD?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T04:51:34-08:00",
       "review_status": "pending_editorial_review"
     }
   ]
