@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-23T13:36:17-08:00",
+  "last_updated": "2026-12-23T14:26:02-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-23T13:36:17-08:00",
-    "last_updated_display": "Dec 23, 2026, 1:36 PM PT",
+    "last_updated": "2026-12-23T14:26:02-08:00",
+    "last_updated_display": "Dec 23, 2026, 2:26 PM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -22,14 +22,14 @@
       "Boston Dec 12 confrontation (@choeshow): social video only; not reported by Boston Globe/CBS/NBC Boston or police as of Dec 13 12:30 AM PT.",
       "Caltrain Dec 10 incident (@Olivershao): victim-reported; no police agency or local-news confirmation found as of Dec 13 12:30 AM PT."
     ],
-    "news_rss_cutoff": "2026-12-22T02:37:39-08:00"
+    "news_rss_cutoff": "2026-12-23T02:24:43-08:00"
   },
   "key_metrics": [
     {
       "id": "fundraiser",
       "title": "Family fundraiser",
       "display": "$12.96M",
-      "value": 12955073,
+      "value": 12955246,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -44,7 +44,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~166K",
-      "value": 166013,
+      "value": 166015,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -2397,9 +2397,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12955073,
+          "value": 12955246,
           "unit": "USD",
-          "label": "$12,955,073 GoFundMe (page, Dec 23)",
+          "label": "$12,955,246 GoFundMe (page, Dec 23)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3245,9 +3245,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12955073,
+      "value": 12955246,
       "unit": "USD",
-      "label": "$12,955,073 raised of $11.1M goal (page retrieved Dec 23, 2026)",
+      "label": "$12,955,246 raised of $11.1M goal (page retrieved Dec 23, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3267,9 +3267,9 @@
       ]
     },
     "donations": {
-      "value": 166013,
+      "value": 166015,
       "unit": "donations",
-      "label": "About 166K donations (GoFundMe page, Dec 23; exact count 166,013)",
+      "label": "About 166K donations (GoFundMe page, Dec 23; exact count 166,015)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3517,6 +3517,28 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-23",
+      "outlet": "New York Post",
+      "headline": "Asian American Foundation launches $25M fund for NYC community safety after Jacky Liang murder",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWI4QVRtWGxBeDZQVy10eHZNSkNscktqQjJMTDNGTlZYVEVxRWJ2Q3hQZk5KZlh4OGprc1A5bHZjTmtjYjhCa3FmRkM4TnMzQ0lrLUh1YWdNb3hTUy1neUdwQ2tzZlVRcTN1UDdTVGF2WXdrQ201S20zcmQ2QXlaWTN2MDNVTXNnODdHYkFuQ3pGZ0JpMEdfM1hRaDV4YmhxVEZkZDcybEtKWUJMaHVJQWlPSFQ?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-23T14:24:43-08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "outlet": "The New York Times",
+      "headline": "This Is the Part of Liang Jiecai’s Story I Can’t Stop Thinking About",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEJNejBoZEU0VDVRUHBwUjA4aTZYa0U0cFhCYWZZWmlBYlZjM19fd2JaaU5wR3F0V3dGS3VXY1FEaW8zZXcyUmwxZ3hCSUJuZ3BrTHlramc4THBTc2x4ZEZyU0dMR3o1OW41RjZyeEFWUnJqXzM4Tzc1UkdvOVBEdg?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-23T14:24:43-08:00"
+    },
     {
       "date": "2026-12-22",
       "outlet": "New York Post",

@@ -1,31 +1,71 @@
 {
-  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
-  "updated_at": "2026-12-23T07:50:36-08:00",
-  "pending": [],
-  "withheld": [
-    {
-      "outlet": "nypost.com",
-      "published": "2026-12-08",
-      "reason": "withheld_minor_name",
-      "note": "URL not stored (minor privacy rule)"
-    },
-    {
-      "outlet": "nypost.com",
-      "published": "2026-12-21",
-      "reason": "withheld_minor_name",
-      "note": "URL not stored (minor privacy rule)"
-    },
-    {
-      "outlet": "tmz.com",
-      "published": "2026-12-18",
-      "reason": "withheld_minor_name",
-      "note": "URL not stored (minor privacy rule)"
-    },
-    {
-      "outlet": "nypost.com",
-      "published": "2026-12-18",
-      "reason": "withheld_minor_name",
-      "note": "URL not stored (minor privacy rule)"
-    }
-  ]
+ "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
+ "updated_at": "2026-12-23T14:26:02-08:00",
+ "pending": [
+  {
+   "outlet": "KATU",
+   "title": "'Get Home Safe' initiative launched in NYC after Jacky Liang's deadly subway attack",
+   "url": "https://turnto10.com/news/nation-world/get-home-safe-initiative-launched-in-nyc-after-jacky-liangs-deadly-subway-attack-new-york-city-murder-killed-killing-killed-beaten-to-death-homicide-chef-chinese-immigrant-mayor-mamdani-trump-true-crime",
+   "published": "2026-12-23T10:26",
+   "tier": "tier2_new_claim",
+   "matched_rules": [
+    "new_official_action"
+   ],
+   "lead_excerpt": "The \"Get Home Safe\" initiative was announced in New York City on Wednesday just weeks following the deadly subway beating of 42-year-old Jacky Liang. Grace Meng said Liang's death exposed failures in the systems meant to protect New Yorkers and everyone else who rides the subway. \"The system, as we've known it for decades, failed Jacky,\" \"The bottom line is simple: everyone deserves to get home safe,\" she added, noting that the initiative involves \"meaningful solutions\" to avert more tragedies. Mayor Zohran Mamdani attended the announcement and called for a ...",
+   "claim_sentences": [
+    "The \"Get Home Safe\" initiative was announced in New York City on Wednesday just weeks following the deadly subway beating of 42-year-old Jacky Liang."
+   ],
+   "audit_excerpt": [
+    "A 13-year-old, who was 12 at the time of the attack, faces charges in Family Court, while a 15-year-old girl charged with misdemeanors was released to her mother while awaiting trial."
+   ],
+   "status": "pending_review",
+   "via": "review_queue->bing"
+  },
+  {
+   "outlet": "cnn.com",
+   "title": "15-year-old suspect charged in connection with Jacky Liang attack is released from custody, judge rules | CNN",
+   "url": "https://www.cnn.com/2026/12/16/us/charges-three-suspects-jacky-liang-hnk",
+   "published": "2026-12-16",
+   "tier": "tier2_new_claim",
+   "matched_rules": [
+    "court_ruling_or_charge_change"
+   ],
+   "lead_excerpt": "The 15-year-old girl charged in connection with Jacky Liang's fatal beating in the New York City subway was released from detention and can go home with her mother while her case plays out in Family Court, a judge ruled Thursday. She will be monitored virtually by Good Shepherd Services, the judge said. The nonprofit supports families and youth in New York City. She is due back in court January 11. The ruling came after her new attorney filed a motion late Wednesday asking the judge to release her, dismiss the ...",
+   "claim_sentences": [
+    "The 15-year-old girl charged in connection with Jacky Liang's fatal beating in the New York City subway was released from detention and can go home with her mother while her case plays out in Family Court, a judge ruled Thursday."
+   ],
+   "audit_excerpt": [
+    "Gaddist, the 15-year-old and the 13-year-old follow him, and Liang puts up his fists in a fighting pose.",
+    "Brooklyn District Attorney Eric Gonzalez pushed back while speaking outside court, saying the two teens acted in concert, so legally \"it does not matter which person gave the fatal blow.\""
+   ],
+   "status": "pending_review",
+   "via": "bing_news"
+  }
+ ],
+ "withheld": [
+  {
+   "outlet": "nypost.com",
+   "published": "2026-12-08",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  },
+  {
+   "outlet": "nypost.com",
+   "published": "2026-12-21",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  },
+  {
+   "outlet": "tmz.com",
+   "published": "2026-12-18",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  },
+  {
+   "outlet": "nypost.com",
+   "published": "2026-12-18",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  }
+ ]
 }

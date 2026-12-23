@@ -1,5 +1,104 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-23T07:50:36-08:00",
-  "items": []
+  "updated_at": "2026-12-23T14:26:04-08:00",
+  "items": [
+    {
+      "category": "news_non_allowlisted",
+      "title": "'Get Home Safe' initiative launched in NYC after Jacky Liang's deadly subway attack",
+      "outlet": "KATU",
+      "published": "2026-12-23T10:26:13-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPVkk2cThvY1h1TzV1OTJNU2llRjdCUTUwMkkyRlRnandCWVR3NzJidVI2TV9VLUduYXNYTnI2VzRrMFgtZXFVUDJEcG5XSWtQM1Y3eUEyZ0hRc29EMzN5dXoyS2pQSVNhUFRlSTl6aUpZMkh0OEU0RGQyS2NPRTdRTXpwbTdFMTJTSThwYVFWTFpCZ0NvYml6ZnE2dVVFcmQxSzNCX1JnUHFIMTJNbkN6bVN4ZFI2c1k2WlpwNnN5WW1KSFZtZG1RRUJnLXNKNTJBazZ2bGFaN2M5UTVQUFdWOEhqV1NnVkdGeUZPUkhWNHh1R29rblctYWFBTWI3Ukc3N2I2T1JUUmg3QWJsYjJWUVk0WUFkSlNhbWZLSkhENDI4dnpMRTZzblJvY0V6QUlIanZHUHBod1dkSk5HSnl1ZXdBc1hySU9WOF9OM2RnZUtUWGN0TS04aA?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T14:24:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "FBI weighs charging teens in ‘sickening’ Brooklyn subway killing of chef Jacky Liang amid federal crackdown",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T23:14:28-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZTFYbTRPQXF0VEItSEdxbl82MDgzMUFja0lCTlN2c0pLdjhvNUlWMlNRVDVpSVNZeHRCeC05cktSeURRVHhDNlR4ZDBNQ2tTV19ZbTh4Y1VidGVTUlpqcjFiWVdfemhTRHFvdF9WT2x1THFURkkwUUx2ZGQyekFfX01MbW8yZDdMZ01yVExDbmtlbUdMbmZmLV95bnRWU0JFa1loeGd5MUtvS1k5OHAxY292RVdfdkk5S21LN0Z3TUNTNEpELUlBcl80bDdJZnBVWjlF?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T14:24:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Boy, 13, charged with murder in chef Jacky Liang’s subway death faces 18 months if convicted: officials",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T22:48:06-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQVl1dzNHTFlJaFpJYzJ1amMyR19HRkk1X19NOFA1QVdudzVkdi1rV2tSZmNNb2pFRFB3OGVycjNhZHZycEZQY1JQZ1BDa0xqYUJrNXlmOHFQOEVSeTNTczdKSXVHZE5JX1BDcmJNR2NjUlhYWVYwc1h3REtCYzFjUEh3X1BvRmJfSGJvamRwWVFxcWJYcExiVF9hd0xzOG54S2FhcGttOG1aZFpSS0Jma0JTMUxGN0lTUlMyc1RzZkVwbV80aUhvTExXZw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T14:24:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Three Asian American doctor groups give $73,500 to family of slain subway rider Jacky Liang",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T19:00:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSG5mQmo1QWdxZ2tpZkhIdUxLOGV5ZTBmWjkzYjNDcHhaNl9ubThWM0lLZm4yY2NlRHllS2V6TEtUOVdVbUl5cUl2a3BmSHZtLWZxYy1XV1RIOEJRczZUZ0FzSFc5MnhqRDNRRDdodHFOT1hsMzR2WGlyTWp4bXJlNjdVZFpfOVF6emlJWTRBXzUxSVJOY0RWV3NUY1BjcVdmc3JCQUdWdW1SZk1yS2w0YlB0MUMzeGxBTzFaR2pteVdQQXM?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T14:24:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_name_check_hold",
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T17:19:51-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcC1ac1ZNdC0wbG9IRkFTR0NoUWE2Q1EwaTRBcVVoYlI0ejd0dGRTVlFSRktfWExqWVp1Szd4cUtzaXdYdjR2aWI2UjBqUERubUMwNUs2Zl92VGpRUFdBZ2t2LTR6cFU5WGJQT2hsOFBlNXhKTWphLTBCZndPUXdITWVNdHhPcmNiMDcyUjNLaEVFVXZ1czc3dDNmZXZmaUYyM21IenNfSTFtWDFrQzVST0ZfdDZTeXlUZjZmNU5FbENmSG8?oc=5",
+      "reason": "headline may name a minor; not published, title not stored",
+      "detected_at": "2026-12-23T14:24:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Psychologists Urge Chinese American Families Not to Blame a Whole Community for Jacky Liang's Killing",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T16:27:44-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWDdma2hoc29keVFFVVp1dFpTbGNvUkVMb3h2ei14aGlFSDlEVml6OUxZV2dSQzAwbjJISzAzTFJXNVRzb080UGprTmoyX19jbzdORVFONmx2THJ6MUdTSmp2NGR5dGVlX19jNmJpVUp3cVJZV2xLamk4cFVWU3FwN1N3TzV2TmtRcEl3UHFTMnAzS0RKUk1mbE13Q3cyMmtVVm4zOXhBbGIzc1J2ZlluZ2o2MGJLQVZZdHRUZldveEtpaXJndGstd2pnSHRBV2pTMTBvdGc5UW1nVFY3Y1pVYjFB?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T14:24:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Trump calls boy accused in Brooklyn chef Jacky Liang’s killing an ‘animal’ but not Milwaukee mosque gunman",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-22T14:39:02-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ3E3cjNCcHFPWVhxMkgxRW1fN1daUmFwM3ZMa2l2VHFnbUFkTHp1OXd0UEoxa0tHdkRJaDM3MURlMVBveUFNRlZ2R2dIUFAzWHloVWNhTDV3MHI4SDNFeEJPUEFiS25xR3EweFJMUmRDeUNYcTFRTEJJc01YNThIYVd3RFZCV2ZiSEVRdmZUZ0xMODRVaWVmVmk5aXRTX1k5UXozeVEyVGh2ZERkdGJCeV9KZy1hSWs1ak84aXNBdDBNR0tfX3IteVJUVTl6aVBD?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T14:24:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Podcaster fired for ‘racist’ comments on subway murder of Jacky Liang",
+      "outlet": "The Times",
+      "published": "2026-12-22T10:03:58-08:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmV5YURjdlRpWWd4V0VxOXVtVG1Uc2VVV3F3WU9lQTVTYU9iVVdOZG5BQUh4VG4zTXZSZGpfRmdQSlg5X1cwN09PUWFpaDVfWXlLY0syZndQa3VqSXdCR3pMMC1KcnVZWXNkRUxYNmNZTE5Jclc0dlgxYmRwejhMa3hubkhtQ243c3lWazFGQVZsaEtPazNSazR5U040eUU3bDQyWC1TTnBZVTZv?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T14:24:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "New Yorkers Resist Carceral Crackdown After Jacky Liang Murder",
+      "outlet": "Truthout",
+      "published": "2026-12-22T08:13:14-08:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUNma1FGcFlRbUMzUldUaENuaXp0SENBZWEtMjBFSExCWXEtNVZ4aFdBQ0l0LTlqclBjS1JNNmp5VDNhaS0wVVVNc0poT01fdjQ2X3lTczRieDY5SFV1X3E2ZFpSbnUtMlJhTTBwaGx2S3dzWF9zSWlvT2JRMThDNzhmNzU3NkZIOVEzMnQzaE1iM3NfaTN4bQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-23T14:24:43-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "bill_status_change",
+      "title": "S9938A: 12/23/2026 RECOMMIT, ENACTING CLAUSE STRICKEN",
+      "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y",
+      "reason": "Tracked bill changed in the official record - update the bill tracker, the Jacky's Law card and the timeline if it matters.",
+      "detected_at": "2026-12-23T14:24:43-08:00",
+      "review_status": "pending_editorial_review"
+    }
+  ]
 }
