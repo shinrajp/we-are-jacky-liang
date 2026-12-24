@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-23T20:02:02-08:00",
+  "updated_at": "2026-12-24T04:57:23-08:00",
   "items": [
     {
       "category": "news_non_allowlisted",
@@ -108,6 +108,16 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLTI1WlprZmZkSElqSkVWLWFUNHIxRmlHUDNVeEZ2M1diVjUtNVJnbkFEajBWVk1Ubm1CZFpIWklpVXZGUlFOODhrWnZtSXJUQ2VXYkw1bEd1aXRPVWY5NUllZWdUNEg4R1F2SDhSd1pndXoySzlZSnkyMHJDT00zcndwRnhWQU43RllPWVBlUVR2RHJjMFlHUHVSMzh0V0xhWVB4VWtSTWpBWnNKdS1ZeUFlcFY4bVN2ZjVFSnJSMGpaSDJv?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-23T20:01:00-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mayor Mamdani Mourns Killings of Jacky Liang and Javits Frimpong",
+      "outlet": "C-SPAN",
+      "published": "2026-12-23T10:45:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHN2d1VDb2U3aTdOeXdsTEp3V1cteFdRZkJ4aHlsRTR4MWNBUWMwSmRFY254eHRUNmFqeTI2c1h3YUdVUU9nZjEwR3FGYXZSdDBFMGtMWS1fRXY4Tmpub3hVajZzT21SOUJEY1Y5LW83dU9wRy15NFVsZnBhYjMweTFKQlNrZkVIRzFkeFdiSERfYzhWLVV4OEE0b3RhODEzNEYyWGxHVEF4YWRBRkRXQnlRSnNlTEE?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-24T04:56:12-08:00",
       "review_status": "pending_editorial_review"
     }
   ]

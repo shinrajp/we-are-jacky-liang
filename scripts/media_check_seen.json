@@ -1204,6 +1204,14 @@
   "https://wgvunews.org/news/2026-12-11/after-fatal-nyc-attack-on-jie-cai-liang-west-michigan-chinese-community-calls-for-unity": {
    "s": "skipped_clean",
    "at": "2026-12-23"
+  },
+  "sha1:e14ecda09925a3bd": {
+   "s": "withheld_minor_name",
+   "at": "2026-12-24"
+  },
+  "https://abc4.com/gtu/surae-chinn-shares-heartfelt-reflection-on-jacky-jie-cai-liangs-death": {
+   "s": "dropped_http",
+   "at": "2026-12-24"
   }
  }
 }

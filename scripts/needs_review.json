@@ -2,7 +2,7 @@
   "needs_review": true,
   "count": 2,
   "by_kind": {
-    "non_allowlisted_outlet": 9,
+    "non_allowlisted_outlet": 10,
     "name_check_hold": 1,
     "bill_status_change": 1
   },
@@ -105,6 +105,15 @@
       "published": "2026-12-23T14:59:28-08:00",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLTI1WlprZmZkSElqSkVWLWFUNHIxRmlHUDNVeEZ2M1diVjUtNVJnbkFEajBWVk1Ubm1CZFpIWklpVXZGUlFOODhrWnZtSXJUQ2VXYkw1bEd1aXRPVWY5NUllZWdUNEg4R1F2SDhSd1pndXoySzlZSnkyMHJDT00zcndwRnhWQU43RllPWVBlUVR2RHJjMFlHUHVSMzh0V0xhWVB4VWtSTWpBWnNKdS1ZeUFlcFY4bVN2ZjVFSnJSMGpaSDJv?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 11,
+      "title": "Mayor Mamdani Mourns Killings of Jacky Liang and Javits Frimpong",
+      "outlet": "C-SPAN",
+      "published": "2026-12-23T10:45:20-08:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHN2d1VDb2U3aTdOeXdsTEp3V1cteFdRZkJ4aHlsRTR4MWNBUWMwSmRFY254eHRUNmFqeTI2c1h3YUdVUU9nZjEwR3FGYXZSdDBFMGtMWS1fRXY4Tmpub3hVajZzT21SOUJEY1Y5LW83dU9wRy15NFVsZnBhYjMweTFKQlNrZkVIRzFkeFdiSERfYzhWLVV4OEE0b3RhODEzNEYyWGxHVEF4YWRBRkRXQnlRSnNlTEE?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "fyi_only": false,
@@ -112,6 +121,18 @@
   "media_check_tier1": 0,
   "media_check_tier2": 2,
   "untranslated": [
+    {
+      "text": "Citadel Securities CEO leads US$25 million fund after Jacky Liang’s killing",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "Asian American Foundation launches $25M fund for NYC community safety after Jacky Liang murder",
       "missing_in": [
@@ -137,6 +158,6 @@
       ]
     }
   ],
-  "untranslated_count": 2,
-  "generated_at": "2026-12-23T20:02:02-08:00"
+  "untranslated_count": 3,
+  "generated_at": "2026-12-24T04:57:23-08:00"
 }
