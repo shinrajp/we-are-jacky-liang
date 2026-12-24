@@ -752,6 +752,20 @@
       "thumb_ref": "people:Lil Tjay"
     },
     {
+      "date": "2026-12-13",
+      "category": "Officials",
+      "title": "Rep. Mark Takano speaks at Riverside ‘Justice for Jacky’ rally",
+      "detail": "Rafu Shimpo reported on Dec 20 that Rep. Mark Takano (D-Riverside) spoke at a Dec 13 ‘Justice for Jacky’ rally at the Chinese Pavilion in downtown Riverside, and that he joined a Dec 8 House moment of silence in Liang’s memory.",
+      "sources": [
+        {
+          "source_name": "Rafu Shimpo (Dec 20, 2026) — Takano Speaks at ‘Justice for Jacky’ Rally",
+          "source_url": "https://rafu.com/2026/12/takano-speaks-at-justice-for-jacky-rally/"
+        }
+      ],
+      "short": "Rep. Mark Takano (D-Riverside) spoke at a Dec 13 ‘Justice for Jacky’ rally at the Chinese Pavilion in downtown Riverside.",
+      "thumb_ref": "people:Mark Takano"
+    },
+    {
       "date": "2026-12-14",
       "category": "Case & Legal",
       "title": "Naizaya Gaddist, 17, arraigned on murder indictment; pleads not guilty",
@@ -1040,6 +1054,32 @@
           "source_url": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "category": "Officials & Policy",
+      "title": "California Asm. Stephanie Nguyen introduces AB 232 and AB 233 after Jacky Liang’s death",
+      "detail": "California legislative records show Assemblymember Stephanie Nguyen introduced AB 232, a hate-crimes bill on bias motivation, and AB 233, a juvenile-transfer bill, on Dec 17, 2026. Both were from printer on Dec 18 and may be heard in committee Jan 17, 2027. Little Saigon Times and ABC10 report the introductions followed Liang’s death; ABC10 quotes Nguyen saying California does not want to see a similar case. The bill texts do not name Liang, and neither bill would govern the New York prosecution.",
+      "sources": [
+        {
+          "source_name": "California Legislature bill status: AB 232 (2027–28), Asm. Stephanie Nguyen — introduced Dec 17, 2026",
+          "source_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB232"
+        },
+        {
+          "source_name": "California Legislature bill status: AB 233 (2027–28), Asm. Stephanie Nguyen — introduced Dec 17, 2026",
+          "source_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB233"
+        },
+        {
+          "source_name": "Little Saigon Times (Dec 18, 2026) — Stephanie Nguyen introduces two California bills after Jacky Liang’s death",
+          "source_url": "https://littlesaigontimes.com/en/article/stephanie-nguyen-introduces-two-california-bills-after-jacky-liang-s-death"
+        },
+        {
+          "source_name": "ABC10 (Dec 18, 2026) — Two California bills aim to expand hate crime evidence, change juvenile court transfers",
+          "source_url": "https://www.abc10.com/article/news/politics/two-california-bills-aim-to-expand-hate-crime-evidence-change-juvenile-court-transfers/103-6a7768ee-b07c-4396-955c-5d8fc5ba121f"
+        }
+      ],
+      "short": "California Asm. Stephanie Nguyen introduced AB 232 (hate-crime bias evidence) and AB 233 (juvenile transfers to adult court). Related California introductions: the bill texts do not name Jacky Liang and would not govern the New York prosecution.",
+      "thumb_ref": "people:Stephanie Nguyen"
     },
     {
       "date": "2026-12-18",
@@ -1917,6 +1957,66 @@
           {
             "source_name": "World Journal",
             "source_url": "https://www.worldjournal.com/wj/story/121172/9937137"
+          }
+        ]
+      },
+      {
+        "bill": "AB 232",
+        "chamber": "California State Assembly",
+        "sponsor": "Asm. Stephanie Nguyen",
+        "party": "Dem",
+        "introduced": "2026-12-17",
+        "status": "Related California introduction, not counted among bills formally tied to the case. Introduced Dec 17, 2026; from printer Dec 18, 2026; may be heard in committee Jan 17, 2027. Hate-crimes bill defining bias motivation, including discriminatory selection. The bill text does not name Jacky Liang. Coverage says Nguyen introduced it after his death; it would not govern the New York prosecution.",
+        "sources": [
+          {
+            "source_name": "California Legislature bill status: AB 232 (2027–28), Asm. Stephanie Nguyen — introduced Dec 17, 2026",
+            "source_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB232"
+          },
+          {
+            "source_name": "California Legislature bill text: AB 232 (2027–28), as introduced Dec 17, 2026",
+            "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB232"
+          },
+          {
+            "source_name": "LegiScan: CA AB232 (2027–28) — introduced Dec 17, 2026; from printer Dec 18, 2026",
+            "source_url": "https://legiscan.com/CA/bill/AB232/2027"
+          },
+          {
+            "source_name": "Little Saigon Times (Dec 18, 2026) — Stephanie Nguyen introduces two California bills after Jacky Liang’s death",
+            "source_url": "https://littlesaigontimes.com/en/article/stephanie-nguyen-introduces-two-california-bills-after-jacky-liang-s-death"
+          },
+          {
+            "source_name": "ABC10 (Dec 18, 2026) — Two California bills aim to expand hate crime evidence, change juvenile court transfers",
+            "source_url": "https://www.abc10.com/article/news/politics/two-california-bills-aim-to-expand-hate-crime-evidence-change-juvenile-court-transfers/103-6a7768ee-b07c-4396-955c-5d8fc5ba121f"
+          }
+        ]
+      },
+      {
+        "bill": "AB 233",
+        "chamber": "California State Assembly",
+        "sponsor": "Asm. Stephanie Nguyen",
+        "party": "Dem",
+        "introduced": "2026-12-17",
+        "status": "Related California introduction, not counted among bills formally tied to the case. Introduced Dec 17, 2026; from printer Dec 18, 2026; may be heard in committee Jan 17, 2027. Would change the juvenile-transfer finding from clear and convincing evidence to a preponderance of the evidence that the minor is not amenable to rehabilitation in juvenile court. The bill text does not name Jacky Liang. Coverage says Nguyen introduced it after his death; it would not govern the New York prosecution.",
+        "sources": [
+          {
+            "source_name": "California Legislature bill status: AB 233 (2027–28), Asm. Stephanie Nguyen — introduced Dec 17, 2026",
+            "source_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB233"
+          },
+          {
+            "source_name": "California Legislature bill text: AB 233 (2027–28), as introduced Dec 17, 2026",
+            "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB233"
+          },
+          {
+            "source_name": "LegiScan: CA AB233 (2027–28) — introduced Dec 17, 2026; from printer Dec 18, 2026",
+            "source_url": "https://legiscan.com/CA/bill/AB233/2027"
+          },
+          {
+            "source_name": "Little Saigon Times (Dec 18, 2026) — Stephanie Nguyen introduces two California bills after Jacky Liang’s death",
+            "source_url": "https://littlesaigontimes.com/en/article/stephanie-nguyen-introduces-two-california-bills-after-jacky-liang-s-death"
+          },
+          {
+            "source_name": "ABC10 (Dec 18, 2026) — Two California bills aim to expand hate crime evidence, change juvenile court transfers",
+            "source_url": "https://www.abc10.com/article/news/politics/two-california-bills-aim-to-expand-hate-crime-evidence-change-juvenile-court-transfers/103-6a7768ee-b07c-4396-955c-5d8fc5ba121f"
           }
         ]
       }
@@ -3190,6 +3290,48 @@
       "source_url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
       "additional_sources": [],
       "verified_at": "2026-12-23"
+    },
+    {
+      "name": "Mark Takano",
+      "title": "U.S. Representative (CA)",
+      "state": "CA",
+      "city": "Riverside",
+      "party": "Dem",
+      "response_date": "2026-12-13",
+      "action_tier": "Statement / Visit Only",
+      "action_summary": "Dec 13: spoke at a ‘Justice for Jacky’ rally at the Chinese Pavilion in downtown Riverside. After the event he said it was an honor to stand with the community to honor Jacky Liang and condemn the violence, and that he remains committed to communities where everyone can live with dignity and be free from discrimination and violence. Rafu Shimpo also reports he joined a Dec 8 House moment of silence in Liang’s memory.",
+      "source_name": "Rafu Shimpo (Dec 20, 2026)",
+      "source_url": "https://rafu.com/2026/12/takano-speaks-at-justice-for-jacky-rally/",
+      "additional_sources": [],
+      "note": "Article published Dec 20, 2026, describing the Dec 13 Riverside rally.",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "name": "Stephanie Nguyen",
+      "title": "California Assemblymember (Elk Grove)",
+      "state": "CA",
+      "city": "Elk Grove",
+      "party": "Dem",
+      "response_date": "2026-12-17",
+      "action_tier": "Legislation / Bill Introduced",
+      "action_summary": "Dec 17: introduced California AB 232, on hate-crime bias evidence, and AB 233, which would lower the standard for transferring eligible juveniles to adult court from clear and convincing evidence to a preponderance of the evidence. Both were from printer Dec 18 and may be heard in committee Jan 17, 2027. Little Saigon Times and ABC10 link the introductions to Jacky Liang’s death; ABC10 quotes her: “We don't want to see this happen here in our community in California.” The bill texts do not name Liang and would not govern the New York case.",
+      "source_name": "California Legislature bill status: AB 232 (introduced Dec 17, 2026)",
+      "source_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB232",
+      "additional_sources": [
+        {
+          "source_name": "California Legislature bill status: AB 233 (2027–28), Asm. Stephanie Nguyen — introduced Dec 17, 2026",
+          "source_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB233"
+        },
+        {
+          "source_name": "Little Saigon Times (Dec 18, 2026) — Stephanie Nguyen introduces two California bills after Jacky Liang’s death",
+          "source_url": "https://littlesaigontimes.com/en/article/stephanie-nguyen-introduces-two-california-bills-after-jacky-liang-s-death"
+        },
+        {
+          "source_name": "ABC10 (Dec 18, 2026) — Two California bills aim to expand hate crime evidence, change juvenile court transfers",
+          "source_url": "https://www.abc10.com/article/news/politics/two-california-bills-aim-to-expand-hate-crime-evidence-change-juvenile-court-transfers/103-6a7768ee-b07c-4396-955c-5d8fc5ba121f"
+        }
+      ],
+      "verified_at": "2026-12-21"
     }
   ],
   "party_action_breakdown": {
@@ -3234,9 +3376,10 @@
           "Al Green (Dem)",
           "Gene Wu (Dem)",
           "Nathan Vasquez (Nonpartisan office)",
-          "Julia Brim-Edwards (Nonpartisan office)"
+          "Julia Brim-Edwards (Nonpartisan office)",
+          "Mark Takano (Dem)"
         ],
-        "dem": 14,
+        "dem": 15,
         "gop": 0,
         "other": 3
       },
@@ -3271,9 +3414,10 @@
       {
         "action_tier": "Legislation / Bill Introduced",
         "officials": [
-          "Stephen T. Chan (GOP)"
+          "Stephen T. Chan (GOP)",
+          "Stephanie Nguyen (Dem)"
         ],
-        "dem": 0,
+        "dem": 1,
         "gop": 1,
         "other": 0
       }
@@ -6084,6 +6228,60 @@
           {
             "source_name": "UDN / World Journal (Dec 13, 2026) — Assemblyman Lester Chang to rename bill 'Jacky Liang Public Safety Law'",
             "source_url": "https://udn.com/news/story/6813/9937137"
+          }
+        ]
+      },
+      {
+        "id": "bill-ca-ab232",
+        "date": "2026-12-17",
+        "actor": "CA Asm. Stephanie Nguyen (Dem)",
+        "kind": "Related California bill introduced after the death; bill text does not name Liang",
+        "bill": "AB 232",
+        "proposal": "California hate-crimes bill introduced Dec 17, 2026. Would define bias motivation, including discriminatory selection, and gives examples such as certain media posts shortly before or after a crime. From printer Dec 18; may be heard in committee Jan 17, 2027. Little Saigon Times and ABC10 report Nguyen introduced it after Jacky Liang’s death. The bill text does not name him, and it would not govern the New York prosecution.",
+        "status": "Active bill, pending referral (California Legislature status page)",
+        "sources": [
+          {
+            "source_name": "California Legislature bill status: AB 232 (2027–28), Asm. Stephanie Nguyen — introduced Dec 17, 2026",
+            "source_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB232"
+          },
+          {
+            "source_name": "California Legislature bill text: AB 232 (2027–28), as introduced Dec 17, 2026",
+            "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB232"
+          },
+          {
+            "source_name": "Little Saigon Times (Dec 18, 2026) — Stephanie Nguyen introduces two California bills after Jacky Liang’s death",
+            "source_url": "https://littlesaigontimes.com/en/article/stephanie-nguyen-introduces-two-california-bills-after-jacky-liang-s-death"
+          },
+          {
+            "source_name": "ABC10 (Dec 18, 2026) — Two California bills aim to expand hate crime evidence, change juvenile court transfers",
+            "source_url": "https://www.abc10.com/article/news/politics/two-california-bills-aim-to-expand-hate-crime-evidence-change-juvenile-court-transfers/103-6a7768ee-b07c-4396-955c-5d8fc5ba121f"
+          }
+        ]
+      },
+      {
+        "id": "bill-ca-ab233",
+        "date": "2026-12-17",
+        "actor": "CA Asm. Stephanie Nguyen (Dem)",
+        "kind": "Related California bill introduced after the death; bill text does not name Liang",
+        "bill": "AB 233",
+        "proposal": "California juvenile-transfer bill introduced Dec 17, 2026. Would require a court to find by a preponderance of the evidence, rather than by clear and convincing evidence, that a minor is not amenable to rehabilitation while under juvenile court jurisdiction before transfer to a court of criminal jurisdiction. From printer Dec 18; may be heard in committee Jan 17, 2027. Little Saigon Times and ABC10 report Nguyen introduced it after Jacky Liang’s death. The bill text does not name him, and it would not govern the New York prosecution.",
+        "status": "Introduced Dec 17, 2026; from printer Dec 18, 2026 (LegiScan)",
+        "sources": [
+          {
+            "source_name": "California Legislature bill status: AB 233 (2027–28), Asm. Stephanie Nguyen — introduced Dec 17, 2026",
+            "source_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB233"
+          },
+          {
+            "source_name": "California Legislature bill text: AB 233 (2027–28), as introduced Dec 17, 2026",
+            "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB233"
+          },
+          {
+            "source_name": "LegiScan: CA AB233 (2027–28) — introduced Dec 17, 2026; from printer Dec 18, 2026",
+            "source_url": "https://legiscan.com/CA/bill/AB233/2027"
+          },
+          {
+            "source_name": "Little Saigon Times (Dec 18, 2026) — Stephanie Nguyen introduces two California bills after Jacky Liang’s death",
+            "source_url": "https://littlesaigontimes.com/en/article/stephanie-nguyen-introduces-two-california-bills-after-jacky-liang-s-death"
           }
         ]
       },

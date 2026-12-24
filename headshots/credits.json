@@ -362,5 +362,21 @@
     "file": "headshots/william-tong.jpg",
     "source_url": "https://pbs.twimg.com/profile_images/1675906170458976259/VvKAEi_I_400x400.jpg",
     "credit_page": "https://x.com/AGWilliamTong"
+  },
+  "Mark Takano": {
+    "type": "official portrait (public domain)",
+    "file": "headshots/mark-takano.jpg",
+    "source_url": "https://unitedstates.github.io/images/congress/450x550/T000472.jpg",
+    "credit_page": "https://bioguide.congress.gov/search/bio/T000472"
+  },
+  "Stephanie Nguyen": {
+    "type": "official portrait, California State Assembly (public domain, via Wikimedia Commons)",
+    "file": "headshots/stephanie-nguyen.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stephanie_Nguyen_Portrait.jpg",
+    "credit_page": "https://a10.asmdc.org/biography",
+    "license": "Public domain",
+    "author": "State of California",
+    "commons_file": "File:Stephanie Nguyen Portrait.jpg",
+    "photo_date": "2022"
   }
 }
