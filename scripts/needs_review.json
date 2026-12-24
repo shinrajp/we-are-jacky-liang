@@ -1,7 +1,38 @@
 {
-  "needs_review": false,
-  "count": 0,
-  "by_kind": {},
+  "needs_review": true,
+  "count": 1,
+  "by_kind": {
+    "top_story_or_timeline_candidate": 1
+  },
+  "items": [
+    {
+      "kind": "top_story_or_timeline_candidate",
+      "queue_index": 0,
+      "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
+      "outlet": "Fox News",
+      "published": "2026-12-24T06:36:58-08:00",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWtMRU00MUhTUkJEYnZGQy1ZVjBaeVB4ZjhMS09VNWhCbVFTb1NJY0tqLVFsX0ZfbmNGazEtc082WGdBeHN0OWVPeUZQbURwengtX3ZsdElMS3lYdXAxa081ZGkzR25qLUp3M3hpMFhoLXFWQm9kc01kQnl0Q3kwQlhoMHBRakFOb2hxNzhCX2XSAZYBQVVfeXFMTTM1d0x2bUN1V0hOTFdGVmJjQ0xLWG94aTh1N2ZFWUJKdVFpV2JhQWpWWno3QjJ1cnN0bEZnYU5LZW1DVmFvUTg5cEtwUHJ4WE96N3ZqRlRWejlEem85ZEo5aE1jTkdvRGxMRXdqM243ZWc5YmNNU2xvZUZSd0pUb2JaeEROVVJYZ0psZlRYSGVQWjNqeXV3?oc=5",
+      "reason": "possible timeline event"
+    }
+  ],
+  "fyi_only": false,
   "media_check_pending": 0,
-  "items": []
+  "media_check_tier1": 0,
+  "media_check_tier2": 0,
+  "untranslated": [
+    {
+      "text": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    }
+  ],
+  "untranslated_count": 1,
+  "generated_at": "2026-12-24T14:20:43-08:00"
 }

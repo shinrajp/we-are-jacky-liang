@@ -1212,6 +1212,18 @@
   "https://abc4.com/gtu/surae-chinn-shares-heartfelt-reflection-on-jacky-jie-cai-liangs-death": {
    "s": "dropped_http",
    "at": "2026-12-24"
+  },
+  "sha1:6252012b81587091": {
+   "s": "withheld_minor_name",
+   "at": "2026-12-24"
+  },
+  "https://theguardian.com/us-news/2026/dec/22/night-workers-subway-jacky-jie-cai-liang": {
+   "s": "skipped_clean",
+   "at": "2026-12-24"
+  },
+  "https://theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city": {
+   "s": "skipped_clean",
+   "at": "2026-12-24"
   }
  }
 }
