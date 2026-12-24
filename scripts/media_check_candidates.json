@@ -1,6 +1,6 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
- "updated_at": "2026-12-23T14:26:02-08:00",
+ "updated_at": "2026-12-23T20:02:01-08:00",
  "pending": [
   {
    "outlet": "KATU",

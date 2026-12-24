@@ -2,7 +2,7 @@
   "needs_review": true,
   "count": 2,
   "by_kind": {
-    "non_allowlisted_outlet": 8,
+    "non_allowlisted_outlet": 9,
     "name_check_hold": 1,
     "bill_status_change": 1
   },
@@ -96,6 +96,15 @@
       "published": "",
       "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y",
       "reason": "Tracked bill changed in the official record - update the bill tracker, the Jacky's Law card and the timeline if it matters."
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 10,
+      "title": "Some New Yorkers Demand More Than Subway Cops After Jacky Liang’s Killing",
+      "outlet": "Mother Jones",
+      "published": "2026-12-23T14:59:28-08:00",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLTI1WlprZmZkSElqSkVWLWFUNHIxRmlHUDNVeEZ2M1diVjUtNVJnbkFEajBWVk1Ubm1CZFpIWklpVXZGUlFOODhrWnZtSXJUQ2VXYkw1bEd1aXRPVWY5NUllZWdUNEg4R1F2SDhSd1pndXoySzlZSnkyMHJDT00zcndwRnhWQU43RllPWVBlUVR2RHJjMFlHUHVSMzh0V0xhWVB4VWtSTWpBWnNKdS1ZeUFlcFY4bVN2ZjVFSnJSMGpaSDJv?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "fyi_only": false,
@@ -129,5 +138,5 @@
     }
   ],
   "untranslated_count": 2,
-  "generated_at": "2026-12-23T14:26:04-08:00"
+  "generated_at": "2026-12-23T20:02:02-08:00"
 }

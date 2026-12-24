@@ -1192,6 +1192,18 @@
   "https://theatlantic.com/ideas/2026/12/jacky-liang-funeral-new-york/689892": {
    "s": "dropped_http",
    "at": "2026-12-23"
+  },
+  "https://hindustantimes.com/world-news/us-news/reality-tv-star-jade-chan-still-blind-in-one-eye-after-attack-in-nyc-amid-row-over-jacky-liang-killing-101798080476118.html": {
+   "s": "skipped_clean",
+   "at": "2026-12-23"
+  },
+  "https://primetimer.com/news/kevin-sorbo-slams-kamala-harris-for-allegedly-not-posting-about-jie-cai-liangs-death-claims-outrage-only-shows-up-when-it-can-win-her-votes": {
+   "s": "skipped_clean",
+   "at": "2026-12-23"
+  },
+  "https://wgvunews.org/news/2026-12-11/after-fatal-nyc-attack-on-jie-cai-liang-west-michigan-chinese-community-calls-for-unity": {
+   "s": "skipped_clean",
+   "at": "2026-12-23"
   }
  }
 }
