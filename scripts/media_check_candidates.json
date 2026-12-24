@@ -1,31 +1,37 @@
 {
-  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
-  "updated_at": "2026-12-23T07:50:36-08:00",
-  "pending": [],
-  "withheld": [
-    {
-      "outlet": "nypost.com",
-      "published": "2026-12-08",
-      "reason": "withheld_minor_name",
-      "note": "URL not stored (minor privacy rule)"
-    },
-    {
-      "outlet": "nypost.com",
-      "published": "2026-12-21",
-      "reason": "withheld_minor_name",
-      "note": "URL not stored (minor privacy rule)"
-    },
-    {
-      "outlet": "tmz.com",
-      "published": "2026-12-18",
-      "reason": "withheld_minor_name",
-      "note": "URL not stored (minor privacy rule)"
-    },
-    {
-      "outlet": "nypost.com",
-      "published": "2026-12-18",
-      "reason": "withheld_minor_name",
-      "note": "URL not stored (minor privacy rule)"
-    }
-  ]
+ "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
+ "updated_at": "2026-12-24T04:57:21-08:00",
+ "pending": [],
+ "withheld": [
+  {
+   "outlet": "nypost.com",
+   "published": "2026-12-08",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  },
+  {
+   "outlet": "nypost.com",
+   "published": "2026-12-21",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  },
+  {
+   "outlet": "tmz.com",
+   "published": "2026-12-18",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  },
+  {
+   "outlet": "nypost.com",
+   "published": "2026-12-18",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  },
+  {
+   "outlet": "nypost.com",
+   "published": "2026-12-23",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  }
+ ]
 }

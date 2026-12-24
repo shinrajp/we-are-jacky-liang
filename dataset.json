@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-23T08:37:25-08:00",
+  "last_updated": "2026-12-24T08:29:23-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-23T08:37:25-08:00",
-    "last_updated_display": "Dec 23, 2026, 8:37 AM PT",
+    "last_updated": "2026-12-24T08:29:23-08:00",
+    "last_updated_display": "Dec 24, 2026, 8:29 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -22,14 +22,14 @@
       "Boston Dec 12 confrontation (@choeshow): social video only; not reported by Boston Globe/CBS/NBC Boston or police as of Dec 13 12:30 AM PT.",
       "Caltrain Dec 10 incident (@Olivershao): victim-reported; no police agency or local-news confirmation found as of Dec 13 12:30 AM PT."
     ],
-    "news_rss_cutoff": "2026-12-22T02:37:39-08:00"
+    "news_rss_cutoff": "2026-12-23T16:56:12-08:00"
   },
   "key_metrics": [
     {
       "id": "fundraiser",
       "title": "Family fundraiser",
-      "display": "$12.95M",
-      "value": 12953712,
+      "display": "$12.96M",
+      "value": 12961521,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -44,7 +44,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~166K",
-      "value": 165991,
+      "value": 166068,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -1116,6 +1116,38 @@
           "source_url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "category": "Community",
+      "title": "TAAF and Citadel Securities CEO Peng Zhao launch $25M Asian American Safety Fund for NYC",
+      "short": "The Asian American Foundation (TAAF) and Citadel Securities CEO Peng Zhao announced an initial $25 million fund for NYC community and subway safety following Jacky Liang's death, with TAAF covering operating costs (Citadel Securities).",
+      "detail": "Announced by Peng Zhao on Dec 22, 2026 with personal commitments from TAAF board members and other leaders, the $25 million Asian American Safety Fund focuses on five priorities: immediate financial, legal and social support for victims and families; partnering with the NYPD, MTA and local groups on subway and neighborhood safety patrols; tracking public safety metrics and holding City Hall accountable; advocating for criminal justice reforms on repeat offenders; and funding youth violence-prevention and after-school programs.",
+      "thumb_ref": "icon:fundraiser",
+      "sources": [
+        {
+          "source_name": "Citadel Securities / Peng Zhao (Dec 22, 2026) — Asian American Safety Fund ($25M)",
+          "source_url": "https://www.citadelsecurities.com/news-and-insights/peng-zhao/peng-zhao-and-taaf-announce-the-asian-american-safety-fund/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "category": "Officials & Policy",
+      "title": "'Jacky's Law' bill S9938A recommitted with enacting clause stricken; Rep. Meng unveils federal 'Get Home Safe' plan",
+      "short": "Official NY legislative records show Sen. Stephen Chan's transit-crime bill S9938A ('Jacky's Law') was recommitted with its enacting clause stricken on Dec 23, ending it for the 2025–26 session. The same day, Rep. Grace Meng and Mayor Zohran Mamdani announced the proposed federal 'Get Home Safe' initiative for the new Congress.",
+      "detail": "On Dec 23, 2026, the NY State Assembly bill record logged 'RECOMMIT, ENACTING CLAUSE STRICKEN' for S9938A (amended and renamed 'Jacky's Law' on Dec 16), procedurally ending the bill for the 2025–26 session so any version must be reintroduced in 2027. Separately on Dec 23 in New York City, U.S. Rep. Grace Meng, joined by Mayor Zohran Mamdani, announced a proposed federal 'Get Home Safe' plan for the January Congress targeting youth violence prevention, hate-crime reporting and DOJ Community Relations Service funding, and transit safety personnel and emergency call boxes.",
+      "thumb_ref": "icon:law",
+      "sources": [
+        {
+          "source_name": "NY State Assembly bill record: S09938A (2025–26) — Dec 23, 2026: RECOMMIT, ENACTING CLAUSE STRICKEN",
+          "source_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y"
+        },
+        {
+          "source_name": "The National News Desk / TurnTo10 (Dec 23, 2026) — 'Get Home Safe' initiative announced",
+          "source_url": "https://turnto10.com/news/nation-world/get-home-safe-initiative-launched-in-nyc-after-jacky-liangs-deadly-subway-attack-new-york-city-murder-killed-killing-killed-beaten-to-death-homicide-chef-chinese-immigrant-mayor-mamdani-trump-true-crime"
+        }
+      ]
     }
   ],
   "legal_accountability": [
@@ -1875,15 +1907,19 @@
     ]
   },
   "bills_introduced": {
-    "summary": "As of Dec 20, 2026, one bill in official records is tied to the case: S9938A, Sen. Stephen Chan's transit-crime bill, amended and renamed 'Jacky's Law' on Dec 16 and back in the Senate Codes Committee. Sen. Andrew Lanza announced a separate 'Jacky's Law' on Dec 16 (adult court from age 12), but no bill number appears in official records yet. Bills not passed by the end of 2026 must be reintroduced in the 2027 session.",
+    "summary": "As of Dec 24, 2026, one bill in official 2025–26 records was formally tied to the case: S9938A, Sen. Stephen Chan's transit-crime bill, amended and renamed 'Jacky's Law' on Dec 16 and recommitted with its enacting clause stricken on Dec 23 (ending the bill for the 2025–26 session). Sen. Andrew Lanza announced a separate 'Jacky's Law' on Dec 16 (adult court from age 12), with no bill number in official records yet. Bills not passed in 2026 must be reintroduced in the 2027 session.",
     "count": {
       "value": 1,
       "unit": "bill formally tied to the case",
-      "label": "Bills formally tied to the case in official records (as of Dec 20, 2026)",
+      "label": "Bills formally tied to the case in official records (as of Dec 24, 2026)",
       "sources": [
         {
           "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
           "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
+        },
+        {
+          "source_name": "NY State Assembly bill record: S09938A (2025–26) — Dec 23, 2026: RECOMMIT, ENACTING CLAUSE STRICKEN",
+          "source_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y"
         }
       ]
     },
@@ -1894,11 +1930,15 @@
         "sponsor": "Sen. Stephen T. Chan",
         "party": "GOP",
         "introduced": "2026-04-16",
-        "status": "Amended and renamed 'Jacky's Law' on Dec 16, 2026 (print number S9938A); recommitted to the Senate Codes Committee.",
+        "status": "Amended and renamed 'Jacky's Law' on Dec 16, 2026 (S9938A); recommitted with enacting clause stricken on Dec 23, 2026 (ended for the 2025–26 session).",
         "sources": [
           {
             "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
             "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
+          },
+          {
+            "source_name": "NY State Assembly bill record: S09938A (2025–26) — Dec 23, 2026: RECOMMIT, ENACTING CLAUSE STRICKEN",
+            "source_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y"
           }
         ]
       },
@@ -2497,9 +2537,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12953712,
+          "value": 12961521,
           "unit": "USD",
-          "label": "$12,953,712 GoFundMe (page, Dec 23)",
+          "label": "$12,961,521 GoFundMe (page, Dec 24)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -2652,7 +2692,7 @@
       "party": "Dem",
       "response_date": "2026-12-02",
       "action_tier": "Policy / Executive Directive",
-      "action_summary": "Dec 2: called the assault 'horrific and despicable'. Dec 4: visited family; bilingual statement. Dec 8: NYPD added 100 officers a day to the subway. Dec 9: met 30+ Asian American groups, apologized for slow response, committed to quarterly meetings; told Trump NYC does not need federal troops. Asked for visas for the family. Did not attend Dec 12 rallies (no public explanation reported). Dec 13 (Meet the Press): said there was 'no evidence' of specific hate animus in the attack, as reflected in the charges, while acknowledging a 'reckoning' for Asian and Chinese Americans; thanked Trump for help bringing the family over. Dec 18: attended and delivered remarks at Liang's funeral in Brooklyn. Dec 22: City Record solicitation announced a $2 million 'Anti-Hate' public awareness campaign and reporting hub (from $26 million allocated to Community Safety / Hate Crimes Prevention) in the wake of Liang's killing and a rise in antisemitic incidents (New York Post).",
+      "action_summary": "Dec 2: called the assault 'horrific and despicable'. Dec 4: visited family; bilingual statement. Dec 8: NYPD added 100 officers a day to the subway. Dec 9: met 30+ Asian American groups, apologized for slow response, committed to quarterly meetings; told Trump NYC does not need federal troops. Asked for visas for the family. Did not attend Dec 12 rallies (no public explanation reported). Dec 13 (Meet the Press): said there was 'no evidence' of specific hate animus in the attack, as reflected in the charges, while acknowledging a 'reckoning' for Asian and Chinese Americans; thanked Trump for help bringing the family over. Dec 18: attended and delivered remarks at Liang's funeral in Brooklyn. Dec 22: City Record solicitation announced a $2 million 'Anti-Hate' public awareness campaign and reporting hub (from $26 million allocated to Community Safety / Hate Crimes Prevention) in the wake of Liang's killing and a rise in antisemitic incidents (New York Post). Dec 23: joined Rep. Grace Meng to announce the proposed federal 'Get Home Safe' initiative, saying 'New Yorkers deserve new answers to old problems' and backing additional safety personnel (The National News Desk).",
       "source_name": "World Journal",
       "source_url": "https://www.worldjournal.com/wj/story/121470/9922690",
       "additional_sources": [
@@ -2779,7 +2819,7 @@
       "party": "Dem",
       "response_date": "2026-12-08",
       "action_tier": "Statement / Visit Only",
-      "action_summary": "Led a moment of silence on the House floor; joint Tri-Caucus statement calling for accountability, hate-crime prevention and transit safety; attended Dec 5 march.",
+      "action_summary": "Led a moment of silence on the House floor; joint Tri-Caucus statement calling for accountability, hate-crime prevention and transit safety; attended Dec 5 march. Dec 23: announced the proposed federal 'Get Home Safe' legislative initiative for the new Congress in January (youth violence prevention, hate-crime reporting and DOJ Community Relations Service funding, and subway safety personnel and emergency call boxes), saying 'the system, as we've known it for decades, failed Jacky' (The National News Desk).",
       "source_name": "Rep. Grace Meng press release",
       "source_url": "https://meng.house.gov/media-center/press-releases/meng-leads-moment-silence-house-floor-honoring-life-jacky-liang",
       "additional_sources": [
@@ -3389,9 +3429,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12953712,
+      "value": 12961521,
       "unit": "USD",
-      "label": "$12,953,712 raised of $11.1M goal (page retrieved Dec 23, 2026)",
+      "label": "$12,961,521 raised of $11.1M goal (page retrieved Dec 24, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3411,9 +3451,9 @@
       ]
     },
     "donations": {
-      "value": 165991,
+      "value": 166068,
       "unit": "donations",
-      "label": "About 166K donations (GoFundMe page, Dec 23; exact count 165,991)",
+      "label": "About 166K donations (GoFundMe page, Dec 24; exact count 166,068)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3510,7 +3550,7 @@
         ]
       }
     ],
-    "as_of": "2026-12-23T08:37-08:00"
+    "as_of": "2026-12-24T08:29-08:00"
   },
   "nypd_policy_changes": [
     {
@@ -3661,6 +3701,39 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-23",
+      "outlet": "South China Morning Post",
+      "headline": "Citadel Securities CEO leads US$25 million fund after Jacky Liang’s killing",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX1BBM2dPeVEtanppaXV1TC1kdzhDQ0JTWjFaNGFEcWNlcEFCaURCeGR2anlWamVoYk9FUm4xSlJVeURjSHgyYTlrLXByakRyRG0wTkFrbkhMaVF0dFVwR2JMOGQxWkZodmhVR0JBQ1dmNThfR05hZXN3S0JnY1JJT29IOVd0SlFkSWp1M3NYV2k5bFlGOWM2MlNXQm10Z0k1dW1VcWVraWJ2RnZNUUJVUUMxdmQ5dDVTZ2ZldkdQcGZ3WDhvX0ZPdkNB0gHKAUFVX3lxTE0zV0dTcDVUc3d2bkNyN1pjQi01dVVHcnlEamtNNDNkOGZXTlRKalQ2RE0yTmhIU2Zkd1FxWlgwMHpzRi1rbWF0d25wSm91MENOUUVJR1hiLVlUS2lJWWRWRTJValdwMlh1V21CdHBPQnJQa0xnbkJ6cDBrWjdBb0hGWGpKamV3MDZFU2M3Mk5yUTJaaUVDU0tLNmRRQkJDMUItT0IzQ0xXR1pxcWEzN3hsR2l4S1FCN2Q0akFMZmVpVWswV1k1YmQyTFE?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-24T04:56:12-08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "outlet": "New York Post",
+      "headline": "Asian American Foundation launches $25M fund for NYC community safety after Jacky Liang murder",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWI4QVRtWGxBeDZQVy10eHZNSkNscktqQjJMTDNGTlZYVEVxRWJ2Q3hQZk5KZlh4OGprc1A5bHZjTmtjYjhCa3FmRkM4TnMzQ0lrLUh1YWdNb3hTUy1neUdwQ2tzZlVRcTN1UDdTVGF2WXdrQ201S20zcmQ2QXlaWTN2MDNVTXNnODdHYkFuQ3pGZ0JpMEdfM1hRaDV4YmhxVEZkZDcybEtKWUJMaHVJQWlPSFQ?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-23T14:24:43-08:00"
+    },
+    {
+      "date": "2026-12-23",
+      "outlet": "The New York Times",
+      "headline": "This Is the Part of Liang Jiecai’s Story I Can’t Stop Thinking About",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEJNejBoZEU0VDVRUHBwUjA4aTZYa0U0cFhCYWZZWmlBYlZjM19fd2JaaU5wR3F0V3dGS3VXY1FEaW8zZXcyUmwxZ3hCSUJuZ3BrTHlramc4THBTc2x4ZEZyU0dMR3o1OW41RjZyeEFWUnJqXzM4Tzc1UkdvOVBEdg?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-23T14:24:43-08:00"
+    },
     {
       "date": "2026-12-22",
       "outlet": "New York Post",
@@ -5963,13 +6036,13 @@
   },
   "juvenile_law_reform": {
     "section_title": "Juvenile Violent Crime Law & Legislative Reform Tracker",
-    "as_of": "2026-12-20",
-    "last_checked": "2026-12-20T13:30:00-08:00",
+    "as_of": "2026-12-24",
+    "last_checked": "2026-12-24T08:00:00-08:00",
     "summary": "New York law turns on age at the time of the offense. A child who was 12 cannot be prosecuted as an adult for any crime, including murder, so the 13-year-old accused's case stays in Family Court, where the initial placement for a felony is capped at 18 months and can be extended one year at a time. As of Dec 13, 2026, 0 new bills written specifically for the Jacky Liang case have been formally introduced. The State Senate says it is reviewing language to give judges more discretion, and existing transit-crime bills (S9938 / A11222) are slated to be amended and renamed in Jacky's memory, but those amendments have not yet appeared in the legislative record.",
     "bill_status": {
       "value": 1,
-      "label": "Bills formally tied to the case in official records (as of Dec 20, 2026)",
-      "detail": "S9938A (Sen. Stephen Chan) was amended and renamed 'Jacky's Law' on Dec 16, 2026, per the NY Senate bill record. Sen. Andrew Lanza's separately announced 'Jacky's Law' has no bill number in official records yet. The 2025–26 session ends in December; bills not passed must be reintroduced in 2027.",
+      "label": "Bills formally tied to the case in official records (as of Dec 24, 2026)",
+      "detail": "S9938A (Sen. Stephen Chan) was amended and renamed 'Jacky's Law' on Dec 16, 2026, then recommitted with its enacting clause stricken on Dec 23, 2026 (ending it for the 2025–26 session), per the NY Assembly bill record. Sen. Andrew Lanza's separately announced 'Jacky's Law' has no bill number in official records yet. Bills not passed in 2026 must be reintroduced in 2027.",
       "sources": [
         {
           "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
@@ -5978,6 +6051,10 @@
         {
           "source_name": "IBTimes (Dec 2026) — Sen. Andrew Lanza proposes 'Jacky's Law' for children 12 and older",
           "source_url": "https://www.ibtimes.co.uk/new-york-bill-adult-prosecution-children-violent-crimes-1839760"
+        },
+        {
+          "source_name": "NY State Assembly bill record: S09938A (2025–26) — Dec 23, 2026: RECOMMIT, ENACTING CLAUSE STRICKEN",
+          "source_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y"
         }
       ]
     },
@@ -6123,11 +6200,15 @@
         "kind": "Existing bill amended and renamed 'Jacky's Law'",
         "bill": "S9938A",
         "proposal": "Introduced Apr 16, 2026; amended Dec 16, 2026 as S9938A and renamed 'Jacky's Law'. Raises penalties for crimes on public transit by one class, creates a felony for deliberately pushing or striking someone onto the tracks, bars Youthful Offender treatment for serious transit felonies, and lets a killing on transit property support a first-degree murder charge. It does not change the age at which children can be tried as adults.",
-        "status": "In Senate Codes Committee (amended and recommitted Dec 16, 2026)",
+        "status": "Recommitted with enacting clause stricken on Dec 23, 2026 (ended for the 2025–26 session)",
         "sources": [
           {
             "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
             "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
+          },
+          {
+            "source_name": "NY State Assembly bill record: S09938A (2025–26) — Dec 23, 2026: RECOMMIT, ENACTING CLAUSE STRICKEN",
+            "source_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y"
           }
         ]
       },
@@ -6495,13 +6576,17 @@
           "id": "s9938a",
           "name": "S9938A — Sen. Stephen Chan",
           "stage": 2,
-          "record": "In the official NY Senate bill record; amended Dec 16, 2026",
+          "record": "Amended Dec 16, 2026; recommitted with enacting clause stricken Dec 23, 2026 (ended for 2025–26 session)",
           "what": "Tougher penalties for crimes on public transit, a new felony for pushing someone onto the tracks, and no Youthful Offender treatment for serious transit felonies.",
           "age_rule": "Does not change the age at which children can be tried as adults.",
           "sources": [
             {
               "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
               "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
+            },
+            {
+              "source_name": "NY State Assembly bill record: S09938A (2025–26) — Dec 23, 2026: RECOMMIT, ENACTING CLAUSE STRICKEN",
+              "source_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y"
             }
           ]
         },
@@ -8098,12 +8183,12 @@
     {
       "id": "peng-zhao",
       "name": "Peng Zhao",
-      "role": "The Asian American Foundation (TAAF) contributor / open-letter author",
+      "role": "Citadel Securities CEO; The Asian American Foundation (TAAF) board member",
       "platform": "TAAF Blog",
       "date": "2026-12-14",
       "kind": "condolence_and_advocacy",
       "quote": "I never met Jacky. But like him, I came to America from China with enormous aspirations for the life I might build in this country.",
-      "summary": "Published an open letter on TAAF's blog reflecting on Liang's life as a Chinese immigrant chef and citing a 2026 TAAF NYC study finding over 40% of AAPI respondents changed behavior over race, appearance or immigration-status concerns.",
+      "summary": "Published an open letter on TAAF's blog reflecting on Liang's life as a Chinese immigrant chef and citing a 2026 TAAF NYC study finding over 40% of AAPI respondents changed behavior over race, appearance or immigration-status concerns. On Dec 22, 2026, Zhao and TAAF launched the Asian American Safety Fund with an initial $25 million commitment for NYC victim support, subway and neighborhood safety, public safety accountability, justice reform advocacy, and youth violence prevention (Citadel Securities).",
       "source_name": "The Asian American Foundation (Dec 14, 2026)",
       "source_url": "https://www.taaf.org/blog/an-open-letter-from-peng-zhao-jacky-liang-and-i-came-to-america-with-the-same-dream",
       "verified_at": "2026-12-19"
@@ -8330,7 +8415,7 @@
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
   },
   "expected_to_act": {
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
     "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were checked on Dec 13, 2026. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
@@ -8354,8 +8439,8 @@
         "role": "NYC Council Member (District 38)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 23, 2026",
-        "lastChecked": "2026-12-23",
+        "status": "No public statement or action found as of Dec 24, 2026",
+        "lastChecked": "2026-12-24",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-38",
@@ -8384,8 +8469,8 @@
         "role": "NYC Council Member (District 44)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 23, 2026",
-        "lastChecked": "2026-12-23",
+        "status": "No public statement or action found as of Dec 24, 2026",
+        "lastChecked": "2026-12-24",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-44",
@@ -8414,8 +8499,8 @@
         "role": "U.S. Representative (NY-10)",
         "party": "Democratic",
         "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 23, 2026",
-        "lastChecked": "2026-12-23",
+        "status": "No public statement or action found as of Dec 24, 2026",
+        "lastChecked": "2026-12-24",
         "checked": [
           {
             "source_name": "goldman.house.gov press releases",
@@ -8728,24 +8813,24 @@
     }
   },
   "headline": {
-    "title": "Hundreds mourn Jacky Liang at Brooklyn funeral; judge releases 15-year-old accused to mother's custody",
-    "short": "Family from China, Gov. Kathy Hochul, Mayor Zohran Mamdani, NY AG Letitia James and CT AG William Tong joined hundreds of mourners Friday, Dec 18, at Wan Shou Funeral Home in Brooklyn before Liang's burial on Staten Island (CBS New York; Gov. Hochul's office). One day earlier, Brooklyn Family Court Judge Raymi Ramseur-Usher paroled the 15-year-old accused to home confinement with her mother in Stamford, CT, with virtual monitoring, over city prosecutors' objection; the 13-year-old accused remains in a non-secure facility ahead of a Jan 11, 2027 hearing (ABC7 New York; NBC News).",
-    "date": "2026-12-18",
-    "source_url": "https://www.cbsnews.com/newyork/news/jacky-liang-funeral-nyc-subway-attack/",
-    "source_label": "CBS New York (Dec 18, 2026)",
-    "thumb_ref": "icon:vigil",
+    "title": "TAAF launches $25M NYC Asian American Safety Fund after Jacky Liang's killing; 'Jacky's Law' bill S9938A stricken in NY Senate",
+    "short": "The Asian American Foundation and Citadel Securities CEO Peng Zhao announced an initial $25 million Asian American Safety Fund for NYC victim support, subway patrols and youth programs (Citadel Securities, Dec 22). On Dec 23, NY legislative records showed Sen. Stephen Chan's 'Jacky's Law' bill S9938A was recommitted with its enacting clause stricken—ending it for the 2025–26 session—while Rep. Grace Meng and Mayor Zohran Mamdani unveiled the proposed federal 'Get Home Safe' plan (NY Assembly record; The National News Desk).",
+    "date": "2026-12-23",
+    "source_url": "https://www.citadelsecurities.com/news-and-insights/peng-zhao/peng-zhao-and-taaf-announce-the-asian-american-safety-fund/",
+    "source_label": "Citadel Securities / TAAF (Dec 22, 2026)",
+    "thumb_ref": "icon:fundraiser",
     "sources": [
       {
-        "source_name": "CBS New York (Dec 18, 2026)",
-        "source_url": "https://www.cbsnews.com/newyork/news/jacky-liang-funeral-nyc-subway-attack/"
+        "source_name": "Citadel Securities / Peng Zhao (Dec 22, 2026) — Asian American Safety Fund ($25M)",
+        "source_url": "https://www.citadelsecurities.com/news-and-insights/peng-zhao/peng-zhao-and-taaf-announce-the-asian-american-safety-fund/"
       },
       {
-        "source_name": "ABC7 New York (Dec 18, 2026)",
-        "source_url": "https://abc7ny.com/post/jacky-liang-subway-beating-15-year-old-suspect-returns-brooklyn-court-thursday/20171256/"
+        "source_name": "NY State Assembly bill record: S09938A (2025–26) — Dec 23, 2026: RECOMMIT, ENACTING CLAUSE STRICKEN",
+        "source_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y"
       },
       {
-        "source_name": "NBC News (Dec 17, 2026)",
-        "source_url": "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
+        "source_name": "The National News Desk / TurnTo10 (Dec 23, 2026) — 'Get Home Safe' initiative announced",
+        "source_url": "https://turnto10.com/news/nation-world/get-home-safe-initiative-launched-in-nyc-after-jacky-liangs-deadly-subway-attack-new-york-city-murder-killed-killing-killed-beaten-to-death-homicide-chef-chinese-immigrant-mayor-mamdani-trump-true-crime"
       }
     ]
   },
@@ -9702,5 +9787,5 @@
       }
     ]
   },
-  "last_updated_display": "Dec 23, 2026, 7:50 AM PT"
+  "last_updated_display": "Dec 24, 2026, 8:00 AM PT"
 }
