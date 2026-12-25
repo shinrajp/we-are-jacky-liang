@@ -1,7 +1,25 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
- "updated_at": "2026-12-24T14:20:41-08:00",
- "pending": [],
+ "updated_at": "2026-12-24T19:49:08-08:00",
+ "pending": [
+  {
+   "outlet": "msn.com",
+   "title": "15-year-old suspect in Liang 'Jacky' Jie Cai's fatal beating released",
+   "url": "https://www.msn.com/en-us/news/other/15-year-old-suspect-in-liang-jacky-jie-cai-s-fatal-beating-released/ar-AA2jNZ3F",
+   "published": "2026-12-17",
+   "tier": "tier1_framing_alert",
+   "matched_rules": [
+    "headline_15yo_suspect_in_fatal_beating"
+   ],
+   "lead_excerpt": "",
+   "claim_sentences": [
+    "15-year-old suspect in Liang 'Jacky' Jie Cai's fatal beating released"
+   ],
+   "audit_excerpt": [],
+   "status": "pending_review",
+   "via": "bing_news"
+  }
+ ],
  "withheld": [
   {
    "outlet": "nypost.com",
