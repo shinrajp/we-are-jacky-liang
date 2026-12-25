@@ -1,26 +1,5 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-24T19:49:10-08:00",
-  "items": [
-    {
-      "category": "news_key_event",
-      "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
-      "outlet": "Fox News",
-      "published": "2026-12-24T06:36:58-08:00",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWtMRU00MUhTUkJEYnZGQy1ZVjBaeVB4ZjhMS09VNWhCbVFTb1NJY0tqLVFsX0ZfbmNGazEtc082WGdBeHN0OWVPeUZQbURwengtX3ZsdElMS3lYdXAxa081ZGkzR25qLUp3M3hpMFhoLXFWQm9kc01kQnl0Q3kwQlhoMHBRakFOb2hxNzhCX2XSAZYBQVVfeXFMTTM1d0x2bUN1V0hOTFdGVmJjQ0xLWG94aTh1N2ZFWUJKdVFpV2JhQWpWWno3QjJ1cnN0bEZnYU5LZW1DVmFvUTg5cEtwUHJ4WE96N3ZqRlRWejlEem85ZEo5aE1jTkdvRGxMRXdqM243ZWc5YmNNU2xvZUZSd0pUb2JaeEROVVJYZ0psZlRYSGVQWjNqeXV3?oc=5",
-      "reason": "possible timeline event",
-      "detected_at": "2026-12-24T14:19:30-08:00",
-      "review_status": "pending_editorial_review"
-    },
-    {
-      "category": "news_name_check_hold",
-      "title": "[withheld: possible personal name, check source]",
-      "outlet": "WSJ",
-      "published": "2026-12-24T16:13:56-08:00",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjdncHpTS2pJbzkyRXBOVDNWSVlucTRRbXFJd3FRVlJCNGJFSzdxUFlUVnJrUzZ3dDJZR0x3b0lKTldUVUllMnVWa2dxWVZwM1FPTnRXMlpwMlpoX3V6dXZ1VVFPa0NJYmxGNEpnendfUWk3Y1VtNHRpaU95QWRmekI3UVRWd2dOVlV0eUZ2dUpnRUdlSVl1RWpTbDZJZFFvSVV6MHFBY2xsZWVseVVadmxn?oc=5",
-      "reason": "headline may name a minor; not published, title not stored",
-      "detected_at": "2026-12-24T19:47:55-08:00",
-      "review_status": "pending_editorial_review"
-    }
-  ]
+  "updated_at": "2026-12-25T07:56:00-08:00",
+  "items": []
 }

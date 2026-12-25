@@ -378,5 +378,17 @@
     "author": "State of California",
     "commons_file": "File:Stephanie Nguyen Portrait.jpg",
     "photo_date": "2022"
+  },
+  "Lloyd Doggett": {
+    "type": "own public X profile image",
+    "file": "headshots/lloyd-doggett.jpg",
+    "source_url": "https://pbs.twimg.com/profile_images/1174405384662126593/hP7qYfu1_400x400.jpg",
+    "credit_page": "https://x.com/LloydDoggettTX"
+  },
+  "LaMonica McIver": {
+    "type": "own public X profile image",
+    "file": "headshots/lamonica-mciver.jpg",
+    "source_url": "https://pbs.twimg.com/profile_images/1882452950758367232/Ert9cvdL_400x400.jpg",
+    "credit_page": "https://x.com/RepLaMonica"
   }
 }
