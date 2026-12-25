@@ -1,6 +1,6 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
- "updated_at": "2026-12-24T19:49:08-08:00",
+ "updated_at": "2026-12-25T04:50:00-08:00",
  "pending": [
   {
    "outlet": "msn.com",
@@ -16,6 +16,25 @@
     "15-year-old suspect in Liang 'Jacky' Jie Cai's fatal beating released"
    ],
    "audit_excerpt": [],
+   "status": "pending_review",
+   "via": "bing_news"
+  },
+  {
+   "outlet": "forward.com",
+   "title": "What Asian Americans grieving a fatal NYC subway attack can learn from Jews' experience since Oct. 7",
+   "url": "https://forward.com/opinion/867904/jacky-liang-subway-asian-jewish-antisemitism/",
+   "published": "2026-12-10",
+   "tier": "tier2_new_claim",
+   "matched_rules": [
+    "new_money_figure:$400million"
+   ],
+   "lead_excerpt": "The two communities are facing a similar political trap A protest on the Brooklyn Bridge after the fatal attack, on December 5, 2026 in New York City. Photo by Ryan Murphy/Getty Images",
+   "claim_sentences": [
+    "It pulled about $400 million from Columbia University and froze billions more at Harvard and other schools, invoking antisemitism as a reason to cut funds, ban travelers and deport student activists."
+   ],
+   "audit_excerpt": [
+    "Jews were cast as the beneficiaries of a campaign against universities, immigrants and critics of Israel, pitting them against groups that had long been their allies in the fight against discrimination."
+   ],
    "status": "pending_review",
    "via": "bing_news"
   }

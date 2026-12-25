@@ -26,10 +26,22 @@
     }
   ],
   "fyi_only": false,
-  "media_check_pending": 1,
+  "media_check_pending": 2,
   "media_check_tier1": 1,
-  "media_check_tier2": 0,
+  "media_check_tier2": 1,
   "untranslated": [
+    {
+      "text": "Jacky Liang’s family vows to continue fighting for justice in Christmas Eve message",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "With 2026 ending with the killings of Jacky Liang and Olivia Kim Quinn, here’s my plea for 2027",
       "missing_in": [
@@ -55,6 +67,6 @@
       ]
     }
   ],
-  "untranslated_count": 2,
-  "generated_at": "2026-12-24T19:49:10-08:00"
+  "untranslated_count": 3,
+  "generated_at": "2026-12-25T04:50:02-08:00"
 }

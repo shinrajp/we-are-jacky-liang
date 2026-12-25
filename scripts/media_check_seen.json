@@ -1256,6 +1256,18 @@
   "https://silive.com/crime-safety/2026/12/teen-charged-in-murder-of-jie-cai-liang-arraigned-by-brooklyn-judge-as-mamdani-addresses-public-safety.html": {
    "s": "dropped_http",
    "at": "2026-12-24"
+  },
+  "https://forward.com/opinion/867904/jacky-liang-subway-asian-jewish-antisemitism": {
+   "s": "tier2_new_claim",
+   "at": "2026-12-25"
+  },
+  "https://msn.com/en-in/news/other/bts-2021-anti-asian-hate-statement-resurfaces-after-chinese-chef-jacky-jie-cai-liangs-death-army-question-what-has-changed/ar-AA2jhyMC": {
+   "s": "skipped_clean",
+   "at": "2026-12-25"
+  },
+  "https://themarshallproject.org/records/24999-jie-cai-liang": {
+   "s": "dropped_http",
+   "at": "2026-12-25"
   }
  }
 }
