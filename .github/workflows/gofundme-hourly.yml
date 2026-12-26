@@ -47,5 +47,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add $FILES
           git commit -m "GoFundMe hourly: figures update ($(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M PT'))"
-          git pull --rebase --autostash origin "$GITHUB_REF_NAME" || { echo "rebase failed; leaving the update for the next run"; git rebase --abort || true; exit 1; }
+          if ! git pull --rebase --autostash origin "$GITHUB_REF_NAME"; then
+            git rebase --abort || true
+            echo "::warning title=Update skipped::main changed during this run and the files conflict. Nothing was pushed; the next run redoes it."
+            exit 0
+          fi
           git push
