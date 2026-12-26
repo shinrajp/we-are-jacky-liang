@@ -7888,7 +7888,10 @@
       "About 166K donations (GoFundMe page, Dec 26; exact count 166,206)": "约16.6万笔捐款（GoFundMe 页面，12月26日；精确笔数 166,206）",
       "No public statement or action found as of Dec 26, 2026": "截至2026年12月26日未发现公开声明或行动",
       "Dec 26, 2026, 7:53 AM PT": "2026年12月26日 上午7:53（太平洋时间）",
-      "Dec 26, 2026, 7:17 AM PT": "2026年12月26日 上午7:17（太平洋时间）"
+      "Dec 26, 2026, 7:17 AM PT": "2026年12月26日 上午7:17（太平洋时间）",
+      "{a} GoFundMe (page, {d})": "GoFundMe 筹款 {a}（{d}页面）",
+      "{a} raised of {g} goal (page retrieved {d})": "已筹集 {a}（目标 {g}，页面抓取于 {d}）",
+      "About {k} donations (GoFundMe page, {d}; exact count {n})": "约 {k} 笔捐款（GoFundMe 页面，{d}；精确笔数 {n}）"
     },
     "zh-Hant": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "布魯克林廚師梁傑財，42歲，紀念肖像",
@@ -9682,7 +9685,10 @@
       "About 166K donations (GoFundMe page, Dec 26; exact count 166,206)": "約16.6萬筆捐款（GoFundMe 頁面，12月26日；精確筆數 166,206）",
       "No public statement or action found as of Dec 26, 2026": "截至2026年12月26日未發現公開聲明或行動",
       "Dec 26, 2026, 7:53 AM PT": "2026年12月26日 上午7:53（太平洋時間）",
-      "Dec 26, 2026, 7:17 AM PT": "2026年12月26日 上午7:17（太平洋時間）"
+      "Dec 26, 2026, 7:17 AM PT": "2026年12月26日 上午7:17（太平洋時間）",
+      "{a} GoFundMe (page, {d})": "GoFundMe 籌款 {a}（{d}頁面）",
+      "{a} raised of {g} goal (page retrieved {d})": "已籌集 {a}（目標 {g}，頁面擷取於 {d}）",
+      "About {k} donations (GoFundMe page, {d}; exact count {n})": "約 {k} 筆捐款（GoFundMe 頁面，{d}；精確筆數 {n}）"
     },
     "ko": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "브루클린 요리사 Jacky Liang(梁傑財), 42세, 추모 초상",
@@ -11476,7 +11482,10 @@
       "About 166K donations (GoFundMe page, Dec 26; exact count 166,206)": "약 16.6만 건 기부 (GoFundMe 페이지, 12월 26일; 정확히 166,206건)",
       "No public statement or action found as of Dec 26, 2026": "2026년 12월 26일 기준 공개 성명이나 조치 확인되지 않음",
       "Dec 26, 2026, 7:53 AM PT": "2026년 12월 26일 오전 7:53 (PT)",
-      "Dec 26, 2026, 7:17 AM PT": "2026년 12월 26일 오전 7:17 (PT)"
+      "Dec 26, 2026, 7:17 AM PT": "2026년 12월 26일 오전 7:17 (PT)",
+      "{a} GoFundMe (page, {d})": "GoFundMe {a} ({d} 페이지)",
+      "{a} raised of {g} goal (page retrieved {d})": "목표액 {g} 중 {a} 모금 ({d} 페이지 확인)",
+      "About {k} donations (GoFundMe page, {d}; exact count {n})": "약 {k}건 기부 (GoFundMe 페이지, {d}; 정확히 {n}건)"
     },
     "ja": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "ブルックリンの料理人 Jacky Liang（梁傑財）さん（42）の追悼ポートレート",
@@ -13270,7 +13279,10 @@
       "About 166K donations (GoFundMe page, Dec 26; exact count 166,206)": "約16.6万件の寄付（GoFundMeページ、12月26日時点、正確には166,206件）",
       "No public statement or action found as of Dec 26, 2026": "2026年12月26日時点で公式声明や行動は確認されず",
       "Dec 26, 2026, 7:53 AM PT": "2026年12月26日 午前7:53（太平洋時間）",
-      "Dec 26, 2026, 7:17 AM PT": "2026年12月26日 午前7:17（太平洋時間）"
+      "Dec 26, 2026, 7:17 AM PT": "2026年12月26日 午前7:17（太平洋時間）",
+      "{a} GoFundMe (page, {d})": "GoFundMe {a}（{d}時点）",
+      "{a} raised of {g} goal (page retrieved {d})": "目標額{g}に対し{a}を達成（{d}取得）",
+      "About {k} donations (GoFundMe page, {d}; exact count {n})": "約{k}件の寄付（GoFundMeページ、{d}時点、正確には{n}件）"
     },
     "vi": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "Ảnh chân dung tưởng niệm Jacky Liang, 42 tuổi, đầu bếp ở Brooklyn",
@@ -15064,7 +15076,10 @@
       "About 166K donations (GoFundMe page, Dec 26; exact count 166,206)": "Khoảng 166 nghìn lượt quyên góp (trang GoFundMe, ngày 26/12; chính xác 166.206 lượt)",
       "No public statement or action found as of Dec 26, 2026": "Không tìm thấy tuyên bố hay hành động công khai nào tính đến ngày 26/12/2026",
       "Dec 26, 2026, 7:53 AM PT": "26/12/2026, 7:53 SA PT",
-      "Dec 26, 2026, 7:17 AM PT": "26/12/2026, 7:17 SA PT"
+      "Dec 26, 2026, 7:17 AM PT": "26/12/2026, 7:17 SA PT",
+      "{a} GoFundMe (page, {d})": "GoFundMe {a} (trang ngày {d})",
+      "{a} raised of {g} goal (page retrieved {d})": "Đã quyên góp {a} trên mục tiêu {g} (cập nhật trang ngày {d})",
+      "About {k} donations (GoFundMe page, {d}; exact count {n})": "Khoảng {k} lượt quyên góp (trang GoFundMe, ngày {d}; chính xác {n} lượt)"
     },
     "tl": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "Larawang pang-alaala ni Jacky Liang, 42, chef sa Brooklyn",
@@ -16858,7 +16873,10 @@
       "About 166K donations (GoFundMe page, Dec 26; exact count 166,206)": "Humigit-kumulang 166K na donasyon (pahina ng GoFundMe, Dis 26; eksaktong bilang 166,206)",
       "No public statement or action found as of Dec 26, 2026": "Walang nakitang pampublikong pahayag o aksyon hanggang Dis 26, 2026",
       "Dec 26, 2026, 7:53 AM PT": "Dis 26, 2026, 7:53 AM PT",
-      "Dec 26, 2026, 7:17 AM PT": "Dis 26, 2026, 7:17 AM PT"
+      "Dec 26, 2026, 7:17 AM PT": "Dis 26, 2026, 7:17 AM PT",
+      "{a} GoFundMe (page, {d})": "{a} sa GoFundMe (pahina, {d})",
+      "{a} raised of {g} goal (page retrieved {d})": "{a} ang nalikom sa {g} na target (kinuha sa pahina noong {d})",
+      "About {k} donations (GoFundMe page, {d}; exact count {n})": "Humigit-kumulang {k} na donasyon (pahina ng GoFundMe, {d}; eksaktong bilang {n})"
     },
     "hi": {
       "Memorial portrait of Jacky Liang, 42, Brooklyn chef": "ब्रुकलिन के शेफ़ Jacky Liang, 42, का स्मृति-चित्र",
@@ -18652,7 +18670,10 @@
       "About 166K donations (GoFundMe page, Dec 26; exact count 166,206)": "लगभग 166K दान (GoFundMe पेज, 26 दिसंबर; सटीक संख्या 166,206)",
       "No public statement or action found as of Dec 26, 2026": "26 दिसंबर, 2026 तक कोई सार्वजनिक बयान या कार्रवाई नहीं मिली",
       "Dec 26, 2026, 7:53 AM PT": "26 दिसंबर, 2026, सुबह 7:53 PT",
-      "Dec 26, 2026, 7:17 AM PT": "26 दिसंबर, 2026, सुबह 7:17 PT"
+      "Dec 26, 2026, 7:17 AM PT": "26 दिसंबर, 2026, सुबह 7:17 PT",
+      "{a} GoFundMe (page, {d})": "GoFundMe {a} (पेज, {d})",
+      "{a} raised of {g} goal (page retrieved {d})": "{g} के लक्ष्य में से {a} एकत्र ({d} को पेज से प्राप्त)",
+      "About {k} donations (GoFundMe page, {d}; exact count {n})": "लगभग {k} दान (GoFundMe पेज, {d}; सटीक संख्या {n})"
     }
   },
   "dtPrefix": [

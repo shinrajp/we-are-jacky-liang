@@ -44,6 +44,14 @@ SKIP_FIELDS = {
 }
 URLISH = re.compile(r"^(https?:|data:|\./|/|#|assets/)")
 DATEISH = re.compile(r"^\d{4}-\d{2}-\d{2}")
+# Lines the page translates by itself, whatever the figures or dates are: the GoFundMe lines (DTM in
+# template.html) and "Dec 26, 2026, 7:53 AM PT" timestamps (dtDates). They need no dt entry.
+_D = r"[A-Z][a-z]{2} \d{1,2}"
+AUTO_TRANSLATED = re.compile(
+    r"^(?:\$[\d,]+ GoFundMe \(page, " + _D + r"\)"
+    r"|\$[\d,]+ raised of \$[\d.,]+[KMB]? goal \(page retrieved " + _D + r", \d{4}\)"
+    r"|About [\d.,]+[KM]? donations \(GoFundMe page, " + _D + r"; exact count [\d,]+\)"
+    r"|" + _D + r", \d{4}, \d{1,2}:\d{2} [AP]M PT)$")
 
 
 def collect(obj, key, out):
@@ -92,6 +100,9 @@ def main():
     skipped = 0
     for s, fields in found.items():
         if not a.all and fields and fields <= SKIP_FIELDS:
+            skipped += 1
+            continue
+        if not a.all and AUTO_TRANSLATED.match(s):
             skipped += 1
             continue
         miss = [l for l in langs if s not in (dt.get(l) or {}) and s not in keyed[l]]
