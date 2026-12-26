@@ -21,6 +21,18 @@
   "media_check_tier2": 1,
   "untranslated": [
     {
+      "text": "Jacky Liang’s family heading to China to tell his mom of the fatal subway beating",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
       "text": "Jacky Liang’s family traveling to China to break news to NYC subway beating victim’s mom",
       "missing_in": [
         "zh-Hant",
@@ -33,6 +45,6 @@
       ]
     }
   ],
-  "untranslated_count": 1,
-  "generated_at": "2026-12-25T19:46:42-08:00"
+  "untranslated_count": 2,
+  "generated_at": "2026-12-26T00:19:19-08:00"
 }
