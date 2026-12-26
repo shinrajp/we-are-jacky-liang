@@ -87,11 +87,11 @@ jobs:
             if [ -f "$f" ]; then git add "$f"; fi
           done
           git commit -m "Auto-refresh: mechanical feed update ($(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M PT'))"
-          # main may have moved during the run (a Daily update, the GoFundMe job, or a re-run of an older run).
+          # main may have moved during the run (e.g. a Daily update).
           # These files are regenerated every run, so on a conflict skip this push; the next run redoes it.
           if ! git pull --rebase --autostash origin "$GITHUB_REF_NAME"; then
             git rebase --abort || true
-            echo "::warning title=Update skipped::main changed during this run and the generated files conflict. Nothing was pushed; the next scheduled run regenerates them from the newest main. Don't re-run old runs."
+            echo "::warning title=Update skipped::main changed during this run and the generated files conflict. Nothing was pushed; the next run regenerates them from the newest main."
             exit 0
           fi
           git push

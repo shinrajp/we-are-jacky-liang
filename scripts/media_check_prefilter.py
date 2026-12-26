@@ -967,6 +967,7 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
         if withheld:
             stats[withheld] = stats.get(withheld, 0) + 1
             if write:
+                seen["urls"].pop(nu, None)   # an earlier "retry" entry holds the plain URL
                 seen["urls"][hk] = {"s": withheld, "at": now_iso()[:10]}
             continue
         if nu in known:
@@ -987,15 +988,17 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
                 seen["urls"][nu] = {"s": "dropped_unreachable" if tries >= 3 else "retry", "tries": tries}
             continue
         stats[status] = stats.get(status, 0) + 1
+        if pk and len([p for p in store["pending"] if p.get("status") == "pending_review"]) >= MAX_PENDING:
+            # review list is full: don't mark the link as seen, or its alert would be lost for good
+            stats["pending_cap_reached"] = stats.get("pending_cap_reached", 0) + 1
+            continue
         if write:
             if status.startswith("withheld"):
-                seen["urls"]["sha1:" + hashlib.sha1(nu.encode()).hexdigest()[:16]] = {"s": status, "at": now_iso()[:10]}
+                seen["urls"].pop(nu, None)   # an earlier "retry" entry holds the plain URL
+                seen["urls"][hk] = {"s": status, "at": now_iso()[:10]}
             else:
                 seen["urls"][nu] = {"s": status, "at": now_iso()[:10]}
         if pk:
-            if len([p for p in store["pending"] if p.get("status") == "pending_review"]) >= MAX_PENDING:
-                stats["pending_cap_reached"] = stats.get("pending_cap_reached", 0) + 1
-                continue
             pk["url"] = url
             store["pending"].append(pk)
             new_pending += 1
