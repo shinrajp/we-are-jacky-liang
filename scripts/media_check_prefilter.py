@@ -807,6 +807,21 @@ def resolve_gnews(url, title, bing_cache):
 
 
 # --------------------------------------------------------------------------- state files
+def purge_named_keys(seen):
+    """Replace any stored plain-text URL whose slug prints a minor's name, or that was withheld, with its hash."""
+    urls = seen.get("urls") or {}
+    n = 0
+    for k in list(urls):
+        if k.startswith("sha1:"):
+            continue
+        v = urls[k] or {}
+        if str(v.get("s", "")).startswith("withheld") or has_minor_name(urllib.parse.unquote(k).replace('-', ' ').replace('_', ' ')):
+            urls["sha1:" + hashlib.sha1(k.encode()).hexdigest()[:16]] = dict(v, s=v.get("s") if str(v.get("s", "")).startswith("withheld") else "withheld_minor_name")
+            del urls[k]
+            n += 1
+    return n
+
+
 def load_seen():
     s = read_json(SEEN_PATH, None)
     if not isinstance(s, dict) or not isinstance(s.get("urls"), dict):
@@ -914,10 +929,11 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
     """Pre-filter a list of candidate dicts {url,title,outlet,published}. Returns summary dict."""
     gt = load_ground_truth(d)
     seen = load_seen()
+    purged = purge_named_keys(seen)
     store = load_cands()
     known = known_checked_urls(d, gt)
     pending_urls = {norm_url(p.get("url")) for p in store["pending"]}
-    stats = {}
+    stats = {"purged_named_urls": purged} if purged else {}
     bing_cache = [None]
     pool = list(cands)
     if discover:
@@ -944,31 +960,24 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
         if hk in seen["urls"] or (nu in seen["urls"] and (seen["urls"][nu] or {}).get("s") != "retry") or nu in pending_urls:
             stats["already_seen"] = stats.get("already_seen", 0) + 1
             continue
+        # Privacy first: a withheld link is never stored as text, only as a hash (its slug may print a name).
+        slug_named = has_minor_name(urllib.parse.unquote(url).replace('-', ' ').replace('_', ' '))
+        withheld = ("withheld_minor_link" if nu in audit_flagged() else
+                    "withheld_minor_name" if (slug_named or has_minor_name(c.get("title", ""))) else None)
+        if withheld:
+            stats[withheld] = stats.get(withheld, 0) + 1
+            if write:
+                seen["urls"][hk] = {"s": withheld, "at": now_iso()[:10]}
+            continue
         if nu in known:
             stats["already_carded"] = stats.get("already_carded", 0) + 1
             if write:
                 seen["urls"][nu] = {"s": "already_carded"}
             continue
-        if nu in audit_flagged():
-            stats["withheld_minor_link"] = stats.get("withheld_minor_link", 0) + 1
-            if write:
-                seen["urls"][nu] = {"s": "withheld_minor_link"}
-            continue
-        if has_minor_name(c.get("title", "")):
-            stats["withheld_minor_name"] = stats.get("withheld_minor_name", 0) + 1
-            if write:
-                seen["urls"][nu] = {"s": "withheld_minor_name"}
-            continue
         if fetched >= max_fetch:
             stats["deferred_next_run"] = stats.get("deferred_next_run", 0) + 1
             continue
         fetched += 1
-        if has_minor_name(urllib.parse.unquote(url).replace('-', ' ').replace('_', ' ')):
-            # the URL slug itself prints a minor's name: do not store it anywhere
-            stats["withheld_minor_name"] = stats.get("withheld_minor_name", 0) + 1
-            if write:
-                seen["urls"]["sha1:" + hashlib.sha1(nu.encode()).hexdigest()[:16]] = {"s": "withheld_minor_name"}
-            continue
         status, pk, info = check_one(dict(c, url=url), gt, timeout, offline_dir)
         if status == "dropped_http" and info.get("http") is None:
             # transient network failure: retry next run (max 3 tries)
