@@ -22,6 +22,8 @@ The GitHub Actions (`auto-refresh.yml`, `gofundme-hourly.yml`) and the Cloudflar
 - Make edits with small scripts that change only what is needed, and check with `python3 scripts/build_index.py --check` instead of opening the output.
 - Don't open screenshots or render the page unless the change is visual.
 
+- Don't translate GoFundMe figure lines ("$12,972,403 raised of ...", "About 166K donations ...") or "Dec 26, 2026, 7:53 AM PT" timestamps. The page fills the current figures and dates into one saved sentence per language (`DTM` / `dtMoney` in `template.html`), so they stay translated after every hourly update. `missing_translations.py` no longer lists them. If the English wording in `auto_refresh.py` changes, update `DTM` and its three `dt` keys too.
+
 ## Daily rebuild command
 
 ```
