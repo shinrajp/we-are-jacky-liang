@@ -1,50 +1,12 @@
 {
-  "needs_review": true,
+  "needs_review": false,
   "count": 0,
-  "by_kind": {
-    "non_allowlisted_outlet": 1
-  },
-  "items": [
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 0,
-      "title": "Hartford community holds vigil in honor of Jacky Liang",
-      "outlet": "WTNH.com",
-      "published": "2026-12-24T17:52:50-08:00",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDZVZUxxNEcwaU0xY214UjlyT1FFamZOWF9rVlZjOU9iWHZ5U3QxMnFGZWkwRjhHUlF5X1BxcFN3MWJ1X29EOHREOTh3elhrMEphSnR4aF9OVW0wRjVORzVaMTlhVWNHVE5tdHZLT2wxaTdqVV9WNU05RWFzVHppenVZRjZnVHFNeUpncnJUV3BVVTl0QVE?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    }
-  ],
-  "fyi_only": true,
-  "media_check_pending": 1,
+  "by_kind": {},
+  "media_check_pending": 0,
   "media_check_tier1": 0,
-  "media_check_tier2": 1,
-  "untranslated": [
-    {
-      "text": "Jacky Liang’s family heading to China to tell his mom of the fatal subway beating",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    },
-    {
-      "text": "Jacky Liang’s family traveling to China to break news to NYC subway beating victim’s mom",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    }
-  ],
-  "untranslated_count": 2,
-  "generated_at": "2026-12-26T00:19:19-08:00"
+  "media_check_tier2": 0,
+  "items": [],
+  "untranslated": [],
+  "untranslated_count": 0,
+  "generated_at": "2026-12-26T07:53:38-08:00"
 }
