@@ -1,7 +1,27 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
- "updated_at": "2026-12-25T04:50:00-08:00",
- "pending": [],
+ "updated_at": "2026-12-25T19:46:40-08:00",
+ "pending": [
+  {
+   "outlet": "allhiphop.com",
+   "title": "Jacky Liang's Killing Draws $25 Million For Victim Support & Subway Safety",
+   "url": "https://allhiphop.com/news/jacky-liang-asian-american-safety-fund/",
+   "published": "2026-12-24",
+   "tier": "tier2_new_claim",
+   "matched_rules": [
+    "new_official_action"
+   ],
+   "lead_excerpt": "Jacky Liang's death leads to a $25 million safety fund and a separate federal proposal to protect New York commuters. Jacky Liang 's killing brought a $25 million private commitment to improve New York safety and a separate push for federal funds. The Asian American Foundation launched the fund Tuesday and named the Brooklyn Nets and New York Liberty Foundation among its backers.",
+   "claim_sentences": [
+    "The Asian American Foundation launched the fund Tuesday and named the Brooklyn Nets and New York Liberty Foundation among its backers."
+   ],
+   "audit_excerpt": [
+    "Two boys face murder charges in separate proceedings, while a 15-year-old girl charged with misdemeanors was released to her mother under supervision."
+   ],
+   "status": "pending_review",
+   "via": "bing_news"
+  }
+ ],
  "withheld": [
   {
    "outlet": "nypost.com",
@@ -36,6 +56,12 @@
   {
    "outlet": "nypost.com",
    "published": "2026-12-24",
+   "reason": "withheld_minor_name",
+   "note": "URL not stored (minor privacy rule)"
+  },
+  {
+   "outlet": "yahoo.com",
+   "published": "2026-12-07",
    "reason": "withheld_minor_name",
    "note": "URL not stored (minor privacy rule)"
   }

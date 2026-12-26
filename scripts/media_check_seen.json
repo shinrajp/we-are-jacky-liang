@@ -1268,6 +1268,30 @@
   "https://themarshallproject.org/records/24999-jie-cai-liang": {
    "s": "dropped_http",
    "at": "2026-12-25"
+  },
+  "https://nydailynews.com/2026/12/25/jacky-liangs-family-break-news-death-mom-in-china": {
+   "s": "skipped_clean",
+   "at": "2026-12-25"
+  },
+  "https://allhiphop.com/news/jacky-liang-asian-american-safety-fund": {
+   "s": "tier2_new_claim",
+   "at": "2026-12-25"
+  },
+  "https://upi.com/Top_News/US/2026/12/18/jacky-liang-funeral/6471797603744": {
+   "s": "dropped_http",
+   "at": "2026-12-25"
+  },
+  "https://factcheck.afp.com/doc.afp.com.E2JG99K": {
+   "s": "dropped_http",
+   "at": "2026-12-25"
+  },
+  "https://brooklyn.news12.com/2026/12/12/nationwide-rallies-held-in-honor-of-jacky-jie-cai-liang/zbpTYgAoXqTxXommCvH58": {
+   "s": "skipped_clean",
+   "at": "2026-12-25"
+  },
+  "sha1:48424235e86f4664": {
+   "s": "withheld_minor_name",
+   "at": "2026-12-25"
   }
  }
 }

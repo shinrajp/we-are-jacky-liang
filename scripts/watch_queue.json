@@ -1,5 +1,16 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-25T07:56:00-08:00",
-  "items": []
+  "updated_at": "2026-12-25T19:46:42-08:00",
+  "items": [
+    {
+      "category": "news_non_allowlisted",
+      "title": "Hartford community holds vigil in honor of Jacky Liang",
+      "outlet": "WTNH.com",
+      "published": "2026-12-24T17:52:50-08:00",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDZVZUxxNEcwaU0xY214UjlyT1FFamZOWF9rVlZjOU9iWHZ5U3QxMnFGZWkwRjhHUlF5X1BxcFN3MWJ1X29EOHREOTh3elhrMEphSnR4aF9OVW0wRjVORzVaMTlhVWNHVE5tdHZLT2wxaTdqVV9WNU05RWFzVHppenVZRjZnVHFNeUpncnJUV3BVVTl0QVE?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-25T19:45:37-08:00",
+      "review_status": "pending_editorial_review"
+    }
+  ]
 }
