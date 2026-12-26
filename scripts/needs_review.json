@@ -1,12 +1,62 @@
 {
-  "needs_review": false,
+  "needs_review": true,
   "count": 0,
-  "by_kind": {},
+  "by_kind": {
+    "non_allowlisted_outlet": 1
+  },
+  "items": [
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 0,
+      "title": "Jacky Liang Day",
+      "outlet": "LAist",
+      "published": "2026-12-25T16:53:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlNGZHdSaF9USk1ab251M250T1VNRGpvcXl0R2VhdmJTcmFISUlGYk5QYXotcVluYmJqeWlqTDBpSzg0X3E3czdtUW4xYTVtUm9RNXh6c0dOVFlKUzBOVlVNS055eXNHWGtNSXZQQUcxQVRRa1BpcDVmRzNTdEhXSUt5UWxkNUVrZUlQbVJYYzlRZHpITmFWZ2JhNVJNcHVQeHNlNE9UbmlOTzd5M3JfTw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    }
+  ],
+  "fyi_only": true,
   "media_check_pending": 0,
   "media_check_tier1": 0,
   "media_check_tier2": 0,
-  "items": [],
-  "untranslated": [],
-  "untranslated_count": 0,
-  "generated_at": "2026-12-26T07:53:38-08:00"
+  "untranslated": [
+    {
+      "text": "Incoming Dem socialist slammed for appearing to criticize police after Jacky Liang's death",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "Jacky Liang's family to travel to China to tell his mother of his death: Cousin",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
+    {
+      "text": "NYC councilman demands DOE discipline overhaul after Jacky Liang subway-stomping murder",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    }
+  ],
+  "untranslated_count": 3,
+  "generated_at": "2026-12-26T13:13:56-08:00"
 }

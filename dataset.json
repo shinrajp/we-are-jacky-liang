@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-26T11:43:22-08:00",
+  "last_updated": "2026-12-26T13:13:54-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-26T11:43:22-08:00",
-    "last_updated_display": "Dec 26, 2026, 11:43 AM PT",
+    "last_updated": "2026-12-26T13:13:54-08:00",
+    "last_updated_display": "Dec 26, 2026, 1:13 PM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -22,14 +22,14 @@
       "Boston Dec 12 confrontation (@choeshow): social video only; not reported by Boston Globe/CBS/NBC Boston or police as of Dec 13 12:30 AM PT.",
       "Caltrain Dec 10 incident (@Olivershao): victim-reported; no police agency or local-news confirmation found as of Dec 13 12:30 AM PT."
     ],
-    "news_rss_cutoff": "2026-12-25T12:18:20-08:00"
+    "news_rss_cutoff": "2026-12-26T01:12:54-08:00"
   },
   "key_metrics": [
     {
       "id": "fundraiser",
       "title": "Family fundraiser",
       "display": "$12.97M",
-      "value": 12972403,
+      "value": 12972753,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -44,7 +44,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~166K",
-      "value": 166219,
+      "value": 166222,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -2537,9 +2537,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 12972403,
+          "value": 12972753,
           "unit": "USD",
-          "label": "$12,972,403 GoFundMe (page, Dec 26)",
+          "label": "$12,972,753 GoFundMe (page, Dec 26)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3464,9 +3464,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 12972403,
+      "value": 12972753,
       "unit": "USD",
-      "label": "$12,972,403 raised of $11.1M goal (page retrieved Dec 26, 2026)",
+      "label": "$12,972,753 raised of $11.1M goal (page retrieved Dec 26, 2026)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3486,9 +3486,9 @@
       ]
     },
     "donations": {
-      "value": 166219,
+      "value": 166222,
       "unit": "donations",
-      "label": "About 166K donations (GoFundMe page, Dec 26; exact count 166,219)",
+      "label": "About 166K donations (GoFundMe page, Dec 26; exact count 166,222)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3736,6 +3736,39 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2026-12-26",
+      "outlet": "Fox News",
+      "headline": "Incoming Dem socialist slammed for appearing to criticize police after Jacky Liang's death",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc1hHSGE1cldSWVNsbjZwb01nbkZwb1lQay1BSVZieDRHekgxMnlWLXg2b2tDb0oxQWZVekEyWllva2kyeUdieFdMZ2JxeVFMMmstOVE0VC01dkxoa1hUN0hybm5pU0FTNkstbXN4clE3MzRibDhxczhySkdjX1NfdmIyQnJzVEZHa1RUUXF1aHNzN3d5X05VdDZ4c01ncEk3bVV1SnJXUkHSAa4BQVVfeXFMTnRONXRjZ0JQVWdkbFBDNmtXM2UxU2ttM0EyWGhpN2F5S0FPVHJacGVSZUhjQ0pJWUJ2anUtMkM5MDZCX0ZhbGgxSmw0LUdhVTB0VFBER0ZwSUkxbk9vUEJJcnN1dWFqeVd3Wm9nZVBIVGFhM2tQX1lsdGxTMUlVOHpLdjJiYlRTX3JnQUlOa1dKcnN0bE9QQVAyY3RHOEtzNkpGSzYzRklXSGUxclNB?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-26T13:12:54-08:00"
+    },
+    {
+      "date": "2026-12-26",
+      "outlet": "Fox News",
+      "headline": "Jacky Liang's family to travel to China to tell his mother of his death: Cousin",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWZoNFd6R1ItSjM0eU9pM1Z4NHNSNUk2NHpJMlNka2pSUFhPQ3I3eGlLZFd5YUNpLWFRY3VRV2ozNV96RnBjM2lncl9obC1rYXpaOWtFVVdGdmZJVEEwR3NMdTRDM1JJZXFqTzVBLWxoSGxWOHBTUXFIN3NMVU1MUV9neHV6dWdzNEhPUG5SZkd6Vlg4b2g40gGcAUFVX3lxTE0tYm92Zjc5YUNYOEJVLW5Gek43aW1SNTZ4RVZUUzdwQWQ5RkViSDNEajFaT2UwbTZIRUV2aWhBc3o5aldzQXlIbzk0akNZYm5EZ2EzZkl3V0tZcTR6LW96LWlmU0d6dXZlbmJoNzdMVDZjdGlfdFpUWkNxdWFVZ296V2h1a3JPWHdzbHoxX2VwR05mdWlmVkFDbjVCLQ?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-26T13:12:54-08:00"
+    },
+    {
+      "date": "2026-12-26",
+      "outlet": "New York Post",
+      "headline": "NYC councilman demands DOE discipline overhaul after Jacky Liang subway-stomping murder",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Officials",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTjl5R3VCNzFMM3lpZlFMTWtibHFBRV9NdzRvbHVyZzZ4RHpsUlpHeW43bUhiUGtqZVVpd2F5LWoxOTV0OUpJbDI1SXhfZWlUOHFYVDRPajR1RHowWHZESU9HS1dGQ3F2enRDR2g1aENiTlZHQ0tJWkMwbThQNllTTFpEYm9ScWFNM0YzcGZabE5wX29DU0RXeWtGbk84Wkw3dE1TTW05Q2p1eU9lOGhTX3ZkWl85TFBkS3lxQkdKZDE1MDll?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2026-12-26T13:12:54-08:00"
+    },
     {
       "date": "2026-12-25",
       "outlet": "The Seattle Times",
