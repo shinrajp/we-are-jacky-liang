@@ -1304,6 +1304,18 @@
   "https://yahoo.com/news/videos/surveillance-video-shows-confrontation-led-232140540.html": {
    "s": "skipped_clean",
    "at": "2026-12-26"
+  },
+  "https://nypost.com/2026/12/19/us-news/jacky-liang-murder-suspect-naizaya-gaddists-violent-criminal-history-dates-back-to-when-he-was-9": {
+   "s": "skipped_clean",
+   "at": "2026-12-26"
+  },
+  "https://timesofindia.indiatimes.com/world/us/jacky-liang-should-be-alive-today-mamdani-apologises-over-delayed-response-to-asian-mans-death/articleshow/136625764.cms": {
+   "s": "dropped_http",
+   "at": "2026-12-26"
+  },
+  "https://yahoo.com/news/videos/charges-could-change-jie-cai-170458325.html": {
+   "s": "skipped_clean",
+   "at": "2026-12-26"
   }
  }
 }
