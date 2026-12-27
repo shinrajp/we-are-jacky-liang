@@ -22,7 +22,7 @@ for(const L of LANGS){
  await send('Page.navigate',{url:'about:blank'});await sleep(200);
  errs=[];await send('Page.navigate',{url:'file://'+file+'?lang='+L});await sleep(2500);
  // A page whose own script fails, or that draws nothing, must not be published.
- const drawn=await ev('["updated","tl-body","nf-list"].filter(i=>{const e=document.getElementById(i);return e&&e.textContent.trim()}).length+"|"+document.documentElement.lang+"|"+document.querySelectorAll(".err").length+"|"+(document.querySelectorAll("a.src").length>=100?"full":"empty")');
+ const drawn=await ev('["updated","tl-body","nf-list"].filter(i=>{const e=document.getElementById(i);return e&&e.textContent.trim()}).length+"|"+document.documentElement.lang+"|"+document.querySelectorAll(".err").length+"|"+(document.querySelectorAll("a.src").length>=100&&["case_timeline","latest_news_feed","fact_check_rebuttals","elected_officials"].every(k=>(window.JLSite.state().D[k]||[]).length)?"full":"empty")');
  await ev('[...document.querySelectorAll("button[data-ampall]")].forEach(b=>b.click())');await sleep(600);
  await ev('document.querySelectorAll("details").forEach(d=>d.open=true)');await sleep(400);
  // d1214k: tabbed layout shows one tab at a time; reveal every page tab panel (and both Officials sub-views) and every story card before scanning.
