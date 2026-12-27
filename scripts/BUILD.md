@@ -26,6 +26,10 @@ The GitHub Actions (`auto-refresh.yml`, `gofundme-hourly.yml`) and the Cloudflar
 
 - Don't translate amounts on their own, whatever their size ("$12.97M", "~166K", "$2B", "$1.5T", "$25 million", "$12,330,498", "$0"). The page converts them into each language's units after translation (one table row per language: `AMT` in `template.html`): 1,297万美元, 1,297만 달러, 12,97 triệu USD, $12.97 milyon, 1.297 करोड़ डॉलर. Quotes, original headlines and source names are left as published. Inside a translated sentence, either form works.
 
+## Publishing
+
+`.github/workflows/build-page.yml` rebuilds and publishes `index.html` whenever a change to `template.html`, `translations.json` or `dataset.json` is merged or pushed to `main`. Both update workflows also rebuild it on every run. Pull requests can therefore leave `index.html` out, which avoids merge conflicts.
+
 ## Daily rebuild command
 
 ```
