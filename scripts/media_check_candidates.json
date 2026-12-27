@@ -1,7 +1,28 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
- "updated_at": "2026-12-27T04:21:23-08:00",
- "pending": [],
+ "updated_at": "2026-12-27T13:41:56-08:00",
+ "pending": [
+  {
+   "outlet": "bushwickdaily.com",
+   "title": "Mamdani Taps $2M for Anti-Hate Ads After Subway Killing",
+   "url": "https://bushwickdaily.com/politics/mamdani-taps-2-million-for-nyc-anti-hate-ad-campaign-after-jacky-liang-killing/",
+   "published": "2026-12-24",
+   "tier": "tier2_new_claim",
+   "matched_rules": [
+    "new_money_figure:$1,304,959"
+   ],
+   "lead_excerpt": "Mayor Zohran Mamdani's administration is putting $2 million toward a citywide public awareness campaign against hate crimes and bias incidents, moving to hire outside vendors weeks after the fatal subway platform beating of chef Jacky Liang in Brooklyn and amid a double-digit rise in confirmed bias crimes citywide. The Mayor's Office of Criminal Justice issued a procurement solicitation on behalf of the Office for the Prevention of Hate Crimes, including Solicitation No...",
+   "claim_sentences": [
+    "Eighteen defendants face felony grand larceny and conspiracy charges for allegedly draining $1,304,959.83 from 16 Summer Youth Employment..."
+   ],
+   "audit_excerpt": [
+    "Mayor Zohran Mamdani's administration is putting $2 million toward a citywide public awareness campaign against hate crimes and bias incidents, moving to hire outside vendors weeks after the fatal subway platform beating of chef Jacky Liang in Brooklyn and amid a double-digit rise in confirmed ...",
+    "The Mayor's Office of Criminal Justice issued a procurement solicitation on behalf of the Office for the Prevention of Hate Crimes, including Solicitation No..."
+   ],
+   "status": "pending_review",
+   "via": "bing_news"
+  }
+ ],
  "withheld": [
   {
    "outlet": "nypost.com",
