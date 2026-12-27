@@ -30,6 +30,15 @@ The GitHub Actions (`auto-refresh.yml`, `gofundme-hourly.yml`) and the Cloudflar
 
 `.github/workflows/build-page.yml` rebuilds and publishes `index.html` whenever a change to `template.html`, `translations.json` or `dataset.json` is merged or pushed to `main`. Both update workflows also rebuild it on every run. Pull requests can therefore leave `index.html` out, which avoids merge conflicts.
 
+## Content rules (from the Dec 26 review)
+
+- **Children in Family Court:** never give a name, town, school, program or facility name, or anything else that could identify them. Write "home confinement with a parent", nothing more specific. Use only `assets/timeline-nov25.jpg` (faces hidden) for the attack.
+- **Allegations:** write "prosecutors allege" or "police say" until a court has decided. An arrest is not a conviction.
+- **After a court date passes,** replace "UPCOMING" with what happened, and update the story slides (`story_deck`), `accused_tab`, `judicial_proceedings` and the timeline together. "Next court dates" in "Who's handling the case" comes from `next_hearing`.
+- **Officials' totals** are counted from `elected_officials`. Don't edit totals by hand; `party_action_breakdown.table` is no longer shown.
+- **Bills:** set `ended` on a bill in `juvenile_law_reform.jackys_law.bills` when it dies, and say in plain words what happened. When a new bill is introduced, also update `takeaway.body`, `v3.kpi.bills` and story slide 6.
+- No working notes ("re-check daily", "parent brief") in text that readers see.
+
 ## Daily rebuild command
 
 ```
