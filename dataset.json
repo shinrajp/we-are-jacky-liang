@@ -1459,10 +1459,10 @@
         "prior_offense_reports": [
           {
             "id": "prior-assault-may-2026",
-            "type": "prior_arrest_and_school_suspension",
-            "incident_date": "2026-05-26",
-            "location": "Brighton Beach, Brooklyn (sidewalk outside a school)",
-            "summary": "Court disclosures reported by FOX 5 (Dec 8) say the 13-year-old accused already has two other open cases; in one, he is accused of violently attacking a classmate and breaking her nose. The victim (a minor) is not identified.",
+            "type": "prior_arrest",
+            "incident_date": "2026-05",
+            "location": "",
+            "summary": "One of two other open cases described in court, as reported by FOX 5 (Dec 8): he is accused of assaulting a classmate.",
             "reported_as": "alleged; juvenile records are sealed — details come from court disclosures reported by FOX 5",
             "sources": [
               {
@@ -2388,7 +2388,7 @@
     }
   },
   "blm_comparison": {
-    "window_note": "Jacky Liang figures cover Nov 25–Dec 12, 2026 (≈17 days; one coordinated day of action). 2020 George Floyd/BLM figures cover late May through summer 2020 (weeks to months) and use different methods (event databases, polls, journalist tallies). Compare scale with caution.",
+    "window_note": "Jacky Liang rally figures cover Nov 25–Dec 12, 2026 (about 17 days, with one coordinated day of action); fundraising is updated daily. 2020 George Floyd/BLM figures cover late May through summer 2020 (weeks to months) and use different methods (event databases, polls, journalist tallies). Compare scale with caution.",
     "metrics": [
       {
         "metric": "US cities/towns with protests",
@@ -9006,7 +9006,7 @@
   },
   "rehab_debate": {
     "title": "Can he be rehabilitated? An open debate",
-    "lead": "The 13-year-old accused was 12 at the time, so his case is in Family Court: the initial placement is capped at 18 months and can be extended a year at a time, up to age 21.",
+    "lead": "The 13-year-old accused was 12 at the time, so his case is in Family Court. Placement starts at up to 18 months. It can be extended a year at a time to age 18, or up to 21 only if he agrees.",
     "lead_sources": [
       {
         "source_name": "NY Family Court Act § 353.3 (FindLaw)",
@@ -9635,7 +9635,7 @@
   ],
   "accused_tab": {
     "top": "All three are accused, not convicted, and presumed innocent.",
-    "summary": "An arrest is not a conviction. The outcomes of the 17-year-old's earlier cases are not public.",
+    "summary": "An arrest or accusation is not a conviction.",
     "cards": [
       {
         "id": "gaddist",
