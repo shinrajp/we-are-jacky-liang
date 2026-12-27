@@ -1892,15 +1892,17 @@ function maskProfanityDom(){
    Quotes, original headlines and source names keep the form they were published in. */
 var AMT_RE=/(US)?(\$)?(\d[\d.,]*)([KMB])(?![A-Za-z0-9])/g;
 function amtNum(v,d){return new Intl.NumberFormat(LOC[LANG]||'en-US',{maximumFractionDigits:d==null?3:d}).format(Number(v.toPrecision(12)))}
-function amtWords(n,usd){var u=null,k;
- if(LANG==='zh-Hans'||LANG==='zh-Hant'||LANG==='ja'||LANG==='ko'){k={'zh-Hans':['万','亿','美元'],'zh-Hant':['萬','億','美元'],ja:['万','億','ドル'],ko:['만','억',' 달러']}[LANG];
-  return (n>=1e8?amtNum(n/1e8)+k[1]:n>=1e4?amtNum(n/1e4)+k[0]:amtNum(n))+(usd?k[2]:'')}
- if(LANG==='hi')return (n>=1e9?amtNum(n/1e9)+' अरब':n>=1e7?amtNum(n/1e7)+' करोड़':n>=1e5?amtNum(n/1e5)+' लाख':amtNum(n))+(usd?' डॉलर':'');
- if(LANG==='vi')return (n>=1e9?amtNum(n/1e9)+' tỷ':n>=1e6?amtNum(n/1e6)+' triệu':amtNum(n))+(usd?' USD':'');
- if(LANG==='tl')return (usd?'$':'')+(n>=1e9?amtNum(n/1e9)+' bilyon':n>=1e6?amtNum(n/1e6)+' milyon':amtNum(n));
- return null}
-function amtFull(v){var n=Number(v.replace(/[$,]/g,''));if(!isFinite(n))return v;var t=amtNum(n);if(v.charAt(0)!=='$')return t;
- return LANG==='tl'?'$'+t:t+({'zh-Hans':'美元','zh-Hant':'美元',ja:'ドル',ko:'달러',vi:' USD',hi:' डॉलर'}[LANG]||'')}
+/* One row per language: [units, largest first], text before and after a dollar amount. */
+var AMT={
+ 'zh-Hant':[[[1e8,'億'],[1e4,'萬']],'','美元'],
+ 'zh-Hans':[[[1e8,'亿'],[1e4,'万']],'','美元'],
+ ja:[[[1e8,'億'],[1e4,'万']],'','ドル'],
+ ko:[[[1e8,'억 '],[1e4,'만 ']],'','달러'],
+ vi:[[[1e9,' tỷ'],[1e6,' triệu']],'',' USD'],
+ tl:[[[1e9,' bilyon'],[1e6,' milyon']],'$',''],
+ hi:[[[1e9,' अरब'],[1e7,' करोड़'],[1e5,' लाख']],'',' डॉलर']};
+function amtWords(n,usd,full){var a=AMT[LANG];if(!a)return null;var u=full?null:a[0].filter(function(x){return n>=x[0]})[0],t=u?amtNum(n/u[0])+u[1]:amtNum(n);return usd?a[1]+t+a[2]:t.trim()}
+function amtFull(v){var n=Number(v.replace(/[$,]/g,'')),r=isFinite(n)?amtWords(n,v.charAt(0)==='$',true):null;return r==null?v:r}
 function amtLoc(s){if(LANG==='en'||!/\d[KMB]/.test(s))return s;return s.replace(AMT_RE,function(all,us,d,num,suf,at,str){
   if(!d&&/[A-Za-z0-9$§#@_\/.-]/.test(str.charAt(at-1)))return all;
   num=/,\d{1,2}$/.test(num)?num.replace(',','.'):num.replace(/,/g,'');var n=Number(num)*({K:1e3,M:1e6,B:1e9}[suf]);if(!isFinite(n)||!n)return all;
