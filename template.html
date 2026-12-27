@@ -1011,7 +1011,7 @@ function verKey(lv,c){lv=String(lv||'');if(c==='v-conf')return 'ver.conf';if(/lo
 function normLang(x){x=String(x||'').trim().toLowerCase().replace(/_/g,'-');if(!x)return null;
  var M={'en':'en','en-us':'en','en-gb':'en','zh-hans':'zh-Hans','zh-cn':'zh-Hans','zh-sg':'zh-Hans','zh':'zh-Hans','zh-hans-cn':'zh-Hans','zh-hant':'zh-Hant','zh-tw':'zh-Hant','zh-hk':'zh-Hant','zh-mo':'zh-Hant','zh-hant-tw':'zh-Hant','ko':'ko','ko-kr':'ko','ja':'ja','ja-jp':'ja','jp':'ja','vi':'vi','vi-vn':'vi','tl':'tl','fil':'tl','tl-ph':'tl','fil-ph':'tl','hi':'hi','hi-in':'hi'};return M[x]||null}
 function applyStatic(){document.documentElement.lang=LANG;
- var si=$('#silence-intro');if(si){if(!si.dataset.en)si.dataset.en=si.textContent;si.textContent=si.dataset.en} /* translated in place later: start from English on every switch */
+ $$('#silence-intro,#priors-link a').forEach(function(e){if(!e.dataset.en)e.dataset.en=e.textContent;e.textContent=e.dataset.en}); /* translated in place later: start from English on every switch */
  $$('[data-i18n]').forEach(function(el){el.textContent=tt(el.getAttribute('data-i18n'))});
  $$('[data-i18n-title]').forEach(function(el){el.title=tt(el.getAttribute('data-i18n-title'))});
  $$('[data-i18n-aria]').forEach(function(el){el.setAttribute('aria-label',tt(el.getAttribute('data-i18n-aria')))});

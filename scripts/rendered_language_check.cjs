@@ -22,7 +22,7 @@ for(const L of LANGS){
  await send('Page.navigate',{url:'about:blank'});await sleep(200);
  errs=[];await send('Page.navigate',{url:'file://'+file+'?lang='+L});await sleep(2500);
  // A page whose own script fails, or that draws nothing, must not be published.
- const drawn=await ev('["updated","tl-body","nf-list"].filter(i=>{const e=document.getElementById(i);return e&&e.textContent.trim()}).length+"|"+document.documentElement.lang+"|"+document.querySelectorAll(".err").length');
+ const drawn=await ev('["updated","tl-body","nf-list"].filter(i=>{const e=document.getElementById(i);return e&&e.textContent.trim()}).length+"|"+document.documentElement.lang+"|"+document.querySelectorAll(".err").length+"|"+(document.querySelectorAll("a.src").length>=100?"full":"empty")');
  await ev('[...document.querySelectorAll("button[data-ampall]")].forEach(b=>b.click())');await sleep(600);
  await ev('document.querySelectorAll("details").forEach(d=>d.open=true)');await sleep(400);
  // d1214k: tabbed layout shows one tab at a time; reveal every page tab panel (and both Officials sub-views) and every story card before scanning.
@@ -41,7 +41,7 @@ for(const L of LANGS){
  const res=await ev(expr.replace('SLURS',JSON.stringify(SLUR)));
  let o;try{o=JSON.parse(res)}catch(e){o={error:res}}
  if(errs.length)o.scriptErrors=errs.slice(0,3);
- if(drawn!=='3|'+L+'|0')o.notDrawn=drawn;
+ if(drawn!=='3|'+L+'|0|full')o.notDrawn=drawn;
  const fail=o.error||o.scriptErrors||o.notDrawn||o.profanity||o.slur||o.attrs;
  if(fail)bad++;
  console.log('rendered_language_check: '+L+' '+(fail?'FAIL ':'OK ')+JSON.stringify(o));
