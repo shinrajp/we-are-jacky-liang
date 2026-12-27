@@ -54,10 +54,10 @@
     }
   ],
   "fyi_only": false,
-  "media_check_pending": 0,
+  "media_check_pending": 1,
   "media_check_tier1": 0,
-  "media_check_tier2": 0,
+  "media_check_tier2": 1,
   "untranslated": [],
   "untranslated_count": 0,
-  "generated_at": "2026-12-26T19:00:08-08:00"
+  "generated_at": "2026-12-26T19:20:46-08:00"
 }

@@ -1,7 +1,30 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
- "updated_at": "2026-12-26T19:12:05-08:00",
- "pending": [],
+ "updated_at": "2026-12-26T19:20:45-08:00",
+ "pending": [
+  {
+   "outlet": "bushwickdaily.com",
+   "title": "Flushing coalition launches $1 hate-crime fund for victims",
+   "url": "https://bushwickdaily.com/news/flushing-coalition-launches-one-person-one-dollar-hate-crime-fund-after-jacky-liang-killing/",
+   "published": "2026-12-26",
+   "tier": "tier2_new_claim",
+   "matched_rules": [
+    "new_money_figure:$5.8million",
+    "new_official_action"
+   ],
+   "lead_excerpt": "A coalition of Asian American legal, business and civic groups gathered in Flushing on December 12 to launch the National Asian American Alliance Against Hate and Violence, collecting more than $3,000 in cash and several thousand dollars in checks on the spot for a new \"One Person, One Dollar\" victim assistance fund. The launch at Oscar Hall inside Royal Queen Restaurant coincided with vigils in more than 80 U.S. cities honoring Jacky Jiecai Liang, a 42-year-old Chinese American chef fatally attacked at...",
+   "claim_sentences": [
+    "New York City Council Member Sandra Ung announced $5.8 million in fiscal year 2027 budget funding for Queens...",
+    "Flushing coalition launches $1 hate-crime fund for victims"
+   ],
+   "audit_excerpt": [
+    "Flushing coalition launches 'One Person, One Dollar' hate-crime fund after Jacky Liang killing \"",
+    "Flushing coalition launches 'One Person, One Dollar' hate-crime fund after Jacky Liang killing"
+   ],
+   "status": "pending_review",
+   "via": "bing_news"
+  }
+ ],
  "withheld": [
   {
    "outlet": "nypost.com",
