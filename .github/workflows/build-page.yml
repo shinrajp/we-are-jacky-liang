@@ -1,0 +1,57 @@
+# Publishes merged changes: rebuilds index.html from template.html + translations.json + dataset.json. No AI.
+# Pull requests can leave index.html out, which avoids merge conflicts with the automatic updates.
+# Commits made by the workflows themselves don't trigger this one, so it can't loop.
+name: Build page after merge
+
+on:
+  push:
+    branches: [main]
+    paths: [template.html, translations.json, dataset.json, scripts/build_index.py, .github/workflows/build-page.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-refresh-tracker
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Rebuild index.html
+        run: python3 scripts/build_index.py
+
+      - name: Check published files for minors' names (counts only, never prints a name)
+        env:
+          MINOR_NAME_BLOCKLIST: ${{ secrets.MINOR_NAME_BLOCKLIST }}
+          ADULT_COURT_DEFENDANT_NAMES: ${{ secrets.ADULT_COURT_DEFENDANT_NAMES }}
+        run: python3 scripts/name_leak_check.py
+
+      - name: Commit and push if anything changed
+        run: |
+          if git diff --quiet -- index.html template.html; then
+            echo "Page is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html template.html
+          git commit -m "Build page ($(TZ=America/Los_Angeles date '+%Y-%m-%d %H:%M PT'))"
+          if ! git pull --rebase --autostash origin "$GITHUB_REF_NAME"; then
+            git rebase --abort || true
+            echo "::warning title=Build skipped::main changed during this run; the next update rebuilds the page."
+            exit 0
+          fi
+          git push

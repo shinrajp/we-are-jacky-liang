@@ -66,6 +66,7 @@ STATE_TERMS = tuple(w[::-1] for w in ("tucitcennoc", "drofmats"))  # reversed: t
 
 MAX_FETCH_PER_RUN = 25
 MAX_PENDING = 30
+MAX_DEFERRED = 60
 PACKET_MAX_BYTES = 3200
 
 
@@ -837,6 +838,8 @@ def load_cands():
                        "Written by the free GitHub Action; reviewed with scripts/ground_truth_facts.json.",
              "updated_at": "", "pending": [], "withheld": []}
     c.setdefault("withheld", [])
+    if not isinstance(c.get("deferred"), list):
+        c["deferred"] = []   # links to look at again next run (feeds only report a story once)
     return c
 
 
@@ -935,7 +938,17 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
     pending_urls = {norm_url(p.get("url")) for p in store["pending"]}
     stats = {"purged_named_urls": purged} if purged else {}
     bing_cache = [None]
-    pool = list(cands)
+    waiting = [c for c in store["deferred"] if isinstance(c, dict)]
+    store["deferred"] = []
+
+    def defer(c, url):
+        if len(store["deferred"]) < MAX_DEFERRED:
+            store["deferred"].append({"url": url, "title": scrub(c.get("title") or ""), "outlet": c.get("outlet") or "",
+                                      "published": c.get("published") or "", "via": c.get("via") or ""})
+        else:
+            stats["deferred_list_full"] = stats.get("deferred_list_full", 0) + 1
+
+    pool = list(cands) + waiting
     if discover:
         pool += bing_discover(timeout)
     fetched = 0
@@ -977,6 +990,7 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
             continue
         if fetched >= max_fetch:
             stats["deferred_next_run"] = stats.get("deferred_next_run", 0) + 1
+            defer(c, url)
             continue
         fetched += 1
         status, pk, info = check_one(dict(c, url=url), gt, timeout, offline_dir)
@@ -986,11 +1000,14 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
             stats["fetch_error"] = stats.get("fetch_error", 0) + 1
             if write:
                 seen["urls"][nu] = {"s": "dropped_unreachable" if tries >= 3 else "retry", "tries": tries}
+            if tries < 3:
+                defer(c, url)
             continue
         stats[status] = stats.get(status, 0) + 1
         if pk and len([p for p in store["pending"] if p.get("status") == "pending_review"]) >= MAX_PENDING:
             # review list is full: don't mark the link as seen, or its alert would be lost for good
             stats["pending_cap_reached"] = stats.get("pending_cap_reached", 0) + 1
+            defer(c, url)
             continue
         if write:
             if status.startswith("withheld"):
@@ -1008,7 +1025,7 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
         time.sleep(0.3 if offline_dir is None else 0)
     counts = pending_counts(store)
     if write:
-        if new_pending or stats:
+        if new_pending or stats or waiting:
             store["updated_at"] = now_iso()
             write_json(CAND_PATH, store)
             write_json(SEEN_PATH, seen)

@@ -40,7 +40,6 @@ jobs:
         env:
           MINOR_NAME_BLOCKLIST: ${{ secrets.MINOR_NAME_BLOCKLIST }}
           ADULT_COURT_DEFENDANT_NAMES: ${{ secrets.ADULT_COURT_DEFENDANT_NAMES }}
-          SKIP_RENDERED_CHECK: '1'
         run: python3 scripts/name_leak_check.py
 
       - name: Commit and push if anything changed

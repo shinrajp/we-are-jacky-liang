@@ -36,6 +36,7 @@
 /.github/workflows/*
 !/.github/workflows/auto-refresh.yml
 !/.github/workflows/gofundme-hourly.yml
+!/.github/workflows/build-page.yml
 
 # Never track the private minor-name blocklist, even if rules change.
 **/minor_name_blocklist.txt

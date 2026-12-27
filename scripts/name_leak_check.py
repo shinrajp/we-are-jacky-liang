@@ -22,6 +22,9 @@ FILES = ["dataset.json", "translations.json", "template.html", "index.html",
 def main():
     cfg = news_guard.load_allowlist(ROOT)
     block, adult = news_guard.load_name_lists(ROOT)
+    if not block and os.environ.get("GITHUB_ACTIONS") == "true":
+        print("name_leak_check: FAILED - the MINOR_NAME_BLOCKLIST secret is missing or empty, so nothing can be published.")
+        return 1
     if not block:
         print("name_leak_check: no blocklist configured; nothing to check.")
         return 0
