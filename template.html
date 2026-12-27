@@ -1891,7 +1891,10 @@ function maskProfanityDom(){
 /* Amounts of any size in each language's own units, computed in the browser: no translation entry and no AI needed.
    Handles $12.97M, ~166.2K, $2B, $1.5T, "$25 million", "50 million" and plain dollars ($12,330,498, $0).
    Quotes, original headlines and source names keep the form they were published in. */
-var AMT_RE=/(US)?(\$)?(\d(?:[\d.,]*\d)?)(?:\s?(thousand|million|billion|trillion|mn|bn|[kmbt])(?![A-Za-z0-9]))?/gi,AMT_ANY=/\$\d|\d\s?(?:thousand|million|billion|trillion|mn|bn|[KMB])(?![A-Za-z0-9])/i;
+var AMT_N='\\d(?:[\\d.,]*\\d)?',AMT_E='(?![A-Za-z0-9\\u00C0-\\u024F\\u1E00-\\u1EFF])',AMT_U='(?:[\\s-]?(thousand|million|billion|trillion|mn|bn)|([kmbt]))'+AMT_E;
+var AMT_RE=new RegExp('(US)?(\\$)?('+AMT_N+')(?:'+AMT_U+')?(\\s?(?:USD|(?:U\\.?S\\.? )?dollars?)'+AMT_E+')?','gi');
+var AMT_RNG=new RegExp('\\$(\\d{1,3}(?:\\.\\d+)?)(\\s?[\\u2013\\u2014-]\\s?|\\sto\\s)\\$?('+AMT_N+')('+AMT_U+')','gi'); /* $1-2 million = $1 million-$2 million */
+var AMT_ANY=new RegExp('\\$\\d|\\d'+AMT_U,'i');
 var AMT_X={k:1e3,thousand:1e3,m:1e6,mn:1e6,million:1e6,b:1e9,bn:1e9,billion:1e9,t:1e12,trillion:1e12};
 function amtNum(v,d){return new Intl.NumberFormat(LOC[LANG]||'en-US',{maximumFractionDigits:d==null?3:d}).format(Number(v.toPrecision(12)))}
 /* One row per language: [units, largest first], text before and after a dollar amount. */
@@ -1905,11 +1908,13 @@ var AMT={
  hi:[[[1e12,' लाख करोड़'],[1e9,' अरब'],[1e7,' करोड़'],[1e5,' लाख']],'',' डॉलर']};
 function amtWords(n,usd,full){var a=AMT[LANG];if(!a)return null;var u=full?null:a[0].filter(function(x){return n>=x[0]})[0],t=u?amtNum(n/u[0])+u[1]:amtNum(n);return usd?a[1]+t+a[2]:t.trim()}
 function amtFull(v){var n=Number(v.replace(/[$,]/g,'')),r=isFinite(n)?amtWords(n,v.charAt(0)==='$',true):null;return r==null?v:r}
-function amtLoc(s){var A=AMT[LANG];if(!A||!AMT_ANY.test(s))return s;return s.replace(AMT_RE,function(all,us,d,num,suf,at,str){
-  if(!d&&(!suf||/^[kmbt]$/.test(suf)||suf==='T'||/[A-Za-z0-9$§#@_\/.-]/.test(str.charAt(at-1))))return all;
-  if(!suf){var nx=str.slice(at+all.length).trim();if(A[0].some(function(u){return nx.indexOf(u[1].trim())===0})||(A[2]&&nx.indexOf(A[2].trim())===0))return all}
+function amtLoc(s){var A=AMT[LANG];if(!A||!AMT_ANY.test(s))return s;return s.replace(AMT_RNG,'$$$1$4$2$$$3$4').replace(AMT_RE,function(all,us,d,num,word,ltr,cur,at,str){
+  var suf=word||ltr,rest=str.slice(at+all.length).trim(),own=A[2].trim();
+  if(!d&&(!suf||(ltr&&!cur&&!/[KM]/.test(ltr))||/[A-Za-z0-9$§#@_\/.-]/.test(str.charAt(at-1))))return all;
+  if(!suf){var nx=rest.replace(/^[\u2013\u2014-]\s?[\d.,]+\s?/,'');if(A[0].some(function(u){return nx.indexOf(u[1].trim())===0}))return all}
   num=/^\d{1,3}(\.\d{3}){2,}$/.test(num)?num.replace(/\./g,''):/,\d{1,2}$/.test(num)?num.replace(',','.'):num.replace(/,/g,'');
-  var n=Number(num)*(suf?AMT_X[suf.toLowerCase()]:1);return isFinite(n)?amtWords(n,!!d,!suf):all})}
+  var n=Number(num)*(suf?AMT_X[suf.toLowerCase()]:1);if(!isFinite(n))return all;
+  var r=amtWords(n,!!(d||cur),!suf);return (d||cur)&&own&&rest.indexOf(own)===0?r.slice(0,-A[2].length):r})}
 function amtSkip(el){while(el&&el!==document.body){if(DTSKIP[el.tagName]||el.tagName==='BLOCKQUOTE')return true;var c=el.classList;if(c&&(c.contains('src')||c.contains('lth')||c.contains('hd')||c.contains('noloc')))return true;el=el.parentNode}return false}
 function amtDom(){if(LANG==='en')return;var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),a=[],n;while((n=tw.nextNode()))if(AMT_ANY.test(n.nodeValue))a.push(n);
  a.forEach(function(t){if(!t.parentNode||amtSkip(t.parentNode))return;var r=amtLoc(t.nodeValue);if(r!==t.nodeValue)t.nodeValue=r})}

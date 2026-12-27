@@ -10,16 +10,19 @@ const SLUR=["ch"+"ink","g"+"ook","sp"+"ic","k"+"ike","f"+"aggot","n"+"igger","n"
 (async()=>{let v,page;for(let i=0;i<150;i++){try{const j=await(await fetch('http://127.0.0.1:'+port+'/json/list')).json();if(Array.isArray(j)){v=j;page=j.find(t=>t&&t.type==='page'&&t.webSocketDebuggerUrl);if(page)break}}catch(e){}await sleep(200)}
 if(!page){try{chrome.kill()}catch(e){}console.log('rendered_language_check: ERROR - headless Chrome debugging endpoint not ready (no page target after 30 s)');process.exit(2)}
 const ws=new WebSocket(page.webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);let id=0;const p={};
-ws.onmessage=m=>{const d=JSON.parse(m.data);if(d.id&&p[d.id]){p[d.id](d);delete p[d.id]}};
+let errs=[];
+ws.onmessage=m=>{const d=JSON.parse(m.data);if(d.method==='Runtime.exceptionThrown'){const x=d.params.exceptionDetails,u=x.url||(x.stackTrace&&x.stackTrace.callFrames[0]&&x.stackTrace.callFrames[0].url)||'';if(!/^https?:/.test(u))errs.push(String((x.exception&&x.exception.description)||x.text).split('\n')[0].slice(0,160))}if(d.id&&p[d.id]){p[d.id](d);delete p[d.id]}};
 const send=(method,params={})=>new Promise(r=>{const i=++id;p[i]=r;ws.send(JSON.stringify({id:i,method,params}))});
 const ev=async(e)=>{const r=await send('Runtime.evaluate',{expression:e,returnByValue:true});return r.result.exceptionDetails?'EXC '+JSON.stringify(r.result.exceptionDetails).slice(0,200):r.result.result.value};
-await send('Page.enable');
-const file=process.argv[2]||('/workspace/jacky-liang-site/index.html');
+await send('Page.enable');await send('Runtime.enable');
+const file=require('path').resolve(process.argv[2]||require('path').join(__dirname,'..','index.html'));
 let bad=0;
 for(const L of LANGS){
  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
  await send('Page.navigate',{url:'about:blank'});await sleep(200);
- await send('Page.navigate',{url:'file://'+file+'?lang='+L});await sleep(2500);
+ errs=[];await send('Page.navigate',{url:'file://'+file+'?lang='+L});await sleep(2500);
+ // A page whose own script fails, or that draws nothing, must not be published.
+ const drawn=await ev('["updated","tl-body","nf-list"].filter(i=>{const e=document.getElementById(i);return e&&e.textContent.trim()}).length+"|"+document.documentElement.lang');
  await ev('[...document.querySelectorAll("button[data-ampall]")].forEach(b=>b.click())');await sleep(600);
  await ev('document.querySelectorAll("details").forEach(d=>d.open=true)');await sleep(400);
  // d1214k: tabbed layout shows one tab at a time; reveal every page tab panel (and both Officials sub-views) and every story card before scanning.
@@ -37,7 +40,9 @@ for(const L of LANGS){
  return JSON.stringify({profanity:out.filter(x=>x==='profanity').length,slur:out.filter(x=>x==='slur').length,attrs:attrs.length,notes:document.querySelectorAll('.prof-note').length})})()`;
  const res=await ev(expr.replace('SLURS',JSON.stringify(SLUR)));
  let o;try{o=JSON.parse(res)}catch(e){o={error:res}}
- const fail=o.error||o.profanity||o.slur||o.attrs;
+ if(errs.length)o.scriptErrors=errs.slice(0,3);
+ if(drawn!=='3|'+L)o.notDrawn=drawn;
+ const fail=o.error||o.scriptErrors||o.notDrawn||o.profanity||o.slur||o.attrs;
  if(fail)bad++;
  console.log('rendered_language_check: '+L+' '+(fail?'FAIL ':'OK ')+JSON.stringify(o));
 }
