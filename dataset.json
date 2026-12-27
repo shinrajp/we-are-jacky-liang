@@ -11,7 +11,7 @@
       "Attack date: Nov 25 (news, Wikipedia) vs. evening of Nov 24 (GoFundMe text).",
       "Medical examiner homicide ruling: Dec 6 (NBC NY) vs. Dec 5 (Wikipedia).",
       "Mayor Mamdani's family visit: Dec 4 per his post and World Journal (not Dec 5).",
-      "Fundraiser: ~$13.2M not verified; verified total is $12,330,498.",
+      "Fundraiser: a figure of about $13.2M seen in some reports is not verified. This site uses the total on the campaign page.",
       "Houston: sources report >2,000 / 'thousands', not 100+.",
       "US city counts range from 70+ (mid-day Guardian) to 100+ (UCA).",
       "Taiwan: listed as planned by UCA/Wikipedia; not found in one gathering directory.",
@@ -37,8 +37,7 @@
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
           "source_url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
         }
-      ],
-      "note": "~$13.2M not verified"
+      ]
     },
     {
       "id": "donations",
@@ -107,7 +106,8 @@
           "source_name": "NY1 (Dec 11, 2026)",
           "source_url": "https://ny1.com/nyc/all-boroughs/news/2026/12/11/asian-community-members-raise-concerns-about-safety-after-jacky-liang-killing-and-other-recent-crimes"
         }
-      ]
+      ],
+      "note": "Added after the attack. Another 200 officers were announced Dec 16."
     },
     {
       "id": "next_court",
@@ -129,11 +129,11 @@
     },
     {
       "id": "max_juvenile",
-      "title": "Max placement, the 13-year-old accused",
+      "title": "First placement limit, the 13-year-old accused",
       "display": "18 months",
       "value": 18,
       "unit": "months",
-      "label": "Family Court cap",
+      "label": "Family Court; can be extended a year at a time",
       "sources": [
         {
           "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
@@ -147,7 +147,7 @@
       "date": "2026-11-25",
       "category": "Case & Legal",
       "title": "Attack at Fort Hamilton Parkway station, Brooklyn",
-      "detail": "Jie Cai \"Jacky\" Liang, 42, a Chinese immigrant chef, was attacked around 9:20 p.m. on Thanksgiving Eve after a confrontation aboard a D train; three minors (the 13-year-old accused, who was 12 at the time; the 17-year-old; and the 15-year-old accused) were involved. The 17-year-old and the 13-year-old accused chased him onto the platform and beat him; he lost consciousness and never regained it.",
+      "detail": "Jie Cai \"Jacky\" Liang, 42, a Chinese immigrant chef, was attacked around 9:20 p.m. on Thanksgiving Eve after a confrontation aboard a D train. Three minors were charged. Prosecutors allege that the 17-year-old and the 13-year-old accused (12 at the time) chased him onto the platform and beat him. He lost consciousness and never regained it.",
       "sources": [
         {
           "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
@@ -1040,9 +1040,9 @@
     {
       "date": "2026-12-17",
       "category": "Case & Legal",
-      "title": "Family Court judge releases 15-year-old accused to mother's custody; 13-year-old remains in non-secure facility",
-      "short": "Over city prosecutors' objection, Brooklyn Family Court Judge Raymi Ramseur-Usher paroled the 15-year-old accused to home confinement with her mother in Stamford, CT, with virtual monitoring; the 13-year-old accused remains in a non-secure facility ahead of a Jan 11, 2027 hearing.",
-      "detail": "On Thursday, Dec 17, Brooklyn Family Court Judge Raymi Ramseur-Usher ordered the 15-year-old girl charged with misdemeanors released into her mother's custody in Stamford, Connecticut, over city prosecutors' objection. Conditions include home confinement (unless accompanied by a parent or guardian), virtual monitoring by Good Shepherd Services, and virtual schooling; the judge denied a city request for an order of protection barring contact with cousin Jimmy Wu. The 13-year-old boy charged with murder did not appear in person; his attorneys said he remains in a non-secure facility with no reported issues. Both cases are scheduled to return Jan 11, 2027.",
+      "title": "Family Court judge releases 15-year-old accused to home confinement; 13-year-old remains in non-secure facility",
+      "short": "Over city prosecutors' objection, a Brooklyn Family Court judge released the 15-year-old accused to home confinement with a parent. The 13-year-old accused stays in a non-secure facility. Both cases return Jan 11, 2027.",
+      "detail": "The 15-year-old, charged with misdemeanors, must stay home unless a parent or guardian is with her, attend school online and accept monitoring. The judge denied a city request for an order of protection for Liang's cousin Jimmy Wu. The 13-year-old, charged with murder, did not appear in person.",
       "thumb_ref": "icon:court",
       "sources": [
         {
@@ -1086,7 +1086,7 @@
       "category": "Community",
       "title": "Hundreds mourn Jacky Liang at Brooklyn funeral before Staten Island burial",
       "short": "Family from China, Gov. Kathy Hochul, Mayor Zohran Mamdani, NY AG Letitia James and CT AG William Tong joined hundreds of mourners at Wan Shou Funeral Home in Brooklyn before Liang's burial at Moravian Cemetery on Staten Island.",
-      "detail": "Public visitation began at 8 a.m. Friday, Dec 18, at Wan Shou Funeral Home in Brooklyn, followed by an 11 a.m. outdoor speaking program, a noon private family service, and burial at Moravian Cemetery on Staten Island. Relatives who traveled from China—including Liang's 75-year-old mother and his 11-year-old son—attended alongside cousin Jimmy Wu and family attorney Elizabeth Lee Mo. Gov. Kathy Hochul, Mayor Zohran Mamdani, NY Attorney General Letitia James and CT Attorney General William Tong (who addressed the family in Cantonese) delivered remarks.",
+      "detail": "Public visitation began at 8 a.m. at Wan Shou Funeral Home in Brooklyn, followed by speeches at 11 a.m., a private family service at noon and burial at Moravian Cemetery on Staten Island. Relatives from China, including Liang's 11-year-old son, attended with his cousin Jimmy Wu. His 75-year-old mother stayed in China; the family had not yet told her of his death. Gov. Kathy Hochul, Mayor Zohran Mamdani, NY Attorney General Letitia James and Connecticut Attorney General William Tong spoke.",
       "thumb_ref": "icon:vigil",
       "sources": [
         {
@@ -1100,6 +1100,10 @@
         {
           "source_name": "Connecticut Public (Dec 18, 2026)",
           "source_url": "https://www.ctpublic.org/news/2026-12-18/ct-attorney-general-tong-memorializes-jacky-liang-this-loss-is-deep-and-personal"
+        },
+        {
+          "source_name": "Fox News (Dec 26, 2026) — family to tell Liang's mother of his death",
+          "source_url": "https://www.foxnews.com/us/jacky-liangs-family-travel-china-tell-his-mother-his-death-cousin"
         }
       ]
     },
@@ -1335,7 +1339,7 @@
             "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
             "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte",
             "type": "news",
-            "summary": "Charges upgraded to murder after the victim's death; covers all three defendants."
+            "summary": "Charges upgraded to murder after Liang's death, for the 17-year-old and the 13-year-old accused."
           },
           {
             "source_name": "ABC News (Dec 2026)",
@@ -1430,7 +1434,7 @@
             "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
             "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte",
             "type": "news",
-            "summary": "Charges upgraded to murder after the victim's death; covers all three defendants."
+            "summary": "Charges upgraded to murder after Liang's death, for the 17-year-old and the 13-year-old accused."
           },
           {
             "source_name": "ABC News (Dec 2026)",
@@ -1460,10 +1464,10 @@
         "prior_offense_reports": [
           {
             "id": "prior-assault-may-2026",
-            "type": "prior_arrest_and_school_suspension",
-            "incident_date": "2026-05-26",
-            "location": "Brighton Beach, Brooklyn (sidewalk outside a school)",
-            "summary": "Court disclosures reported by FOX 5 (Dec 8) say the 13-year-old accused already has two other open cases; in one, he is accused of violently attacking a classmate and breaking her nose. The victim (a minor) is not identified.",
+            "type": "prior_arrest",
+            "incident_date": "2026-05",
+            "location": "",
+            "summary": "One of two other open cases described in court, as reported by FOX 5 (Dec 8): he is accused of assaulting a classmate.",
             "reported_as": "alleged; juvenile records are sealed — details come from court disclosures reported by FOX 5",
             "sources": [
               {
@@ -1499,10 +1503,10 @@
         ],
         "arrested": "2026-12-02",
         "judge": "Judge Raymi Ramseur-Usher (Family Court)",
-        "status": "On Dec 17, 2026, Brooklyn Family Court Judge Raymi Ramseur-Usher paroled the 15-year-old accused to home confinement with her mother in Stamford, CT, with virtual monitoring by Good Shepherd Services and virtual schooling, over city prosecutors' objection. Next hearing is Jan 11, 2027 (ABC7 New York; NBC News).",
+        "status": "On Dec 17, 2026, the judge released the 15-year-old accused to home confinement with a parent, with monitoring, over city prosecutors' objection. Next hearing: Jan 11, 2027.",
         "next_hearing": {
           "date": "2027-01-11",
-          "event": "Family Court: paroled Dec 17 to home confinement with her mother in Stamford, CT; next hearing Jan 11, 2027 (ABC7 New York; NBC News)",
+          "event": "Family Court hearing. Released Dec 17 to home confinement with a parent.",
           "sources": [
             {
               "source_name": "ABC7 New York (Dec 18, 2026)",
@@ -1547,12 +1551,6 @@
             "source_url": "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/",
             "type": "news",
             "summary": "NYPD: the 13-year-old accused (12 at the time) and the 17-year-old approached the victim after he left a D train on Nov 25 and repeatedly punched him at the Fort Hamilton Parkway station; both charged with attempted murder and assault; third suspect (a woman) being pursued."
-          },
-          {
-            "source_name": "FOX 5 New York — Brooklyn DA discusses murder charges (video)",
-            "source_url": "https://www.fox5ny.com/video/fmc-0apz7xf8c9w5xzte",
-            "type": "news",
-            "summary": "Charges upgraded to murder after the victim's death; covers all three defendants."
           },
           {
             "source_name": "ABC News (Dec 2026)",
@@ -1749,10 +1747,10 @@
           "DA Gonzalez: 'no doubt in my mind' the suspects were the physical aggressors and Liang acted in self-defense; the DA is prosecuting the 17-year-old as an adult, and on Dec 14 a judge kept the case in adult court.",
           "CBS News, citing sealed records, reports the 17-year-old was arrested seven times before Liang's death, including for alleged assault, burglary and gun possession."
         ],
-        "court_ruling_status": "Bail denied / remanded to juvenile detention. Indicted for murder Dec 7. Dec 14: the judge ruled the case stays in adult court, rejecting the defense request to move it to Family Court; held without bail; due back Feb 8, 2027. Faces 25 years to life on the top count if convicted (Brooklyn DA, Gothamist). Dec 14: pleaded not guilty at arraignment on the murder indictment (CNN, NBC New York/AP).",
+        "court_ruling_status": "Held without bail in a juvenile detention facility. Dec 14: he pleaded not guilty to the murder indictment, and the judge kept the case in adult court. Next date: Feb 8, 2027. If convicted on the top count, he faces 25 years to life.",
         "key_takeaways": [
           "The defense's public record so far is about release conditions, not a justification for the beating.",
-          "The charging documents describe punches to Liang's head while he lay on the platform — incompatible with self-defense.",
+          "Prosecutors allege he punched Liang in the head as Liang lay on the platform.",
           "On Dec 14 the judge ruled the case stays in adult court, rejecting the defense request to move it to Family Court (Brooklyn DA, Gothamist)."
         ],
         "sources": [
@@ -1814,7 +1812,7 @@
           },
           {
             "date": "2026-12-17",
-            "event": "UPCOMING: Thursday noon — missing adjustment report and continued waiver of the speedy fact-finding deadline (Fox News)"
+            "event": "Stayed in a non-secure facility; next hearing Jan 11, 2027"
           }
         ],
         "defense_arguments": [
@@ -1827,10 +1825,10 @@
           "Prosecutors cited two other open cases involving alleged assaults: the Coney Island boardwalk assault on a homeless person (brain bleeding) and the schoolgirl assault with a broken nose (NBC News; Toronto Sun).",
           "The city sought secure detention, citing the severity of the attack and the pending cases."
         ],
-        "court_ruling_status": "Secure detention denied; remains in a non-secure group home, described in court as a 'model resident' of the group home (a description of his conduct there after his arrest). Excused from appearances. Maximum placement 18 months (extendable yearly to age 18) because he was 12 at the time; cannot be tried as an adult.",
+        "court_ruling_status": "The judge denied secure detention; he stays in a non-secure facility. Staff called him a 'model resident', which describes his conduct after his arrest. He was excused from earlier hearings; the next one, Jan 11, is in person. The first placement limit is 18 months, extendable a year at a time. He cannot be tried as an adult because he was 12.",
         "key_takeaways": [
           "The defense's arguments concern placement conditions and the 13-year-old accused's age, not a claim that Liang was the aggressor.",
-          "The prosecution's account of the MTA footage identifies the 13-year-old accused as the one who initiated contact by knocking off Liang's hat, and describes stomping after Liang was unconscious.",
+          "Prosecutors allege the 13-year-old accused knocked off Liang's hat on the train and later stomped on him when he was unconscious.",
           "The 18-month cap is a statutory limit tied to age at the time of the offense, and is the focus of the family's law-reform campaign."
         ],
         "sources": [
@@ -1868,7 +1866,7 @@
           },
           {
             "date": "2026-12-17",
-            "event": "UPCOMING: Thursday noon — judge to consider again whether she can be released from detention (Fox News, BBC)"
+            "event": "Released to home confinement with a parent, over city prosecutors' objection; next hearing Jan 11, 2027"
           }
         ],
         "defense_arguments": [
@@ -1887,11 +1885,11 @@
           "Prosecutor (Dec 7): alleged the 15-year-old accused kicked Liang during the confrontation but her actions did not directly cause his death (Gothamist).",
           "NYPD detective's deposition: after the 13-year-old accused knocked off Liang's hat and punched him, the 15-year-old accused raised her hands and approached Liang; Liang swung toward the group before the 15-year-old accused kicked at him (ABC7)."
         ],
-        "court_ruling_status": "Dec 11: judge found the city had not persuasively shown the 15-year-old accused instigated the confrontation and that she did not commit a crime that led to Liang's death, based on the detective's account; the judge did not specifically address the defense claim that Liang punched her. Immediate release denied; possible release to her mother's supervision to be reconsidered Monday. Fact-finding delayed at least a week.",
+        "court_ruling_status": "Dec 11: the judge found the city had not persuasively shown that the 15-year-old accused started the confrontation. She did not specifically address the defense claim that Liang punched the girl. Dec 17: released to home confinement with a parent. Next hearing: Jan 11, 2027.",
         "key_takeaways": [
           "The defense's 'Liang punched her' claim is an attorney's assertion, not a court finding.",
           "The judge's ruling addressed only whether the 15-year-old accused instigated the fatal chain; it did not find Liang was the aggressor, and the judge noted the 13-year-old accused had already knocked off Liang's hat and punched him.",
-          "Even on the defense's own account, the 15-year-old accused stayed on the train; the fatal beating was carried out by the 17-year-old and the 13-year-old accused on the platform after they chased Liang."
+          "The defense says the 15-year-old accused stayed on the train. Prosecutors allege that the 17-year-old and the 13-year-old accused beat Liang on the platform."
         ],
         "sources": [
           {
@@ -2192,8 +2190,7 @@
             "source_name": "KHOU 11 Houston (Dec 12, 2026)",
             "source_url": "https://www.khou.com/article/news/crime/houston-jack-liang-rally-march-galleria/285-e3f8b0fa-8e74-4bc5-b096-6d410f8375b5"
           }
-        ],
-        "note": "Parent brief said '100+'; retrieved sources report larger figures."
+        ]
       },
       {
         "city": "San Francisco, CA",
@@ -2396,7 +2393,7 @@
     }
   },
   "blm_comparison": {
-    "window_note": "Jacky Liang figures cover Nov 25–Dec 12, 2026 (≈17 days; one coordinated day of action). 2020 George Floyd/BLM figures cover late May through summer 2020 (weeks to months) and use different methods (event databases, polls, journalist tallies). Compare scale with caution.",
+    "window_note": "Jacky Liang rally figures cover Nov 25–Dec 12, 2026 (about 17 days, with one coordinated day of action); fundraising is updated daily. 2020 George Floyd/BLM figures cover late May through summer 2020 (weeks to months) and use different methods (event databases, polls, journalist tallies). Compare scale with caution.",
     "metrics": [
       {
         "metric": "US cities/towns with protests",
@@ -3001,7 +2998,7 @@
       "party": "GOP",
       "response_date": "2026-11-26",
       "action_tier": "Legislation / Bill Introduced",
-      "action_summary": "Nov 26 statement. Dec 9: announced plan to amend and rename his existing transit-crime bill S9938 (introduced Apr 16, 2026) as 'Jacky's Law', extending enhanced penalties to minors; amendment not yet formally filed per reports.",
+      "action_summary": "Nov 26: demanded a full hate crime investigation. Dec 16: his transit-crime bill was renamed 'Jacky's Law' (S9938A). Dec 23: the bill ended for the 2025–26 session.",
       "source_name": "NYSenate.gov: Sen. Stephen T. Chan statement",
       "source_url": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
       "additional_sources": [
@@ -3599,6 +3596,24 @@
         {
           "source_name": "NY1 (Dec 11, 2026)",
           "source_url": "https://ny1.com/nyc/all-boroughs/news/2026/12/11/asian-community-members-raise-concerns-about-safety-after-jacky-liang-killing-and-other-recent-crimes"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "actor": "NYPD",
+      "measure": "200 more officers sent early to the subway",
+      "value": 200,
+      "unit": "officers",
+      "label": "200 officers due in February were moved up to the week of Dec 21, on top of the 100 a day added earlier",
+      "sources": [
+        {
+          "source_name": "CBS New York (Dec 16, 2026)",
+          "source_url": "https://cbsnews.com/newyork/news/nypd-more-officers-subway-jacky-liang-murder"
+        },
+        {
+          "source_name": "amNewYork",
+          "source_url": "https://www.amny.com/news/nypd-surge-cops-subways-jacky-liang-murder/"
         }
       ]
     },
@@ -5942,7 +5957,7 @@
         "level": "single-source (victim's own video post) + secondary relay; no police or local-news confirmation found",
         "checked_at": "2026-12-13T00:24:00-08:00"
       },
-      "follow_up": "No SFPD, San Mateo County Sheriff's Office / Caltrain transit police, or Bay Area outlet follow-up found as of Dec 13, 12:30 AM PT (web search incl. KQED coverage of the Dec 12 SF rally). Re-check daily.",
+      "follow_up": "No police statement, arrest or news follow-up was found as of Dec 13, 2026.",
       "primary_source": {
         "platform": "X",
         "handle": "@Olivershao",
@@ -5999,7 +6014,7 @@
         "level": "social video only (multiple reposts); not confirmed by police or mainstream outlets",
         "checked_at": "2026-12-13T00:24:00-08:00"
       },
-      "follow_up": "No Boston Police statement, arrest, or news follow-up found as of Dec 13, 12:30 AM PT. Re-check daily.",
+      "follow_up": "No police statement, arrest or news follow-up was found as of Dec 13, 2026.",
       "primary_source": {
         "platform": "X",
         "handle": "@choeshow",
@@ -6152,7 +6167,7 @@
     }
   ],
   "related_incidents_meta": {
-    "section_title": "Related Recent Incidents & Transit Safety",
+    "section_title": "Related incidents reported Nov 25–Dec 13",
     "window": "2026-11-25 to 2026-12-13",
     "editorial_policy": "Specific documented incidents only, described as reported; no generalizations about any group. No minors' names; private individuals not named (accounts cited by public X handle only). Each entry carries source URLs and a verification level; allegations are attributed, not endorsed.",
     "last_checked": "2026-12-13T07:53:00-08:00"
@@ -6161,11 +6176,11 @@
     "section_title": "Juvenile Violent Crime Law & Legislative Reform Tracker",
     "as_of": "2026-12-24",
     "last_checked": "2026-12-24T08:00:00-08:00",
-    "summary": "New York law turns on age at the time of the offense. A child who was 12 cannot be prosecuted as an adult for any crime, including murder, so the 13-year-old accused's case stays in Family Court, where the initial placement for a felony is capped at 18 months and can be extended one year at a time. As of Dec 13, 2026, 0 new bills written specifically for the Jacky Liang case have been formally introduced. The State Senate says it is reviewing language to give judges more discretion, and existing transit-crime bills (S9938 / A11222) are slated to be amended and renamed in Jacky's memory, but those amendments have not yet appeared in the legislative record.",
+    "summary": "New York law turns on a child's age on the day of the offense. A child who was 12 cannot be tried as an adult for any crime, including murder, so the 13-year-old accused's case stays in Family Court. Placement there starts at up to 18 months and can be extended a year at a time. As of Dec 24, 2026, one existing bill (S9938A) had been renamed 'Jacky's Law' and had ended for this session; no new New York bill written for this case was in the official records.",
     "bill_status": {
       "value": 1,
       "label": "Bills formally tied to the case in official records (as of Dec 24, 2026)",
-      "detail": "S9938A (Sen. Stephen Chan) was amended and renamed 'Jacky's Law' on Dec 16, 2026, then recommitted with its enacting clause stricken on Dec 23, 2026 (ending it for the 2025–26 session), per the NY Assembly bill record. Sen. Andrew Lanza's separately announced 'Jacky's Law' has no bill number in official records yet. Bills not passed in 2026 must be reintroduced in 2027.",
+      "detail": "S9938A (Sen. Stephen Chan) was renamed 'Jacky's Law' on Dec 16, 2026. On Dec 23 the record shows its 'enacting clause stricken', which ends the bill for this session. Sen. Andrew Lanza's separate 'Jacky's Law' has no bill number yet. Either would need to be introduced in 2027.",
       "sources": [
         {
           "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
@@ -6591,7 +6606,7 @@
       {
         "id": "reform-secure",
         "title": "2. Secure detention and escalation for repeat violent juveniles",
-        "problem": "On Dec 11 the Family Court judge kept the 13-year-old accused in a non-secure group home and rejected prosecutors' request for secure detention, despite reported prior arrests and school suspensions for violence.",
+        "problem": "On Dec 11 the Family Court judge kept the 13-year-old accused in a non-secure facility and rejected prosecutors' request for secure detention, despite other open cases reported in court.",
         "proposed_change": "Require judges deciding detention or placement to weigh documented prior violent arrests and school violence records, and set clearer criteria for secure detention of repeat violent juveniles.",
         "supporters_or_context": "Former NYPD chief of detectives Robert Boyce told ABC News the 13-year-old accused was arrested for earlier assaults and 'sent back to the same environment'; Jennifer Wu said recidivists should get help rather than be 'free to terrorize.' No specific bill text on this point was found.",
         "tradeoffs": "Secure detention is more restrictive for children; juvenile records are sealed, so any rule must define what records judges may rely on.",
@@ -6681,7 +6696,7 @@
         ]
       }
     ],
-    "editorial_policy": "Statutes, bills, statuses and quotes are attributed to linked sources. Reform options are proposals under discussion, not enacted law. Defendants are minors and are identified by age only; private individuals are not named.",
+    "editorial_policy": "Statutes, bills, statuses and quotes are attributed to linked sources. Reform options are proposals under discussion, not enacted law. Children in Family Court are identified by age only; private individuals are not named.",
     "jackys_law": {
       "title": "Jacky's Law: two different bills",
       "intro": "Two proposals are called 'Jacky's Law'. Only one is in official bill records so far.",
@@ -6699,7 +6714,7 @@
           "id": "s9938a",
           "name": "S9938A — Sen. Stephen Chan",
           "stage": 2,
-          "record": "Amended Dec 16, 2026; recommitted with enacting clause stricken Dec 23, 2026 (ended for 2025–26 session)",
+          "record": "Renamed Dec 16, 2026. Ended for this session on Dec 23, 2026.",
           "what": "Tougher penalties for crimes on public transit, a new felony for pushing someone onto the tracks, and no Youthful Offender treatment for serious transit felonies.",
           "age_rule": "Does not change the age at which children can be tried as adults.",
           "sources": [
@@ -6711,7 +6726,8 @@
               "source_name": "NY State Assembly bill record: S09938A (2025–26) — Dec 23, 2026: RECOMMIT, ENACTING CLAUSE STRICKEN",
               "source_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y"
             }
-          ]
+          ],
+          "ended": "Ended Dec 23"
         },
         {
           "id": "lanza",
@@ -6820,12 +6836,12 @@
         "The 15-year-old accused's defense attorney (court argument, Dec 10–11) claimed Liang approached and punched the 15-year-old accused"
       ],
       "verdict": "MISLEADING — TEENS INITIATED CONTACT; LIANG FLED AND WAS CHASED",
-      "rebuttal": "Every account of the video — including the NYPD detective's deposition read in court — begins the same way: the 13-year-old accused approached Liang, who was sitting on the train, and knocked the hat off his head; the detective's account adds that the 13-year-old accused then punched Liang in the body. Only after that did Liang stand up and swing. Any strike by Liang came after the teens initiated contact, and the Brooklyn DA said there was 'no doubt in my mind' that the suspects were the physical aggressors and that Liang acted in self-defense. Liang then fled the train; the 17-year-old and the 13-year-old accused chased him onto the platform and beat him until he lost consciousness, and he never woke up. Whatever happened in the train car, a man who is running away is not 'picking a fight.'",
+      "rebuttal": "Prosecutors and an NYPD detective's sworn account say the teens made contact first: the 13-year-old accused walked up to Liang, who was seated, and knocked off his hat. The detective's account adds that the 13-year-old then punched Liang in the body, and only then did Liang stand up and swing. The Brooklyn DA said he had 'no doubt in my mind' that the suspects were the aggressors and that Liang acted in self-defense. Prosecutors allege that after Liang fled the train, the 17-year-old and the 13-year-old accused chased him onto the platform and beat him until he lost consciousness. These are allegations until proven in court.",
       "key_facts": [
         "NYPD detective's deposition: the 13-year-old accused approached Liang and knocked his hat off; Liang stood up and the 13-year-old accused punched him in the body; the 15-year-old accused then approached (ABC7).",
         "Prosecutor (Dec 7): MTA footage shows the 13-year-old accused approach Liang, grab his hand and knock the hat off his head (NBC News).",
         "DA Eric Gonzalez: 'there's no doubt in my mind' the suspects were the physical aggressors and Liang was acting in self-defense (ABC News / ABC7).",
-        "Video: Liang fled; the 17-year-old and the 13-year-old accused chased him and pummeled him; the 13-year-old accused jumped and stomped on him (NBC NY; NY Post)."
+        "Prosecutors allege, citing video: Liang fled; the 17-year-old and the 13-year-old accused chased and beat him; the 13-year-old accused stomped on him (NBC NY; NY Post)."
       ],
       "nuance": "Bystander-video descriptions differ on whether Liang struck the 15-year-old accused: NBC NY and the NY Post describe Liang punching/pushing the 15-year-old accused into a seat after she rushed toward him; the detective's deposition says Liang swung toward the group before the 15-year-old accused kicked at him. The rebuttal does not deny a strike occurred; it establishes who started the confrontation and what followed.",
       "sources": [
@@ -8101,34 +8117,6 @@
     "courthouse_anchor": "tl-courthouse-2026-12-14",
     "prior_anchor": "fc-03-model-resident"
   },
-  "attack_still": {
-    "id": "attack_still",
-    "file": "assets/attack-still-enhanced.png",
-    "width": 990,
-    "height": 1238,
-    "content_warning": "Warning: graphic image of the attack",
-    "caption": "Still from the video of the Nov. 25, 2026 attack at Fort Hamilton Parkway station, Brooklyn, showing one of the teen attackers stomping on Jacky Liang as he lay on the station floor.",
-    "sources": [
-      {
-        "source_name": "New York Post (Dec 3, 2026) — video of the attack",
-        "source_url": "",
-        "unlinked": true
-      }
-    ],
-    "placement": "Main page, directly after the hero (with the arraignment alert) and before Latest Updates",
-    "edited": "clarity only (2x Lanczos upscale, light denoise, light sharpen); no crop, blur or redaction",
-    "sha256": "7a3c2c1dd9ddc95971e9010ca8f72956833759deec953ef901dbf3ac6385dde9",
-    "note": "Embedded unedited in the page's photo data. Not used as og:image / twitter:image.",
-    "original_file": "assets/attack-still-original.png",
-    "headline": "No police. No authority. No accountability.",
-    "quote": "Even as he fled that subway and to a public train station, there was not a single police officer or authority figure there to help him, there to stop that murder.",
-    "quote_attribution": "a 16-year-old Bay Area high school student, speaking at a rally",
-    "quote_source": {
-      "source_name": "Rally speech video (X post)",
-      "source_url": "https://x.com/Jam79922967/status/2132001635341685025"
-    },
-    "call_to_action": "Hold officials accountable for public-transit safety: real protection on trains and platforms, and real consequences for repeat violent offenders."
-  },
   "public_voices": [
     {
       "id": "ddk",
@@ -8458,7 +8446,7 @@
   },
   "law_history": {
     "title": "How the law got here",
-    "intro": "New York laws that shape which court hears each defendant's case and what consequences are possible. Defendants are identified by age only.",
+    "intro": "New York laws that shape which court hears each defendant's case and what consequences are possible.",
     "entries": [
       {
         "id": "lh-jo",
@@ -8562,7 +8550,7 @@
   "expected_to_act": {
     "last_checked": "2026-12-26",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
-    "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were checked on Dec 13, 2026. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
+    "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were first checked on Dec 13, 2026; each card shows its latest check. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
       {
         "source_name": "MTA subway entrance coordinates (data.ny.gov)",
@@ -8878,7 +8866,7 @@
       ],
       [
         "2026-12-17",
-        "Family Court judge releases 15-year-old accused to mother's custody; 13-year-old remains in non-secure facility"
+        "Family Court judge releases 15-year-old accused to home confinement; 13-year-old remains in non-secure facility"
       ],
       [
         "2026-12-18",
@@ -8927,7 +8915,7 @@
           "charge": "Charged with murder",
           "max": "18 months",
           "years": 1.5,
-          "note": "Initial maximum; can be extended a year at a time, up to age 21",
+          "note": "First limit only. It can be extended a year at a time, to age 18, or up to 21 only if he agrees.",
           "sources": [
             {
               "source_name": "NY Family Court Act § 353.3 (FindLaw)",
@@ -9041,7 +9029,7 @@
   },
   "rehab_debate": {
     "title": "Can he be rehabilitated? An open debate",
-    "lead": "The 13-year-old accused was 12 at the time, so his case is in Family Court: the initial placement is capped at 18 months and can be extended a year at a time, up to age 21.",
+    "lead": "The 13-year-old accused was 12 at the time, so his case is in Family Court. Placement starts at up to 18 months. It can be extended a year at a time to age 18, or up to 21 only if he agrees.",
     "lead_sources": [
       {
         "source_name": "NY Family Court Act § 353.3 (FindLaw)",
@@ -9382,8 +9370,8 @@
     "proposals_title": "What's being proposed",
     "proposals": [
       {
-        "text": "S9938 / A11222 (Sen. Chan): raises penalties for certain offenses on public transit. Introduced April 16, 2026, before this case; in the Senate Codes Committee.",
-        "status": "In committee",
+        "text": "S9938A (Sen. Chan) and its Assembly version A11222 (Asm. Chang): tougher penalties for crimes on public transit. Introduced in April, before this case. Renamed 'Jacky's Law' in the Senate on Dec 16.",
+        "status": "S9938A ended for this session Dec 23",
         "sources": [
           {
             "source_name": "NY State Assembly — bill S9938 (same as A11222), Sen. Chan",
@@ -9392,12 +9380,16 @@
         ]
       },
       {
-        "text": "\"Jacky's Law\": Chan announced plans to rename S9938 and extend it to minors. As of Dec 9, no renamed or amended bill had been filed.",
-        "status": "Not filed as of Dec 9 (single source)",
+        "text": "Sen. Andrew Lanza's separate 'Jacky's Law' would let children 12 and older accused of homicide or certain violent crimes be tried in adult court.",
+        "status": "Announced Dec 16; no bill number yet",
         "sources": [
           {
-            "source_name": "GSM Global (Dec 9, 2026) — Sen. Chan plans to rename transit-crime bill 'Jacky's Law' (single source)",
-            "source_url": "https://gsmglobalnews.com/article/d20261209-liangjackyslaw1.html"
+            "source_name": "IBTimes (Dec 2026) — Sen. Andrew Lanza proposes 'Jacky's Law' for children 12 and older",
+            "source_url": "https://www.ibtimes.co.uk/new-york-bill-adult-prosecution-children-violent-crimes-1839760"
+          },
+          {
+            "source_name": "Al Jazeera (Dec 18, 2026) — how New York's juvenile justice laws apply to the case",
+            "source_url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang"
           }
         ]
       },
@@ -9468,7 +9460,7 @@
         "icon": "court",
         "kicker": "The accused and the courts",
         "title": "One in adult court; two in Family Court",
-        "text": "Naizaya Gaddist, 17, is being prosecuted in adult court on murder charges, held without bail, and due back Feb 8, 2027. The 13-year-old accused and the 15-year-old accused have cases in Family Court and are not named. On Dec 14 a Family Court judge kept the 15-year-old accused in custody; the cases of the 13-year-old accused and the 15-year-old accused return Thursday, Dec 17.",
+        "text": "Naizaya Gaddist, 17, is charged with murder in adult court, held without bail, and due back Feb 8, 2027. Two others, now 13 and 15, have cases in Family Court and are not named. On Dec 17 a judge released the 15-year-old to home confinement; the 13-year-old stays in a non-secure facility. Both return Jan 11, 2027.",
         "sources": [
           {
             "source_name": "Brooklyn DA press release (Dec 14, 2026)",
@@ -9505,20 +9497,20 @@
         "id": "community",
         "icon": "fundraiser",
         "kicker": "Community response",
-        "title": "A record fundraiser; funeral Dec 18",
-        "text": "The family GoFundMe shows $12,390,724 raised; it has not been accepting donations since the evening of Dec 12. The family scheduled the funeral for Friday, Dec 18, in Brooklyn.",
+        "title": "A record fundraiser; funeral held Dec 18",
+        "text": "The family's GoFundMe has passed $12.9 million and is the largest of 2026. Hundreds of people attended the funeral in Brooklyn on Dec 18. Liang was buried on Staten Island.",
         "sources": [
           {
-            "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
+            "source_name": "GoFundMe campaign page (retrieved Dec 26, 2026)",
             "source_url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway"
           },
           {
-            "source_name": "CNN (Dec 14, 2026)",
-            "source_url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next"
+            "source_name": "CBS New York (Dec 18, 2026)",
+            "source_url": "https://www.cbsnews.com/newyork/news/jacky-liang-funeral-nyc-subway-attack/"
           },
           {
-            "source_name": "The Brooklyn Current",
-            "source_url": "https://thebrooklyncurrent.com/jacky-liang-funeral-december-18-brooklyn/"
+            "source_name": "Gov. Kathy Hochul's Office (Dec 18, 2026)",
+            "source_url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-attends-and-delivers-remarks-funeral"
           }
         ]
       },
@@ -9527,15 +9519,19 @@
         "icon": "rally",
         "kicker": "What's being asked for",
         "title": "Calls to change the law",
-        "text": "As of Dec 13, no new bill written specifically for this case had been formally introduced. Existing transit-crime bills (S9938 / A11222) are slated to be amended and renamed in Jacky's memory; the family is calling on the NY Legislature to change the law.",
+        "text": "One state bill, S9938A, was renamed 'Jacky's Law' on Dec 16, but it ended for this session on Dec 23. Sen. Andrew Lanza has announced a separate bill for 2027. The family is asking New York lawmakers to change the law.",
         "sources": [
           {
-            "source_name": "GSM Global (Dec 9, 2026)",
-            "source_url": "https://gsmglobalnews.com/article/d20261209-liangjackyslaw1.html"
+            "source_name": "NY State Senate: S9938A 'Jacky's Law' (2025–26), Sen. Stephen T. Chan — amended Dec 16, 2026",
+            "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9938"
           },
           {
-            "source_name": "CBS New York",
-            "source_url": "https://www.cbsnews.com/newyork/news/shelley-mayer-jacky-liang-attack/"
+            "source_name": "IBTimes (Dec 2026) — Sen. Andrew Lanza proposes 'Jacky's Law' for children 12 and older",
+            "source_url": "https://www.ibtimes.co.uk/new-york-bill-adult-prosecution-children-violent-crimes-1839760"
+          },
+          {
+            "source_name": "NY State Assembly bill record: S09938A (2025–26) — Dec 23, 2026: RECOMMIT, ENACTING CLAUSE STRICKEN",
+            "source_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y"
           }
         ],
         "explore": true
@@ -9666,7 +9662,7 @@
   ],
   "accused_tab": {
     "top": "All three are accused, not convicted, and presumed innocent.",
-    "summary": "All prior cases are sealed or open; none is a conviction.",
+    "summary": "An arrest or accusation is not a conviction.",
     "cards": [
       {
         "id": "gaddist",
@@ -9727,7 +9723,7 @@
           }
         ],
         "priors": {
-          "intro": "Per sealed records reviewed by CBS News:",
+          "intro": "Earlier arrests, per sealed records reviewed by CBS News. These are allegations, not convictions:",
           "items": [
             {
               "when": "Sept 2024",
@@ -9870,7 +9866,7 @@
           },
           {
             "label": "Custody",
-            "text": "Released (paroled) Dec 17, 2026 into her mother's custody in Stamford, CT, over city prosecutors' objection; ordered to home confinement with virtual monitoring by Good Shepherd Services and virtual schooling.",
+            "text": "Released Dec 17, 2026 to home confinement with a parent, with monitoring, over city prosecutors' objection.",
             "sources": [
               {
                 "source_name": "ABC7 New York (Dec 18, 2026)",
