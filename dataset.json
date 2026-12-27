@@ -1464,10 +1464,10 @@
         "prior_offense_reports": [
           {
             "id": "prior-assault-may-2026",
-            "type": "prior_arrest",
+            "type": "prior_arrest_and_school_suspension",
             "incident_date": "2026-05",
             "location": "",
-            "summary": "One of two other open cases described in court, as reported by FOX 5 (Dec 8): he is accused of assaulting a classmate.",
+            "summary": "Court disclosures reported by FOX 5 (Dec 8) say the 13-year-old accused already has two other open cases; in one, he is accused of violently attacking a classmate and breaking her nose. The victim (a minor) is not identified.",
             "reported_as": "alleged; juvenile records are sealed — details come from court disclosures reported by FOX 5",
             "sources": [
               {
@@ -6606,7 +6606,7 @@
       {
         "id": "reform-secure",
         "title": "2. Secure detention and escalation for repeat violent juveniles",
-        "problem": "On Dec 11 the Family Court judge kept the 13-year-old accused in a non-secure facility and rejected prosecutors' request for secure detention, despite other open cases reported in court.",
+        "problem": "On Dec 11 the Family Court judge kept the 13-year-old accused in a non-secure facility and rejected prosecutors' request for secure detention, despite reported prior violent arrests and school suspensions for violence, including alleged assaults on a classmate and a sleeping homeless man.",
         "proposed_change": "Require judges deciding detention or placement to weigh documented prior violent arrests and school violence records, and set clearer criteria for secure detention of repeat violent juveniles.",
         "supporters_or_context": "Former NYPD chief of detectives Robert Boyce told ABC News the 13-year-old accused was arrested for earlier assaults and 'sent back to the same environment'; Jennifer Wu said recidivists should get help rather than be 'free to terrorize.' No specific bill text on this point was found.",
         "tradeoffs": "Secure detention is more restrictive for children; juvenile records are sealed, so any rule must define what records judges may rely on.",
@@ -9831,7 +9831,7 @@
           "items": [
             {
               "when": "May 2026",
-              "text": "Accused of assaulting a classmate (ABC7)",
+              "text": "Accused of violently attacking a classmate and breaking her nose (court disclosures reported by FOX 5 and ABC7)",
               "tag": "open case, not a conviction"
             },
             {
