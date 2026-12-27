@@ -945,11 +945,12 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
         if len(store["deferred"]) < MAX_DEFERRED:
             store["deferred"].append({"url": url, "title": scrub(c.get("title") or ""), "outlet": c.get("outlet") or "",
                                       "published": c.get("published") or "", "via": c.get("via") or ""})
+        else:
+            stats["deferred_list_full"] = stats.get("deferred_list_full", 0) + 1
 
-    pool = list(cands)
+    pool = list(cands) + waiting
     if discover:
         pool += bing_discover(timeout)
-    pool += waiting
     fetched = 0
     new_pending = 0
     batch = set()
