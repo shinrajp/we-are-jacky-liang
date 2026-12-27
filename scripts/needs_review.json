@@ -57,44 +57,7 @@
   "media_check_pending": 0,
   "media_check_tier1": 0,
   "media_check_tier2": 0,
-  "untranslated": [
-    {
-      "text": "Incoming Dem socialist slammed for appearing to criticize police after Jacky Liang's death",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    },
-    {
-      "text": "Jacky Liang's family to travel to China to tell his mother of his death: Cousin",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    },
-    {
-      "text": "NYC councilman demands DOE discipline overhaul after Jacky Liang subway-stomping murder",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    }
-  ],
-  "untranslated_count": 3,
-  "generated_at": "2026-12-26T18:07:28-08:00"
+  "untranslated": [],
+  "untranslated_count": 0,
+  "generated_at": "2026-12-26T19:00:08-08:00"
 }
