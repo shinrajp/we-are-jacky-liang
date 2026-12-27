@@ -1888,27 +1888,30 @@ function maskProfanityDom(){
   if(host.querySelector&&host.querySelector(':scope > .prof-note'))return;
   if((host.textContent||'').indexOf(profNote())>=0||(host.textContent||'').indexOf(PROF_NOTE_EN)>=0)return;
   var s=document.createElement('span');s.className='prof-note';s.textContent=' '+profNote();host.appendChild(s)})}
-/* Short amounts ($12.97M, ~166.2K, $2B) in each language's own units, computed in the browser: no translation entry and no AI needed.
+/* Amounts of any size in each language's own units, computed in the browser: no translation entry and no AI needed.
+   Handles $12.97M, ~166.2K, $2B, $1.5T, "$25 million", "50 million" and plain dollars ($12,330,498, $0).
    Quotes, original headlines and source names keep the form they were published in. */
-var AMT_RE=/(US)?(\$)?(\d[\d.,]*)([KMB])(?![A-Za-z0-9])/g;
+var AMT_RE=/(US)?(\$)?(\d(?:[\d.,]*\d)?)(?:\s?(thousand|million|billion|trillion|mn|bn|[kmbt])(?![A-Za-z0-9]))?/gi,AMT_ANY=/\$\d|\d\s?(?:thousand|million|billion|trillion|mn|bn|[KMB])(?![A-Za-z0-9])/i;
+var AMT_X={k:1e3,thousand:1e3,m:1e6,mn:1e6,million:1e6,b:1e9,bn:1e9,billion:1e9,t:1e12,trillion:1e12};
 function amtNum(v,d){return new Intl.NumberFormat(LOC[LANG]||'en-US',{maximumFractionDigits:d==null?3:d}).format(Number(v.toPrecision(12)))}
 /* One row per language: [units, largest first], text before and after a dollar amount. */
 var AMT={
- 'zh-Hant':[[[1e8,'億'],[1e4,'萬']],'','美元'],
- 'zh-Hans':[[[1e8,'亿'],[1e4,'万']],'','美元'],
- ja:[[[1e8,'億'],[1e4,'万']],'','ドル'],
- ko:[[[1e8,'억 '],[1e4,'만 ']],'','달러'],
- vi:[[[1e9,' tỷ'],[1e6,' triệu']],'',' USD'],
- tl:[[[1e9,' bilyon'],[1e6,' milyon']],'$',''],
- hi:[[[1e9,' अरब'],[1e7,' करोड़'],[1e5,' लाख']],'',' डॉलर']};
+ 'zh-Hant':[[[1e12,'兆'],[1e8,'億'],[1e4,'萬']],'','美元'],
+ 'zh-Hans':[[[1e12,'万亿'],[1e8,'亿'],[1e4,'万']],'','美元'],
+ ja:[[[1e12,'兆'],[1e8,'億'],[1e4,'万']],'','ドル'],
+ ko:[[[1e12,'조 '],[1e8,'억 '],[1e4,'만 ']],'','달러'],
+ vi:[[[1e12,' nghìn tỷ'],[1e9,' tỷ'],[1e6,' triệu']],'',' USD'],
+ tl:[[[1e12,' trilyon'],[1e9,' bilyon'],[1e6,' milyon']],'$',''],
+ hi:[[[1e12,' लाख करोड़'],[1e9,' अरब'],[1e7,' करोड़'],[1e5,' लाख']],'',' डॉलर']};
 function amtWords(n,usd,full){var a=AMT[LANG];if(!a)return null;var u=full?null:a[0].filter(function(x){return n>=x[0]})[0],t=u?amtNum(n/u[0])+u[1]:amtNum(n);return usd?a[1]+t+a[2]:t.trim()}
 function amtFull(v){var n=Number(v.replace(/[$,]/g,'')),r=isFinite(n)?amtWords(n,v.charAt(0)==='$',true):null;return r==null?v:r}
-function amtLoc(s){if(LANG==='en'||!/\d[KMB]/.test(s))return s;return s.replace(AMT_RE,function(all,us,d,num,suf,at,str){
-  if(!d&&/[A-Za-z0-9$§#@_\/.-]/.test(str.charAt(at-1)))return all;
-  num=/,\d{1,2}$/.test(num)?num.replace(',','.'):num.replace(/,/g,'');var n=Number(num)*({K:1e3,M:1e6,B:1e9}[suf]);if(!isFinite(n)||!n)return all;
-  var r=amtWords(n,!!d);return r==null?all:r})}
+function amtLoc(s){var A=AMT[LANG];if(!A||!AMT_ANY.test(s))return s;return s.replace(AMT_RE,function(all,us,d,num,suf,at,str){
+  if(!d&&(!suf||/^[kmbt]$/.test(suf)||suf==='T'||/[A-Za-z0-9$§#@_\/.-]/.test(str.charAt(at-1))))return all;
+  if(!suf){var nx=str.slice(at+all.length).trim();if(A[0].some(function(u){return nx.indexOf(u[1].trim())===0})||(A[2]&&nx.indexOf(A[2].trim())===0))return all}
+  num=/^\d{1,3}(\.\d{3}){2,}$/.test(num)?num.replace(/\./g,''):/,\d{1,2}$/.test(num)?num.replace(',','.'):num.replace(/,/g,'');
+  var n=Number(num)*(suf?AMT_X[suf.toLowerCase()]:1);return isFinite(n)?amtWords(n,!!d,!suf):all})}
 function amtSkip(el){while(el&&el!==document.body){if(DTSKIP[el.tagName]||el.tagName==='BLOCKQUOTE')return true;var c=el.classList;if(c&&(c.contains('src')||c.contains('lth')||c.contains('hd')||c.contains('noloc')))return true;el=el.parentNode}return false}
-function amtDom(){if(LANG==='en')return;var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),a=[],n;while((n=tw.nextNode()))if(/\d[KMB]/.test(n.nodeValue))a.push(n);
+function amtDom(){if(LANG==='en')return;var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),a=[],n;while((n=tw.nextNode()))if(AMT_ANY.test(n.nodeValue))a.push(n);
  a.forEach(function(t){if(!t.parentNode||amtSkip(t.parentNode))return;var r=amtLoc(t.nodeValue);if(r!==t.nodeValue)t.nodeValue=r})}
 function localizeDom(){if(DTBUSY)return;DTBUSY=true;try{setHeadMeta();
  document.querySelectorAll('.trn[data-trn-for]').forEach(function(e){e.parentNode&&e.parentNode.removeChild(e)});

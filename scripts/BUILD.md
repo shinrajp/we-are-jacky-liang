@@ -24,7 +24,7 @@ The GitHub Actions (`auto-refresh.yml`, `gofundme-hourly.yml`) and the Cloudflar
 
 - Don't translate GoFundMe figure lines ("$12,972,403 raised of ...", "About 166K donations ...") or "Dec 26, 2026, 7:53 AM PT" timestamps. The page fills the current figures and dates into one saved sentence per language (`DTM` / `dtMoney` in `template.html`), so they stay translated after every hourly update. `missing_translations.py` no longer lists them. If the English wording in `auto_refresh.py` changes, update `DTM` and its three `dt` keys too.
 
-- Don't translate short amounts on their own ("$12.97M", "~166K", "$2B"). The page converts them into each language's units after translation (one table row per language: `AMT` in `template.html`): 1,297万美元, 1,297만 달러, 12,97 triệu USD, $12.97 milyon, 1.297 करोड़ डॉलर. Quotes, original headlines and source names are left as published. Inside a translated sentence, either form works.
+- Don't translate amounts on their own, whatever their size ("$12.97M", "~166K", "$2B", "$1.5T", "$25 million", "$12,330,498", "$0"). The page converts them into each language's units after translation (one table row per language: `AMT` in `template.html`): 1,297万美元, 1,297만 달러, 12,97 triệu USD, $12.97 milyon, 1.297 करोड़ डॉलर. Quotes, original headlines and source names are left as published. Inside a translated sentence, either form works.
 
 ## Daily rebuild command
 
