@@ -1360,6 +1360,18 @@
   "https://nydailynews.com/2026/12/18/funeral-jie-cai-jacky-liang-brooklyn-subway-attack": {
    "s": "skipped_clean",
    "at": "2026-12-26"
+  },
+  "sha1:44b573fe240efe8d": {
+   "s": "withheld_minor_name",
+   "at": "2026-12-26"
+  },
+  "https://foxnews.com/video/6409938184112": {
+   "s": "skipped_clean",
+   "at": "2026-12-26"
+  },
+  "https://realclearpolitics.com/crime/links/mamdani-hochul-offer-lip-service-to-jacky-liang-2026-12-20": {
+   "s": "dropped_http",
+   "at": "2026-12-26"
   }
  }
 }
