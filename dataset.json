@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-27T04:21:23-08:00",
+  "last_updated": "2026-12-27T08:00:22-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2026-12-27T04:21:23-08:00",
-    "last_updated_display": "Dec 27, 2026, 4:21 AM PT",
+    "last_updated": "2026-12-27T08:00:22-08:00",
+    "last_updated_display": "Dec 27, 2026, 8:00 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -8344,6 +8344,25 @@
           "source_url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-rm-jacky-liang-tribute-instagram-singapore-6726876"
         }
       ]
+    },
+    {
+      "id": "larry-elder",
+      "name": "Larry Elder",
+      "role": "Bestselling author and nationally syndicated radio talk-show host",
+      "platform": "Syndicated column",
+      "date": "2026-12-16",
+      "kind": "statement",
+      "quote": "As to the suspects in this case, where are the fathers?",
+      "summary": "Opinion column: Elder argued national media underplayed the case because of the suspects' race, and blamed fatherlessness, not systemic racism. His column says all three teens beat Liang; prosecutors charged two with murder, and the 15-year-old faces misdemeanors.",
+      "source_name": "LarryElder.com (Dec 16, 2026)",
+      "source_url": "https://larryelder.com/jacky-liangs-beating-death-where-are-the-fathers",
+      "verified_at": "2026-12-27",
+      "additional_sources": [
+        {
+          "source_name": "Washington Post (Dec 7, 2026)",
+          "source_url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
+        }
+      ]
     }
   ],
   "obama_silence_debate": {
@@ -8548,7 +8567,7 @@
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
   },
   "expected_to_act": {
-    "last_checked": "2026-12-26",
+    "last_checked": "2026-12-27",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
     "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were first checked on Dec 13, 2026; each card shows its latest check. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
@@ -8572,8 +8591,8 @@
         "role": "NYC Council Member (District 38)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 26, 2026",
-        "lastChecked": "2026-12-26",
+        "status": "No public statement or action found as of Dec 27, 2026",
+        "lastChecked": "2026-12-27",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-38",
@@ -8602,8 +8621,8 @@
         "role": "NYC Council Member (District 44)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 26, 2026",
-        "lastChecked": "2026-12-26",
+        "status": "No public statement or action found as of Dec 27, 2026",
+        "lastChecked": "2026-12-27",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-44",
@@ -8632,8 +8651,8 @@
         "role": "U.S. Representative (NY-10)",
         "party": "Democratic",
         "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 26, 2026",
-        "lastChecked": "2026-12-26",
+        "status": "No public statement or action found as of Dec 27, 2026",
+        "lastChecked": "2026-12-27",
         "checked": [
           {
             "source_name": "goldman.house.gov press releases",
@@ -9928,5 +9947,5 @@
       }
     ]
   },
-  "last_updated_display": "Dec 26, 2026, 7:53 AM PT"
+  "last_updated_display": "Dec 27, 2026, 8:00 AM PT"
 }
