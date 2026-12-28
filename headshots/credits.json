@@ -390,5 +390,42 @@
     "file": "headshots/lamonica-mciver.jpg",
     "source_url": "https://pbs.twimg.com/profile_images/1882452950758367232/Ert9cvdL_400x400.jpg",
     "credit_page": "https://x.com/RepLaMonica"
+  },
+  "Hugh Mo": {
+    "type": "law firm bio photo",
+    "file": "headshots/hugh-mo.jpg",
+    "source_url": "https://www.hhmolaw.com/assets/images/temp/profile-hhmo@2x.jpg",
+    "credit_page": "https://www.hhmolaw.com/key-people.html",
+    "credit": "The Law Firm of Hugh H. Mo, P.C. (Key people page)",
+    "note": "Firm profile photo of Hugh H. Mo, the attorney retained by the Liang family. Same image previously used on the courtroom poster. Face-centered 96x96 crop."
+  },
+  "Craig Walker": {
+    "type": "User-provided official judicial portrait",
+    "file": "headshots/craig-walker.jpg",
+    "source_url": "user-provided official judicial portrait",
+    "credit": "User-provided official judicial portrait",
+    "note": "Justice Craig S. Walker, Kings County Supreme Court, Youth Part. Supplied by the site owner on Dec 28, 2026. Face-centered 96x96 crop."
+  },
+  "Raymi Ramseur-Usher": {
+    "type": "User-provided official judicial portrait",
+    "file": "headshots/raymi-ramseur-usher.jpg",
+    "source_url": "user-provided official judicial portrait",
+    "credit": "User-provided official judicial portrait",
+    "note": "Judge Raymi Ramseur-Usher, Kings County Family Court; the nameplate in the supplied image reads 'RAYMI RAMSEUR-USHER, FAMILY COURT'. Cropped to her face only (source box 255,0 to 815,560 of 1080x1350); the unrelated circular inset photo in the lower right and the small corner watermark are excluded. Face-centered 96x96 crop."
+  },
+  "Meghan Poole": {
+    "type": "public professional profile photo",
+    "file": "headshots/meghan-poole.jpg",
+    "source_url": "https://traffickinginstitute.org/wp-content/uploads/2022/02/Meghan-Poole.png",
+    "credit_page": "https://traffickinginstitute.org/author/mpoole/",
+    "credit": "Human Trafficking Institute author profile",
+    "note": "The author bio identifies Meghan Poole as an Assistant Corporation Counsel at the NYC Law Department, Family Court Division. Face-centered 96x96 crop."
+  },
+  "Andrew Friedman": {
+    "type": "User-provided photo",
+    "file": "headshots/andrew-friedman.jpg",
+    "source_url": "user-provided photo",
+    "credit": "User-provided photo of Andrew (Andy) Friedman, Brooklyn Defender Services",
+    "note": "Supplied by the site owner on Dec 28, 2026 and identified by them as Andrew (Andy) Friedman of Brooklyn Defender Services, defense attorney for the 17-year-old defendant. Face-centered 96x96 crop (source box 4,8 to 222,226 of 226x278)."
   }
 }
