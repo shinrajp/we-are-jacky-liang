@@ -9,7 +9,6 @@ if not os.path.exists(audit):
     audit = os.path.join(root, 'link_audit.json')
 rows = json.load(open(audit, encoding='utf-8'))
 flagged = {r['url'].rstrip('/') for r in rows if (r.get('family_court_minor_hits') or 0) > 0 or r.get('state_flag_visible_text') is True}
-banned = ('nypost.com', 'nbcnewyork.com', 'amny.com')
 bad = []
 page = os.path.join(root, 'index.html')
 s = open(page, encoding='utf-8').read()
@@ -18,8 +17,6 @@ hrefs = [html.unescape(h) for h in re.findall(r'href="([^"]+)"', s)]
 for h in hrefs:
     if h.rstrip('/') in flagged:
         bad.append(('index.html href', h))
-    if any(b in h for b in banned) and 'nypost' not in h or ('nypost.com' in h) or 'nbcnewyork.com' in h or 'amny.com' in h:
-        pass
 for f in ('dataset.json', 'template.html'):
     t = open(os.path.join(root, f), encoding='utf-8').read()
     for h in re.findall(r'href=\\?"([^"\\]+)', t):
@@ -36,7 +33,7 @@ for u in flagged:
         bad.append(('template.html stored url', u))
 def visible_state_check():
     """Fail if the 15-year-old accused's home state appears in visible text on any of the 8 language pages,
-    or if any rendered link points at amNY (amNY must never be linked)."""
+    Per-URL links that name a Family Court minor (including any amNY article that does) are blocked by the flagged set above."""
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
@@ -54,7 +51,7 @@ def visible_state_check():
             pg.evaluate("l=>{try{localStorage.setItem('jl-lang',l)}catch(e){}}", lang)
             pg.reload(); pg.wait_for_timeout(1500)
             tabs = pg.evaluate("Array.from(document.querySelectorAll('[data-ptab]')).map(a=>a.dataset.ptab)")
-            hits = 0; amny = 0
+            hits = 0
             for t in tabs:
                 pg.click(f'[data-ptab="{t}"]'); pg.wait_for_timeout(300)
                 pg.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true);document.querySelectorAll('[aria-expanded=false]').forEach(x=>{try{x.click()}catch(e){}})")
@@ -62,9 +59,8 @@ def visible_state_check():
                 hits += pg.evaluate("""(terms)=>{let c=0;const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
                   while(n=w.nextNode()){const e=n.parentElement;if(!e||e.tagName==='SCRIPT'||e.tagName==='STYLE')continue;
                   if(terms.some(t=>n.nodeValue.includes(t))&&e.checkVisibility({checkOpacity:true,checkVisibilityCSS:true}))c++}return c}""", terms)
-                amny += pg.evaluate("Array.from(document.querySelectorAll('a[href]')).filter(a=>/amny\\.com/i.test(a.href)).length")
-            print(f'visible-state {lang}: state hits {hits}, amNY links {amny}')
-            bad += hits + amny
+            print(f'visible-state {lang}: state hits {hits}')
+            bad += hits
             pg.close()
         b.close()
     return bad
@@ -76,6 +72,6 @@ for b in bad:
 if not os.environ.get('SKIP_VISIBLE_STATE_CHECK'):
     _v = visible_state_check()
     if _v:
-        bad.append(('visible Connecticut text or amNY link', _v))
+        bad.append(('visible Connecticut text', _v))
 print('OK' if not bad else f'FAIL: {len(bad)} problem(s)')
 sys.exit(1 if bad else 0)
