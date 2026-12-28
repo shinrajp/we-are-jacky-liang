@@ -432,5 +432,10 @@
     "file": "robert-marinelli.jpg",
     "source": "User-provided portrait",
     "credit": "Provided by site owner"
+  },
+  "Robert Schwartz": {
+    "file": "robert-schwartz.jpg",
+    "source": "User-provided portrait (aspect-ratio corrected)",
+    "credit": "Provided by site owner"
   }
 }
