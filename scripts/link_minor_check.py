@@ -5,13 +5,25 @@ Flagged = family_court_minor_hits > 0 or state_flag_visible_text true.
 amny.com links are exempt from URL filtering per owner instruction: no amny.com URL is ever
 flagged or rejected here, even if its audit entry has family_court_minor_hits > 0."""
 import json, os, re, sys, html
+import urllib.parse
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 audit = sys.argv[1] if len(sys.argv) > 1 else '/workspace/jl-link-audit.json'
 if not os.path.exists(audit):
     audit = os.path.join(root, 'link_audit.json')
 rows = json.load(open(audit, encoding='utf-8'))
 flagged = {r['url'].rstrip('/') for r in rows if (r.get('family_court_minor_hits') or 0) > 0 or r.get('state_flag_visible_text') is True}
-flagged = {u for u in flagged if 'amny.com' not in u.lower()}  # amny.com links are exempt from URL filtering per owner instruction
+def is_amny(u):
+    """Strict host match: amny.com or any subdomain (not a loose substring of the URL)."""
+    u = html.unescape(u or '').strip()
+    try:
+        host = urllib.parse.urlparse(u).hostname
+        if not host and '://' not in u:
+            host = urllib.parse.urlparse('//' + u).hostname
+    except ValueError:
+        return False
+    host = (host or '').lower().rstrip('.')
+    return host == 'amny.com' or host.endswith('.amny.com')
+flagged = {u for u in flagged if not is_amny(u)}  # amny.com links are exempt from URL filtering per owner instruction
 bad = []
 page = os.path.join(root, 'index.html')
 s = open(page, encoding='utf-8').read()

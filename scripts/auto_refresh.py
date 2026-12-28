@@ -365,6 +365,53 @@ def minor_name_suspect(headline, blocklist):
     return None
 
 
+AMNY_OUTLET_NAMES = {"amny", "amny metro", "amnewyork", "am new york"}
+AMNY_NEUTRAL_TITLE = "amNY article (headline withheld pending name check)"
+
+
+def is_amny_host(u):
+    """Strict host match on the parsed hostname: amny.com or any subdomain (never a loose substring)."""
+    u = (u or "").strip()
+    try:
+        host = urllib.parse.urlparse(u).hostname
+        if not host and u and "://" not in u:
+            host = urllib.parse.urlparse("//" + u).hostname
+    except ValueError:
+        return False
+    host = (host or "").lower().rstrip(".")
+    return host == "amny.com" or host.endswith(".amny.com")
+
+
+def is_amny(outlet=None, *urls):
+    """Owner instruction: amNY articles are never dropped by the minor-name filters.
+    True when the outlet is amNY (normalized name) or any URL's host is amny.com / a subdomain."""
+    o = re.sub(r"\s+", " ", (outlet or "").strip().lower())
+    if o in AMNY_OUTLET_NAMES or "amny" in o:
+        return True
+    return any(is_amny_host(u) for u in urls)
+
+
+def amny_safe_text(text, blocklist):
+    """Stored text for a kept amNY review-queue item: blocklisted names masked as
+    "[minor's name withheld]"; if the unknown-name heuristic still fires, a neutral title."""
+    try:
+        m = guard()["masker"]
+        masked = m.scrub(text or "")[0]
+        probe = m.without_adult(masked)
+    except Exception:
+        masked = probe = text or ""
+    if minor_name_suspect(masked, blocklist) or minor_name_suspect(probe, []):
+        return AMNY_NEUTRAL_TITLE
+    return masked
+
+
+def amny_safe_name(name, blocklist):
+    """Candidate person name for a kept amNY figure/voice item: never a blocklisted minor's name."""
+    if any(n and n.lower() in (name or "").lower() for n in blocklist):
+        return "[minor's name withheld]"
+    return name
+
+
 def on_topic(headline):
     low = norm_title(headline)
     if any(norm_title(t) in low for t in CASE_TERMS):
@@ -548,8 +595,7 @@ def check_news(d, timeout, max_news, baseline=None, queue_urls=None, queue_title
     publish, queued, seen_batch = [], [], []
     for pdt, head, outlet, src_url, link in parsed:
         # Owner instruction: amNY articles are never dropped by the minor-name filters below.
-        is_amny = "amny" in (outlet or "").lower() or any(
-            "amny.com" in (u or "").lower() for u in (src_url, link))
+        amny_item = is_amny(outlet, src_url, link)
         date = pdt.date().isoformat() if pdt else None
         if not on_topic(head):
             stats["off_topic"] += 1
@@ -559,7 +605,7 @@ def check_news(d, timeout, max_news, baseline=None, queue_urls=None, queue_title
             continue
         masked, nn, ns = masker.scrub(head)
         if nn and not gmod.title_shows_without_name(masked):
-            if not is_amny:
+            if not amny_item:
                 stats["dropped_name_only"] += 1      # the title is nothing but the name: cannot be shown
                 continue
             masked = "amNY article (headline withheld: it consisted only of a minor's name)"
@@ -582,7 +628,7 @@ def check_news(d, timeout, max_news, baseline=None, queue_urls=None, queue_title
         allowed = gmod.outlet_allowed(cfg, outlet, src_url)
         # heuristic: a personal name next to minor/suspect wording that is NOT on the blocklist
         flag = minor_name_suspect(masker.without_adult(masked), [])
-        if flag and is_amny:
+        if flag and amny_item:
             # Keep the amNY article and link; store a neutral headline so no possible minor name is published.
             masked = "amNY article (headline withheld pending name check)"
             flag = None
@@ -1100,8 +1146,11 @@ def check_watch(d, timeout, baseline=None, skip_figures=False, write_mode=False,
             dup += 1
             continue
         if minor_name_suspect(title, blocklist):
-            minor_skipped += 1
-            continue
+            if not is_amny(outlet, link):
+                minor_skipped += 1
+                continue
+            # amNY: never dropped; store masked / neutral title instead.
+            title = amny_safe_text(title, blocklist)
         if nu:
             seen_batch_urls.add(nu)
         seen_batch_titles.append(nt)
@@ -1165,7 +1214,15 @@ def check_watch(d, timeout, baseline=None, skip_figures=False, write_mode=False,
     except Exception as e:
         warn(f"Expected: watcher failed ({type(e).__name__}: {e}); skipped.")
         eta_items = []
-    eta_items = [it for it in eta_items if not minor_name_suspect(it["title"], blocklist)]
+    kept_eta = []
+    for it in eta_items:
+        if minor_name_suspect(it["title"], blocklist):
+            if not is_amny(it.get("outlet"), it.get("url")):
+                continue
+            # amNY: never dropped; store masked / neutral title instead.
+            it = dict(it, title=amny_safe_text(it["title"], blocklist))
+        kept_eta.append(it)
+    eta_items = kept_eta
     res["new_items"].extend(eta_items)
     log(f"Expected: {len(eta_items)} new mention(s) of expected-to-act officials queued for verification.")
     res["status"] = f"{len(res['new_items'])} new flagged item(s) for editorial review (not published)"
@@ -1578,17 +1635,24 @@ def detect_figures(d, items, baseline, queued):
             if figure_is_known(name, queued_names) or any(figure_is_known(name, [b]) for b in batch):
                 stats["queued_dup"] += 1
                 continue
+            fig_headline = title
             if minor_name_suspect(title, blocklist) or minor_name_suspect(f"{name} {summ}", blocklist) \
                     or any(n.lower() in name.lower() for n in blocklist):
-                stats["minor"] += 1
-                continue
+                if not is_amny(outlet, link):
+                    stats["minor"] += 1
+                    continue
+                # amNY: never dropped; store masked / neutral headline and never a blocklisted name.
+                fig_headline = amny_safe_text(title, blocklist)
+                name = amny_safe_name(name, blocklist)
+                if minor_name_suspect(f"{name} {summ}", blocklist) and name != "[minor's name withheld]":
+                    name = "[name withheld pending name check]"
             batch.append(_fig_norm_name(name))
             cands.append({
                 "type": "public_figure_candidate",
                 "name": name,
                 "role_guess": role,
                 "kind_hint": figure_kind_hint(text),
-                "headline": title,
+                "headline": fig_headline,
                 "source_name": outlet,
                 "source_url": link,
                 "published": published,
@@ -1778,14 +1842,17 @@ def detect_voices(d, items, baseline, queued):
                 continue
             g = next((g for g in groups if _voice_same_person(toks, g["toks"]) and len(toks) > 1), None)
             if g is None:
-                g = {"toks": toks, "name": name, "hits": [], "titled": False, "minor": False}
+                g = {"toks": toks, "name": name, "hits": [], "titled": False, "minor": False, "minor_amny": False}
                 groups.append(g)
             elif len(toks) > len(g["toks"]):
                 g["toks"], g["name"] = toks, name   # prefer the fullest form ("Daniel Dae Kim")
             if toks[-1] in titled:
                 g["titled"] = True
             if minor_name_suspect(title, blocklist) or any(n.lower() in name.lower() for n in blocklist):
-                g["minor"] = True
+                if is_amny(outlet, link):
+                    g["minor_amny"] = True   # amNY: never dropped; scrubbed below instead
+                else:
+                    g["minor"] = True
             if all(norm_title(title) != norm_title(h[0]) for h in g["hits"]):
                 g["hits"].append((title, outlet, published, link, when))
     stats["names"] = len(groups)
@@ -1809,12 +1876,23 @@ def detect_voices(d, items, baseline, queued):
         if g["minor"]:
             stats["minor"] += 1
             continue
+        voice_name = g["name"]
+        voice_heads = [h[0] for h in hits[:3]]
+        if g.get("minor_amny"):
+            # amNY: keep the candidate; mask blocklisted names, neutralise heuristic hits.
+            voice_heads = [amny_safe_text(h, blocklist) if minor_name_suspect(h, blocklist) else h
+                           for h in voice_heads]
+            voice_name = amny_safe_name(voice_name, blocklist)
+            if voice_name != "[minor's name withheld]" and any(
+                    minor_name_suspect(h[0], []) and (voice_name or "").lower() in (h[0] or "").lower()
+                    for h in hits):
+                voice_name = "[name withheld pending name check]"
         batch.append(g["toks"])
         first = hits[0]
         cands.append({
             "type": "public_voice_candidate",
-            "name": g["name"],
-            "headlines": [h[0] for h in hits[:3]],
+            "name": voice_name,
+            "headlines": voice_heads,
             "source_name": first[1],
             "source_url": first[3],
             "published": first[2],

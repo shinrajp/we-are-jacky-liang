@@ -168,13 +168,29 @@ def is_amny(url=None, outlet=None, *more_urls):
     """Owner instruction: amny.com articles are never dropped or withheld by the minor-name / link-audit
     gates below. Stored snippet/headline text is still scrubbed, and an amNY URL whose slug prints a
     blocklisted name is stored only as a hash, so no minor's name is written to repo files."""
-    if "amny" in (outlet or "").lower():
+    o = re.sub(r"\s+", " ", (outlet or "").strip().lower())
+    if o in AMNY_OUTLET_NAMES or "amny" in o:
         return True
     for u in (url,) + more_urls:
-        h = host_of(u)
-        if h == "amny.com" or h.endswith(".amny.com"):
+        if is_amny_host(u):
             return True
     return False
+
+
+AMNY_OUTLET_NAMES = {"amny", "amny metro", "amnewyork", "am new york"}
+
+
+def is_amny_host(u):
+    """Strict host match on the parsed hostname: amny.com or any subdomain."""
+    u = (u or "").strip()
+    try:
+        host = urllib.parse.urlparse(u).hostname
+        if not host and u and "://" not in u:
+            host = urllib.parse.urlparse("//" + u).hostname
+    except ValueError:
+        return False
+    host = (host or "").lower().rstrip(".")
+    return host == "amny.com" or host.endswith(".amny.com")
 
 
 def url_slug_named(url):
