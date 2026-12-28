@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """CI check: fail if any <a href> in index.html (or URL in dataset/template) points at a
 source flagged by the link audit for naming Family Court minors or giving their state.
-Flagged = family_court_minor_hits > 0 or state_flag_visible_text true."""
+Flagged = family_court_minor_hits > 0 or state_flag_visible_text true.
+amny.com links are exempt from URL filtering per owner instruction: no amny.com URL is ever
+flagged or rejected here, even if its audit entry has family_court_minor_hits > 0."""
 import json, os, re, sys, html
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 audit = sys.argv[1] if len(sys.argv) > 1 else '/workspace/jl-link-audit.json'
@@ -9,6 +11,7 @@ if not os.path.exists(audit):
     audit = os.path.join(root, 'link_audit.json')
 rows = json.load(open(audit, encoding='utf-8'))
 flagged = {r['url'].rstrip('/') for r in rows if (r.get('family_court_minor_hits') or 0) > 0 or r.get('state_flag_visible_text') is True}
+flagged = {u for u in flagged if 'amny.com' not in u.lower()}  # amny.com links are exempt from URL filtering per owner instruction
 bad = []
 page = os.path.join(root, 'index.html')
 s = open(page, encoding='utf-8').read()
@@ -33,7 +36,7 @@ for u in flagged:
         bad.append(('template.html stored url', u))
 def visible_state_check():
     """Fail if the 15-year-old accused's home state appears in visible text on any of the 8 language pages,
-    Per-URL links that name a Family Court minor (including any amNY article that does) are blocked by the flagged set above."""
+    Per-URL links on other domains that name a Family Court minor are blocked by the flagged set above; amny.com links are exempt."""
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:

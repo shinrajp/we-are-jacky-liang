@@ -547,6 +547,9 @@ def check_news(d, timeout, max_news, baseline=None, queue_urls=None, queue_title
 
     publish, queued, seen_batch = [], [], []
     for pdt, head, outlet, src_url, link in parsed:
+        # Owner instruction: amNY articles are never dropped by the minor-name filters below.
+        is_amny = "amny" in (outlet or "").lower() or any(
+            "amny.com" in (u or "").lower() for u in (src_url, link))
         date = pdt.date().isoformat() if pdt else None
         if not on_topic(head):
             stats["off_topic"] += 1
@@ -556,8 +559,10 @@ def check_news(d, timeout, max_news, baseline=None, queue_urls=None, queue_title
             continue
         masked, nn, ns = masker.scrub(head)
         if nn and not gmod.title_shows_without_name(masked):
-            stats["dropped_name_only"] += 1      # the title is nothing but the name: cannot be shown
-            continue
+            if not is_amny:
+                stats["dropped_name_only"] += 1      # the title is nothing but the name: cannot be shown
+                continue
+            masked = "amNY article (headline withheld: it consisted only of a minor's name)"
         nt = norm_title(masked)
         dup = norm_url(link) in existing_urls
         if not dup:
@@ -577,6 +582,10 @@ def check_news(d, timeout, max_news, baseline=None, queue_urls=None, queue_title
         allowed = gmod.outlet_allowed(cfg, outlet, src_url)
         # heuristic: a personal name next to minor/suspect wording that is NOT on the blocklist
         flag = minor_name_suspect(masker.without_adult(masked), [])
+        if flag and is_amny:
+            # Keep the amNY article and link; store a neutral headline so no possible minor name is published.
+            masked = "amNY article (headline withheld pending name check)"
+            flag = None
         if flag:
             stats["name_check_hold"] += 1
             queued.append({"category": "news_name_check_hold", "title": "[withheld: possible personal name, check source]",
