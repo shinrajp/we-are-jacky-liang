@@ -907,7 +907,7 @@ html[data-theme="light"] .who-poster{--fc-bg1:#fbfaf6;--fc-bg2:#f1efe8;--fc-ink:
 .who-poster .fc::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.35;background-image:repeating-linear-gradient(115deg,transparent 0 22px,var(--fc-line) 22px 23px);-webkit-mask-image:linear-gradient(to bottom,#000,transparent 70%);mask-image:linear-gradient(to bottom,#000,transparent 70%)}
 .who-poster .fc-corner-svg{position:absolute;width:84px;height:84px;pointer-events:none;z-index:0}
 .who-poster .fc-corner-svg.tl{top:0;left:0}.who-poster .fc-corner-svg.tr{top:0;right:0;transform:scaleX(-1)}
-.who-poster .fc>*{position:relative;z-index:1}
+.who-poster .fc>:not(.fc-corner-svg){position:relative;z-index:1}
 .who-poster .fc-head{text-align:center;margin:0 0 14px}
 .who-poster .fc-kick{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--fc-gold)}
 .who-poster .fc-kick::before,.who-poster .fc-kick::after{content:"";width:34px;height:2px;background:linear-gradient(90deg,transparent,var(--fc-gold))}
