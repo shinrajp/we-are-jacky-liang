@@ -1,102 +1,13 @@
 {
-  "needs_review": true,
-  "count": 1,
-  "by_kind": {
-    "non_allowlisted_outlet": 7,
-    "name_check_hold": 1
-  },
-  "items": [
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 0,
-      "title": "Flowers for Jacky Liang Fill a Chinatown Corner in NYC",
-      "outlet": "Thursd",
-      "published": "2026-12-27T12:03:45-08:00",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaM3dNdTlZNjBYX1dRYzRocG9wWkROM1dtamplOHZFQ2ZaOHBBLUZrcUxGbElIQ1hLLW9XUVRONV9TNEpJakNObjJQMFJya0Q3OHNfdVJUd1htM25TRmFtVGVwZWFPcFFPWXZHRXFPSTMzUmg0RGs1aGVQdHpOQQ?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    },
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 1,
-      "title": "Governor, Mayor Among Speakers at Jacky Liang’s Funeral",
-      "outlet": "Rafu Shimpo",
-      "published": "2026-12-26T14:35:14-08:00",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVzFkLXcxUkRISEtkZXJmeDR3TlMtZy1hazFVN2o0MFhhd281QWF4WFlBNVRUUkxSUUZSNnZqVmhHejdKQm1ndm9kTWN3ZUh0VzBGN0dGbFJNNzNWODJMQUt3T193Z0NhZnV4d2hwN3g0SU1IZm1LYnlCQ25zbWNtQ05IQmFWdw?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    },
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 2,
-      "title": "ELDER: Jacky Liang’s beating death: Where are the fathers?",
-      "outlet": "The North State Journal",
-      "published": "2026-12-26T13:55:00-08:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wS240Y3NJMW5vT2lCbjV3ODJ6QmJNdGhwUDRZc3pxWWUxR1kyX1dadVhfR0g5MXotcGZlTzU1X3B5ejVPdjRuRDE4Mlg1bFZUcS1JRUxKX1FBa2dzbGNjVW90UW02b1FUdm5zN0loUzNxcmJHQVdIeEtKcUtIcVU?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    },
-    {
-      "kind": "name_check_hold",
-      "queue_index": 3,
-      "title": "[withheld: possible personal name, check source]",
-      "outlet": "Newsweek",
-      "published": "2026-12-26T13:49:00-08:00",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjFPRzJDWXJrQVlJYW93WEZsMEZtNUVsRElFM0ZGRC02VlpfVTFZWXFqS2NISGhyZU5HYWFmcTRGY3dQY1loVmFLLWxCbm9naGJBd0V0MG5oNm9ESWdraGRhRHVtSmkwX2RSZG1kYzVBSDQ1ZGdZanJ0RVJ2VFNBcExVYnpPMXBjMUFYOXBMTXd6b0xCRHVrRTZwc1Q4dkQwWVVhQ3R6ekQ5ZHZt?oc=5",
-      "reason": "headline may name a minor; not published, title not stored"
-    },
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 4,
-      "title": "St. Petersburg’s Asian American community honors Jacky Liang and calls for solidarity",
-      "outlet": "WMNF 88.5 FM",
-      "published": "2026-12-28T03:12:47-08:00",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRczVta2FWQjBjTVNlUHpqc0tJN1QwdUlUZG80WnZjMDVOLU9yaXhzSE9fMWQ2VldBMklLWkVkMDJfVFVRUVpucTN6eU45Wm01aGFBblFJbGhxRjFHbXBFSUJBVVdQZDRpdU9jNjQ0ajJMN19OSk84VDk5Unk?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    },
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 5,
-      "title": "I AM JACKY LIANG — Opinion & Editorial Columnists",
-      "outlet": "Asian Journal News",
-      "published": "2026-12-28T01:33:11-08:00",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaksxM1dmdEpTRzFNT1NmNURzRXFVTDNwRV9zcFVqYnlTN1hZcUNFTVR3V2JnUFBSTFpoSk5wRzZsX1BpNmNOMEdSWDBQVWY2YmJ6bzZmRDlNSkZaYmJ3SF9lb3JjZ3JMZUJWMVE4b3lnRkgzUGs0dFhhLTZURDJiMzBNbGVpcVE?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    },
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 6,
-      "title": "Slain chef Jacky Liang’s family hires new lawyers to weigh civil suit",
-      "outlet": "Bushwick Daily",
-      "published": "2026-12-27T23:08:10-08:00",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0lodXdVQ1ZTRExxNkZKdXBlLVpkZ2ZiQUpIQkNZMU5Bd3RnR3hPdDk5TkhzcmpfdXV5MEF0Uk00allrSlIyZWM3MWxiQWgxOTZnd3k4a3JRTm9IOFZwYWRiMmxnZWNGT0NZZ0xuLXMtSVVzNEthNkY2VVFrejJSc0xWRHVtbl9TanhjU3FjQWVTeGlxdU1GSVk0WmtRaUFUZVE?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    },
-    {
-      "kind": "non_allowlisted_outlet",
-      "queue_index": 7,
-      "title": "Family of slain NYC chef Jacky Liang returns to Guangdong to tell elderly mother",
-      "outlet": "The Standard (HK)",
-      "published": "2026-12-27T09:01:03-08:00",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR29GOERhN2U1LXdYRUE0UnlQNkc4Q1AwT0FOMm1LNmhuWndDRzhSS0JJOENVMUhRbk9TcE8yUWlxWE5FNkFjYXd6aTg0ZnBCOEVyVzlyQ2F6MS1fUHJzeW5QOGRrUzBmWFUzLTQtNGJmajhlZEtack9KZVpLRXJKQ3QwVTVXMVNBZVNYa25YSDM5a3AyTWcxaXR5Rjg5UEVYcGEyV2FUN2hKNFA3WFJqZGUySlVjOW9YNWdqSWZDV0x6ekZzN244YVFIREc?oc=5",
-      "reason": "outlet is not on scripts/outlet_allowlist.json"
-    }
-  ],
+  "needs_review": false,
+  "count": 0,
+  "by_kind": {},
+  "items": [],
   "fyi_only": false,
-  "media_check_pending": 3,
-  "media_check_tier1": 2,
-  "media_check_tier2": 1,
-  "untranslated": [
-    {
-      "text": "How to honor the life of “Jacky” Jie Cai Liang",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    }
-  ],
-  "untranslated_count": 1,
+  "media_check_pending": 0,
+  "media_check_tier1": 0,
+  "media_check_tier2": 0,
+  "untranslated": [],
+  "untranslated_count": 0,
   "generated_at": "2026-12-28T07:05:00-08:00"
 }

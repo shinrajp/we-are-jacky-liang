@@ -1,73 +1,7 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
  "updated_at": "2026-12-28T07:04:58-08:00",
- "pending": [
-  {
-   "outlet": "bushwickdaily.com",
-   "title": "Mamdani Taps $2M for Anti-Hate Ads After Subway Killing",
-   "url": "https://bushwickdaily.com/politics/mamdani-taps-2-million-for-nyc-anti-hate-ad-campaign-after-jacky-liang-killing/",
-   "published": "2026-12-24",
-   "tier": "tier2_new_claim",
-   "matched_rules": [
-    "new_money_figure:$1,304,959"
-   ],
-   "lead_excerpt": "Mayor Zohran Mamdani's administration is putting $2 million toward a citywide public awareness campaign against hate crimes and bias incidents, moving to hire outside vendors weeks after the fatal subway platform beating of chef Jacky Liang in Brooklyn and amid a double-digit rise in confirmed bias crimes citywide. The Mayor's Office of Criminal Justice issued a procurement solicitation on behalf of the Office for the Prevention of Hate Crimes, including Solicitation No...",
-   "claim_sentences": [
-    "Eighteen defendants face felony grand larceny and conspiracy charges for allegedly draining $1,304,959.83 from 16 Summer Youth Employment..."
-   ],
-   "audit_excerpt": [
-    "Mayor Zohran Mamdani's administration is putting $2 million toward a citywide public awareness campaign against hate crimes and bias incidents, moving to hire outside vendors weeks after the fatal subway platform beating of chef Jacky Liang in Brooklyn and amid a double-digit rise in confirmed ...",
-    "The Mayor's Office of Criminal Justice issued a procurement solicitation on behalf of the Office for the Prevention of Hate Crimes, including Solicitation No..."
-   ],
-   "status": "pending_review",
-   "via": "bing_news"
-  },
-  {
-   "outlet": "primetimer.com",
-   "title": "Who was responsible for the fatal subway attack on Brooklyn Chef Liang Jie Cai?",
-   "url": "https://www.primetimer.com/features/who-was-responsible-for-the-fatal-subway-attack-on-brooklyn-chef-liang-jie-cai",
-   "published": "2026-12-17",
-   "tier": "tier1_framing_alert",
-   "matched_rules": [
-    "fight_or_confrontation_framing:lead"
-   ],
-   "lead_excerpt": "Two teen boys and a 15-year-old girl have been charged in the fatal subway attack on Brooklyn chef Liang Jie Cai. Murder charges have been laid against the 17-year-old and the boy who was 12 at the time of the incident and is now 13, following the death of Liang. The girl is facing misdemeanor charges in connection with her alleged involvement in the train altercation, as reported by BBC News. Liang Jie Cai, also known as Jacky, was a 42-year-old Chinese chef and immigrant. He was riding a D ...",
-   "claim_sentences": [
-    "The girl is facing misdemeanor charges in connection with her alleged involvement in the train altercation, as reported by BBC News."
-   ],
-   "audit_excerpt": [
-    "The confrontation spilled out onto the platform at the Fort Hamilton Parkway station.",
-    "Brooklyn District Attorney Eric Gonzalez said Liang was acting in self-defense and the teenagers were the aggressors, according to NBC New York.",
-    "The three suspects and their alleged roles in the confrontation were identified by investigators through surveillance video and criminal complaints, according to CNN."
-   ],
-   "status": "pending_review",
-   "ground_truth_refs": {
-    "da_sequence": "DA: the 17-year-old and another accosted Liang unprovoked; he kicked toward the assailant and was surrounded; he pushed past them and ran off the train at Fort Hamilton; the 17-year-old was allegedly first to chase him; both punched and stomped his head, even after he lay motionless (~15 s)."
-   },
-   "via": "bing_news",
-   "note": "state reference redacted (minor privacy rule)"
-  },
-  {
-   "outlet": "msn.com",
-   "title": "2 charged with murder in subway beating, but only 1 could go to prison. Here's why",
-   "url": "https://www.msn.com/en-us/news/other/2-charged-with-murder-in-subway-beating-but-only-1-could-go-to-prison-heres-why/ar-AA2jdBdW",
-   "published": "2026-12-09",
-   "tier": "tier1_framing_alert",
-   "matched_rules": [
-    "wrong_charged_count:2"
-   ],
-   "lead_excerpt": "",
-   "claim_sentences": [
-    "2 charged with murder in subway beating, but only 1 could go to prison. Here's why"
-   ],
-   "audit_excerpt": [],
-   "status": "pending_review",
-   "ground_truth_refs": {
-    "charged_count": 3
-   },
-   "via": "bing_news"
-  }
- ],
+ "pending": [],
  "withheld": [
   {
    "outlet": "nypost.com",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T07:04:58-08:00",
+  "last_updated": "2026-12-28T07:58:06-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
@@ -1150,6 +1150,34 @@
         {
           "source_name": "The National News Desk / TurnTo10 (Dec 23, 2026) — 'Get Home Safe' initiative announced",
           "source_url": "https://turnto10.com/news/nation-world/get-home-safe-initiative-launched-in-nyc-after-jacky-liangs-deadly-subway-attack-new-york-city-murder-killed-killing-killed-beaten-to-death-homicide-chef-chinese-immigrant-mayor-mamdani-trump-true-crime"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "category": "Community",
+      "title": "Family announces We Are Jacky Foundation; lawyer Hugh Mo's team to weigh civil claims",
+      "short": "The family said it is setting up a nonprofit in Liang's name and that Hugh H. Mo's firm, working for free, will assess possible civil claims.",
+      "detail": "In a Dec 24 statement reported by World Journal, Liang's family said it is setting up the We Are Jacky Foundation and pushing for juvenile justice reform. It said attorney Hugh H. Mo will lead a legal team to assess possible civil liability and other legal options, including federal ones; Bushwick Daily reports Mo's firm is working for free. The family did not say whom any claim might target. The Brooklyn DA prosecutes the criminal case.",
+      "thumb_ref": "people:Hugh Mo",
+      "sources": [
+        {
+          "source_name": "Bushwick Daily (Dec 28, 2026), citing World Journal — family hires lawyers to weigh civil suit",
+          "source_url": "https://bushwickdaily.com/news/slain-chef-jacky-liangs-family-hires-new-lawyers-to-weigh-civil-suit/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "category": "Community",
+      "title": "Relatives tell Liang's 75-year-old mother of his death in Guangdong",
+      "short": "Seven relatives flew to Enping, Guangdong, to tell his mother in person and place his memorial tablet with his ancestors'.",
+      "detail": "Xinmin Weekly, as cited by The Standard, reported that seven family members, including his cousin Jimmy Wu, landed in Guangzhou early on Sunday, Dec 27 (local time) and went to Liang's hometown in Enping to tell his 75-year-old mother. The family had withheld the news because of her heart condition. Wu said they also came to place Liang's memorial tablet alongside his ancestors', as tradition requires. A village official confirmed she was told that morning.",
+      "thumb_ref": "icon:vigil",
+      "sources": [
+        {
+          "source_name": "The Standard (Hong Kong, Dec 27, 2026), citing Xinmin Weekly and Red Star News",
+          "source_url": "https://www.thestandard.com.hk/world/article/352423/Family-of-slain-NYC-chef-Jacky-Liang-returns-to-Guangdong-to-tell-elderly-mother"
         }
       ]
     }
@@ -8578,7 +8606,7 @@
     "note": "Laws are listed by who enacted them and when, as a matter of record. See the legal-gap cards above for details and current reform proposals."
   },
   "expected_to_act": {
-    "last_checked": "2026-12-27",
+    "last_checked": "2026-12-28",
     "intro": "Officials whose job directly covers this case and for whom we found no public statement or action about it. Listed by duty, not fame, and by the same rule for every party.",
     "method": "Criteria: sitting officials whose role directly covers this case: the Brooklyn DA, NYC mayor, NYPD commissioner, MTA leadership, the governor, the NY attorney general, the Brooklyn borough president, the NYC public advocate, and the city council, state assembly, state senate and U.S. House members whose districts contain the Fort Hamilton Parkway (D) station. Districts were matched using MTA station-entrance coordinates and NYC Department of City Planning district maps; the station straddles two council and two assembly districts, so both members are included. Each official's website and X account were first checked on Dec 13, 2026; each card shows its latest check. Anyone listed here moves to Who Actually Acted?, with a source, as soon as a statement or action is found.",
     "district_sources": [
@@ -8602,8 +8630,8 @@
         "role": "NYC Council Member (District 38)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 38, which contains the north entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 27, 2026",
-        "lastChecked": "2026-12-27",
+        "status": "No public statement or action found as of Dec 28, 2026",
+        "lastChecked": "2026-12-28",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-38",
@@ -8632,8 +8660,8 @@
         "role": "NYC Council Member (District 44)",
         "party": "Democratic",
         "duty": "Represents NYC Council District 44, which contains the south entrances of the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 27, 2026",
-        "lastChecked": "2026-12-27",
+        "status": "No public statement or action found as of Dec 28, 2026",
+        "lastChecked": "2026-12-28",
         "checked": [
           {
             "source_name": "council.nyc.gov/district-44",
@@ -8662,8 +8690,8 @@
         "role": "U.S. Representative (NY-10)",
         "party": "Democratic",
         "duty": "Represents New York's 10th Congressional District, which contains the Fort Hamilton Parkway (D) station where the attack happened.",
-        "status": "No public statement or action found as of Dec 27, 2026",
-        "lastChecked": "2026-12-27",
+        "status": "No public statement or action found as of Dec 28, 2026",
+        "lastChecked": "2026-12-28",
         "checked": [
           {
             "source_name": "goldman.house.gov press releases",
@@ -8976,24 +9004,20 @@
     }
   },
   "headline": {
-    "title": "TAAF launches $25M NYC Asian American Safety Fund after Jacky Liang's killing; 'Jacky's Law' bill S9938A stricken in NY Senate",
-    "short": "The Asian American Foundation and Citadel Securities CEO Peng Zhao announced an initial $25 million Asian American Safety Fund for NYC victim support, subway patrols and youth programs (Citadel Securities, Dec 22). On Dec 23, NY legislative records showed Sen. Stephen Chan's 'Jacky's Law' bill S9938A was recommitted with its enacting clause stricken—ending it for the 2025–26 session—while Rep. Grace Meng and Mayor Zohran Mamdani unveiled the proposed federal 'Get Home Safe' plan (NY Assembly record; The National News Desk).",
-    "date": "2026-12-23",
-    "source_url": "https://www.citadelsecurities.com/news-and-insights/peng-zhao/peng-zhao-and-taaf-announce-the-asian-american-safety-fund/",
-    "source_label": "Citadel Securities / TAAF (Dec 22, 2026)",
-    "thumb_ref": "icon:fundraiser",
+    "title": "Jacky Liang's family launches foundation; lawyer Hugh Mo to weigh civil claims",
+    "short": "Liang's family said Dec 24 it is setting up the We Are Jacky Foundation and that Hugh H. Mo's firm, working for free, will assess possible civil claims, including federal options (Bushwick Daily, citing World Journal). On Dec 27, relatives told his 75-year-old mother of his death in Guangdong (The Standard).",
+    "date": "2026-12-27",
+    "source_url": "https://bushwickdaily.com/news/slain-chef-jacky-liangs-family-hires-new-lawyers-to-weigh-civil-suit/",
+    "source_label": "Bushwick Daily (Dec 28, 2026)",
+    "thumb_ref": "people:Hugh Mo",
     "sources": [
       {
-        "source_name": "Citadel Securities / Peng Zhao (Dec 22, 2026) — Asian American Safety Fund ($25M)",
-        "source_url": "https://www.citadelsecurities.com/news-and-insights/peng-zhao/peng-zhao-and-taaf-announce-the-asian-american-safety-fund/"
+        "source_name": "Bushwick Daily (Dec 28, 2026), citing World Journal — family hires lawyers to weigh civil suit",
+        "source_url": "https://bushwickdaily.com/news/slain-chef-jacky-liangs-family-hires-new-lawyers-to-weigh-civil-suit/"
       },
       {
-        "source_name": "NY State Assembly bill record: S09938A (2025–26) — Dec 23, 2026: RECOMMIT, ENACTING CLAUSE STRICKEN",
-        "source_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09938&term=2025&Summary=Y&Memo=Y&Actions=Y"
-      },
-      {
-        "source_name": "The National News Desk / TurnTo10 (Dec 23, 2026) — 'Get Home Safe' initiative announced",
-        "source_url": "https://turnto10.com/news/nation-world/get-home-safe-initiative-launched-in-nyc-after-jacky-liangs-deadly-subway-attack-new-york-city-murder-killed-killing-killed-beaten-to-death-homicide-chef-chinese-immigrant-mayor-mamdani-trump-true-crime"
+        "source_name": "The Standard (Hong Kong, Dec 27, 2026), citing Xinmin Weekly and Red Star News",
+        "source_url": "https://www.thestandard.com.hk/world/article/352423/Family-of-slain-NYC-chef-Jacky-Liang-returns-to-Guangdong-to-tell-elderly-mother"
       }
     ]
   },
