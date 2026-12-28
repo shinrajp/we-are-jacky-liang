@@ -164,6 +164,27 @@ def has_state(text):
     return any(s in t for s in STATE_TERMS)
 
 
+def is_amny(url=None, outlet=None, *more_urls):
+    """Owner instruction: amny.com articles are never dropped or withheld by the minor-name / link-audit
+    gates below. Stored snippet/headline text is still scrubbed, and an amNY URL whose slug prints a
+    blocklisted name is stored only as a hash, so no minor's name is written to repo files."""
+    if "amny" in (outlet or "").lower():
+        return True
+    for u in (url,) + more_urls:
+        h = host_of(u)
+        if h == "amny.com" or h.endswith(".amny.com"):
+            return True
+    return False
+
+
+def url_slug_named(url):
+    return has_minor_name(urllib.parse.unquote(url or "").replace('-', ' ').replace('_', ' '))
+
+
+def url_key(nu):
+    return "sha1:" + hashlib.sha1(nu.encode()).hexdigest()[:16]
+
+
 _AUDIT = [None]
 
 
@@ -730,6 +751,19 @@ def gt_refs(gt, refs):
     return out
 
 
+def scrub_packet_urls(pk):
+    """Mask blocklisted names in any URL-looking string stored in an amNY packet."""
+    def fix(v):
+        if isinstance(v, str):
+            return scrub(v) if has_minor_name(v) else v
+        if isinstance(v, list):
+            return [fix(x) for x in v]
+        if isinstance(v, dict):
+            return {k: fix(x) for k, x in v.items()}
+        return v
+    return fix(pk)
+
+
 def cap_words(s, n):
     w = (s or "").split()
     return s if len(w) <= n else " ".join(w[:n]) + " ..."
@@ -817,6 +851,12 @@ def purge_named_keys(seen):
             continue
         v = urls[k] or {}
         if str(v.get("s", "")).startswith("withheld") or has_minor_name(urllib.parse.unquote(k).replace('-', ' ').replace('_', ' ')):
+            if is_amny(k) and not str(v.get("s", "")).startswith("withheld"):
+                # amNY: hide the named slug behind its hash, but keep the real status (never mark it withheld).
+                urls[url_key(k)] = dict(v)
+                del urls[k]
+                n += 1
+                continue
             urls["sha1:" + hashlib.sha1(k.encode()).hexdigest()[:16]] = dict(v, s=v.get("s") if str(v.get("s", "")).startswith("withheld") else "withheld_minor_name")
             del urls[k]
             n += 1
@@ -875,14 +915,15 @@ def check_one(cand, gt, timeout=15, offline_dir=None, cached=None):
     info["http"] = st
     if st != 200 or not page:
         return "dropped_http", None, info
-    if norm_url(final) in audit_flagged():
+    amny = is_amny(url, cand.get("outlet"), final)
+    if not amny and norm_url(final) in audit_flagged():
         return "withheld_minor_link", None, info
     ex = extract(page)
     feed_title = norm_text(cand.get("title") or "")
     if feed_title and (not ex["title"] or ex["title"].lower() in ("x", "x.com") or len(ex["title"]) < 12):
         ex["title"] = feed_title
     all_text = ex["title"] + " " + " ".join(ex["paras"]) + " " + ex.get("description", "")
-    if has_minor_name(page_visible(page)) or has_minor_name(all_text):
+    if not amny and (has_minor_name(page_visible(page)) or has_minor_name(all_text)):
         return "withheld_minor_name", None, info
     state_redacted = has_state(all_text)
     if state_redacted:
@@ -902,6 +943,9 @@ def check_one(cand, gt, timeout=15, offline_dir=None, cached=None):
     if cl["tier"] == "tier3_skip":
         return "skipped_clean", None, info
     pk = make_packet(cand, ex, cl, gt)
+    if amny:
+        info["amny"] = True
+        pk = scrub_packet_urls(pk)
     if state_redacted:
         pk["note"] = "state reference redacted (minor privacy rule)"
     return cl["tier"], pk, info
@@ -942,11 +986,14 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
     store["deferred"] = []
 
     def defer(c, url):
+        if is_amny(url, c.get("outlet")) and url_slug_named(url):
+            return False   # amNY slug prints a name: never store it as text; caller processes the item now instead
         if len(store["deferred"]) < MAX_DEFERRED:
             store["deferred"].append({"url": url, "title": scrub(c.get("title") or ""), "outlet": c.get("outlet") or "",
                                       "published": c.get("published") or "", "via": c.get("via") or ""})
         else:
             stats["deferred_list_full"] = stats.get("deferred_list_full", 0) + 1
+        return True
 
     pool = list(cands) + waiting
     if discover:
@@ -969,14 +1016,22 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
         if nu in batch:
             continue
         batch.add(nu)
-        hk = "sha1:" + hashlib.sha1(nu.encode()).hexdigest()[:16]
-        if hk in seen["urls"] or (nu in seen["urls"] and (seen["urls"][nu] or {}).get("s") != "retry") or nu in pending_urls:
+        hk = url_key(nu)
+        amny = is_amny(url, c.get("outlet"))
+        hk_s = str((seen["urls"].get(hk) or {}).get("s", ""))
+        amny_recheck = amny and (hk_s.startswith("withheld") or hk_s == "baseline_withheld")
+        if amny_recheck:
+            # amNY earlier withheld (by hash) under the old rules: check it again instead of skipping it.
+            stats["amny_recheck"] = stats.get("amny_recheck", 0) + 1
+        elif (hk in seen["urls"] and hk_s != "retry") or (nu in seen["urls"] and (seen["urls"][nu] or {}).get("s") != "retry") or nu in pending_urls:
             stats["already_seen"] = stats.get("already_seen", 0) + 1
             continue
         # Privacy first: a withheld link is never stored as text, only as a hash (its slug may print a name).
         slug_named = has_minor_name(urllib.parse.unquote(url).replace('-', ' ').replace('_', ' '))
         withheld = ("withheld_minor_link" if nu in audit_flagged() else
                     "withheld_minor_name" if (slug_named or has_minor_name(c.get("title", ""))) else None)
+        if withheld and amny:
+            withheld = None   # owner instruction: amNY articles are never withheld for minor-name / audit flags
         if withheld:
             stats[withheld] = stats.get(withheld, 0) + 1
             if write:
@@ -986,37 +1041,54 @@ def run_candidates(cands, d, write=True, timeout=15, discover=True, max_fetch=MA
         if nu in known:
             stats["already_carded"] = stats.get("already_carded", 0) + 1
             if write:
-                seen["urls"][nu] = {"s": "already_carded"}
+                if amny and slug_named:
+                    seen["urls"][hk] = {"s": "already_carded"}
+                else:
+                    seen["urls"][nu] = {"s": "already_carded"}
+                    if amny:
+                        seen["urls"].pop(hk, None)
             continue
         if fetched >= max_fetch:
-            stats["deferred_next_run"] = stats.get("deferred_next_run", 0) + 1
-            defer(c, url)
-            continue
+            if defer(c, url):
+                stats["deferred_next_run"] = stats.get("deferred_next_run", 0) + 1
+                continue
         fetched += 1
         status, pk, info = check_one(dict(c, url=url), gt, timeout, offline_dir)
         if status == "dropped_http" and info.get("http") is None:
             # transient network failure: retry next run (max 3 tries)
-            tries = (seen["urls"].get(nu) or {}).get("tries", 0) + 1
+            tries = (seen["urls"].get(nu) or seen["urls"].get(hk) or {}).get("tries", 0) + 1
             stats["fetch_error"] = stats.get("fetch_error", 0) + 1
             if write:
-                seen["urls"][nu] = {"s": "dropped_unreachable" if tries >= 3 else "retry", "tries": tries}
+                if amny and slug_named:
+                    seen["urls"].pop(nu, None)
+                    seen["urls"][hk] = {"s": "dropped_unreachable" if tries >= 3 else "retry", "tries": tries}
+                else:
+                    seen["urls"][nu] = {"s": "dropped_unreachable" if tries >= 3 else "retry", "tries": tries}
             if tries < 3:
                 defer(c, url)
             continue
         stats[status] = stats.get(status, 0) + 1
         if pk and len([p for p in store["pending"] if p.get("status") == "pending_review"]) >= MAX_PENDING:
             # review list is full: don't mark the link as seen, or its alert would be lost for good
-            stats["pending_cap_reached"] = stats.get("pending_cap_reached", 0) + 1
-            defer(c, url)
-            continue
+            if defer(c, url):
+                stats["pending_cap_reached"] = stats.get("pending_cap_reached", 0) + 1
+                continue
         if write:
             if status.startswith("withheld"):
                 seen["urls"].pop(nu, None)   # an earlier "retry" entry holds the plain URL
                 seen["urls"][hk] = {"s": status, "at": now_iso()[:10]}
+            elif amny and slug_named:
+                seen["urls"].pop(nu, None)   # amNY slug prints a name: remember it by hash only
+                seen["urls"][hk] = {"s": status, "at": now_iso()[:10]}
             else:
                 seen["urls"][nu] = {"s": status, "at": now_iso()[:10]}
+            if amny and not slug_named and hk in seen["urls"] and \
+                    str((seen["urls"].get(hk) or {}).get("s", "")).startswith(("withheld", "baseline_withheld")):
+                seen["urls"].pop(hk, None)   # clear the stale withheld hash from before the amNY exemption
         if pk:
-            pk["url"] = url
+            pk["url"] = url_key(nu) if (amny and slug_named) else url
+            if amny and slug_named:
+                pk["note"] = "amNY URL stored as hash (slug prints a withheld name)"
             store["pending"].append(pk)
             new_pending += 1
         elif status.startswith("withheld"):
