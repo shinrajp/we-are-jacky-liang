@@ -2,7 +2,7 @@
   "needs_review": true,
   "count": 1,
   "by_kind": {
-    "non_allowlisted_outlet": 3,
+    "non_allowlisted_outlet": 7,
     "name_check_hold": 1
   },
   "items": [
@@ -41,6 +41,42 @@
       "published": "2026-12-26T13:49:00-08:00",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjFPRzJDWXJrQVlJYW93WEZsMEZtNUVsRElFM0ZGRC02VlpfVTFZWXFqS2NISGhyZU5HYWFmcTRGY3dQY1loVmFLLWxCbm9naGJBd0V0MG5oNm9ESWdraGRhRHVtSmkwX2RSZG1kYzVBSDQ1ZGdZanJ0RVJ2VFNBcExVYnpPMXBjMUFYOXBMTXd6b0xCRHVrRTZwc1Q4dkQwWVVhQ3R6ekQ5ZHZt?oc=5",
       "reason": "headline may name a minor; not published, title not stored"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 4,
+      "title": "St. Petersburg’s Asian American community honors Jacky Liang and calls for solidarity",
+      "outlet": "WMNF 88.5 FM",
+      "published": "2026-12-28T03:12:47-08:00",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRczVta2FWQjBjTVNlUHpqc0tJN1QwdUlUZG80WnZjMDVOLU9yaXhzSE9fMWQ2VldBMklLWkVkMDJfVFVRUVpucTN6eU45Wm01aGFBblFJbGhxRjFHbXBFSUJBVVdQZDRpdU9jNjQ0ajJMN19OSk84VDk5Unk?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 5,
+      "title": "I AM JACKY LIANG — Opinion & Editorial Columnists",
+      "outlet": "Asian Journal News",
+      "published": "2026-12-28T01:33:11-08:00",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaksxM1dmdEpTRzFNT1NmNURzRXFVTDNwRV9zcFVqYnlTN1hZcUNFTVR3V2JnUFBSTFpoSk5wRzZsX1BpNmNOMEdSWDBQVWY2YmJ6bzZmRDlNSkZaYmJ3SF9lb3JjZ3JMZUJWMVE4b3lnRkgzUGs0dFhhLTZURDJiMzBNbGVpcVE?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 6,
+      "title": "Slain chef Jacky Liang’s family hires new lawyers to weigh civil suit",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-27T23:08:10-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0lodXdVQ1ZTRExxNkZKdXBlLVpkZ2ZiQUpIQkNZMU5Bd3RnR3hPdDk5TkhzcmpfdXV5MEF0Uk00allrSlIyZWM3MWxiQWgxOTZnd3k4a3JRTm9IOFZwYWRiMmxnZWNGT0NZZ0xuLXMtSVVzNEthNkY2VVFrejJSc0xWRHVtbl9TanhjU3FjQWVTeGlxdU1GSVk0WmtRaUFUZVE?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 7,
+      "title": "Family of slain NYC chef Jacky Liang returns to Guangdong to tell elderly mother",
+      "outlet": "The Standard (HK)",
+      "published": "2026-12-27T09:01:03-08:00",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR29GOERhN2U1LXdYRUE0UnlQNkc4Q1AwT0FOMm1LNmhuWndDRzhSS0JJOENVMUhRbk9TcE8yUWlxWE5FNkFjYXd6aTg0ZnBCOEVyVzlyQ2F6MS1fUHJzeW5QOGRrUzBmWFUzLTQtNGJmajhlZEtack9KZVpLRXJKQ3QwVTVXMVNBZVNYa25YSDM5a3AyTWcxaXR5Rjg5UEVYcGEyV2FUN2hKNFA3WFJqZGUySlVjOW9YNWdqSWZDV0x6ekZzN244YVFIREc?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "fyi_only": false,
@@ -62,5 +98,5 @@
     }
   ],
   "untranslated_count": 1,
-  "generated_at": "2026-12-27T19:52:03-08:00"
+  "generated_at": "2026-12-28T07:05:00-08:00"
 }
