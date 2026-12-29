@@ -1,5 +1,76 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-29T07:57:43-08:00",
-  "items": []
+  "updated_at": "2026-12-29T14:57:10-08:00",
+  "items": [
+    {
+      "category": "news_non_allowlisted",
+      "title": "Jacky Liang Day",
+      "outlet": "LAist",
+      "published": "2026-12-29T12:20:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlNGZHdSaF9USk1ab251M250T1VNRGpvcXl0R2VhdmJTcmFISUlGYk5QYXotcVluYmJqeWlqTDBpSzg0X3E3czdtUW4xYTVtUm9RNXh6c0dOVFlKUzBOVlVNS055eXNHWGtNSXZQQUcxQVRRa1BpcDVmRzNTdEhXSUt5UWxkNUVrZUlQbVJYYzlRZHpITmFWZ2JhNVJNcHVQeHNlNE9UbmlOTzd5M3JfTw?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-29T14:56:03-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "NYC councilman calls on DOE to review student discipline after Jacky Liang killing",
+      "outlet": "Audacy",
+      "published": "2026-12-29T08:16:02-08:00",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMFdZeDNyR0pXMVJkZV9rY0hNRVFEQTlBTW45R2dKei01dEdlOGpHMG1USVlHbE81ZXlUZmZWdUFaUXlvdl9JUHR3RUNDMDJIUTdUTjlGR0NMYVVpei16YUx2MzBuUUdVTUhuZ0E5NG5JUFp1UnV5T2Jpdlg2TzV6aHJBTmpobkdKNUQ4cVBtcHBoS3c5U1FhR2tjTmJxZjZTRkRLWVJaZ3Y2cFk1LWJDbjVOYkpPY2R4SW9PcW5Oa0tqeUhWMWZv?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-29T14:56:03-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "The Jacky Liang Killing: Willie Bosket Redux",
+      "outlet": "Law.com",
+      "published": "2026-12-29T07:00:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemZzRjRta0pTb0pFVExDVU9NbEE4a0RaTmFkSFo4REFyTUZ5SHU1SWFKcW9uVy10VmNMT2dzTUhhVnNZMThzTVhxQW56dnppcmRtS3hwM2V2U3VXU1JVSmZnOW1HX2xoUWY1MWRhQWdpWXlQTjlfckhCNjhQMkZQSklDMFlqQlFKTkl0cFVhMEg5clFJeUtHZQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-29T14:56:03-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mourners and officials gather for Jacky Liang’s funeral",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-29T00:57:55-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wdFVxZEI2SjN1dTdaR1U1Vk9IaUJvN3BwcE03cEdMRGVkdWtMN3l6OERwb1RjZUFSTHBodWhqZWFtUmdXQm1BZV9YX2EwaXlFb3BUSi1GMm56QXF3N2xR0gFcQVVfeXFMTlY4eFdvVTg0Z2MzUUs2WklSSERlRURlWFh2R2luZkNVX1d2NzYxVUJQWC1yX2JiZVVhc3dNYzItQ1pCbmRRZzVxS3V1SzVXN2lPVWxteGNSSEJWVkU?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-29T14:56:03-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Sign Our Letter of Support to Jacky Liang's Family!",
+      "outlet": "CODEPINK - Women for Peace",
+      "published": "2026-12-29T00:25:53-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Qek1Ma3QtckxzbnVIdTM5TFY4cFlzN2ZRQzM2ZnJXbGN4V2VKNVZ2aGRJcm9TeGxIWXNyazJ5a05HWnlOY29SYmg0OA?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-29T14:56:03-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mourners honor Jacky Liang after fatal NYC subway attack",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-28T23:07:51-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VR2VWUHpldktBVlVyRGNkaFREQnJxYmVET0plVTdvZ0tNdVl3TDAzbmZMMG9mcllIaDB4VTFhYVliQlZZVzM0bW1VOUExUGFoTUg0ZGJYNFh1ZXEtdVlR0gFcQVVfeXFMTVo3Uy1FMmJpWEViLVNtQjh1S3RKMDBwUjdDLVBFdVRjZlNQSzdERnNBQmRWOG5keXE0V0s4a2VXTmVOWm9CYVEwM3NxWHJMbWpFdUpWUmlqVXVDN0Y?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-29T14:56:03-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mamdani says he wants to remember Jacky Liang by his ‘devotion’",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-28T22:42:49-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MSFpSZ1VELXRPV1ZvcnpyM0tEYTdKT095TXgwOHM5MXduaDlFczN3LUc2aWV6enk5MUdWN2ZsWkdWb004eHRLQXFEVW1RNUlENW5JaVRoU1ZlOUVkSC1r0gFcQVVfeXFMTzFsU09TY18xVTVtZ2lpRFdFd0NkUWw2R3huZmxzdzR1UExYQ3k3V2tFOXNfRzJFd1IzODVEaXB6dmJzd19oQXQtQU13cWxOYVJpSmVIVFVkYVdja0w?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-29T14:56:03-08:00",
+      "review_status": "pending_editorial_review"
+    }
+  ]
 }
