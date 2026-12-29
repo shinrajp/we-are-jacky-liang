@@ -1,8 +1,8 @@
 {
-  "needs_review": false,
+  "needs_review": true,
   "count": 0,
   "by_kind": {
-    "non_allowlisted_outlet": 6
+    "non_allowlisted_outlet": 9
   },
   "items": [
     {
@@ -58,13 +58,53 @@
       "published": "2026-12-27T09:01:03-08:00",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR29GOERhN2U1LXdYRUE0UnlQNkc4Q1AwT0FOMm1LNmhuWndDRzhSS0JJOENVMUhRbk9TcE8yUWlxWE5FNkFjYXd6aTg0ZnBCOEVyVzlyQ2F6MS1fUHJzeW5QOGRrUzBmWFUzLTQtNGJmajhlZEtack9KZVpLRXJKQ3QwVTVXMVNBZVNYa25YSDM5a3AyTWcxaXR5Rjg5UEVYcGEyV2FUN2hKNFA3WFJqZGUySlVjOW9YNWdqSWZDV0x6ekZzN244YVFIREc?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 6,
+      "title": "Sign Our Letter of Support to Jacky Liang's Family!",
+      "outlet": "CODEPINK - Women for Peace",
+      "published": "2026-12-29T00:25:53-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Qek1Ma3QtckxzbnVIdTM5TFY4cFlzN2ZRQzM2ZnJXbGN4V2VKNVZ2aGRJcm9TeGxIWXNyazJ5a05HWnlOY29SYmg0OA?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 7,
+      "title": "Mourners honor Jacky Liang after fatal NYC subway attack",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-28T23:32:52-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aWFJmaEZqbmJsYkVTbmlKZXFZOHNrZGJ4YWZRTldtUEV5czhrUzExamdxQVJXMHpvVGZRVFh1cVZFUmlMV1ZzMFk5ZHZUSk9EVndhQXFxWFowSnVScjV30gFcQVVfeXFMTVo3Uy1FMmJpWEViLVNtQjh1S3RKMDBwUjdDLVBFdVRjZlNQSzdERnNBQmRWOG5keXE0V0s4a2VXTmVOWm9CYVEwM3NxWHJMbWpFdUpWUmlqVXVDN0Y?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 8,
+      "title": "Mamdani says he wants to remember Jacky Liang by his ‘devotion’",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-28T22:42:49-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MSFpSZ1VELXRPV1ZvcnpyM0tEYTdKT095TXgwOHM5MXduaDlFczN3LUc2aWV6enk5MUdWN2ZsWkdWb004eHRLQXFEVW1RNUlENW5JaVRoU1ZlOUVkSC1r0gFcQVVfeXFMTzFsU09TY18xVTVtZ2lpRFdFd0NkUWw2R3huZmxzdzR1UExYQ3k3V2tFOXNfRzJFd1IzODVEaXB6dmJzd19oQXQtQU13cWxOYVJpSmVIVFVkYVdja0w?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "fyi_only": true,
-  "media_check_pending": 0,
-  "media_check_tier1": 0,
-  "media_check_tier2": 0,
-  "untranslated": [],
-  "untranslated_count": 0,
-  "generated_at": "2026-12-28T17:22:54-08:00"
+  "media_check_pending": 2,
+  "media_check_tier1": 1,
+  "media_check_tier2": 1,
+  "untranslated": [
+    {
+      "text": "Tragedy of Jacky Liang motivates new East Asian outreach effort in Windsor-Essex",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    }
+  ],
+  "untranslated_count": 1,
+  "generated_at": "2026-12-29T06:12:37-08:00"
 }

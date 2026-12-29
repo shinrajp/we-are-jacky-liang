@@ -1,7 +1,47 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
- "updated_at": "2026-12-28T17:22:53-08:00",
- "pending": [],
+ "updated_at": "2026-12-29T06:12:36-08:00",
+ "pending": [
+  {
+   "outlet": "bushwickdaily.com",
+   "title": "Mamdani Gets Trump to Rush Visas for Jacky Liang's Family but Declines Federal National Guard | Bushwick Daily",
+   "url": "https://bushwickdaily.com/politics/mamdani-gets-trump-to-rush-visas-for-slain-jacky-liangs-family-but-declines-federal-national-guard-for-now/",
+   "published": "2026-12-22",
+   "tier": "tier2_new_claim",
+   "matched_rules": [
+    "new_money_figure:$27million"
+   ],
+   "lead_excerpt": "Mayor Zohran Mamdani said Monday, December 14, that all of Jacky Liang's family members have arrived in New York City after President Trump approved his request for expedited visas, and that he will attend Liang's funeral with them. At a City Hall press conference the previous Wednesday, December 9, Mamdani said he had also told the president the city would not need the National Guard from the federal government \"at this time.\" He said the city is relying on more NYPD officers in the subway and on state National Guard ...",
+   "claim_sentences": [
+    "Leaders also want direct grants small mosques can get, beyond the $27 million already set aside, and say..."
+   ],
+   "audit_excerpt": [],
+   "status": "pending_review",
+   "via": "bing_news"
+  },
+  {
+   "outlet": "soapcentral.com",
+   "title": "Kevin Sorbo responds after AOC reacts to Jie Cai Liang's brutal killing, claims she's reacting because Daniel Penny called her out",
+   "url": "https://www.soapcentral.com/entertainment/kevin-sorbo-responds-aoc-reacts-jie-cai-liang-s-brutal-killing-claims-reacting-daniel-penny-called",
+   "published": "2026-12-10",
+   "tier": "tier1_framing_alert",
+   "matched_rules": [
+    "fight_or_confrontation_framing:body"
+   ],
+   "lead_excerpt": "Kevin Sorbo criticized Alexandria Ocasio-Cortez after she expressed condolences following the brutal killing of Jie Cai Liang, a Chinese immigrant and restaurant chef attacked on a New York City subway. Sorbo accused the congresswoman of speaking out only because Daniel Penny had called her out. In a post on X, Rep. AOC had said she was \"horrified by the brutal killing\" and offered support to Liang's family and the Asian American community. Her remarks came as the killing prompted public outrage and renewed concern about safety on the city's subway ...",
+   "claim_sentences": [
+    "Video footage obtained by US media showed an altercation inside the train before Liang ran onto the platform, where two of the assailants followed him."
+   ],
+   "audit_excerpt": [
+    "Brooklyn District Attorney Eric Gonzalez said there was not enough evidence at that stage to bring a hate crime charge."
+   ],
+   "status": "pending_review",
+   "ground_truth_refs": {
+    "da_sequence": "DA: the 17-year-old and another accosted Liang unprovoked; he kicked toward the assailant and was surrounded; he pushed past them and ran off the train at Fort Hamilton; the 17-year-old was allegedly first to chase him; both punched and stomped his head, even after he lay motionless (~15 s)."
+   },
+   "via": "bing_news"
+  }
+ ],
  "withheld": [
   {
    "outlet": "nypost.com",
