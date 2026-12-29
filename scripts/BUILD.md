@@ -145,6 +145,20 @@ The free GitHub Action (.github/workflows/auto-refresh.yml, every 6 hours) now u
   replaced by the label "[minor's name withheld]" (translated in all 8 languages). The item still publishes with its
   original link (the link is never rewritten). It is dropped only if the title is just the name, and held for review
   (title not stored) if an unlisted personal name sits next to minor/suspect wording.
+- **amNY exemption (owner instruction, Dec 27, 2026):** `amny.com` links are exempt from URL/link filtering, even when
+  the article mentions a minor's name. `scripts/link_minor_check.py` never flags or rejects an `amny.com` URL (the old
+  blanket amNY link ban is removed, and audit-flagged `amny.com` URLs are left out of the flagged set).
+  `scripts/auto_refresh.py` never drops or holds an amNY item in the news loop or in the review-queue scans (watch,
+  expected, public-figure and public-voice candidates). `scripts/media_check_prefilter.py` never withholds an amNY
+  article for a minor-name hit or a link-audit flag. All three decide "amNY" the same way: the parsed URL hostname is
+  `amny.com` or a subdomain of it (`is_amny` / `is_amny_host`), or, in the two feed scripts, the normalized outlet name
+  is amNY (`amny`, `amny metro`, `amnewyork`). A loose substring match on the URL is not used.
+  The exemption covers links and keeping the item only. The site's own published text and the text stored in repo
+  files still mask Family Court minors' names: a kept amNY headline or title is stored with blocklisted names replaced
+  by "[minor's name withheld]", or with a neutral "amNY article (headline withheld pending name check)" title when the
+  unknown-name heuristic fires. `scripts/name_leak_check.py` is unchanged and still scans stored URLs as raw text, so an
+  amNY URL whose slug itself spells a blocklisted name would still fail it if stored in plain text (the Media Check
+  pre-filter stores such an amNY URL only as a `sha1:` hash).
 - ADULT_COURT_DEFENDANT_NAMES (repo secret, newline or comma separated): names on this list are NOT masked in outlet
   headlines shown as the outlet published them. This is where the 17-year-old charged as an adult goes. Everything
   else on the blocklist is still masked. Our own text (timeline, cards, translations we write) never names any minor.
@@ -228,7 +242,10 @@ Goal: spend AI tokens on Media Check only when a story plausibly needs a framing
 2. collects candidates: newly auto-published news, new review-queue items, and Bing News RSS (direct publisher URLs; Google News links are matched to publisher URLs by headline through Bing, because Google News pages do not resolve for scripts);
 3. skips URLs already in `scripts/media_check_seen.json` (seeded with URLs already on the site) or already carded in `fact_check_rebuttals`;
 4. fetches each new URL (15 s timeout) and drops anything that is not HTTP 200 (paywalls, 404s, timeouts);
-5. privacy gate: a page that prints a blocklisted minor name is withheld (outlet + reason only, URL not stored); so is a link whose headline or wording names a minor, or that the link audit flagged. These are checked before anything else, and their URLs go into `media_check_seen.json` only as `sha1:` hashes. Any plain-text URL there that names a minor, or is marked withheld, is converted to a hash on the next run (Dec 25, 2026 fix: a plain-text link made the name check block the update); a withheld location reference tied to the 15-year-old accused is redacted from packets;
+5. privacy gate: a page that prints a blocklisted minor name is withheld (outlet + reason only, URL not stored); so is a link whose headline or wording names a minor, or that the link audit flagged. These are checked before anything else, and their URLs go into `media_check_seen.json` only as `sha1:` hashes. Any plain-text URL there that names a minor, or is marked withheld, is converted to a hash on the next run (Dec 25, 2026 fix: a plain-text link made the name check block the update); a withheld location reference tied to the 15-year-old accused is redacted from packets. **amNY exemption:** `amny.com` articles (hostname `amny.com` or a subdomain, or outlet name amNY) are never withheld
+   here for a minor-name hit, a named URL slug or a link-audit flag; they go on to classification, packet text is still
+   scrubbed, and an amNY URL whose slug prints a blocklisted name is stored only as its `sha1:` hash. amNY entries
+   recorded as withheld under the old rules are checked again;
 6. applies rules with 0 AI tokens:
    - `tier1_framing_alert`: 15-year-old called a "suspect" in the "fatal beating" while the body says misdemeanors / not accused of directly participating; unqualified "no evidence" / "not a hate crime" in headline, description or lead; "fight" / "altercation" / "brawl" / "involved in a confrontation" framing; courthouse "fight" or "heckling" without the reported gesture; wrong number charged (vs 3) or wrong prior-arrest count for the 17-year-old (vs 7); unattributed "fatal blow"; 15- or 13-year-old placed in adult court;
    - `tier2_new_claim`: a new million-dollar figure (not a running GoFundMe total), a newly launched campaign / fund / bill, or a new court ruling in the lead;
