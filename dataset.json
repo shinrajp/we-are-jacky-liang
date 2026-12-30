@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T07:34:40-08:00",
+  "last_updated": "2026-12-30T07:53:50-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
@@ -3310,11 +3310,16 @@
       "party": "Dem",
       "response_date": "2026-12-22",
       "action_tier": "Statement / Visit Only",
-      "action_summary": "Said he welcomes efforts to combat anti-Asian hate and antisemitism, but criticized Mayor Mamdani's $2 million advertising campaign as insufficient to make streets and subways safer compared with hiring more police and holding offenders accountable.",
+      "action_summary": "Dec 22: wrote to Schools Chancellor Kamar Samuels and the Special Commissioner of Investigation asking for a review of how the DOE handled past violent incidents involving the two teenagers charged, and urged ending a policy that can force victims of school violence to transfer. Also criticized Mayor Mamdani's $2 million anti-hate ad campaign as insufficient compared with hiring more police and holding offenders accountable.",
       "source_name": "New York Post (Dec 22, 2026)",
       "source_url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
-      "additional_sources": [],
-      "verified_at": "2026-12-23"
+      "additional_sources": [
+        {
+          "source_name": "Bushwick Daily (Dec 30, 2026), citing the New York Post and The Epoch Times",
+          "source_url": "https://bushwickdaily.com/politics/councilman-phil-wong-seeks-doe-probe-over-teens-charged-in-jacky-liang-killing/"
+        }
+      ],
+      "verified_at": "2026-12-30"
     },
     {
       "name": "Mark Takano",
