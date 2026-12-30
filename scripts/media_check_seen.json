@@ -1472,6 +1472,18 @@
   "https://msn.com/en-us/news/other/new-yorkers-demand-accountability-for-death-of-chef-jacky-jie-cai-liang/ar-AA2iW90D": {
    "s": "skipped_clean",
    "at": "2026-12-29"
+  },
+  "https://thehill.com/opinion/criminal-justice/6304547-prosecuting-minors-as-adults": {
+   "s": "dropped_http",
+   "at": "2026-12-29"
+  },
+  "https://msn.com/en-ca/news/other/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liang-s-fatal-new-york-subway-beating/ar-AA2jC2UQ": {
+   "s": "skipped_clean",
+   "at": "2026-12-29"
+  },
+  "https://gothamist.com/news/family-of-slain-brooklyn-chef-jie-cai-liang-arrives-in-nyc-ahead-of-friday-funeral": {
+   "s": "skipped_clean",
+   "at": "2026-12-29"
   }
  }
 }

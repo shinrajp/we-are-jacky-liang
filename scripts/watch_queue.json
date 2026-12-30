@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-29T14:57:10-08:00",
+  "updated_at": "2026-12-29T20:05:09-08:00",
   "items": [
     {
       "category": "news_non_allowlisted",
@@ -70,6 +70,36 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MSFpSZ1VELXRPV1ZvcnpyM0tEYTdKT095TXgwOHM5MXduaDlFczN3LUc2aWV6enk5MUdWN2ZsWkdWb004eHRLQXFEVW1RNUlENW5JaVRoU1ZlOUVkSC1r0gFcQVVfeXFMTzFsU09TY18xVTVtZ2lpRFdFd0NkUWw2R3huZmxzdzR1UExYQ3k3V2tFOXNfRzJFd1IzODVEaXB6dmJzd19oQXQtQU13cWxOYVJpSmVIVFVkYVdja0w?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-29T14:56:03-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mamdani pays respects at Jacky Liang’s funeral",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-29T16:55:23-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04MTVBdE5fNGRiRkpsTFN1LW1JVUVrUVY5MXl2Y09kdnQ5RlVCOFhzZWVEMkRsbEJiZUk2RkpFeUZBaDdCdHgxSFh1Zjl0clFfTHNQOGFpSE05aGxEbEhz0gFcQVVfeXFMT2EyY0pvUVhxbjM3eHhDOGVEd0dkUlIxa2xReFNOYUJHci1mb2hUbEpmQ2llazNERTB3UENfX244VGVoUVMtTTZ3aV9WeDhNbU1tdmhfWHVETlhlcEY?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-29T20:03:56-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mourners chant as Jacky Liang’s casket is loaded onto hearse",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-29T03:57:24-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LVnd5UFR4U0RvTkpSYTNmRVBFQ0RWa05oSVZ0bnVnR0d0UElkSmg4MVA4ek9HR24wWFVjZ0xIalhGcFpRTG5tN2p1aGVTbWs2QmhtWkxTaWR6elRwdlZZ0gFcQVVfeXFMT2RxcG1HZUVrOEhrRTFfVUt1N3N3VkFfN3J6MWZjNXY4aHpPZzRWNWVaaXdrTHNaQzZmTjZxYXV3OU9fSE9uYlVRazY0emp2TmJmaHJZeGR6TU1RQjc?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-29T20:03:56-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "‘We are Jacky!’ Liang's cousin leads memorial chant honoring chef killed in subway beating",
+      "outlet": "WCIV",
+      "published": "2026-12-29T03:18:10-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNRnB4SG5NMFhOY2JZb1RjYlJzVnZlUkNneEVadzEyb3B5YjgtWnU2Q0I1aXNkNXNFZmZwVWVZV3BPcU1Za1ZpaXA1cEFVZDhfV0Q0TjRxNUxXRjdrcW0tOGdsTExkZWZkMTNnZDRFWi1jdlRVOVlDV05UMHBtOEx6QmFVNDlIVTRRbm54b016WEdIdXF5WmpnWHVvbE0xNFctbmtKbEJydGtmbGRfZWUwdk81S2pZckNKM0FzVC1uZ2M0Yl8wRXhoLUNGYmhxVy1vVmFBYmtSTEZzWDlvVlkxbkNyMGpDNUxORmw1bU9XMHBMYkpoRkYtUkRqZkNwVWNxNXQ1VUZWUjdIYUJGMzFKZXZRTEhuakl3Mll1bUpQeDRuRHVVTFV0dHd2OXo3OWlORGd1bHNiUVB3NTVDaXl1RzVtZ0Rhd29rMFp0blZoZTlmN1RFNk9sVlZ5RVpRd3QtM3F4UGdwZWtoU2ZDTms4MUVR?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-29T20:03:56-08:00",
       "review_status": "pending_editorial_review"
     }
   ]
