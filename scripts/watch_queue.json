@@ -1,5 +1,96 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-30T05:23:38-08:00",
-  "items": []
+  "updated_at": "2026-12-30T15:05:49-08:00",
+  "items": [
+    {
+      "category": "news_non_allowlisted",
+      "title": "Jacky Liang's family prepares for burial as teenage suspect released",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-30T08:41:05-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55OVowOFFPOWFVMHFjX1kzYUphU2V5eWhFVTFBbDZaaVh6Qk1qdEQ1M1Rxb0ZJWE9EdHl5RXo0SHAtNEZYWk5QMnhKbXhmbXJRbW1qMm9nMVdQNloxNUlZ0gFcQVVfeXFMT01hT0hQaFowSWVxMkdha0JoNldLXzM3VmN3dDFyd1IwQUJVel9KcndaMDJ6WWZmSEZyUjdRV3pWdzNsVHJLc2Nnd2NOVENNSEV1V1pveWw5ZXRFOWY?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-30T15:04:31-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Letters to the Editor | Criminal justice; Jacky Liang; socialism; Cuba; license plates; the president",
+      "outlet": "QNS.com",
+      "published": "2026-12-30T06:15:15-08:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PVWNMZ0Q4LV9iT0c1NGdPQTBnZGlxRjlQeUh1a2liV3dic0NRVkxqRTV2TVdDVW9YeGpqWEdHN24zSUpDdXg0TVFZV3hZTWduZnlkaEU1bkY1Mk9LOEo4TDRTRXpEQUVpakZHbGpaRFY?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-30T15:04:31-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_name_check_hold",
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-30T02:31:51-08:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjE2aEtxR1JnSy10d3RkbmtSVkN2VjcwM0NJVG1HMGg3MWhic2FoUEJCclo3WGMtbWVVd09fOUl4WlNPNEticnhXZXJCd2FZMjMySWdiZV9HUWx2Nk82a2RaZlphOFpYTXc2TXVQV0JXX2NnVm4tZGtaN0tuXzR0M0VubkRWcldzdUR5TnlpUFlFWjYtcXFHckduUmhzcXV2Y3J2NnhLX0doU1lJZXk5cWRYRFA?oc=5",
+      "reason": "headline may name a minor; not published, title not stored",
+      "detected_at": "2026-12-30T15:04:31-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mamdani says he wants to remember Jacky Liang by his ‘devotion’",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-29T17:11:56-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xRjFkRnN3ek9HSGtMRXpjd3A2bERTLS00ZHdRbVlVYV9hTV9QQnlfNUNYR2ROUTJtS01nWkc1UWM4VmZwRWFGNHpaNVgzYXRBdUhUYnoxWDcyR3ZWazBR0gFcQVVfeXFMTzFsU09TY18xVTVtZ2lpRFdFd0NkUWw2R3huZmxzdzR1UExYQ3k3V2tFOXNfRzJFd1IzODVEaXB6dmJzd19oQXQtQU13cWxOYVJpSmVIVFVkYVdja0w?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-30T15:04:31-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mamdani pays respects at Jacky Liang’s funeral",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-29T16:55:23-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04MTVBdE5fNGRiRkpsTFN1LW1JVUVrUVY5MXl2Y09kdnQ5RlVCOFhzZWVEMkRsbEJiZUk2RkpFeUZBaDdCdHgxSFh1Zjl0clFfTHNQOGFpSE05aGxEbEhz0gFcQVVfeXFMT2EyY0pvUVhxbjM3eHhDOGVEd0dkUlIxa2xReFNOYUJHci1mb2hUbEpmQ2llazNERTB3UENfX244VGVoUVMtTTZ3aV9WeDhNbU1tdmhfWHVETlhlcEY?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-30T15:04:31-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "NYC councilman calls on DOE to review student discipline after Jacky Liang killing",
+      "outlet": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T08:22:30-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcURET2NselZ3VUF5bXF2QlE0MlhUN2J1Q0RiMFhMUHRDM3pscWkzT0t2V0ZZRGpkTmgwZU9paVZLZzRaOUlyMEV4TXh2MW5hWmtibi1RS0RGNll4RmJyYjk0RTFDZVJhMVJ5ZEdhRmRyZkxDelNmZ0tsQjc2QXlGM0JrNnhHbG5BeXRHZmx3ZDNrSWRHRzNrSWhmaG1RYU9MV1NGSEZsVlNyd2VwMzlsOEFUYzBwVlZDcVdMeFFENjB1STMwb2tqX05YYVQ0aVJGWTdaQQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-30T15:04:31-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "The Jacky Liang Killing: Willie Bosket Redux",
+      "outlet": "Law.com",
+      "published": "2026-12-29T07:00:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemZzRjRta0pTb0pFVExDVU9NbEE4a0RaTmFkSFo4REFyTUZ5SHU1SWFKcW9uVy10VmNMT2dzTUhhVnNZMThzTVhxQW56dnppcmRtS3hwM2V2U3VXU1JVSmZnOW1HX2xoUWY1MWRhQWdpWXlQTjlfckhCNjhQMkZQSklDMFlqQlFKTkl0cFVhMEg5clFJeUtHZQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-30T15:04:31-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "Mourners chant as Jacky Liang’s casket is loaded onto hearse",
+      "outlet": "Modern Ghana",
+      "published": "2026-12-29T03:57:24-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LVnd5UFR4U0RvTkpSYTNmRVBFQ0RWa05oSVZ0bnVnR0d0UElkSmg4MVA4ek9HR24wWFVjZ0xIalhGcFpRTG5tN2p1aGVTbWs2QmhtWkxTaWR6elRwdlZZ0gFcQVVfeXFMT2RxcG1HZUVrOEhrRTFfVUt1N3N3VkFfN3J6MWZjNXY4aHpPZzRWNWVaaXdrTHNaQzZmTjZxYXV3OU9fSE9uYlVRazY0emp2TmJmaHJZeGR6TU1RQjc?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-30T15:04:31-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "‘We are Jacky!’ Liang's cousin leads memorial chant honoring chef killed in subway beating",
+      "outlet": "WCIV",
+      "published": "2026-12-29T03:18:10-08:00",
+      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNRnB4SG5NMFhOY2JZb1RjYlJzVnZlUkNneEVadzEyb3B5YjgtWnU2Q0I1aXNkNXNFZmZwVWVZV3BPcU1Za1ZpaXA1cEFVZDhfV0Q0TjRxNUxXRjdrcW0tOGdsTExkZWZkMTNnZDRFWi1jdlRVOVlDV05UMHBtOEx6QmFVNDlIVTRRbm54b016WEdIdXF5WmpnWHVvbE0xNFctbmtKbEJydGtmbGRfZWUwdk81S2pZckNKM0FzVC1uZ2M0Yl8wRXhoLUNGYmhxVy1vVmFBYmtSTEZzWDlvVlkxbkNyMGpDNUxORmw1bU9XMHBMYkpoRkYtUkRqZkNwVWNxNXQ1VUZWUjdIYUJGMzFKZXZRTEhuakl3Mll1bUpQeDRuRHVVTFV0dHd2OXo3OWlORGd1bHNiUVB3NTVDaXl1RzVtZ0Rhd29rMFp0blZoZTlmN1RFNk9sVlZ5RVpRd3QtM3F4UGdwZWtoU2ZDTms4MUVR?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-30T15:04:31-08:00",
+      "review_status": "pending_editorial_review"
+    }
+  ]
 }

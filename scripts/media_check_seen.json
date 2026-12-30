@@ -1484,6 +1484,22 @@
   "https://gothamist.com/news/family-of-slain-brooklyn-chef-jie-cai-liang-arrives-in-nyc-ahead-of-friday-funeral": {
    "s": "skipped_clean",
    "at": "2026-12-29"
+  },
+  "https://thehill.com/opinion/criminal-justice/6289959-ny-police-understaffing-safety": {
+   "s": "dropped_http",
+   "at": "2026-12-30"
+  },
+  "https://allhiphop.com/news/jacky-liang-killing-jay-clayton-warns-of-possible-federal-intervention-over-nyc-safety": {
+   "s": "skipped_clean",
+   "at": "2026-12-30"
+  },
+  "sha1:0efdd71034991fa3": {
+   "s": "withheld_minor_name",
+   "at": "2026-12-30"
+  },
+  "https://msn.com/en-gb/news/other/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-subway-beating/ar-AA2jBQgF": {
+   "s": "skipped_clean",
+   "at": "2026-12-30"
   }
  }
 }
