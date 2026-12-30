@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-29T20:05:09-08:00",
+  "updated_at": "2026-12-30T05:23:38-08:00",
   "items": [
     {
       "category": "news_non_allowlisted",
@@ -100,6 +100,16 @@
       "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNRnB4SG5NMFhOY2JZb1RjYlJzVnZlUkNneEVadzEyb3B5YjgtWnU2Q0I1aXNkNXNFZmZwVWVZV3BPcU1Za1ZpaXA1cEFVZDhfV0Q0TjRxNUxXRjdrcW0tOGdsTExkZWZkMTNnZDRFWi1jdlRVOVlDV05UMHBtOEx6QmFVNDlIVTRRbm54b016WEdIdXF5WmpnWHVvbE0xNFctbmtKbEJydGtmbGRfZWUwdk81S2pZckNKM0FzVC1uZ2M0Yl8wRXhoLUNGYmhxVy1vVmFBYmtSTEZzWDlvVlkxbkNyMGpDNUxORmw1bU9XMHBMYkpoRkYtUkRqZkNwVWNxNXQ1VUZWUjdIYUJGMzFKZXZRTEhuakl3Mll1bUpQeDRuRHVVTFV0dHd2OXo3OWlORGd1bHNiUVB3NTVDaXl1RzVtZ0Rhd29rMFp0blZoZTlmN1RFNk9sVlZ5RVpRd3QtM3F4UGdwZWtoU2ZDTms4MUVR?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-29T20:03:56-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_name_check_hold",
+      "title": "[withheld: possible personal name, check source]",
+      "outlet": "Bushwick Daily",
+      "published": "2026-12-30T02:31:51-08:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjE2aEtxR1JnSy10d3RkbmtSVkN2VjcwM0NJVG1HMGg3MWhic2FoUEJCclo3WGMtbWVVd09fOUl4WlNPNEticnhXZXJCd2FZMjMySWdiZV9HUWx2Nk82a2RaZlphOFpYTXc2TXVQV0JXX2NnVm4tZGtaN0tuXzR0M0VubkRWcldzdUR5TnlpUFlFWjYtcXFHckduUmhzcXV2Y3J2NnhLX0doU1lJZXk5cWRYRFA?oc=5",
+      "reason": "headline may name a minor; not published, title not stored",
+      "detected_at": "2026-12-30T05:22:21-08:00",
       "review_status": "pending_editorial_review"
     }
   ]
