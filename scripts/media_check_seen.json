@@ -1500,6 +1500,18 @@
   "https://msn.com/en-gb/news/other/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-subway-beating/ar-AA2jBQgF": {
    "s": "skipped_clean",
    "at": "2026-12-30"
+  },
+  "https://yahoo.com/news/us/articles/nyc-councilman-demands-investigation-department-001939450.html": {
+   "s": "skipped_clean",
+   "at": "2026-12-30"
+  },
+  "sha1:6323f3f6da9e5261": {
+   "s": "withheld_minor_name",
+   "at": "2026-12-30"
+  },
+  "https://yahoo.com/news/us/articles/surveillance-video-shows-confrontation-chinese-161157830.html": {
+   "s": "skipped_clean",
+   "at": "2026-12-30"
   }
  }
 }
