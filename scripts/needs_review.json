@@ -2,7 +2,7 @@
   "needs_review": true,
   "count": 1,
   "by_kind": {
-    "non_allowlisted_outlet": 8,
+    "non_allowlisted_outlet": 9,
     "name_check_hold": 1
   },
   "items": [
@@ -86,6 +86,15 @@
       "published": "2026-12-29T03:18:10-08:00",
       "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNRnB4SG5NMFhOY2JZb1RjYlJzVnZlUkNneEVadzEyb3B5YjgtWnU2Q0I1aXNkNXNFZmZwVWVZV3BPcU1Za1ZpaXA1cEFVZDhfV0Q0TjRxNUxXRjdrcW0tOGdsTExkZWZkMTNnZDRFWi1jdlRVOVlDV05UMHBtOEx6QmFVNDlIVTRRbm54b016WEdIdXF5WmpnWHVvbE0xNFctbmtKbEJydGtmbGRfZWUwdk81S2pZckNKM0FzVC1uZ2M0Yl8wRXhoLUNGYmhxVy1vVmFBYmtSTEZzWDlvVlkxbkNyMGpDNUxORmw1bU9XMHBMYkpoRkYtUkRqZkNwVWNxNXQ1VUZWUjdIYUJGMzFKZXZRTEhuakl3Mll1bUpQeDRuRHVVTFV0dHd2OXo3OWlORGd1bHNiUVB3NTVDaXl1RzVtZ0Rhd29rMFp0blZoZTlmN1RFNk9sVlZ5RVpRd3QtM3F4UGdwZWtoU2ZDTms4MUVR?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 9,
+      "title": "NYC Councilman Demands Investigation Into the Department of Education After Death of Jacky Liang",
+      "outlet": "globemagazine.com",
+      "published": "2026-12-30T16:19:39-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQnFUSUVHQ1F5TDlvNDJ1VFBGRUZkRUJncTBGMFlHakpQMWN1NHFGYUhGS0Rnc1BjOTRYNHZ1bno2TVFXaHVpUG5iT3Vqc1lGcEZid0ZpSHNTcy1HZ2hkWWhmemc5cWg3eWhJSk9tUV9KMkFQQ0plMWxxX3plV2tLdC01SmVhMU1kVzVzamw1VkFzX0VmRWJPWkZNNFhnYXYxQkVOazlMMGw5Ql9xeHdud3JXUnJzaDg3TS1lT1VGYU8?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "fyi_only": false,
@@ -93,6 +102,18 @@
   "media_check_tier1": 0,
   "media_check_tier2": 0,
   "untranslated": [
+    {
+      "text": "Activist hands out pepper spray after Jacky Liang killing as NYC’s Asian community remains on edge",
+      "missing_in": [
+        "zh-Hant",
+        "zh-Hans",
+        "ko",
+        "ja",
+        "vi",
+        "tl",
+        "hi"
+      ]
+    },
     {
       "text": "Jacky Liang’s killing should shame a city that let its police force atrophy",
       "missing_in": [
@@ -106,6 +127,6 @@
       ]
     }
   ],
-  "untranslated_count": 1,
-  "generated_at": "2026-12-30T15:05:49-08:00"
+  "untranslated_count": 2,
+  "generated_at": "2026-12-31T05:40:25-08:00"
 }

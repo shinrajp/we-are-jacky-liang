@@ -1,6 +1,6 @@
 {
   "note": "Unverified misinformation / fact-check / court-argument leads, public_figure_candidate / public_voice_candidate entries and news held for review (non-allowlisted outlets, key events, name checks). Not published on the site until editorial review. Titles are masked: minors' names appear only as [minor's name withheld].",
-  "updated_at": "2026-12-30T15:05:49-08:00",
+  "updated_at": "2026-12-31T05:40:25-08:00",
   "items": [
     {
       "category": "news_non_allowlisted",
@@ -90,6 +90,16 @@
       "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNRnB4SG5NMFhOY2JZb1RjYlJzVnZlUkNneEVadzEyb3B5YjgtWnU2Q0I1aXNkNXNFZmZwVWVZV3BPcU1Za1ZpaXA1cEFVZDhfV0Q0TjRxNUxXRjdrcW0tOGdsTExkZWZkMTNnZDRFWi1jdlRVOVlDV05UMHBtOEx6QmFVNDlIVTRRbm54b016WEdIdXF5WmpnWHVvbE0xNFctbmtKbEJydGtmbGRfZWUwdk81S2pZckNKM0FzVC1uZ2M0Yl8wRXhoLUNGYmhxVy1vVmFBYmtSTEZzWDlvVlkxbkNyMGpDNUxORmw1bU9XMHBMYkpoRkYtUkRqZkNwVWNxNXQ1VUZWUjdIYUJGMzFKZXZRTEhuakl3Mll1bUpQeDRuRHVVTFV0dHd2OXo3OWlORGd1bHNiUVB3NTVDaXl1RzVtZ0Rhd29rMFp0blZoZTlmN1RFNk9sVlZ5RVpRd3QtM3F4UGdwZWtoU2ZDTms4MUVR?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json",
       "detected_at": "2026-12-30T15:04:31-08:00",
+      "review_status": "pending_editorial_review"
+    },
+    {
+      "category": "news_non_allowlisted",
+      "title": "NYC Councilman Demands Investigation Into the Department of Education After Death of Jacky Liang",
+      "outlet": "globemagazine.com",
+      "published": "2026-12-30T16:19:39-08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQnFUSUVHQ1F5TDlvNDJ1VFBGRUZkRUJncTBGMFlHakpQMWN1NHFGYUhGS0Rnc1BjOTRYNHZ1bno2TVFXaHVpUG5iT3Vqc1lGcEZid0ZpSHNTcy1HZ2hkWWhmemc5cWg3eWhJSk9tUV9KMkFQQ0plMWxxX3plV2tLdC01SmVhMU1kVzVzamw1VkFzX0VmRWJPWkZNNFhnYXYxQkVOazlMMGw5Ql9xeHdud3JXUnJzaDg3TS1lT1VGYU8?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json",
+      "detected_at": "2026-12-31T05:38:53-08:00",
       "review_status": "pending_editorial_review"
     }
   ]
