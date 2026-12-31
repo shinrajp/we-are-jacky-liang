@@ -1,13 +1,43 @@
 {
   "needs_review": false,
   "count": 0,
-  "by_kind": {},
-  "items": [],
-  "fyi_only": false,
+  "by_kind": {
+    "non_allowlisted_outlet": 3
+  },
+  "items": [
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 0,
+      "title": "Chinatown Pepper Spray Demand Surges After Jacky Liang Killing",
+      "outlet": "Hoodline",
+      "published": "2026-12-31T12:58:52-08:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVR2ZTdCaHc1Y3N0c2stQkdCdHM4anctdXozS2I5QVBjbDgyTzY0dHRiaDJSS3U4dWZlU0p2a2JxQ0hFUXZlNjk5eDRCSHVDRmRTeFZoWU01UUtKUmdrc2N5ZDdQWk9UQlZVMzF6MTZRd2x2QXlSMzByQ3p6UlYxSDBJdWJfaW9qTVAtR1JTa05Pbkc4YjZRY2pWeGhuclJmdmJjRmln?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 1,
+      "title": "Pepper spray more common in NYC after death of Jacky Liang",
+      "outlet": "Washington Times",
+      "published": "2026-12-31T09:56:00-08:00",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmd6STI2X0FMbXh6M1gtYXJGRnpqVU80bkhwc2FBa0h2VTl3dk1SZTJJNE5hODNMOFZKekNscHJ6VVZxcU9WYTJVQ0FFMW9nZTFYY0YxRWNUclZTZkZxdDhDUVBlSm5iQ3JZa1ZVdWFyZklBR2dCNWZOY0dROV9tX1VnX1hkdXZCNVR4aXJNZkNybzdhNUE?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 2,
+      "title": "Mayor Zohran Mamdani Slammed for ‘Demonizing’ Police After Attack on Cops and Jacky Liang Beating",
+      "outlet": "Yahoo",
+      "published": "2026-12-31T09:04:28-08:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXZ0aVhBVWZDa3hHeGZ3WDFYRVN4NVVkN05wWGhWWGJNS0QwTXh2QnEySlI2NF9KblNGX3hDdkRvNXlTVmJKR2ZndzFpNmhyVldKY3NKa25HMDlSc2xMeTZFZ0tUclhxZjVIdW0wSTNVeFhULTU4Y1dTUnZJMVhqNy1FVEtKdk0tR0pYTjkyaVNKUGVoZ2dTZQ?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
+    }
+  ],
+  "fyi_only": true,
   "media_check_pending": 0,
   "media_check_tier1": 0,
   "media_check_tier2": 0,
   "untranslated": [],
   "untranslated_count": 0,
-  "generated_at": "2026-12-31T05:40:25-08:00"
+  "generated_at": "2026-12-31T14:57:44-08:00"
 }
