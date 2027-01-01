@@ -20,7 +20,7 @@
       "Sony Hall letter signers: 29 (amNY) vs 25 (Deadline); amNY says 31 officials overall. FOX 5 says 30+ officials.",
       "@MarioNawfal post views: 170,879 (earlier snapshot) vs 172,931 (retrieved Dec 13, 12:24 AM PT); latest figure used.",
       "Boston Dec 12 confrontation (@choeshow): social video only; not reported by Boston Globe/CBS/NBC Boston or police as of Dec 13 12:30 AM PT.",
-      "Caltrain Dec 10 incident (@Olivershao): victim-reported; no police agency or local-news confirmation found as of Dec 13 12:30 AM PT."
+      "Caltrain Dec 10 incident (@Olivershao): later reported by KRON4 and NBC Bay Area; the Sheriff's Office transit police submitted the case to prosecutors. As of Jan 1, 2027, no arrest or charge had been reported."
     ],
     "news_rss_cutoff": "2026-12-31T18:08:40-08:00"
   },
@@ -6069,16 +6069,16 @@
     {
       "id": "caltrain-2026-12-10",
       "date": "2026-12-10",
-      "date_display": "Dec 10, 2026, ~7:00 PM PT (posted Dec 11, 6:38 PM PT)",
+      "date_display": "Dec 10, 2026, shortly after 7:00 PM PT (posted Dec 11, 6:38 PM PT)",
       "location": "Caltrain, Mountain View → San Francisco (Bay Area, CA)",
       "category": "transit_assault_invoking_case",
-      "title": "On video: Caltrain passenger says he was kicked and threatened with remarks invoking Jacky Liang",
-      "summary": "A passenger (@Olivershao) posted a video saying that on Dec 10 around 7 PM, on a Caltrain from Mountain View to San Francisco, he was kicked three times and targeted with xenophobic remarks invoking Jacky Liang. He says he filed a report with SFPD and submitted video evidence. Per Sina News' write-up of his account (secondary), the remarks included a threat to hit him if they got off at the same stop and the line \"You heard about the pig. You'll be the next one.\" Allegations are the poster's; the other person has not been identified or charged in any source found.",
+      "title": "Caltrain passenger says a woman kicked and threatened him, invoking Jacky Liang; she was later fired and prosecutors are reviewing charges",
+      "summary": "A passenger (@Olivershao) said that shortly after 7 PM PT on Dec 10, 2026 (KRON4 reported 7:40 PM), while riding a Caltrain from Mountain View toward San Francisco, a woman sat across from him even though other seats were empty, kicked him three times and pushed his laptop. He recorded the encounter on his phone. In the video, as reported by KRON4 and NBC Bay Area, the woman threatened to beat him if they got off at the same stop, mocked his accent (\"You no speak English?\"), and said, \"You're going to be the next one.\" The passenger told KRON4 that she brought up Jacky Liang, saying, \"You heard about the pig? You'll be the next one, on God.\" He also wrote that she made derogatory remarks about \"your people\" and Jacky Liang, and claimed transit police could not do anything to her. NBC Bay Area reported that a Caltrain employee gave the woman a verbal warning and that the passenger asked for transit police; the two got off at different stops. The woman denied kicking him, NBC Bay Area reported. The kicking is the passenger's allegation. The woman has not been charged.",
       "verification": {
-        "level": "single-source (victim's own video post) + secondary relay; no police or local-news confirmation found",
-        "checked_at": "2026-12-13T00:24:00-08:00"
+        "level": "Reported by KRON4 and NBC Bay Area, citing the Sheriff's Office; employer firing confirmed by KRON4. No charges filed as of Jan 1, 2027.",
+        "checked_at": "2027-01-01T15:30:00-08:00"
       },
-      "follow_up": "No police statement, arrest or news follow-up was found as of Dec 13, 2026.",
+      "follow_up": "Update as of Jan 1, 2027: The San Mateo County Sheriff's Office Transit Police Bureau, which polices Caltrain, said it identified the woman and submitted the case to the San Mateo County District Attorney's Office. KRON4 reported that the case went to prosecutors on Tuesday, Dec 29, and that as of Thursday afternoon, Dec 31, the woman had not been arrested and prosecutors were still reviewing possible charges. The Mercury News reported that potential misdemeanor charges include battery on a transit rider, criminal threats and hate crimes; no charge has been filed, and whether the conduct meets that legal threshold has not been decided. The New York Post reported that Chief Deputy District Attorney Shin-Mee Chang said the case \"is currently under review\" and \"We expect to have a filing decision by early January.\" NBC Bay Area reported that authorities are also looking into whether the woman was possibly involved in a separate assault case in Palo Alto in June; no public police account describing that assault, and no confirmed link, was found. On Thursday, Dec 31, Advantage Solutions, the parent company of Costco's Club Demonstration Services (CDS), confirmed to KRON4 that the woman, who was seen in the video wearing a CDS hat, no longer works there: \"Upon learning of the incident, we promptly investigated and terminated the individual's employment. This conduct does not reflect CDS's policies or core values.\" Caltrain said it has \"zero tolerance for harassment of any kind,\" and NBC Bay Area reported that Caltrain is waiting for the district attorney's review before deciding whether to take action, which under its rules could include a ban from riding. No arrest, filed charge or court date was found as of Jan 1, 2027. The woman is not named here because she has not been charged.",
       "primary_source": {
         "platform": "X",
         "handle": "@Olivershao",
@@ -6101,14 +6101,44 @@
           "type": "x_post"
         },
         {
-          "source_name": "Sina News — 亚裔博主Caltrain遭踢打威胁 疑影射梁杰财案 (Dec 13, 2026)",
-          "source_url": "https://kandian.sina.com.cn/article_2343014623_m8ba790df03301qv9z.html?from=news",
-          "type": "news_secondary"
+          "source_name": "KRON4 — ‘You no speak English’: rider says he was kicked, mocked aboard Caltrain (Dec 24, 2026)",
+          "source_url": "https://www.kron4.com/news/bay-area/you-no-speak-english-san-francisco-man-says-he-was-kicked-mocked-aboard-caltrain/",
+          "type": "news"
         },
         {
-          "source_name": "Sina News — “你会是下一个” (Dec 12, 2026)",
-          "source_url": "https://www.sina.cn/news/detail/5375429285773713.html",
-          "type": "news_secondary"
+          "source_name": "NBC Bay Area — Caltrain rider reports anti-Asian harassment (Dec 24, 2026)",
+          "source_url": "https://www.nbcbayarea.com/news/local/caltrain-rider-anti-asian-harassment/4195414/",
+          "type": "news"
+        },
+        {
+          "source_name": "Mercury News — San Mateo sheriff investigates alleged harassment of Caltrain rider (Dec 25, 2026)",
+          "source_url": "https://www.mercurynews.com/2026/12/25/san-mateo-sheriff-investigates-alleged-harassment-of-caltrain-rider-caught-on-video/",
+          "type": "news"
+        },
+        {
+          "source_name": "NBC Bay Area — DA weighs charges against woman in Caltrain harassment video (Dec 30, 2026)",
+          "source_url": "https://www.nbcbayarea.com/news/local/da-weighs-charges-woman-caltrain-harassment-video/4197703/",
+          "type": "news"
+        },
+        {
+          "source_name": "KRON4 — Woman who allegedly compared Caltrain rider to Jacky Liang could face charges (Dec 31, 2026)",
+          "source_url": "https://www.kron4.com/news/bay-area/woman-who-allegedly-compared-caltrain-rider-to-jacky-liang-could-face-charges/",
+          "type": "news"
+        },
+        {
+          "source_name": "Mercury News — San Mateo County DA considers charges against woman in Caltrain harassment video (Dec 31, 2026)",
+          "source_url": "https://www.mercurynews.com/2026/12/31/san-mateo-county-da-considers-charges-against-woman-in-caltrain-harassment-video/",
+          "type": "news"
+        },
+        {
+          "source_name": "New York Post — Bay Area officials investigate Caltrain rider who threatened Asian man (Dec 31, 2026)",
+          "source_url": "https://nypost.com/2026/12/31/us-news/bay-area-officials-investigate-caltrain-rider-who-threatened-asian-man/",
+          "type": "news"
+        },
+        {
+          "source_name": "KRON4 — Woman fired after seen in Caltrain harassment video wearing company hat (Dec 31, 2026; updated Jan 1, 2027)",
+          "source_url": "https://www.kron4.com/news/bay-area/woman-fired-after-seen-in-caltrain-harassment-video-wearing-company-hat/",
+          "type": "news"
         }
       ],
       "thumbnail": {
@@ -6120,7 +6150,7 @@
         "height": 800,
         "size_kb": 53.4
       },
-      "short": "A passenger posted video saying he was kicked three times and threatened with remarks invoking Liang; no police confirmation found.",
+      "short": "The woman in the Dec 10 Caltrain video was fired by Advantage Solutions; San Mateo prosecutors are reviewing possible charges. No arrest reported as of Jan 1.",
       "thumb_ref": "still"
     },
     {
@@ -6291,7 +6321,7 @@
     "section_title": "Related incidents reported Nov 25–Dec 13",
     "window": "2026-11-25 to 2026-12-13",
     "editorial_policy": "Specific documented incidents only, described as reported; no generalizations about any group. No minors' names; private individuals not named (accounts cited by public X handle only). Each entry carries source URLs and a verification level; allegations are attributed, not endorsed.",
-    "last_checked": "2026-12-13T07:53:00-08:00"
+    "last_checked": "2027-01-01T15:30:00-08:00"
   },
   "juvenile_law_reform": {
     "section_title": "Juvenile Violent Crime Law & Legislative Reform Tracker",
