@@ -1,10 +1,10 @@
 {
-  "last_updated": "2027-01-01T07:57:37-08:00",
+  "last_updated": "2027-01-01T12:52:40-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2027-01-01T06:09:43-08:00",
-    "last_updated_display": "Jan 1, 2027, 6:09 AM PT",
+    "last_updated": "2027-01-01T12:52:40-08:00",
+    "last_updated_display": "Jan 1, 2027, 12:52 PM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -29,7 +29,7 @@
       "id": "fundraiser",
       "title": "Family fundraiser",
       "display": "$13.00M",
-      "value": 13003160,
+      "value": 13004056,
       "unit": "USD",
       "label": "GoFundMe total on campaign page",
       "sources": [
@@ -43,7 +43,7 @@
       "id": "donations",
       "title": "Donations",
       "display": "~167K",
-      "value": 166540,
+      "value": 166551,
       "unit": "donations",
       "label": "GoFundMe page; Al Jazeera/AP",
       "sources": [
@@ -2562,9 +2562,9 @@
       {
         "metric": "Fundraising (USD)",
         "jacky_liang": {
-          "value": 13003160,
+          "value": 13004056,
           "unit": "USD",
-          "label": "$13,003,160 GoFundMe (page, Jan 1)",
+          "label": "$13,004,056 GoFundMe (page, Jan 1)",
           "sources": [
             {
               "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3494,9 +3494,9 @@
     "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
     "organizer": "Jiming (Jimmy) Wu, Liang's cousin",
     "total": {
-      "value": 13003160,
+      "value": 13004056,
       "unit": "USD",
-      "label": "$13,003,160 raised of $11.1M goal (page retrieved Jan 1, 2027)",
+      "label": "$13,004,056 raised of $11.1M goal (page retrieved Jan 1, 2027)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3516,9 +3516,9 @@
       ]
     },
     "donations": {
-      "value": 166540,
+      "value": 166551,
       "unit": "donations",
-      "label": "About 167K donations (GoFundMe page, Jan 1; exact count 166,540)",
+      "label": "About 167K donations (GoFundMe page, Jan 1; exact count 166,551)",
       "sources": [
         {
           "source_name": "GoFundMe campaign page (retrieved Dec 12, 2026)",
@@ -3615,7 +3615,7 @@
         ]
       }
     ],
-    "as_of": "2027-01-01T04:47-08:00"
+    "as_of": "2027-01-01T12:52-08:00"
   },
   "nypd_policy_changes": [
     {
