@@ -2,7 +2,7 @@
   "needs_review": false,
   "count": 0,
   "by_kind": {
-    "non_allowlisted_outlet": 3
+    "non_allowlisted_outlet": 4
   },
   "items": [
     {
@@ -31,6 +31,15 @@
       "published": "2026-12-31T09:04:28-08:00",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXZ0aVhBVWZDa3hHeGZ3WDFYRVN4NVVkN05wWGhWWGJNS0QwTXh2QnEySlI2NF9KblNGX3hDdkRvNXlTVmJKR2ZndzFpNmhyVldKY3NKa25HMDlSc2xMeTZFZ0tUclhxZjVIdW0wSTNVeFhULTU4Y1dTUnZJMVhqNy1FVEtKdk0tR0pYTjkyaVNKUGVoZ2dTZQ?oc=5",
       "reason": "outlet is not on scripts/outlet_allowlist.json"
+    },
+    {
+      "kind": "non_allowlisted_outlet",
+      "queue_index": 3,
+      "title": "Woman who allegedly compared Caltrain rider to Jacky Liang could face charges",
+      "outlet": "KRON4",
+      "published": "2026-12-31T14:58:19-08:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUkNxZUktcTNhRWZnWHJYdWl0X2VjSk9pLVlmUXRGQTlNNWJqVnlacWhuSHN5TXhzNFhMa2o3TmJkSE5aZGpGQmFfX1dRNng5c2tNS0dlcnJZeU5lUW1VUzRWaUxCalFibUpqeHNaSU03QjhYbllFZ3Rka1BtRi1Uc0JZNXpyT0NhMmpxUl9jTW1rSDZxQld6eFQ3SURMbmlJMmhVUG1JM2lQX1dtWVAzNnUyUUjSAboBQVVfeXFMUFFjQUJfdHZsdEdxVEN1N0tCNm9HSFJYXzZSdk1uZXBudFZ4ai05V3JBdkFmeVlBZ2VQM2tPVTBNaTRfR0w0U1pCdVhmYTJZQkZMRTJUS29NY1lzV3Q0TEtfR1RSbFZENjRiOU1ZNFdRZld1enhvN3RwRmlyNm95dUwwVmktNzdaV3pxWUtfZlk0S2NVQ1lXZzJWZENvZnNWcThzX293RWYzLU43bFZ2XzZWYXR2TDB4dDZB?oc=5",
+      "reason": "outlet is not on scripts/outlet_allowlist.json"
     }
   ],
   "fyi_only": true,
@@ -39,5 +48,5 @@
   "media_check_tier2": 0,
   "untranslated": [],
   "untranslated_count": 0,
-  "generated_at": "2026-12-31T14:57:44-08:00"
+  "generated_at": "2026-12-31T20:34:48-08:00"
 }
