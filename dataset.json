@@ -1,10 +1,10 @@
 {
-  "last_updated": "2027-01-01T04:47:33-08:00",
+  "last_updated": "2027-01-01T06:09:43-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2027-01-01T04:47:33-08:00",
-    "last_updated_display": "Jan 1, 2027, 4:47 AM PT",
+    "last_updated": "2027-01-01T06:09:43-08:00",
+    "last_updated_display": "Jan 1, 2027, 6:09 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -22,7 +22,7 @@
       "Boston Dec 12 confrontation (@choeshow): social video only; not reported by Boston Globe/CBS/NBC Boston or police as of Dec 13 12:30 AM PT.",
       "Caltrain Dec 10 incident (@Olivershao): victim-reported; no police agency or local-news confirmation found as of Dec 13 12:30 AM PT."
     ],
-    "news_rss_cutoff": "2026-12-30T17:38:53-08:00"
+    "news_rss_cutoff": "2026-12-31T18:08:40-08:00"
   },
   "key_metrics": [
     {
@@ -3784,6 +3784,39 @@
     }
   ],
   "latest_news_feed": [
+    {
+      "date": "2027-01-01",
+      "outlet": "South China Morning Post",
+      "headline": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeXh1aElRdG9CNGFQNHFtLVJ3RlhJOFFCNjlOdjFvTGxlYnl6SVhGWlNoblJ1eUhoOEpPZTIybnQ1UjBNYUJFTFdqNDFhdlVWejdnaE9nVC1oaElSOWRVSkxuRzVGSDJxWUh1ZFg2TTBGdkhybHhxMHd0aUFkaml6ekJ5NmlhWi1SZ3hHR1l6ZWFNQlpsTjVhWTE0WjVIcmpBRkdGc0s4WjRIekxZMXFoT3VtcnBXQmN6aWJZd0Npam9yS3ppX2NGSFU2TE9VV08wbGRhQ2ZSUEVxQQ?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2027-01-01T06:08:40-08:00"
+    },
+    {
+      "date": "2026-12-31",
+      "outlet": "ABC13 Houston",
+      "headline": "Jacky Liang",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Policy",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PczhxWURLcTh5VmE3YU1KLWduZnAxeHB4MFh2WmZXb2U0dUY5NDhQbVlFUVI4YjVvWUNVdGFQVl9Ddjd5QlVfeHJn?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2027-01-01T06:08:40-08:00"
+    },
+    {
+      "date": "2026-12-30",
+      "outlet": "ABC News - Breaking News, Latest News and Videos",
+      "headline": "200 extra officers to be deployed to the NYC subway system in wake of Jie Cai Liang beating: NYPD",
+      "summary": "Auto-added from Google News RSS (headline, outlet and link only).",
+      "topic": "Community",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1JkNU9QZk9reHNXX3Q2bm5VaWJOR0pHOGZ3VXJBRk0zbTRacGtoWEgta2RkUXNmZ3hDU0hoQUtTbGxwMGxUS05hWGRUSVpfWmNva2ktU0VTelB4QjRaZGJWbFZmUzRzZ245amx6cldSNFZhYjZrSDFuMTY2TWpYR0JTVElfRGRwb2xlaEZQLUJBZ2c2VTJB0gGcAUFVX3lxTE9WazBkSXQxM0dndVJaQU16YWVybVlFeVdzcVlUb2ZORWVxTDl0YW85TTVwaFZ5S2Y4OGpmQVJkWU1hdkdfUGJLdWxOVHFvVkw5ZkdnN0VFNDZMekFDaEloUGRHMmp2eEp0R1o5NGtWMkhKYnQzTFRxVXZhSDhBdGF5bEJPVVNPWFlRSmN5OGNYM2hPLWNkdldWbENNeQ?oc=5",
+      "auto_added": true,
+      "review_status": "auto_published",
+      "auto_added_at": "2027-01-01T06:08:40-08:00"
+    },
     {
       "date": "2026-12-31",
       "outlet": "New York Post",
