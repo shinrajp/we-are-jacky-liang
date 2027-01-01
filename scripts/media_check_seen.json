@@ -1520,6 +1520,10 @@
   "https://thenerdstash.com/new-york-city-mayor-mamdani-called-hypocrite-for-attending-jacky-liangs-memorial-you-are-an-opportunist-of-the-highest-degree": {
    "s": "skipped_clean",
    "at": "2026-12-31"
+  },
+  "https://seattletimes.com/seattle-news/dont-let-tragic-death-of-jacky-jie-cai-liang-be-weaponized": {
+   "s": "dropped_http",
+   "at": "2027-01-01"
   }
  }
 }

@@ -3,48 +3,11 @@
   "count": 0,
   "by_kind": {},
   "items": [],
-  "fyi_only": true,
+  "fyi_only": false,
   "media_check_pending": 0,
   "media_check_tier1": 0,
   "media_check_tier2": 0,
-  "untranslated": [
-    {
-      "text": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    },
-    {
-      "text": "Jacky Liang",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    },
-    {
-      "text": "200 extra officers to be deployed to the NYC subway system in wake of Jie Cai Liang beating: NYPD",
-      "missing_in": [
-        "zh-Hant",
-        "zh-Hans",
-        "ko",
-        "ja",
-        "vi",
-        "tl",
-        "hi"
-      ]
-    }
-  ],
-  "untranslated_count": 3,
-  "generated_at": "2027-01-01T06:09:45-08:00"
+  "untranslated": [],
+  "untranslated_count": 0,
+  "generated_at": "2027-01-01T15:00:28-08:00"
 }
