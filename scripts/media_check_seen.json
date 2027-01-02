@@ -1524,6 +1524,14 @@
   "https://seattletimes.com/seattle-news/dont-let-tragic-death-of-jacky-jie-cai-liang-be-weaponized": {
    "s": "dropped_http",
    "at": "2027-01-01"
+  },
+  "https://yahoo.com/news/us/articles/mayor-zohran-mamdani-slammed-demonizing-170428114.html": {
+   "s": "skipped_clean",
+   "at": "2027-01-01"
+  },
+  "https://allhiphop.com/news/azealia-banks-jacky-liang-apology-teen-release": {
+   "s": "skipped_clean",
+   "at": "2027-01-01"
   }
  }
 }
