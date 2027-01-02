@@ -1,27 +1,7 @@
 {
  "_about": "Compact Media Check verification packets (Tier 1/2 only) awaiting one editorial pass. Written by the free GitHub Action (scripts/media_check_prefilter.py); review together with scripts/ground_truth_facts.json. After review run: python3 scripts/media_check_prefilter.py --mark-reviewed URL... --write",
  "updated_at": "2027-01-02T04:47:52-08:00",
- "pending": [
-  {
-   "outlet": "cryptotimes.io",
-   "title": "CZ, Elon Musk Pledge Donations for NYC Chinese Chef Jie Cai Liang's Family",
-   "url": "https://www.cryptotimes.io/2026/12/08/cz-elon-musk-pledge-donations-for-slain-nyc-chinese-chef-jie-cai-liangs-family/",
-   "published": "2026-12-08",
-   "tier": "tier2_new_claim",
-   "matched_rules": [
-    "new_money_figure:$1.5million",
-    "new_money_figure:$1M"
-   ],
-   "lead_excerpt": "Binance co-founder Changpeng \"CZ\" Zhao has pledged a donation to support the family of Jie Cai Liang, a New York City chef who died after being assaulted in a Brooklyn subway station. In an X post on December 8, Zhao said Liang \"should have made it home safely.\" He added that he was donating in Liang's memory to support his wife, 11-year-old son, and 75-year-old mother, and expressed hope that those responsible would be held accountable.",
-   "claim_sentences": [
-    "Binance Charity and Binance TH subsequently announced a distribution initiative of up to $1.5 million in BNB for eligible users in affected areas, with Zhao supporting the effort, according to Binance TH .",
-    "Also Read: US Appeals Court Rejects $1M USDC Recovery Lawsuit Against Circle"
-   ],
-   "audit_excerpt": [],
-   "status": "pending_review",
-   "via": "bing_news"
-  }
- ],
+ "pending": [],
  "withheld": [
   {
    "outlet": "nypost.com",

@@ -1,10 +1,10 @@
 {
-  "last_updated": "2027-01-02T04:47:52-08:00",
+  "last_updated": "2027-01-02T07:50:35-08:00",
   "meta": {
     "title": "Jacky Liang (Jie Cai Liang) Case Tracker",
     "cycle": 2,
-    "last_updated": "2027-01-02T04:47:52-08:00",
-    "last_updated_display": "Jan 2, 2027, 4:47 AM PT",
+    "last_updated": "2027-01-02T07:50:35-08:00",
+    "last_updated_display": "Jan 2, 2027, 7:50 AM PT",
     "timezone": "America/Los_Angeles",
     "description": "Public-source tracker. Every figure links to its source. Figures are attributed, not endorsed.",
     "discrepancies": [
@@ -10064,5 +10064,5 @@
       }
     ]
   },
-  "last_updated_display": "Dec 31, 2026, 7:51 AM PT"
+  "last_updated_display": "Jan 2, 2027, 7:50 AM PT"
 }
