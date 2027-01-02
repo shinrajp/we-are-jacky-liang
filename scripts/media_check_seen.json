@@ -1532,6 +1532,18 @@
   "https://allhiphop.com/news/azealia-banks-jacky-liang-apology-teen-release": {
    "s": "skipped_clean",
    "at": "2027-01-01"
+  },
+  "https://bostonglobe.com/2027/01/02/opinion/jacky-liang-vincent-chin-stereotypes": {
+   "s": "skipped_clean",
+   "at": "2027-01-02"
+  },
+  "https://nypost.com/2026/12/20/us-news/bts-mourn-chef-jacky-liangs-nyc-subway-death": {
+   "s": "skipped_clean",
+   "at": "2027-01-02"
+  },
+  "https://cryptotimes.io/2026/12/08/cz-elon-musk-pledge-donations-for-slain-nyc-chinese-chef-jie-cai-liangs-family": {
+   "s": "tier2_new_claim",
+   "at": "2027-01-02"
   }
  }
 }

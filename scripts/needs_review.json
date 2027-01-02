@@ -1,13 +1,13 @@
 {
-  "needs_review": false,
+  "needs_review": true,
   "count": 0,
   "by_kind": {},
   "items": [],
   "fyi_only": false,
-  "media_check_pending": 0,
+  "media_check_pending": 1,
   "media_check_tier1": 0,
-  "media_check_tier2": 0,
+  "media_check_tier2": 1,
   "untranslated": [],
   "untranslated_count": 0,
-  "generated_at": "2027-01-01T15:00:28-08:00"
+  "generated_at": "2027-01-02T04:47:53-08:00"
 }
